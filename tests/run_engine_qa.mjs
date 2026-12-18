@@ -292,13 +292,37 @@ function main() {
   assert(spencer.z >= 0.20 && finalDist <= 1.25, `Spencer snagged climbing marble steps: z=${spencer.z}, dist=${finalDist.toFixed(2)}`);
   results.push("Gate 5 (Spencer Anti-Snag Climb onto 2-Step Marble Platform): PASS");
 
-  // --- GATE 6: Depth16 Occlusion & Visual Proof PNG ---
+  // --- GATE 6: Depth16 Occlusion, Full-Room Ghost-Occlusion Sweep & Visual Proof ---
   const checkOcc = (u, v, z, offsetY) => {
     const pt = camera.worldToScene(u, v, z);
     return sampleDepthOcclusion(depthPng, Math.round(pt.sx), Math.round(pt.sy + offsetY), actorDepth16(u, v));
   };
-  assert(checkOcc(8.1, 9.2, 0, -6) === 1, "Behind lower-left parcel table must be SOLID occluded (1)");
-  assert(checkOcc(9.1, 4.6, 0, -6) === 1, "Behind lower-right packing table must be SOLID occluded (1)");
+
+  // Regression locks from Director playtest screenshots:
+  // (a) Open floor (7.8, 7.0) MUST have ZERO ghost-occlusion from feet (0) to head (-24)
+  for (let oy = 0; oy >= -24; oy -= 2) {
+    assert(checkOcc(7.8, 7.0, 0, oy) === 0, `Ghost occlusion at open floor (7.8, 7.0) oy=${oy}!`);
+  }
+  // (b) Inside lower-left wooden table (6.6, 10.9) MUST be blocked in NavGrid
+  assert(!physics.canStandAt(6.6, 10.9, 0.28), "Player allowed to stand on top of lower-left parcel table (6.6, 10.9)!");
+
+  // (c) Full-room open-lobby ghost-occlusion sweep across EVERY walkable cell in central floor
+  let ghostHits = 0;
+  for (let row = 10; row < 34; row++) {
+    for (let col = 6; col < 34; col++) {
+      if (!physics.isCellWalkable(col, row)) continue;
+      const pt = physics.cellToWorld(col, row);
+      const z = physics.getCellElevation(col, row);
+      if (checkOcc(pt.u, pt.v, z, 0) !== 0 || checkOcc(pt.u, pt.v, z, -12) !== 0) {
+        ghostHits++;
+      }
+    }
+  }
+  assert(ghostHits === 0, `Full-room sweep found ${ghostHits} ghost-occlusion cells on open lobby floor!`);
+
+  // (d) Exact silhouette occlusion checks behind tables, inside glass doors, and on marble steps
+  assert(sampleDepthOcclusion(depthPng, 266, 276, actorDepth16(6.8, 9.2)) === 1, "Lower-left parcel table silhouette must SOLID-occlude actors behind it (1)");
+  assert(sampleDepthOcclusion(depthPng, 434, 250, actorDepth16(9.2, 3.8)) === 1, "Lower-right packing table silhouette must SOLID-occlude actors behind it (1)");
   assert(checkOcc(11.3, 8.1, 0, -12) === 2, "Inside glass EXIT vestibule behind front glass must be BAYER X-RAY (2)");
   assert(checkOcc(3.6, 1.0, 0.44, 0) === 0, "Top marble P.O. Box step feet must have ZERO floor-leak occlusion (0)");
 
@@ -308,14 +332,15 @@ function main() {
     depthPng,
     camera,
     [
-      { kind: "jusselia", u: 3.6, v: 1.0, z: 0.44 },  // standing on top 2-step raised marble platform!
-      { kind: "spencer", u: 4.3, v: 1.75, z: 0.22 },  // Spencer climbing lower marble step!
-      { kind: "jusselia", u: 8.1, v: 9.2, z: 0.0 },   // behind lower-left parcel table (solid occlusion)
-      { kind: "jusselia", u: 9.1, v: 4.6, z: 0.0 },   // behind lower-right packing table (solid occlusion)
-      { kind: "jusselia", u: 11.3, v: 8.1, z: 0.0 },  // inside glass EXIT vestibule (Bayer X-Ray glass!)
+      { kind: "jusselia", u: 7.8, v: 7.0, z: 0.0 },   // open center floor (100% visible, ZERO slicing!)
+      { kind: "jusselia", u: 3.6, v: 1.0, z: 0.44 },  // top 2-step raised marble platform
+      { kind: "spencer", u: 4.3, v: 1.75, z: 0.22 },  // Spencer climbing lower marble step
+      { kind: "jusselia", u: 6.8, v: 9.3, z: 0.0 },   // behind lower-left parcel table (exact wood occlusion)
+      { kind: "jusselia", u: 9.4, v: 3.3, z: 0.0 },   // behind lower-right packing table (exact wood occlusion)
+      { kind: "jusselia", u: 11.3, v: 8.1, z: 0.0 },  // inside glass EXIT vestibule (exact Bayer X-Ray glass)
     ]
   );
-  results.push("Gate 6 (Depth16 Occlusion & Locked Zone 1 Visual Proof): PASS");
+  results.push("Gate 6 (Pixel-Exact Depth16, Full-Room Ghost-Occlusion Sweep & Visual Proof): PASS");
 
   // --- GATE 7: Save/Import Checksum, Wall-Safety & Viewport Scaling ---
   const save = createDefaultSave(zoneMeta);

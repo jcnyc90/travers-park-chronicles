@@ -78,8 +78,9 @@ All PNGs must be lossless (`imageSmoothingEnabled = false`, zero JPEG ringing):
 - **Fast Composite Buffer:** Composite the native logical frame into a single pre-allocated `Uint32Array` buffer (copy base pixels once, blit depth-sorted actors against `depth16` in tight integer loops—never call `getImageData` per actor on the live canvas).
 - **Lighting & Mood Overlays:** Apply Zone 3's bright-sun-to-moody-grey transition via a lightweight color-grading + scrolling 7-train shadow-band pass driven by `zone_meta.json` triggers (`4×4` Bayer shadow dithering at dusk/indoors; clean `1.0` pass-through in bright daylight).
 
-### Cross-Zone Style Lock
+### Cross-Zone Style Lock & Zero Hand-Guessed Boxes Rule
 - Store the canonical **Master Style Swatch (`C0`)** and **Cool-Grey Ground Craft Twin** in `references/style_lock/`. Every zone paint pass MUST reference these swatches and pass `audit_map_completeness.py` (`R - B <= 18`, `delta_rb <= 15`).
+- **STRICT BAN ON HAND-GUESSED COLLISION / DEPTH BOXES:** Never hand-guess rough rectangular `(u, v)` boxes for `depth16.png` or `navGrid` on top of a freehand 2D image. For all new zones, export `depth16.png` and `navGrid` mathematically from the **3D Three.js graybox first** and paint locked `(+0, +0)` over it (`IoU >= 0.99`). When locking a Director-edited 2D image, extract **exact pixel-accurate foreground prop silhouettes** directly from the painted image (perimeter flood-fill over floor colors) and derive `navGrid` footprints from those exact silhouettes—guaranteeing **0 ghost-occlusion pixels** on open floor.
 
 ---
 
@@ -257,5 +258,5 @@ Before any build is handed to the Director for review, `tests/` MUST pass all **
 3. **Graph Reachability:** BFS/A* confirms every interactable, stair/mezzanine area, and exit is reachable from default spawn.
 4. **8-Dir Wall-Sliding & Elevation Stress Test:** Zero deadlocks, zero clipping into blocked cells, zero falling off ledges, zero double-counted `z` under fixed `1/60s` stepping.
 5. **Companion Follow & Anti-Snag Test:** Spencer follows Jusselia around counters, up stairs, and through doorways without snagging.
-6. **Depth16 & Visual Sanity Check:** Headless screenshots verify solid counter/railing occlusion and `2×2` Bayer X-Ray behind tree canopies with zero floor-leak foot clipping.
+6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and `2×2` Bayer X-Ray behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
 7. **Save/Reload & Zero Runtime Errors:** Save → reload restores exact `(u, v, z)` and clues; Export/Import roundtrips cleanly; **0 console errors, 0 uncaught exceptions, 0 404s**, and **0 HUD overlaps** at desktop (`1440×900`) and iPhone (`390×844` portrait + `844×390` landscape).
