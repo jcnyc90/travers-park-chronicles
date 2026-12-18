@@ -266,6 +266,8 @@ function main() {
   assert(physics.canStandAt(sSpawn.u, sSpawn.v, 0.20), "Spencer default spawn invalid");
   for (const it of zoneMeta.interactables) {
     assert(physics.canStandAt(it.approachU, it.approachV, 0.28), `Interactable approach invalid: ${it.id}`);
+    const approachDist = Math.hypot(it.approachU - it.u, it.approachV - it.v);
+    assert(approachDist <= it.radiusMeters - 0.15, `Interactable ${it.id} approach (${approachDist.toFixed(2)}m) too close to radiusMeters (${it.radiusMeters}m)`);
   }
   for (const ex of zoneMeta.exits) {
     const cu = (ex.boundsUV[0] + ex.boundsUV[2]) * 0.5;
