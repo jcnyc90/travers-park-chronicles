@@ -193,17 +193,26 @@ function renderVerificationPng(outPath, basePng, depthPng, camera, spriteSheets,
         const wx = drawX + sx2;
         if (wx < 0 || wx >= w) continue;
         const si = (sy2 * spr.w + sx2) * 4;
-        if (spr.rgba[si + 3] < 128) continue;
+        const a = spr.rgba[si + 3];
+        if (a === 0) continue;
         const occ = sampleDepthOcclusion(depthPng, wx, wy, d);
         const di = (wy * w + wx) * 4;
         if (occ === 1) continue;
         if (occ === 2) {
-          if (((wx + wy) & 1) === 0) {
+          if (a >= 128 && ((wx + wy) & 1) === 0) {
             out[di] = 122; out[di + 1] = 224; out[di + 2] = 190; out[di + 3] = 255;
           }
           continue;
         }
-        out[di] = spr.rgba[si]; out[di + 1] = spr.rgba[si + 1]; out[di + 2] = spr.rgba[si + 2]; out[di + 3] = 255;
+        if (a === 255) {
+          out[di] = spr.rgba[si]; out[di + 1] = spr.rgba[si + 1]; out[di + 2] = spr.rgba[si + 2]; out[di + 3] = 255;
+        } else {
+          const inv = 255 - a;
+          out[di]     = (spr.rgba[si] * a + out[di] * inv + 127) / 255;
+          out[di + 1] = (spr.rgba[si + 1] * a + out[di + 1] * inv + 127) / 255;
+          out[di + 2] = (spr.rgba[si + 2] * a + out[di + 2] * inv + 127) / 255;
+          out[di + 3] = 255;
+        }
       }
     }
   }
