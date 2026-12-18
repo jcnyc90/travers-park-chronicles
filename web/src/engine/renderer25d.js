@@ -34,8 +34,7 @@ export class Renderer25D {
     tmp.width = this.w;
     tmp.height = this.h;
     const tctx = tmp.getContext("2d", { willReadFrequently: true });
-    tctx.imageSmoothingEnabled = this.sceneW >= 1600;
-    if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = "high";
+    tctx.imageSmoothingEnabled = false;
     tctx.drawImage(baseImg, 0, 0, this.w, this.h);
     const baseData = tctx.getImageData(0, 0, this.w, this.h);
     this.baseU32 = new Uint32Array(baseData.data.buffer.slice(0));
@@ -163,7 +162,8 @@ export class Renderer25D {
     viewportCtx.fillRect(0, 0, viewW, viewH);
 
     const topLeft = camera.sceneToScreen(0, 0, viewW, viewH);
-    viewportCtx.imageSmoothingEnabled = false;
+    viewportCtx.imageSmoothingEnabled = this.w >= 1600;
+    if (viewportCtx.imageSmoothingEnabled) viewportCtx.imageSmoothingQuality = "high";
     viewportCtx.drawImage(
       this.frameCanvas,
       Math.round(topLeft.x),
