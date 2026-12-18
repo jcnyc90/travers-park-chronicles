@@ -1,5 +1,5 @@
 {
-  "buildVersion": "1b-opt2-1080p-v5",
+  "buildVersion": "1b-opt2-1080p-v6",
   "core": [
     "./",
     "./index.html",
