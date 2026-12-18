@@ -10,7 +10,7 @@
       {
         "speaker": "Jusselia",
         "emote": "none",
-        "text": "Almost every paragraph is blacked out. Let me open the folder and inspect what they missed.",
+        "text": "Almost every paragraph is blacked out. Let me open the folder right here on the table and inspect what they missed.",
         "effects": [
           {
             "openDocument": "z1_redacted_records"
@@ -25,7 +25,7 @@
       {
         "speaker": "Jusselia",
         "emote": "none",
-        "text": "Original 1938 brass P.O. boxes. Spencer always sniffs row 400 like someone hid treats in Box 413."
+        "text": "Original 1938 Jackson Heights brass P.O. boxes up on the marble steps. Spencer always sniffs row 400 like someone hid treats in Box 413."
       }
     ]
   },
@@ -35,7 +35,27 @@
       {
         "speaker": "Jusselia",
         "emote": "none",
-        "text": "Peppino Mangravite's 1940 mural\u2014painted right here when Jackson Heights was still garden apartments and open fields."
+        "text": "Peppino Mangravite's 1940 WPA mural—even the elevated 7 train is painted right up there behind the trees."
+      }
+    ]
+  },
+  "z1_clerk_window": {
+    "id": "z1_clerk_window",
+    "nodes": [
+      {
+        "speaker": "Postal Clerk",
+        "emote": "none",
+        "text": "Morning, counselor! Your certified records parcel is already set out on the writing table by the push cart."
+      }
+    ]
+  },
+  "z1_push_cart": {
+    "id": "z1_push_cart",
+    "nodes": [
+      {
+        "speaker": "Spencer",
+        "emote": "bark",
+        "text": "*curious sniff* (A rolling hand cart stacked with taped neighborhood parcels—Smells like cardamom and cardboard.)"
       }
     ]
   },
@@ -45,7 +65,7 @@
       {
         "speaker": "Jusselia",
         "emote": "none",
-        "text": "I can't leave yet\u2014the records parcel I waited five years for is sitting right on the service counter."
+        "text": "I can't head out to 78th Street yet—the red-stamped records parcel is waiting on the writing table."
       }
     ]
   }
