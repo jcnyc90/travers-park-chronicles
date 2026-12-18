@@ -170,7 +170,7 @@ function renderVerificationPng(outPath, basePng, depthPng, camera, spriteSheets,
     const drawY = fy - spr.anchorY;
 
     // Ground contact shadow
-    const rx = a.kind === "spencer" ? 6 : 7, ry = a.kind === "spencer" ? 2 : 3;
+    const rx = a.kind === "spencer" ? 11 : 13, ry = a.kind === "spencer" ? 4 : 6;
     for (let dy = -ry; dy <= ry; dy++) {
       const wy = fy + dy;
       if (wy < 0 || wy >= h) continue;
@@ -346,7 +346,7 @@ function main() {
     const pt = camera.worldToScene(u, v, z);
     return sampleDepthOcclusion(depthPng, Math.round(pt.sx), Math.round(pt.sy + offsetY), actorDepth16(u, v));
   };
-  for (let oy = 0; oy >= -24; oy -= 2) {
+  for (let oy = 0; oy >= -48; oy -= 4) {
     assert(checkOcc(7.8, 7.0, 0, oy) === 0, `Ghost occlusion at open floor (7.8, 7.0) oy=${oy}!`);
   }
   assert(!physics.canStandAt(6.6, 10.9, 0.28), "Player allowed to stand on top of lower-left parcel table!");
@@ -357,13 +357,14 @@ function main() {
       if (!physics.isCellWalkable(col, row)) continue;
       const pt = physics.cellToWorld(col, row);
       const z = physics.getCellElevation(col, row);
-      if (checkOcc(pt.u, pt.v, z, 0) === 1 || checkOcc(pt.u, pt.v, z, -12) === 1) ghostHits++;
+      if (checkOcc(pt.u, pt.v, z, 0) === 1 || checkOcc(pt.u, pt.v, z, -24) === 1) ghostHits++;
     }
   }
   assert(ghostHits === 0, `Full-room sweep found ${ghostHits} solid ghost-occlusion cells on open lobby floor!`);
-  assert(sampleDepthOcclusion(depthPng, 266, 276, actorDepth16(6.8, 9.2)) === 1, "Lower-left parcel table must SOLID-occlude (1)");
-  assert(sampleDepthOcclusion(depthPng, 434, 250, actorDepth16(9.2, 3.8)) === 1, "Lower-right packing table must SOLID-occlude (1)");
-  assert(checkOcc(11.3, 8.1, 0, -12) === 2, "Inside front EXIT glass doors must be BAYER X-RAY (2)");
+  assert(sampleDepthOcclusion(depthPng, 532, 552, actorDepth16(6.8, 9.2)) === 1, "Lower-left parcel table must SOLID-occlude (1)");
+  assert(sampleDepthOcclusion(depthPng, 568, 538, actorDepth16(7.2, 9.2)) === 0, "White floor tile behind lower-left parcel table must NOT occlude feet (0)");
+  assert(sampleDepthOcclusion(depthPng, 868, 500, actorDepth16(9.2, 3.8)) === 1, "Lower-right packing table must SOLID-occlude (1)");
+  assert(checkOcc(11.3, 8.1, 0, -24) === 2, "Inside front EXIT glass doors must be BAYER X-RAY (2)");
   assert(checkOcc(3.6, 1.0, 0.44, 0) === 0, "Top marble step feet must have ZERO floor-leak occlusion (0)");
 
   // Render 12-position REAL PNG SPRITE visual proof across EVERY zone feature & 8-dir facing!
@@ -411,9 +412,9 @@ function main() {
   const rescued = validateAndSanitizeSave(badSave, zoneMeta, physics, true);
   assert(physics.canStandAt(rescued.party.jusselia.u, rescued.party.jusselia.v, 0.28), "Wall-spawn safety net failed");
 
-  assert(camera.computeIntegerScale(1440, 900, 2) === 3, "Desktop integer scale wrong");
-  assert(camera.computeIntegerScale(390, 844, 2) === 2, "iPhone Portrait integer scale wrong");
-  assert(camera.computeIntegerScale(844, 390, 2) === 2, "iPhone Landscape integer scale wrong");
+  assert(camera.computeIntegerScale(1440, 900, 2) === 1.5, "Desktop HD Retina scale wrong");
+  assert(camera.computeIntegerScale(390, 844, 2) === 1, "iPhone Portrait HD scale wrong");
+  assert(camera.computeIntegerScale(844, 390, 2) === 1, "iPhone Landscape HD scale wrong");
   results.push("Gate 7 (Save/Import Checksum, Wall-Safety & Viewport Scaling): PASS");
 
   console.log("\n=== TRAVERS PARK CHRONICLES — LOCKED ZONE 1 QA REPORT ===");

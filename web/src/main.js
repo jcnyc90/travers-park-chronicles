@@ -370,7 +370,7 @@ async function boot() {
 
     for (const item of zoneMeta.interactables) {
       const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
-      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= 28) {
+      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= (zoneMeta.sceneW >= 1000 ? 56 : 28)) {
         if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
           openDialogueById(item.dialogueId);
           return;
@@ -554,12 +554,12 @@ async function boot() {
     const actors = [
       {
         u: player.u, v: player.v, z: player.z,
-        shadowRx: 6, shadowRy: 3,
+        shadowRx: zoneMeta.sceneW >= 1000 ? 12 : 6, shadowRy: zoneMeta.sceneW >= 1000 ? 6 : 3,
         spriteFrame: jusseliaSprites.getFrame(player.facing, player.animT, player.moving),
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
-        shadowRx: 5, shadowRy: 2,
+        shadowRx: zoneMeta.sceneW >= 1000 ? 10 : 5, shadowRy: zoneMeta.sceneW >= 1000 ? 4 : 2,
         spriteFrame: spencerSprites.getFrame(spencer.facing, spencer.animT, spencer.moving),
       },
     ];

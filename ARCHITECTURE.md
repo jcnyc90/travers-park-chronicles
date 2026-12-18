@@ -10,7 +10,7 @@
 1. **Depth16 Standard:** All zones use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)**. The legacy 511px V2.0 encoding (`R * 2 + parity`) is permanently retired.
 2. **iPhone Orientation Parity:** HUD, modals, and camera MUST work cleanly in **both Portrait and Landscape** on iPhone Safari (never landscape-only).
 3. **Episode 1 Clock Scope:** Episode 1 uses **story-triggered time & lighting phases** (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`), while keeping the JSON schema forward-compatible for full Stardew-style daily NPC schedules in Episode 2+.
-4. **Vertical Scale Lock:** True `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`, `32.0 ortho-px/m` horizontal, exact Three.js camera `z` projection exported in `zone_meta.json`) is the single math contract between 3D graybox and Canvas2D runtime.
+4. **HD 1280×720 & Vertical Scale Lock:** All zones render in **HD `1280×720`** (`64.0 ortho-px/m` horizontal, `tileW = 64`, `tileH = 32`, `zScalePxPerMeter = 55.4256`, HD sprites Jusselia `64×80` / Spencer `48×48`) using true `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`), exported in `zone_meta.json` as the single math contract between 3D graybox and Canvas2D runtime.
 5. **Repo Hygiene:** Unused `godot-*` skills are archived in `.agents/skills_archived_godot/`. All runtime code lives under `web/`.
 
 ---
@@ -29,7 +29,7 @@
      sx = originX + (u - v) * (tileW * 0.5)
      sy = originY + (u + v) * (tileH * 0.5) - z * zScalePxPerMeter
      ```
-   - `tileW = 32.0`, `tileH = 16.0` (exact `2:1` pixel ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
+   - `tileW = 64.0`, `tileH = 32.0` (HD `1280×720` exact `2:1` pixel ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter = 55.4256` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
    - Screen taps convert `(clientX, clientY) → (sx, sy) → (u, v)` by intersecting the camera ray against the zone's World NavGrid heightmap, then pass `(u, v)` to World-Space A*.
 3. **Baked 2D Art & Depth Space (Pixel Buffers)**
    - Used strictly for drawing and occlusion testing (`base.png`, `depth16.png`, `water.png`).
@@ -171,14 +171,14 @@ Every agent and pipeline script MUST use these exact camelCase keys so no cross-
   "schemaVersion": 1,
   "zoneId": "z1_post_office",
   "displayName": "US Post Office Lobby",
-  "sceneW": 640,
-  "sceneH": 360,
+  "sceneW": 1280,
+  "sceneH": 720,
   "projection": {
-    "originX": 320,
-    "originY": 92,
-    "tileW": 32,
-    "tileH": 16,
-    "zScalePxPerMeter": 27.7128,
+    "originX": 639.0,
+    "originY": 284.0,
+    "tileW": 64,
+    "tileH": 32,
+    "zScalePxPerMeter": 55.4256,
     "camForwardZ": -0.5
   },
   "worldBounds": { "uMin": 0, "uMax": 10, "vMin": 0, "vMax": 10 },

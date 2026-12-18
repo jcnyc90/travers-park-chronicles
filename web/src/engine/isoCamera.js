@@ -37,16 +37,24 @@ export class IsoCamera25D {
   computeIntegerScale(viewW, viewH, dpr = 1) {
     const mode = this.presets[this.presetIndex];
     const minDim = Math.min(viewW, viewH);
-    // Base comfortable scale for both Portrait iPhone (~390px wide) and Desktop (1440x900)
-    const autoBase = minDim < 500 ? 2 : minDim < 820 ? 2 : 3;
+    const isHD = this.sceneW >= 1000;
 
-    let target = autoBase;
-    if (mode === "Close") target = Math.min(4, autoBase + 1);
-    else if (mode === "Wide") target = Math.max(1, autoBase - 1);
+    let target;
+    if (isHD) {
+      const autoBase = minDim < 500 ? 1 : minDim < 820 ? 1 : 1.5;
+      target = autoBase;
+      if (mode === "Close") target = Math.min(2.5, autoBase + 0.5);
+      else if (mode === "Wide") target = Math.max(0.5, autoBase - 0.5);
+    } else {
+      const autoBase = minDim < 500 ? 2 : minDim < 820 ? 2 : 3;
+      target = autoBase;
+      if (mode === "Close") target = Math.min(4, autoBase + 1);
+      else if (mode === "Wide") target = Math.max(1, autoBase - 1);
+    }
 
-    // Ensure whole-device-pixel alignment
+    // Ensure exact whole-device-pixel alignment (zero subpixel shimmer on Retina/4K)
     const deviceStep = Math.max(1, Math.round(target * dpr));
-    return Math.max(1, Math.round(deviceStep / dpr));
+    return deviceStep / dpr;
   }
 
   /** Project World Space (u, v, z) meters -> logical scene pixel (sx, sy) */

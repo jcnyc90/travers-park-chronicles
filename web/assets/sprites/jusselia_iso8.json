@@ -1,7 +1,7 @@
 {
   "id": "jusselia",
-  "cellW": 32,
-  "cellH": 40,
+  "cellW": 64,
+  "cellH": 80,
   "cols": 4,
   "rows": 8,
   "dirs": [
@@ -14,7 +14,7 @@
     "w",
     "sw"
   ],
-  "anchorX": 16,
-  "anchorY": 38,
+  "anchorX": 32,
+  "anchorY": 76,
   "fps": 8.0
 }
