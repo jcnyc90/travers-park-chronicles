@@ -1,0 +1,36 @@
+{
+  "z1_redacted_records": {
+    "docId": "z1_redacted_records",
+    "title": "JOINT FOIL / FOIA RESPONSE \u2014 FILE #JH-19-0442",
+    "agencyHeader": "NYC POLICE DEPT. / FEDERAL IMMIGRATION RECORDS UNIT",
+    "subtitle": "Tap the unredacted lead below to log it into your Clue Notebook.",
+    "lines": [
+      {
+        "text": "SUBJECT: Neighborhood vice & labor enforcement log (Queens District 115).",
+        "redacted": false
+      },
+      {
+        "text": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588.",
+        "redacted": true
+      },
+      {
+        "text": "Complainant affidavits indicate coercion affecting both undocumented and U.S. citizen workers.",
+        "redacted": false
+      },
+      {
+        "text": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2014 REFERRED TO \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588.",
+        "redacted": true
+      },
+      {
+        "text": "UNREDACTED ADDRESS LEAD: Upstairs entrance near 79-17 Roosevelt Ave (Solange's).",
+        "redacted": false,
+        "clueId": "Redacted Records -> Upstairs near 79-17 Roosevelt Ave",
+        "setsFlag": "inspectedRedactedMail"
+      },
+      {
+        "text": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588.",
+        "redacted": true
+      }
+    ]
+  }
+}

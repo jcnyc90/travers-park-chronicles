@@ -1,0 +1,52 @@
+{
+  "z1_redacted_mail": {
+    "id": "z1_redacted_mail",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "shock",
+        "text": "After five years of FOIL and FOIA requests... the NYPD and federal immigration records finally came through."
+      },
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Almost every paragraph is blacked out. Let me open the folder and inspect what they missed.",
+        "effects": [
+          {
+            "openDocument": "z1_redacted_records"
+          }
+        ]
+      }
+    ]
+  },
+  "z1_po_boxes": {
+    "id": "z1_po_boxes",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Original 1938 brass P.O. boxes. Spencer always sniffs row 400 like someone hid treats in Box 413."
+      }
+    ]
+  },
+  "z1_wpa_mural": {
+    "id": "z1_wpa_mural",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Peppino Mangravite's 1940 mural\u2014painted right here when Jackson Heights was still garden apartments and open fields."
+      }
+    ]
+  },
+  "z1_exit_locked": {
+    "id": "z1_exit_locked",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "I can't leave yet\u2014the records parcel I waited five years for is sitting right on the service counter."
+      }
+    ]
+  }
+}

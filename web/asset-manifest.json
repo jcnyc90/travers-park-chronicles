@@ -1,5 +1,5 @@
 {
-  "buildVersion": "1a-v2",
+  "buildVersion": "1b-v1",
   "core": [
     "./",
     "./index.html",
@@ -14,10 +14,11 @@
     "./src/engine/saveSystem.js",
     "./src/engine/audioBus.js",
     "./src/engine/spriteFactory.js",
-    "./data/dialogue/z1_sandbox.json",
-    "./assets/zones/z1_post_office_sandbox/base.png",
-    "./assets/zones/z1_post_office_sandbox/depth16.png",
-    "./assets/zones/z1_post_office_sandbox/zone_meta.json",
+    "./data/dialogue/z1_post_office.json",
+    "./data/documents/z1_redacted_records.json",
+    "./assets/zones/z1_post_office/base.png",
+    "./assets/zones/z1_post_office/depth16.png",
+    "./assets/zones/z1_post_office/zone_meta.json",
     "./assets/icons/icon-192.png",
     "./assets/icons/icon-512.png",
     "./assets/icons/apple-touch-icon-180.png"

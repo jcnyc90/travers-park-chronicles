@@ -1,7 +1,7 @@
 /**
- * Travers Park Chronicles — Phase 1A Thin Bootstrapper (ARCHITECTURE.md §8 & §10)
- * Wires fixed 1/60s simulation, World-Space engine modules, JSON zone/dialogue data,
- * Mac keyboard + iPhone tap-to-walk/inspect, and Portrait/Landscape HUD.
+ * Travers Park Chronicles — Phase 1B Thin Bootstrapper (ARCHITECTURE.md §8 & §10)
+ * Loads Zone 1 (US Post Office Lobby), wires fixed 1/60s simulation, World-Space engine modules,
+ * Resident Evil-style Redacted Document Inspector, Clue Notebook, and 8-dir 360° sprites.
  */
 import { IsoCamera25D } from "./engine/isoCamera.js";
 import { WorldPhysics } from "./engine/worldPhysics.js";
@@ -15,10 +15,9 @@ import {
 import { AudioBus } from "./engine/audioBus.js";
 import { buildJusseliaSpriteSet, buildSpencerSpriteSet } from "./engine/spriteFactory.js";
 
-const INITIAL_ZONE_ID = "z1_post_office_sandbox";
+const INITIAL_ZONE_ID = "z1_post_office";
 const FIXED_DT = 1 / 60;
 
-// Service Worker with update notification
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js").then((reg) => {
@@ -51,6 +50,7 @@ async function boot() {
   const telemetryLine = document.getElementById("telemetry-line");
   const zoneTitleEl = document.getElementById("zone-title");
   const btnZoom = document.getElementById("btn-zoom");
+  const btnClues = document.getElementById("btn-clues");
   const btnDebug = document.getElementById("btn-debug");
   const btnInteract = document.getElementById("btn-interact");
   const btnSave = document.getElementById("btn-save");
@@ -58,19 +58,27 @@ async function boot() {
   const dialogueBox = document.getElementById("dialogue-box");
   const dialogueSpeaker = document.getElementById("dialogue-speaker");
   const dialogueText = document.getElementById("dialogue-text");
+  const docModal = document.getElementById("document-modal");
+  const docTitle = document.getElementById("doc-modal-title");
+  const docSubtitle = document.getElementById("doc-modal-subtitle");
+  const docStatus = document.getElementById("doc-status");
+  const docPaper = document.getElementById("doc-paper-content");
+  const clueModal = document.getElementById("clue-modal");
+  const clueList = document.getElementById("clue-list");
   const saveModal = document.getElementById("save-modal");
   const saveCodeBox = document.getElementById("save-code-box");
   const saveStatus = document.getElementById("save-status");
   const updateBanner = document.getElementById("update-banner");
   if (updateBanner) updateBanner.addEventListener("click", () => location.reload());
 
-  // 1. Load Zone Assets & Dialogue Data
+  // 1. Load Zone Assets, Dialogue & Inspectable Documents
   const zoneBase = `./assets/zones/${INITIAL_ZONE_ID}`;
-  const [zoneMeta, baseImg, depthImg, dialogues] = await Promise.all([
+  const [zoneMeta, baseImg, depthImg, dialogues, documents] = await Promise.all([
     fetch(`${zoneBase}/zone_meta.json`).then((r) => r.json()),
     loadImage(`${zoneBase}/base.png`),
     loadImage(`${zoneBase}/depth16.png`),
-    fetch("./data/dialogue/z1_sandbox.json").then((r) => r.json()),
+    fetch("./data/dialogue/z1_post_office.json").then((r) => r.json()),
+    fetch("./data/documents/z1_redacted_records.json").then((r) => r.json()),
   ]);
 
   zoneTitleEl.textContent = zoneMeta.displayName;
@@ -86,13 +94,17 @@ async function boot() {
   const spencerSprites = buildSpencerSpriteSet();
 
   let saveState = await loadSave(zoneMeta, physics);
+  // If old Phase 1A sandbox save exists, cleanly initialize Zone 1 spawn
+  if (saveState.zoneId !== zoneMeta.zoneId) {
+    saveState = await resetSave(zoneMeta);
+  }
 
   const player = {
     u: saveState.party.jusselia.u,
     v: saveState.party.jusselia.v,
     z: physics.getElevation(saveState.party.jusselia.u, saveState.party.jusselia.v),
-    facing: saveState.party.jusselia.facing || "ne",
-    speed: 2.6, // meters/sec in World Space
+    facing: saveState.party.jusselia.facing || "nw",
+    speed: 2.6,
     radius: 0.28,
     path: [],
     pendingInteractable: null,
@@ -104,7 +116,7 @@ async function boot() {
     u: saveState.party.spencer.u,
     v: saveState.party.spencer.v,
     z: physics.getElevation(saveState.party.spencer.u, saveState.party.spencer.v),
-    facing: saveState.party.spencer.facing || "ne",
+    facing: saveState.party.spencer.facing || "nw",
     animT: 0,
     moving: false,
   };
@@ -119,6 +131,11 @@ async function boot() {
     player.path = [];
     player.pendingInteractable = null;
   });
+
+  function updateClueBadge() {
+    btnClues.textContent = `Clues (${saveState.clues.length})`;
+  }
+  updateClueBadge();
 
   function resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -139,6 +156,7 @@ async function boot() {
 
   function applyEffects(effects = []) {
     let changed = false;
+    let docToOpen = null;
     for (const eff of effects) {
       if (eff.setFlag) {
         saveState.flags[eff.setFlag.key] = eff.setFlag.value;
@@ -148,14 +166,85 @@ async function boot() {
         saveState.clues.push(eff.addClue);
         changed = true;
       }
+      if (eff.openDocument) {
+        docToOpen = eff.openDocument;
+      }
     }
-    if (changed) persistNow();
+    if (changed) {
+      updateClueBadge();
+      persistNow();
+    }
+    return docToOpen;
+  }
+
+  function openDocumentById(docId) {
+    const doc = documents[docId];
+    if (!doc) return;
+    docTitle.textContent = doc.title;
+    docSubtitle.textContent = doc.subtitle || "";
+    docStatus.textContent = "";
+    docPaper.innerHTML = "";
+
+    const agency = document.createElement("div");
+    agency.className = "doc-agency";
+    agency.textContent = doc.agencyHeader;
+    docPaper.appendChild(agency);
+
+    const titleEl = document.createElement("div");
+    titleEl.className = "doc-title";
+    titleEl.textContent = doc.title;
+    docPaper.appendChild(titleEl);
+
+    for (const line of doc.lines) {
+      if (line.clueId) {
+        const btn = document.createElement("button");
+        btn.className = "doc-line clue-btn" + (saveState.clues.includes(line.clueId) ? " logged" : "");
+        btn.textContent = line.text;
+        btn.addEventListener("click", () => {
+          unlockOnce();
+          const effs = [{ addClue: line.clueId }];
+          if (line.setsFlag) effs.push({ setFlag: { key: line.setsFlag, value: true } });
+          applyEffects(effs);
+          btn.classList.add("logged");
+          docStatus.textContent = `Logged to Clue Notebook: ${line.clueId}`;
+          audio.playBlip(720, 0.07);
+        });
+        docPaper.appendChild(btn);
+      } else {
+        const div = document.createElement("div");
+        div.className = "doc-line" + (line.redacted ? " redacted" : "");
+        div.textContent = line.text;
+        docPaper.appendChild(div);
+      }
+    }
+
+    docModal.hidden = false;
+    fsm.setMode(GAME_MODES.DOCUMENT_INSPECT);
+  }
+
+  function openClueNotebook() {
+    clueList.innerHTML = "";
+    if (saveState.clues.length === 0) {
+      const li = document.createElement("li");
+      li.className = "clue-item";
+      li.textContent = "No clues logged yet. Inspect the parcel on the Post Office counter!";
+      clueList.appendChild(li);
+    } else {
+      for (const c of saveState.clues) {
+        const li = document.createElement("li");
+        li.className = "clue-item";
+        li.textContent = c;
+        clueList.appendChild(li);
+      }
+    }
+    clueModal.hidden = false;
+    fsm.setMode(GAME_MODES.INVENTORY);
   }
 
   function openDialogueById(id) {
     const dlg = dialogues[id];
     if (!dlg || !dlg.nodes?.length) return;
-    activeDialogue = { nodes: dlg.nodes, index: 0 };
+    activeDialogue = { nodes: dlg.nodes, index: 0, pendingDoc: null };
     fsm.setMode(GAME_MODES.DIALOGUE);
     renderDialogueNode();
     audio.playBlip(540, 0.05);
@@ -166,16 +255,24 @@ async function boot() {
     dialogueSpeaker.textContent = node.speaker;
     dialogueText.textContent = node.text;
     dialogueBox.hidden = false;
-    if (node.effects) applyEffects(node.effects);
+    if (node.effects) {
+      const docId = applyEffects(node.effects);
+      if (docId) activeDialogue.pendingDoc = docId;
+    }
   }
 
   function advanceDialogue() {
     if (!activeDialogue) return;
     activeDialogue.index++;
     if (activeDialogue.index >= activeDialogue.nodes.length) {
+      const docToOpen = activeDialogue.pendingDoc;
       activeDialogue = null;
       dialogueBox.hidden = true;
-      fsm.setMode(GAME_MODES.EXPLORE);
+      if (docToOpen) {
+        openDocumentById(docToOpen);
+      } else {
+        fsm.setMode(GAME_MODES.EXPLORE);
+      }
     } else {
       renderDialogueNode();
       audio.playBlip(600, 0.04);
@@ -189,11 +286,17 @@ async function boot() {
       return;
     }
     if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    let closest = null;
+    let bestD = Infinity;
     for (const item of zoneMeta.interactables) {
-      if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
-        openDialogueById(item.dialogueId);
-        return;
+      const d = Math.hypot(player.u - item.u, player.v - item.v);
+      if (d <= item.radiusMeters && d < bestD) {
+        bestD = d;
+        closest = item;
       }
+    }
+    if (closest) {
+      openDialogueById(closest.dialogueId);
     }
   }
 
@@ -214,29 +317,32 @@ async function boot() {
     player.u = saveState.party.jusselia.u;
     player.v = saveState.party.jusselia.v;
     player.z = physics.getElevation(player.u, player.v);
-    player.facing = saveState.party.jusselia.facing || "ne";
+    player.facing = saveState.party.jusselia.facing || "nw";
     player.path = [];
     spencer.u = saveState.party.spencer.u;
     spencer.v = saveState.party.spencer.v;
     spencer.z = physics.getElevation(spencer.u, spencer.v);
-    spencer.facing = saveState.party.spencer.facing || "ne";
+    spencer.facing = saveState.party.spencer.facing || "nw";
     companionAI.reset(player.u, player.v, player.z);
+    updateClueBadge();
   }
 
   // Keyboard controls
   window.addEventListener("keydown", (e) => {
     unlockOnce();
     const k = e.key.toLowerCase();
-    if (k === "escape" && fsm.is(GAME_MODES.SAVE_MODAL)) {
-      saveModal.hidden = true;
-      fsm.setMode(GAME_MODES.EXPLORE);
+    if (k === "escape") {
+      if (!saveModal.hidden) { saveModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
+      if (!docModal.hidden) { docModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
+      if (!clueModal.hidden) { clueModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
+    }
+    if (fsm.is(GAME_MODES.SAVE_MODAL) || fsm.is(GAME_MODES.DOCUMENT_INSPECT) || fsm.is(GAME_MODES.INVENTORY)) return;
+    if (k === "i" || k === "tab") {
+      e.preventDefault();
+      openClueNotebook();
       return;
     }
-    if (fsm.is(GAME_MODES.SAVE_MODAL)) return;
-    if (k === "l") {
-      cycleDebug();
-      return;
-    }
+    if (k === "l") { cycleDebug(); return; }
     if (k === "e" || k === " " || k === "enter") {
       e.preventDefault();
       handleAction();
@@ -246,22 +352,18 @@ async function boot() {
   });
   window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
 
-  // Touch & Mouse Tap-to-Walk / Tap-to-Inspect (auto-walks to interactable approach point!)
+  // Touch & Mouse Tap-to-Walk / Tap-to-Inspect
   canvas.addEventListener("pointerdown", (e) => {
     unlockOnce();
-    if (fsm.is(GAME_MODES.DIALOGUE)) {
-      advanceDialogue();
-      return;
-    }
+    if (fsm.is(GAME_MODES.DIALOGUE)) { advanceDialogue(); return; }
     if (!fsm.is(GAME_MODES.EXPLORE)) return;
 
     const rect = canvas.getBoundingClientRect();
     const { sx, sy } = camera.screenToScene(e.clientX - rect.left, e.clientY - rect.top, rect.width, rect.height);
 
-    // Check if tapped directly on an interactable
     for (const item of zoneMeta.interactables) {
-      const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.5);
-      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= 26) {
+      const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
+      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= 28) {
         if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
           openDialogueById(item.dialogueId);
           return;
@@ -278,12 +380,20 @@ async function boot() {
   });
 
   dialogueBox.addEventListener("pointerdown", () => advanceDialogue());
+  document.getElementById("btn-close-doc").addEventListener("click", () => {
+    docModal.hidden = true;
+    fsm.setMode(GAME_MODES.EXPLORE);
+  });
+  document.getElementById("btn-close-clues").addEventListener("click", () => {
+    clueModal.hidden = true;
+    fsm.setMode(GAME_MODES.EXPLORE);
+  });
 
   // HUD Buttons
   const DEBUG_LABELS = ["Live", "Nav", "Depth"];
   function cycleDebug() {
     renderer.debugMode = (renderer.debugMode + 1) % DEBUG_LABELS.length;
-    btnDebug.textContent = `${DEBUG_LABELS[renderer.debugMode]}`;
+    btnDebug.textContent = DEBUG_LABELS[renderer.debugMode];
     btnDebug.classList.toggle("active", renderer.debugMode !== 0);
   }
   btnZoom.addEventListener("click", () => {
@@ -291,6 +401,7 @@ async function boot() {
     camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
     btnZoom.textContent = camera.getZoomLabel();
   });
+  btnClues.addEventListener("click", () => { unlockOnce(); openClueNotebook(); });
   btnDebug.addEventListener("click", cycleDebug);
   btnInteract.addEventListener("click", handleAction);
   btnMute.addEventListener("click", () => {
@@ -351,7 +462,7 @@ async function boot() {
     saveStatus.textContent = "Save reset to starting position.";
   });
 
-  // Fixed 1/60s Simulation Step (ARCHITECTURE.md §8)
+  // Fixed 1/60s Simulation Step
   function stepSimulation(dt) {
     if (!fsm.is(GAME_MODES.EXPLORE)) {
       player.moving = false;
@@ -359,7 +470,6 @@ async function boot() {
       return;
     }
 
-    // Screen-relative WASD/Arrows mapped directly to World (du, dv)
     let sxIn = 0, syIn = 0;
     if (keys.has("w") || keys.has("arrowup")) syIn -= 1;
     if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
@@ -369,7 +479,6 @@ async function boot() {
     if (sxIn !== 0 || syIn !== 0) {
       player.path = [];
       player.pendingInteractable = null;
-      // W -> (-1,-1), S -> (+1,+1), A -> (-1,+1), D -> (+1,-1)
       const duRaw = syIn + sxIn;
       const dvRaw = syIn - sxIn;
       const len = Math.hypot(duRaw, dvRaw) || 1;
@@ -455,7 +564,6 @@ async function boot() {
     );
   }
 
-  // Expose deterministic QA harness for tests/run_qa.mjs
   window.__TPC_QA__ = {
     zoneMeta, camera, physics, renderer, companionAI, fsm, player, spencer,
     getSave: () => saveState,
@@ -481,7 +589,6 @@ async function boot() {
     advanceDialogue,
   };
 
-  // Fixed-timestep accumulator loop
   let lastNow = performance.now();
   let accumulator = 0;
   function rafLoop(now) {

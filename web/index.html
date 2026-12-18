@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Travers Park" />
   <meta name="theme-color" content="#1a1622" />
-  <title>Travers Park Chronicles — Phase 1A</title>
+  <title>Travers Park Chronicles — Zone 1: US Post Office Lobby</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png" />
   <style>
@@ -50,7 +50,7 @@
       padding: 8px 12px;
       font-size: 12px;
       line-height: 1.35;
-      max-width: min(320px, 52vw);
+      max-width: min(320px, 50vw);
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
     }
     .pill strong { color: #ffd782; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -114,38 +114,32 @@
       color: #ffd782;
       margin-bottom: 5px;
     }
-    #dialogue-text {
-      font-size: 16px;
-      line-height: 1.45;
-      color: #faf6ee;
-    }
-    #dialogue-hint {
-      font-size: 12px;
-      color: #c7bdd8;
-      margin-top: 8px;
-      text-align: right;
-    }
-    #save-modal {
+    #dialogue-text { font-size: 16px; line-height: 1.45; color: #faf6ee; }
+    #dialogue-hint { font-size: 12px; color: #c7bdd8; margin-top: 8px; text-align: right; }
+
+    .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(10, 8, 16, 0.78);
+      background: rgba(10, 8, 16, 0.80);
       display: flex;
       align-items: center;
       justify-content: center;
       z-index: 30;
-      padding: 16px;
+      padding: max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
     }
-    #save-modal[hidden] { display: none; }
+    .modal-backdrop[hidden] { display: none; }
     .modal-card {
-      width: min(440px, 100%);
+      width: min(500px, 100%);
+      max-height: 88dvh;
+      overflow-y: auto;
       background: #1e192c;
-      border: 1px solid rgba(255, 215, 130, 0.45);
+      border: 1px solid rgba(255, 215, 130, 0.48);
       border-radius: 14px;
       padding: 18px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
     }
-    .modal-card h3 { font-size: 16px; color: #ffd782; margin-bottom: 8px; }
-    .modal-card p { font-size: 13px; color: #d8d0e8; margin-bottom: 10px; line-height: 1.4; }
+    .modal-card h3 { font-size: 16px; color: #ffd782; margin-bottom: 6px; }
+    .modal-card p { font-size: 13px; color: #d8d0e8; margin-bottom: 10px; line-height: 1.45; }
     .modal-card textarea {
       width: 100%;
       height: 88px;
@@ -159,16 +153,63 @@
       margin-bottom: 10px;
       resize: none;
     }
-    .modal-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
-    #save-status { font-size: 13px; color: #8ff0a4; margin-bottom: 8px; min-height: 18px; }
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; margin-top: 12px; }
+    #save-status, #doc-status { font-size: 13px; color: #8ff0a4; margin-bottom: 8px; min-height: 18px; }
 
-    /* Portrait mobile layout: stack controls cleanly at bottom so top never crowds */
+    /* Resident Evil-style Redacted Document Paper */
+    .doc-paper {
+      background: #f0e8d5;
+      color: #1c1816;
+      border: 2px solid #9a8c72;
+      border-radius: 8px;
+      padding: 14px;
+      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .doc-agency { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: #5c4b3a; margin-bottom: 4px; }
+    .doc-title { font-size: 14px; font-weight: 800; border-bottom: 1px solid #9a8c72; padding-bottom: 6px; margin-bottom: 10px; }
+    .doc-line { margin-bottom: 8px; }
+    .doc-line.redacted {
+      background: #1a1716;
+      color: #1a1716;
+      border-radius: 3px;
+      padding: 2px 4px;
+      user-select: none;
+    }
+    .doc-line.clue-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: #fff3c4;
+      color: #1a1410;
+      border: 2px solid #c94a38;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .doc-line.clue-btn.logged {
+      background: #d9f2df;
+      border-color: #2f6b41;
+    }
+    .clue-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+    .clue-item {
+      background: #141020;
+      border: 1px solid rgba(255, 215, 130, 0.35);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      color: #f4efe6;
+    }
+
     @media (max-width: 600px) and (orientation: portrait) {
       .hud-top { flex-direction: column; align-items: stretch; }
       .pill { max-width: 100%; }
       .controls-row { justify-content: flex-start; }
     }
-    /* Short landscape phone layout: compact single row */
     @media (max-height: 460px) {
       .pill { padding: 6px 10px; font-size: 11px; }
       button.hud-btn { min-height: 44px; padding: 0 9px; font-size: 12px; }
@@ -185,8 +226,9 @@
     </div>
     <div class="controls-row" id="hud-controls">
       <button class="hud-btn" id="btn-zoom" aria-label="Cycle Zoom">Auto Crisp</button>
-      <button class="hud-btn" id="btn-debug" aria-label="Cycle Debug Layer">Live</button>
+      <button class="hud-btn" id="btn-clues" aria-label="Open Clue Notebook">Clues (0)</button>
       <button class="hud-btn" id="btn-interact" aria-label="Inspect">Inspect</button>
+      <button class="hud-btn" id="btn-debug" aria-label="Cycle Debug Layer">Live</button>
       <button class="hud-btn" id="btn-mute" aria-label="Toggle Sound">Sound</button>
       <button class="hud-btn" id="btn-save" aria-label="Save and Backup">Save</button>
     </div>
@@ -200,7 +242,33 @@
     <div id="dialogue-hint">Tap or press Space / E to continue</div>
   </div>
 
-  <div id="save-modal" hidden>
+  <!-- Resident Evil-style Redacted Document Inspector -->
+  <div id="document-modal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <h3 id="doc-modal-title">Inspecting Document</h3>
+      <p id="doc-modal-subtitle"></p>
+      <div id="doc-status"></div>
+      <div class="doc-paper" id="doc-paper-content"></div>
+      <div class="modal-actions">
+        <button class="hud-btn" id="btn-close-doc">Close Folder</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clue Notebook Modal -->
+  <div id="clue-modal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <h3>Clue Notebook</h3>
+      <p>Verified leads Jusselia & Spencer have uncovered so far.</p>
+      <ul class="clue-list" id="clue-list"></ul>
+      <div class="modal-actions">
+        <button class="hud-btn" id="btn-close-clues">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Save & Backup Modal -->
+  <div id="save-modal" class="modal-backdrop" hidden>
     <div class="modal-card">
       <h3>Save & Offline Backup</h3>
       <p>Progress auto-saves to IndexedDB on this device. Copy a Save Code or download a <code>.json</code> backup anytime.</p>
