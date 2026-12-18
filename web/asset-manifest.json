@@ -1,0 +1,25 @@
+{
+  "buildVersion": "1a-v1",
+  "core": [
+    "./",
+    "./index.html",
+    "./manifest.json",
+    "./asset-manifest.json",
+    "./src/main.js",
+    "./src/engine/isoCamera.js",
+    "./src/engine/worldPhysics.js",
+    "./src/engine/companionAI.js",
+    "./src/engine/renderer25d.js",
+    "./src/engine/stateMachine.js",
+    "./src/engine/saveSystem.js",
+    "./src/engine/audioBus.js",
+    "./src/engine/spriteFactory.js",
+    "./data/dialogue/z1_sandbox.json",
+    "./assets/zones/z1_post_office_sandbox/base.png",
+    "./assets/zones/z1_post_office_sandbox/depth16.png",
+    "./assets/zones/z1_post_office_sandbox/zone_meta.json",
+    "./assets/icons/icon-192.png",
+    "./assets/icons/icon-512.png",
+    "./assets/icons/apple-touch-icon-180.png"
+  ]
+}

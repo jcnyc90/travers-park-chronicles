@@ -1,0 +1,38 @@
+{
+  "z1_redacted_mail": {
+    "id": "z1_redacted_mail",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "shock",
+        "text": "After five years of waiting... the federal and NYPD records finally arrived. Almost every line is blacked out."
+      },
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Wait\u2014there's one unredacted lead near 79-17 Roosevelt Ave. Spencer, looks like we're taking the long way down 77th St.",
+        "effects": [
+          {
+            "setFlag": {
+              "key": "inspectedRedactedMail",
+              "value": true
+            }
+          },
+          {
+            "addClue": "Redacted Records -> 79-17 Roosevelt Ave"
+          }
+        ]
+      }
+    ]
+  },
+  "z1_exit_locked": {
+    "id": "z1_exit_locked",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "I shouldn't leave the Post Office yet\u2014the parcel I've been waiting five years for is sitting right on the counter."
+      }
+    ]
+  }
+}

@@ -1,51 +1,119 @@
 /**
- * Exact 2:1 Orthographic Isometric Camera & Coordinate Math
- * Matches Cayden's V6.2 / pixel-water-and-25d-layers 640x360 logical scene standard.
- * Azimuth = 45 deg, Elevation = 30 deg (sin 30 = 0.5 -> exact 2:1 pixel ratio).
+ * Exact 30.0° 2:1 Orthographic Isometric Camera (ARCHITECTURE.md §2 & §7)
+ * Pure read-only projection from World Space (u, v, z) meters -> logical scene pixels (sx, sy)
+ * and integer crisp pixel scaling for Mac + iPhone Portrait/Landscape.
  */
 export class IsoCamera25D {
-  constructor(sceneWidth = 640, sceneHeight = 360) {
-    this.sceneW = sceneWidth;
-    this.sceneH = sceneHeight;
-    this.x = sceneWidth * 0.5;
-    this.y = sceneHeight * 0.5;
-    this.zoomPresets = [
-      { label: "2.25×", value: 2.25 },
-      { label: "3.2×", value: 3.2 },
-      { label: "1.5×", value: 1.5 },
-      { label: "Fit", value: 0 }
-    ];
+  constructor(zoneMeta) {
+    this.setZone(zoneMeta);
+    this.presets = ["Auto Crisp", "Close", "Wide"];
     this.presetIndex = 0;
-    this.zoom = 2.25;
+    this.x = this.sceneW * 0.5;
+    this.y = this.sceneH * 0.5;
+    this.scale = 2; // integer CSS-pixel-aligned scale factor
+  }
+
+  setZone(zoneMeta) {
+    this.sceneW = zoneMeta.sceneW;
+    this.sceneH = zoneMeta.sceneH;
+    this.proj = { ...zoneMeta.projection };
+    this.x = this.sceneW * 0.5;
+    this.y = this.sceneH * 0.5;
   }
 
   cycleZoom() {
-    this.presetIndex = (this.presetIndex + 1) % this.zoomPresets.length;
-    return this.zoomPresets[this.presetIndex].label;
+    this.presetIndex = (this.presetIndex + 1) % this.presets.length;
+    return this.presets[this.presetIndex];
   }
 
   getZoomLabel() {
-    return this.zoomPresets[this.presetIndex].label;
+    return `${this.presets[this.presetIndex]} (${this.scale}×)`;
   }
 
-  computeEffectiveZoom(viewW, viewH) {
-    const preset = this.zoomPresets[this.presetIndex];
-    if (preset.value === 0) {
-      return Math.min(viewW / this.sceneW, viewH / this.sceneH);
+  /**
+   * Compute integer crisp pixel zoom based on viewport size and devicePixelRatio.
+   * Guarantees every logical pixel maps to an exact block of device pixels (zero shimmering).
+   */
+  computeIntegerScale(viewW, viewH, dpr = 1) {
+    const mode = this.presets[this.presetIndex];
+    const minDim = Math.min(viewW, viewH);
+    // Base comfortable scale for both Portrait iPhone (~390px wide) and Desktop (1440x900)
+    const autoBase = minDim < 500 ? 2 : minDim < 820 ? 2 : 3;
+
+    let target = autoBase;
+    if (mode === "Close") target = Math.min(4, autoBase + 1);
+    else if (mode === "Wide") target = Math.max(1, autoBase - 1);
+
+    // Ensure whole-device-pixel alignment
+    const deviceStep = Math.max(1, Math.round(target * dpr));
+    return Math.max(1, Math.round(deviceStep / dpr));
+  }
+
+  /** Project World Space (u, v, z) meters -> logical scene pixel (sx, sy) */
+  worldToScene(u, v, z = 0) {
+    const { originX, originY, tileW, tileH, zScalePxPerMeter } = this.proj;
+    return {
+      sx: originX + (u - v) * (tileW * 0.5),
+      sy: originY + (u + v) * (tileH * 0.5) - z * zScalePxPerMeter,
+    };
+  }
+
+  /** Unproject logical scene pixel (sx, sy) at a known elevation z -> World (u, v) */
+  sceneToWorldAtZ(sx, sy, z = 0) {
+    const { originX, originY, tileW, tileH, zScalePxPerMeter } = this.proj;
+    const dx = (sx - originX) / (tileW * 0.5);
+    const dy = (sy + z * zScalePxPerMeter - originY) / (tileH * 0.5);
+    return {
+      u: 0.5 * (dx + dy),
+      v: 0.5 * (dy - dx),
+    };
+  }
+
+  /**
+   * Unproject screen tap (sx, sy) against the zone's multi-elevation NavGrid.
+   * Tests candidate elevations from highest down to 0m so tapping a raised mezzanine
+   * or staircase selects the elevated surface instead of the floor underneath.
+   */
+  sceneToWorldRay(sx, sy, physics) {
+    let best = null;
+    let bestErr = Infinity;
+    for (let z = 2.0; z >= 0.0; z -= 0.125) {
+      const { u, v } = this.sceneToWorldAtZ(sx, sy, z);
+      if (!physics.isInsideBounds(u, v)) continue;
+      if (!physics.isWalkablePoint(u, v)) continue;
+      const floorZ = physics.getElevation(u, v);
+      const err = Math.abs(floorZ - z);
+      if (err <= 0.16 && err < bestErr) {
+        bestErr = err;
+        best = { u, v, z: floorZ };
+        if (err < 0.04) break;
+      }
     }
-    // Scale gracefully on smaller phone viewports while keeping crisp pixels
-    const minFit = Math.max(viewW / this.sceneW, viewH / this.sceneH);
-    return Math.max(preset.value, minFit * 0.85);
+    if (best) return best;
+    const flat = this.sceneToWorldAtZ(sx, sy, 0);
+    return { u: flat.u, v: flat.v, z: 0 };
   }
 
-  follow(targetX, targetY, viewW, viewH, dt) {
-    this.zoom = this.computeEffectiveZoom(viewW, viewH);
-    const lerp = 1 - Math.exp(-8.5 * dt);
-    this.x += (targetX - this.x) * lerp;
-    this.y += (targetY - this.y) * lerp;
+  snapToTarget(u, v, z, viewW, viewH, dpr = 1) {
+    this.scale = this.computeIntegerScale(viewW, viewH, dpr);
+    const pt = this.worldToScene(u, v, z);
+    this.x = pt.sx;
+    this.y = pt.sy;
+    this._clamp(viewW, viewH);
+  }
 
-    const halfW = (viewW / this.zoom) * 0.5;
-    const halfH = (viewH / this.zoom) * 0.5;
+  follow(u, v, z, viewW, viewH, dt, dpr = 1) {
+    this.scale = this.computeIntegerScale(viewW, viewH, dpr);
+    const pt = this.worldToScene(u, v, z);
+    const lerp = 1 - Math.exp(-9.0 * dt);
+    this.x += (pt.sx - this.x) * lerp;
+    this.y += (pt.sy - this.y) * lerp;
+    this._clamp(viewW, viewH);
+  }
+
+  _clamp(viewW, viewH) {
+    const halfW = (viewW / this.scale) * 0.5;
+    const halfH = (viewH / this.scale) * 0.5;
 
     if (halfW * 2 >= this.sceneW) {
       this.x = this.sceneW * 0.5;
@@ -60,30 +128,17 @@ export class IsoCamera25D {
     }
   }
 
-  /** Convert scene pixel (sx, sy) -> viewport CSS pixel */
   sceneToScreen(sx, sy, viewW, viewH) {
     return {
-      x: (sx - this.x) * this.zoom + viewW * 0.5,
-      y: (sy - this.y) * this.zoom + viewH * 0.5
+      x: (sx - this.x) * this.scale + viewW * 0.5,
+      y: (sy - this.y) * this.scale + viewH * 0.5,
     };
   }
 
-  /** Convert viewport CSS pixel (clientX, clientY) -> logical 640x360 scene pixel */
   screenToScene(clientX, clientY, viewW, viewH) {
     return {
-      x: (clientX - viewW * 0.5) / this.zoom + this.x,
-      y: (clientY - viewH * 0.5) / this.zoom + this.y
-    };
-  }
-
-  /**
-   * 2:1 Isometric world grid (u, v, z) -> logical scene pixel (sx, sy)
-   * tileW = 2 * tileH guarantees exact 2:1 crisp pixel diagonals.
-   */
-  static isoToScene(u, v, z = 0, originX = 320, originY = 120, tileW = 32, tileH = 16) {
-    return {
-      x: originX + (u - v) * (tileW * 0.5),
-      y: originY + (u + v) * (tileH * 0.5) - z
+      sx: (clientX - viewW * 0.5) / this.scale + this.x,
+      sy: (clientY - viewH * 0.5) / this.scale + this.y,
     };
   }
 }

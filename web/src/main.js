@@ -1,499 +1,503 @@
+/**
+ * Travers Park Chronicles — Phase 1A Thin Bootstrapper (ARCHITECTURE.md §8 & §10)
+ * Wires fixed 1/60s simulation, World-Space engine modules, JSON zone/dialogue data,
+ * Mac keyboard + iPhone tap-to-walk/inspect, and Portrait/Landscape HUD.
+ */
 import { IsoCamera25D } from "./engine/isoCamera.js";
-import { Physics25D } from "./engine/physics25d.js";
-import { loadSave, writeSave, exportSaveString, importSaveString, resetSave } from "./engine/saveSystem.js";
-import { buildSandboxScene } from "./scenes/sandboxRoom.js";
+import { WorldPhysics } from "./engine/worldPhysics.js";
+import { CompanionAI, vectorToIsoFacing } from "./engine/companionAI.js";
+import { Renderer25D } from "./engine/renderer25d.js";
+import { GAME_MODES, GameStateMachine } from "./engine/stateMachine.js";
+import {
+  loadSave, writeSave, exportSaveJson, exportSaveCode,
+  importSaveInput, resetSave, requestDurableStorage
+} from "./engine/saveSystem.js";
+import { AudioBus } from "./engine/audioBus.js";
+import { buildJusseliaSpriteSet, buildSpencerSpriteSet } from "./engine/spriteFactory.js";
 
-// Register Offline PWA Service Worker
+const INITIAL_ZONE_ID = "z1_post_office_sandbox";
+const FIXED_DT = 1 / 60;
+
+// Service Worker with update notification
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
+    navigator.serviceWorker.register("./sw.js").then((reg) => {
+      reg.addEventListener("updatefound", () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener("statechange", () => {
+          if (nw.state === "installed" && navigator.serviceWorker.controller) {
+            const banner = document.getElementById("update-banner");
+            if (banner) banner.hidden = false;
+          }
+        });
+      });
+    }).catch(() => {});
   });
 }
 
-const canvas = document.getElementById("viewport-canvas");
-const ctx = canvas.getContext("2d");
-const telemetryLine = document.getElementById("telemetry-line");
-const btnZoom = document.getElementById("btn-zoom");
-const btnDebug = document.getElementById("btn-debug");
-const btnInteract = document.getElementById("btn-interact");
-const btnSave = document.getElementById("btn-save");
-const dialogueBox = document.getElementById("dialogue-box");
-const dialogueSpeaker = document.getElementById("dialogue-speaker");
-const dialogueText = document.getElementById("dialogue-text");
-
-const saveModal = document.getElementById("save-modal");
-const saveCodeBox = document.getElementById("save-code-box");
-const saveStatus = document.getElementById("save-status");
-
-const scene = buildSandboxScene();
-const camera = new IsoCamera25D(scene.width, scene.height);
-const physics = new Physics25D(scene.width, scene.height, scene.walkData, scene.depthData);
-
-// Offscreen composite buffer at native 640x360 so 2.5D pixel depth & Bayer X-Ray are exact 1:1
-const frameCanvas = document.createElement("canvas");
-frameCanvas.width = scene.width;
-frameCanvas.height = scene.height;
-const fctx = frameCanvas.getContext("2d");
-fctx.imageSmoothingEnabled = false;
-
-let saveState = loadSave();
-let debugMode = 0; // 0 = Live, 1 = Walk+Elev, 2 = Depth Occluders
-const DEBUG_LABELS = ["Live", "Walk/Elev", "Depth"];
-
-const player = {
-  x: saveState.player.x,
-  y: saveState.player.y,
-  elev: physics.getElevation(saveState.player.x, saveState.player.y),
-  facing: saveState.player.facing || "se",
-  speed: 78,
-  path: [],
-  animT: 0,
-  moving: false
-};
-
-const spencer = {
-  x: saveState.spencer.x,
-  y: saveState.spencer.y,
-  elev: physics.getElevation(saveState.spencer.x, saveState.spencer.y),
-  facing: saveState.spencer.facing || "se",
-  trail: [],
-  animT: 0,
-  moving: false
-};
-
-let activeDialogue = null;
-const keys = new Set();
-let saveCooldown = 0;
-
-function resize() {
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = Math.floor(window.innerWidth * dpr);
-  canvas.height = Math.floor(window.innerHeight * dpr);
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  ctx.imageSmoothingEnabled = false;
+function loadImage(src) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new Error(`Failed to load ${src}`));
+    img.src = src;
+  });
 }
-window.addEventListener("resize", resize);
-resize();
 
-// --- Input: Keyboard ---
-window.addEventListener("keydown", (e) => {
-  if (saveModal.style.display === "flex") return;
-  const k = e.key.toLowerCase();
-  if (k === "l") {
-    cycleDebug();
-    return;
-  }
-  if (k === "e" || k === " " || k === "enter") {
-    e.preventDefault();
-    handleAction();
-    return;
-  }
-  keys.add(k);
-});
-window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
+async function boot() {
+  const canvas = document.getElementById("viewport-canvas");
+  const ctx = canvas.getContext("2d");
+  const telemetryLine = document.getElementById("telemetry-line");
+  const zoneTitleEl = document.getElementById("zone-title");
+  const btnZoom = document.getElementById("btn-zoom");
+  const btnDebug = document.getElementById("btn-debug");
+  const btnInteract = document.getElementById("btn-interact");
+  const btnSave = document.getElementById("btn-save");
+  const btnMute = document.getElementById("btn-mute");
+  const dialogueBox = document.getElementById("dialogue-box");
+  const dialogueSpeaker = document.getElementById("dialogue-speaker");
+  const dialogueText = document.getElementById("dialogue-text");
+  const saveModal = document.getElementById("save-modal");
+  const saveCodeBox = document.getElementById("save-code-box");
+  const saveStatus = document.getElementById("save-status");
+  const updateBanner = document.getElementById("update-banner");
+  if (updateBanner) updateBanner.addEventListener("click", () => location.reload());
 
-// --- Input: Touch & Mouse Tap-to-Walk / Tap-to-Inspect ---
-canvas.addEventListener("pointerdown", (e) => {
-  if (saveModal.style.display === "flex") return;
-  if (activeDialogue) {
-    advanceDialogue();
-    return;
-  }
-  const rect = canvas.getBoundingClientRect();
-  const pt = camera.screenToScene(e.clientX - rect.left, e.clientY - rect.top, rect.width, rect.height);
+  // 1. Load Zone Assets & Dialogue Data
+  const zoneBase = `./assets/zones/${INITIAL_ZONE_ID}`;
+  const [zoneMeta, baseImg, depthImg, dialogues] = await Promise.all([
+    fetch(`${zoneBase}/zone_meta.json`).then((r) => r.json()),
+    loadImage(`${zoneBase}/base.png`),
+    loadImage(`${zoneBase}/depth16.png`),
+    fetch("./data/dialogue/z1_sandbox.json").then((r) => r.json()),
+  ]);
 
-  // Check if user tapped an interactable directly
-  for (const item of scene.interactables) {
-    if (Math.hypot(pt.x - item.x, pt.y - item.y) <= 28) {
-      if (Math.hypot(player.x - item.x, player.y - item.y) <= item.radius) {
-        openDialogue(item.speaker, item.lines);
-        markInspected(item.id);
+  zoneTitleEl.textContent = zoneMeta.displayName;
+  const camera = new IsoCamera25D(zoneMeta);
+  const physics = new WorldPhysics(zoneMeta);
+  const renderer = new Renderer25D();
+  renderer.loadZone(zoneMeta, baseImg, depthImg);
+
+  const companionAI = new CompanionAI(0.20);
+  const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
+  const audio = new AudioBus();
+  const jusseliaSprites = buildJusseliaSpriteSet();
+  const spencerSprites = buildSpencerSpriteSet();
+
+  let saveState = await loadSave(zoneMeta, physics);
+
+  const player = {
+    u: saveState.party.jusselia.u,
+    v: saveState.party.jusselia.v,
+    z: physics.getElevation(saveState.party.jusselia.u, saveState.party.jusselia.v),
+    facing: saveState.party.jusselia.facing || "ne",
+    speed: 2.6, // meters/sec in World Space
+    radius: 0.28,
+    path: [],
+    pendingInteractable: null,
+    animT: 0,
+    moving: false,
+  };
+
+  const spencer = {
+    u: saveState.party.spencer.u,
+    v: saveState.party.spencer.v,
+    z: physics.getElevation(saveState.party.spencer.u, saveState.party.spencer.v),
+    facing: saveState.party.spencer.facing || "ne",
+    animT: 0,
+    moving: false,
+  };
+  companionAI.reset(player.u, player.v, player.z);
+
+  const keys = new Set();
+  let activeDialogue = null;
+  let saveTimer = 0;
+
+  fsm.onChange(() => {
+    keys.clear();
+    player.path = [];
+    player.pendingInteractable = null;
+  });
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(window.innerWidth * dpr);
+    canvas.height = Math.floor(window.innerHeight * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.imageSmoothingEnabled = false;
+    camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, dpr);
+    btnZoom.textContent = camera.getZoomLabel();
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  function unlockOnce() {
+    audio.unlock();
+    requestDurableStorage();
+  }
+
+  function applyEffects(effects = []) {
+    let changed = false;
+    for (const eff of effects) {
+      if (eff.setFlag) {
+        saveState.flags[eff.setFlag.key] = eff.setFlag.value;
+        changed = true;
+      }
+      if (eff.addClue && !saveState.clues.includes(eff.addClue)) {
+        saveState.clues.push(eff.addClue);
+        changed = true;
+      }
+    }
+    if (changed) persistNow();
+  }
+
+  function openDialogueById(id) {
+    const dlg = dialogues[id];
+    if (!dlg || !dlg.nodes?.length) return;
+    activeDialogue = { nodes: dlg.nodes, index: 0 };
+    fsm.setMode(GAME_MODES.DIALOGUE);
+    renderDialogueNode();
+    audio.playBlip(540, 0.05);
+  }
+
+  function renderDialogueNode() {
+    const node = activeDialogue.nodes[activeDialogue.index];
+    dialogueSpeaker.textContent = node.speaker;
+    dialogueText.textContent = node.text;
+    dialogueBox.hidden = false;
+    if (node.effects) applyEffects(node.effects);
+  }
+
+  function advanceDialogue() {
+    if (!activeDialogue) return;
+    activeDialogue.index++;
+    if (activeDialogue.index >= activeDialogue.nodes.length) {
+      activeDialogue = null;
+      dialogueBox.hidden = true;
+      fsm.setMode(GAME_MODES.EXPLORE);
+    } else {
+      renderDialogueNode();
+      audio.playBlip(600, 0.04);
+    }
+  }
+
+  function handleAction() {
+    unlockOnce();
+    if (fsm.is(GAME_MODES.DIALOGUE)) {
+      advanceDialogue();
+      return;
+    }
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    for (const item of zoneMeta.interactables) {
+      if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
+        openDialogueById(item.dialogueId);
         return;
       }
     }
   }
-  player.path = physics.findPath(player.x, player.y, pt.x, pt.y);
-});
 
-dialogueBox.addEventListener("pointerdown", () => advanceDialogue());
-
-// --- HUD Buttons ---
-function cycleDebug() {
-  debugMode = (debugMode + 1) % DEBUG_LABELS.length;
-  btnDebug.textContent = `Layer: ${DEBUG_LABELS[debugMode]} [L]`;
-  btnDebug.classList.toggle("active", debugMode !== 0);
-}
-btnZoom.addEventListener("click", () => {
-  const label = camera.cycleZoom();
-  btnZoom.textContent = `Zoom: ${label}`;
-});
-btnDebug.addEventListener("click", cycleDebug);
-btnInteract.addEventListener("click", handleAction);
-
-// --- Save Modal ---
-btnSave.addEventListener("click", () => {
-  persistNow();
-  saveCodeBox.value = exportSaveString(saveState);
-  saveStatus.textContent = "Auto-saved locally on this device.";
-  saveModal.style.display = "flex";
-});
-document.getElementById("btn-close-modal").addEventListener("click", () => {
-  saveModal.style.display = "none";
-});
-document.getElementById("btn-export-copy").addEventListener("click", async () => {
-  persistNow();
-  const text = exportSaveString(saveState);
-  saveCodeBox.value = text;
-  try {
-    await navigator.clipboard.writeText(text);
-    saveStatus.textContent = "Copied save backup to clipboard!";
-  } catch {
-    saveCodeBox.select();
-    saveStatus.textContent = "Selected save text — press Copy.";
+  async function persistNow() {
+    saveState.zoneId = zoneMeta.zoneId;
+    saveState.party.jusselia.u = Number(player.u.toFixed(3));
+    saveState.party.jusselia.v = Number(player.v.toFixed(3));
+    saveState.party.jusselia.z = Number(player.z.toFixed(3));
+    saveState.party.jusselia.facing = player.facing;
+    saveState.party.spencer.u = Number(spencer.u.toFixed(3));
+    saveState.party.spencer.v = Number(spencer.v.toFixed(3));
+    saveState.party.spencer.z = Number(spencer.z.toFixed(3));
+    saveState.party.spencer.facing = spencer.facing;
+    saveState = await writeSave(saveState);
   }
-});
-document.getElementById("btn-export-file").addEventListener("click", () => {
-  persistNow();
-  const blob = new Blob([exportSaveString(saveState)], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "travers-park-save.json";
-  a.click();
-  URL.revokeObjectURL(url);
-  saveStatus.textContent = "Downloaded travers-park-save.json!";
-});
-document.getElementById("btn-import-code").addEventListener("click", () => {
-  try {
-    saveState = importSaveString(saveCodeBox.value);
-    player.x = saveState.player.x;
-    player.y = saveState.player.y;
-    player.elev = physics.getElevation(player.x, player.y);
-    spencer.x = saveState.spencer.x;
-    spencer.y = saveState.spencer.y;
-    spencer.elev = physics.getElevation(spencer.x, spencer.y);
+
+  function syncActorsFromSave() {
+    player.u = saveState.party.jusselia.u;
+    player.v = saveState.party.jusselia.v;
+    player.z = physics.getElevation(player.u, player.v);
+    player.facing = saveState.party.jusselia.facing || "ne";
     player.path = [];
-    saveStatus.textContent = "Save imported! Restored position & clues.";
-  } catch {
-    saveStatus.textContent = "Invalid JSON save code. Check the pasted text.";
+    spencer.u = saveState.party.spencer.u;
+    spencer.v = saveState.party.spencer.v;
+    spencer.z = physics.getElevation(spencer.u, spencer.v);
+    spencer.facing = saveState.party.spencer.facing || "ne";
+    companionAI.reset(player.u, player.v, player.z);
   }
-});
-document.getElementById("btn-reset-save").addEventListener("click", () => {
-  saveState = resetSave();
-  player.x = saveState.player.x;
-  player.y = saveState.player.y;
-  player.elev = physics.getElevation(player.x, player.y);
-  spencer.x = saveState.spencer.x;
-  spencer.y = saveState.spencer.y;
-  spencer.elev = physics.getElevation(spencer.x, spencer.y);
-  player.path = [];
-  saveCodeBox.value = exportSaveString(saveState);
-  saveStatus.textContent = "Save reset to starting position.";
-});
 
-function persistNow() {
-  saveState.player = { x: Math.round(player.x), y: Math.round(player.y), facing: player.facing };
-  saveState.spencer = { x: Math.round(spencer.x), y: Math.round(spencer.y), facing: spencer.facing };
-  writeSave(saveState);
-}
-
-function markInspected(id) {
-  if (id === "redacted_mail" && !saveState.flags.inspectedRedactedMail) {
-    saveState.flags.inspectedRedactedMail = true;
-    saveState.clues.push("Redacted Records -> 79-17 Roosevelt Ave");
-    persistNow();
-  }
-}
-
-function openDialogue(speaker, lines) {
-  activeDialogue = { speaker, lines, index: 0 };
-  dialogueSpeaker.textContent = speaker;
-  dialogueText.textContent = lines[0];
-  dialogueBox.style.display = "block";
-}
-
-function advanceDialogue() {
-  if (!activeDialogue) return;
-  activeDialogue.index++;
-  if (activeDialogue.index >= activeDialogue.lines.length) {
-    activeDialogue = null;
-    dialogueBox.style.display = "none";
-  } else {
-    dialogueText.textContent = activeDialogue.lines[activeDialogue.index];
-  }
-}
-
-function handleAction() {
-  if (activeDialogue) {
-    advanceDialogue();
-    return;
-  }
-  for (const item of scene.interactables) {
-    if (Math.hypot(player.x - item.x, player.y - item.y) <= item.radius) {
-      openDialogue(item.speaker, item.lines);
-      markInspected(item.id);
+  // Keyboard controls
+  window.addEventListener("keydown", (e) => {
+    unlockOnce();
+    const k = e.key.toLowerCase();
+    if (k === "escape" && fsm.is(GAME_MODES.SAVE_MODAL)) {
+      saveModal.hidden = true;
+      fsm.setMode(GAME_MODES.EXPLORE);
       return;
     }
+    if (fsm.is(GAME_MODES.SAVE_MODAL)) return;
+    if (k === "l") {
+      cycleDebug();
+      return;
+    }
+    if (k === "e" || k === " " || k === "enter") {
+      e.preventDefault();
+      handleAction();
+      return;
+    }
+    keys.add(k);
+  });
+  window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
+
+  // Touch & Mouse Tap-to-Walk / Tap-to-Inspect (auto-walks to interactable approach point!)
+  canvas.addEventListener("pointerdown", (e) => {
+    unlockOnce();
+    if (fsm.is(GAME_MODES.DIALOGUE)) {
+      advanceDialogue();
+      return;
+    }
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const { sx, sy } = camera.screenToScene(e.clientX - rect.left, e.clientY - rect.top, rect.width, rect.height);
+
+    // Check if tapped directly on an interactable
+    for (const item of zoneMeta.interactables) {
+      const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.5);
+      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= 26) {
+        if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
+          openDialogueById(item.dialogueId);
+          return;
+        }
+        player.path = physics.findPath(player.u, player.v, item.approachU, item.approachV, player.radius);
+        player.pendingInteractable = item;
+        return;
+      }
+    }
+
+    const worldPt = camera.sceneToWorldRay(sx, sy, physics);
+    player.pendingInteractable = null;
+    player.path = physics.findPath(player.u, player.v, worldPt.u, worldPt.v, player.radius);
+  });
+
+  dialogueBox.addEventListener("pointerdown", () => advanceDialogue());
+
+  // HUD Buttons
+  const DEBUG_LABELS = ["Live", "Nav", "Depth"];
+  function cycleDebug() {
+    renderer.debugMode = (renderer.debugMode + 1) % DEBUG_LABELS.length;
+    btnDebug.textContent = `${DEBUG_LABELS[renderer.debugMode]}`;
+    btnDebug.classList.toggle("active", renderer.debugMode !== 0);
   }
-  openDialogue("Spencer", ["*happy tail wag* (Walk closer to the parcel on the counter to inspect it!)"]);
-}
+  btnZoom.addEventListener("click", () => {
+    camera.cycleZoom();
+    camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
+    btnZoom.textContent = camera.getZoomLabel();
+  });
+  btnDebug.addEventListener("click", cycleDebug);
+  btnInteract.addEventListener("click", handleAction);
+  btnMute.addEventListener("click", () => {
+    unlockOnce();
+    const muted = audio.toggleMute();
+    btnMute.textContent = muted ? "Muted" : "Sound";
+  });
 
-// --- Crisp Pixel Sprites (Drawn into tiny sprite buffers, then depth-tested pixel-by-pixel!) ---
-function renderJusseliaSprite(animT, moving) {
-  const sw = 18, sh = 28;
-  const c = document.createElement("canvas");
-  c.width = sw; c.height = sh;
-  const g = c.getContext("2d");
-  const bob = moving ? Math.round(Math.abs(Math.sin(animT * 10)) * -1.5) : 0;
-  const legOff = moving ? Math.round(Math.sin(animT * 10) * 2) : 0;
+  // Save Modal
+  btnSave.addEventListener("click", async () => {
+    unlockOnce();
+    await persistNow();
+    saveCodeBox.value = exportSaveCode(saveState);
+    saveStatus.textContent = "Auto-saved to IndexedDB + localStorage.";
+    saveModal.hidden = false;
+    fsm.setMode(GAME_MODES.SAVE_MODAL);
+  });
+  document.getElementById("btn-close-modal").addEventListener("click", () => {
+    saveModal.hidden = true;
+    fsm.setMode(GAME_MODES.EXPLORE);
+  });
+  document.getElementById("btn-export-copy").addEventListener("click", async () => {
+    await persistNow();
+    const code = exportSaveCode(saveState);
+    saveCodeBox.value = code;
+    try {
+      await navigator.clipboard.writeText(code);
+      saveStatus.textContent = "Copied compact Save Code!";
+    } catch {
+      saveCodeBox.select();
+      saveStatus.textContent = "Selected Save Code — copy to save.";
+    }
+  });
+  document.getElementById("btn-export-file").addEventListener("click", async () => {
+    await persistNow();
+    const blob = new Blob([exportSaveJson(saveState)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "travers-park-save.json";
+    a.click();
+    URL.revokeObjectURL(url);
+    saveStatus.textContent = "Downloaded travers-park-save.json!";
+  });
+  document.getElementById("btn-import-code").addEventListener("click", async () => {
+    try {
+      saveState = await importSaveInput(saveCodeBox.value, zoneMeta, physics);
+      syncActorsFromSave();
+      saveStatus.textContent = "Save imported and verified!";
+    } catch (err) {
+      saveStatus.textContent = `Import failed: ${err.message}`;
+    }
+  });
+  document.getElementById("btn-reset-save").addEventListener("click", async () => {
+    saveState = await resetSave(zoneMeta);
+    syncActorsFromSave();
+    saveCodeBox.value = exportSaveCode(saveState);
+    saveStatus.textContent = "Save reset to starting position.";
+  });
 
-  // Boots + Jeans
-  g.fillStyle = "#241d22";
-  g.fillRect(5, 22 + Math.max(0, legOff), 3, 5);
-  g.fillRect(10, 22 + Math.max(0, -legOff), 3, 5);
-  g.fillStyle = "#3f5f87";
-  g.fillRect(5, 17, 8, 6);
+  // Fixed 1/60s Simulation Step (ARCHITECTURE.md §8)
+  function stepSimulation(dt) {
+    if (!fsm.is(GAME_MODES.EXPLORE)) {
+      player.moving = false;
+      spencer.moving = false;
+      return;
+    }
 
-  // Black crewneck + olive backpack strap
-  g.fillStyle = "#25222b";
-  g.fillRect(4, 11 + bob, 10, 7);
-  g.fillStyle = "#6c7a49";
-  g.fillRect(3, 12 + bob, 2, 5);
-  g.fillRect(13, 12 + bob, 2, 5);
+    // Screen-relative WASD/Arrows mapped directly to World (du, dv)
+    let sxIn = 0, syIn = 0;
+    if (keys.has("w") || keys.has("arrowup")) syIn -= 1;
+    if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
+    if (keys.has("a") || keys.has("arrowleft")) sxIn -= 1;
+    if (keys.has("d") || keys.has("arrowright")) sxIn += 1;
 
-  // Head + curly bun + bronze glasses
-  g.fillStyle = "#2b1c18"; // curly hair + bun
-  g.fillRect(6, 1 + bob, 6, 4);
-  g.fillRect(4, 4 + bob, 10, 7);
-  g.fillStyle = "#c98f68"; // face
-  g.fillRect(5, 6 + bob, 8, 5);
-  g.fillStyle = "#b58546"; // glasses frames
-  g.fillRect(5, 7 + bob, 3, 2);
-  g.fillRect(10, 7 + bob, 3, 2);
-  g.fillStyle = "#1b141a"; // eyes
-  g.fillRect(6, 8 + bob, 1, 1);
-  g.fillRect(11, 8 + bob, 1, 1);
-
-  return c;
-}
-
-function renderSpencerSprite(animT, moving) {
-  const sw = 16, sh = 14;
-  const c = document.createElement("canvas");
-  c.width = sw; c.height = sh;
-  const g = c.getContext("2d");
-  const bob = moving ? Math.round(Math.abs(Math.sin(animT * 12)) * -1) : 0;
-
-  // Outline & fluffy light-brown poodle coat
-  g.fillStyle = "#241d22";
-  g.fillRect(2, 4 + bob, 11, 8);
-  g.fillStyle = "#d9a76c";
-  g.fillRect(3, 5 + bob, 9, 6);
-  g.fillStyle = "#e8bc84";
-  g.fillRect(9, 2 + bob, 5, 5); // fluffy head
-  g.fillRect(1, 4 + bob, 3, 3); // tail puff
-  // Eyes & nose
-  g.fillStyle = "#1d1414";
-  g.fillRect(12, 4 + bob, 1, 1);
-  g.fillRect(14, 5 + bob, 1, 1);
-  // Paws
-  g.fillStyle = "#b5824c";
-  g.fillRect(4, 11, 2, 2);
-  g.fillRect(9, 11, 2, 2);
-  return c;
-}
-
-/**
- * Blit a character sprite into the 640x360 frame with exact V2.0 Depth Occlusion
- * + 2x2 Bayer X-Ray when behind tree canopy (tag=128).
- */
-function blitDepthSortedActor(targetCtx, spriteCanvas, footX, footY, elev) {
-  const actorDepth = Math.round(footY + elev);
-  const drawX = Math.round(footX - spriteCanvas.width * 0.5);
-  const drawY = Math.round(footY - elev - spriteCanvas.height + 2);
-
-  // Soft elliptical contact shadow on the ground surface
-  targetCtx.fillStyle = "rgba(22, 16, 28, 0.34)";
-  targetCtx.beginPath();
-  targetCtx.ellipse(Math.round(footX), Math.round(footY - elev), spriteCanvas.width * 0.36, 3, 0, 0, Math.PI * 2);
-  targetCtx.fill();
-
-  const sctx = spriteCanvas.getContext("2d");
-  const sData = sctx.getImageData(0, 0, spriteCanvas.width, spriteCanvas.height).data;
-  const img = targetCtx.getImageData(drawX, drawY, spriteCanvas.width, spriteCanvas.height);
-  const dst = img.data;
-
-  for (let sy = 0; sy < spriteCanvas.height; sy++) {
-    const wy = drawY + sy;
-    if (wy < 0 || wy >= scene.height) continue;
-    for (let sx = 0; sx < spriteCanvas.width; sx++) {
-      const wx = drawX + sx;
-      if (wx < 0 || wx >= scene.width) continue;
-      const si = (sy * spriteCanvas.width + sx) * 4;
-      if (sData[si + 3] < 128) continue;
-
-      const occ = physics.sampleDepthOcclusion(wx, wy, actorDepth);
-      if (occ.occluded) {
-        if (occ.xray) {
-          // 2x2 Bayer X-Ray silhouette behind tree canopy
-          if (((wx + wy) & 1) === 0) {
-            dst[si] = 122; dst[si + 1] = 224; dst[si + 2] = 190; dst[si + 3] = 255;
+    if (sxIn !== 0 || syIn !== 0) {
+      player.path = [];
+      player.pendingInteractable = null;
+      // W -> (-1,-1), S -> (+1,+1), A -> (-1,+1), D -> (+1,-1)
+      const duRaw = syIn + sxIn;
+      const dvRaw = syIn - sxIn;
+      const len = Math.hypot(duRaw, dvRaw) || 1;
+      const du = (duRaw / len) * player.speed * dt;
+      const dv = (dvRaw / len) * player.speed * dt;
+      const res = physics.moveCapsule(player.u, player.v, du, dv, player.radius);
+      player.u = res.u;
+      player.v = res.v;
+      player.z = res.z;
+      player.moving = res.moved;
+      player.facing = vectorToIsoFacing(duRaw, dvRaw);
+    } else if (player.path.length > 0) {
+      const wp = player.path[0];
+      const vu = wp.u - player.u;
+      const vv = wp.v - player.v;
+      const dist = Math.hypot(vu, vv);
+      if (dist < 0.12) {
+        player.path.shift();
+        player.moving = player.path.length > 0;
+        if (player.path.length === 0 && player.pendingInteractable) {
+          const item = player.pendingInteractable;
+          player.pendingInteractable = null;
+          if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
+            openDialogueById(item.dialogueId);
           }
         }
-        continue;
+      } else {
+        const step = Math.min(dist, player.speed * dt);
+        const res = physics.moveCapsule(player.u, player.v, (vu / dist) * step, (vv / dist) * step, player.radius);
+        player.u = res.u;
+        player.v = res.v;
+        player.z = res.z;
+        player.moving = res.moved;
+        player.facing = vectorToIsoFacing(vu, vv);
+        if (!res.moved) player.path = [];
       }
-      dst[si] = sData[si];
-      dst[si + 1] = sData[si + 1];
-      dst[si + 2] = sData[si + 2];
-      dst[si + 3] = 255;
-    }
-  }
-  targetCtx.putImageData(img, drawX, drawY);
-}
-
-// --- Main 60 FPS Loop ---
-let lastTime = performance.now();
-function loop(now) {
-  const dt = Math.min(0.05, (now - lastTime) / 1000);
-  lastTime = now;
-
-  update(dt);
-  render();
-  requestAnimationFrame(loop);
-}
-
-function update(dt) {
-  if (activeDialogue || saveModal.style.display === "flex") {
-    player.moving = false;
-    spencer.moving = false;
-    return;
-  }
-
-  // Keyboard movement overrides tap path
-  let ix = 0, iy = 0;
-  if (keys.has("w") || keys.has("arrowup")) iy -= 1;
-  if (keys.has("s") || keys.has("arrowdown")) iy += 1;
-  if (keys.has("a") || keys.has("arrowleft")) ix -= 1;
-  if (keys.has("d") || keys.has("arrowright")) ix += 1;
-
-  if (ix !== 0 || iy !== 0) {
-    player.path = [];
-    const len = Math.hypot(ix, iy);
-    // 2:1 isometric visual speed feel (slightly softer Y speed matches 30 deg slope)
-    const dx = (ix / len) * player.speed * dt;
-    const dy = (iy / len) * player.speed * 0.72 * dt;
-    const res = physics.moveWithSlide(player.x, player.y, dx, dy);
-    player.x = res.x; player.y = res.y; player.elev = res.elev;
-    player.moving = res.moved;
-  } else if (player.path.length > 0) {
-    const wp = player.path[0];
-    const vx = wp.x - player.x;
-    const vy = wp.y - player.y;
-    const dist = Math.hypot(vx, vy);
-    if (dist < 3.5) {
-      player.path.shift();
-      player.moving = player.path.length > 0;
     } else {
-      const step = Math.min(dist, player.speed * dt);
-      const res = physics.moveWithSlide(player.x, player.y, (vx / dist) * step, (vy / dist) * step);
-      player.x = res.x; player.y = res.y; player.elev = res.elev;
-      player.moving = res.moved;
-      if (!res.moved) player.path = [];
+      player.moving = false;
     }
-  } else {
-    player.moving = false;
+
+    if (player.moving) player.animT += dt;
+    companionAI.update(spencer, player, physics, dt);
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    camera.follow(player.u, player.v, player.z, window.innerWidth, window.innerHeight, dt, dpr);
+
+    saveTimer += dt;
+    if (saveTimer >= 3.0) {
+      saveTimer = 0;
+      persistNow();
+    }
+
+    telemetryLine.textContent =
+      `World (${player.u.toFixed(1)}m, ${player.v.toFixed(1)}m, z=${player.z.toFixed(2)}m) · Clues: ${saveState.clues.length}`;
   }
 
-  if (player.moving) {
-    player.animT += dt;
-    spencer.trail.push({ x: player.x, y: player.y });
-    if (spencer.trail.length > 40) spencer.trail.shift();
+  function renderFrame() {
+    const tapTarget = player.path.length > 0
+      ? {
+          u: player.path[player.path.length - 1].u,
+          v: player.path[player.path.length - 1].v,
+          z: physics.getElevation(player.path[player.path.length - 1].u, player.path[player.path.length - 1].v),
+        }
+      : null;
+
+    const actors = [
+      {
+        u: player.u, v: player.v, z: player.z,
+        shadowRx: 6, shadowRy: 3,
+        spriteFrame: jusseliaSprites.getFrame(player.animT, player.moving),
+      },
+      {
+        u: spencer.u, v: spencer.v, z: spencer.z,
+        shadowRx: 5, shadowRy: 2,
+        spriteFrame: spencerSprites.getFrame(spencer.animT, spencer.moving),
+      },
+    ];
+
+    renderer.render(
+      ctx, window.innerWidth, window.innerHeight,
+      camera, actors, tapTarget, physics,
+      saveState.clock.phase
+    );
   }
 
-  // Spencer follows Jusselia at a cozy 20px leash distance
-  const distToJusselia = Math.hypot(player.x - spencer.x, player.y - spencer.y);
-  if (distToJusselia > 20) {
-    const target = spencer.trail.length > 10 ? spencer.trail[0] : player;
-    const vx = target.x - spencer.x;
-    const vy = target.y - spencer.y;
-    const d = Math.hypot(vx, vy) || 1;
-    const step = Math.min(d, player.speed * 0.94 * dt);
-    const res = physics.moveWithSlide(spencer.x, spencer.y, (vx / d) * step, (vy / d) * step);
-    spencer.x = res.x; spencer.y = res.y; spencer.elev = res.elev;
-    spencer.moving = res.moved;
-    if (res.moved) spencer.animT += dt;
-  } else {
-    spencer.moving = false;
+  // Expose deterministic QA harness for tests/run_qa.mjs
+  window.__TPC_QA__ = {
+    zoneMeta, camera, physics, renderer, companionAI, fsm, player, spencer,
+    getSave: () => saveState,
+    persistNow,
+    exportSaveJson: () => exportSaveJson(saveState),
+    exportSaveCode: () => exportSaveCode(saveState),
+    importSaveInput: async (txt) => {
+      saveState = await importSaveInput(txt, zoneMeta, physics);
+      syncActorsFromSave();
+      return saveState;
+    },
+    setKeys: (arr) => { keys.clear(); for (const k of arr) keys.add(k); },
+    stepFixed: (frames) => {
+      for (let i = 0; i < frames; i++) stepSimulation(FIXED_DT);
+      renderFrame();
+    },
+    teleportForVisualQA: (u, v) => {
+      player.u = u; player.v = v; player.z = physics.getElevation(u, v);
+      camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
+      renderFrame();
+    },
+    triggerInspect: handleAction,
+    advanceDialogue,
+  };
+
+  // Fixed-timestep accumulator loop
+  let lastNow = performance.now();
+  let accumulator = 0;
+  function rafLoop(now) {
+    const frameDt = Math.min(0.05, Math.max(0, (now - lastNow) / 1000));
+    lastNow = now;
+    accumulator += frameDt;
+    while (accumulator >= FIXED_DT) {
+      stepSimulation(FIXED_DT);
+      accumulator -= FIXED_DT;
+    }
+    renderFrame();
+    requestAnimationFrame(rafLoop);
   }
-
-  // Smooth camera follow
-  camera.follow(player.x, player.y - player.elev, window.innerWidth, window.innerHeight, dt);
-
-  // Auto-save every 2.5s
-  saveCooldown += dt;
-  if (saveCooldown >= 2.5) {
-    saveCooldown = 0;
-    persistNow();
-  }
-
-  // Update telemetry HUD
-  const clueCount = saveState.clues.length;
-  telemetryLine.textContent =
-    `Pos (${Math.round(player.x)}, ${Math.round(player.y)}) · Elev ${player.elev.toFixed(0)}px · Clues: ${clueCount} · Offline Ready`;
+  requestAnimationFrame(rafLoop);
 }
 
-function render() {
-  // 1. Draw 640x360 base scene into offscreen frame
-  fctx.clearRect(0, 0, scene.width, scene.height);
-  fctx.drawImage(scene.baseCanvas, 0, 0);
-
-  // Draw tap-to-walk target ring if moving along path
-  if (player.path.length > 0) {
-    const end = player.path[player.path.length - 1];
-    const eElev = physics.getElevation(end.x, end.y);
-    fctx.strokeStyle = "#7cf0d4";
-    fctx.lineWidth = 1;
-    fctx.beginPath();
-    fctx.ellipse(Math.round(end.x), Math.round(end.y - eElev), 6, 3, 0, 0, Math.PI * 2);
-    fctx.stroke();
-  }
-
-  // 2. Sort actors by 2.5D depth (D = y_foot + elev) so Spencer & Jusselia overlap cleanly
-  const actors = [
-    { sprite: renderJusseliaSprite(player.animT, player.moving), x: player.x, y: player.y, elev: player.elev },
-    { sprite: renderSpencerSprite(spencer.animT, spencer.moving), x: spencer.x, y: spencer.y, elev: spencer.elev }
-  ].sort((a, b) => (a.y + a.elev) - (b.y + b.elev));
-
-  for (const a of actors) {
-    blitDepthSortedActor(fctx, a.sprite, a.x, a.y, a.elev);
-  }
-
-  // 3. Optional V2.0 Debug Layer Overlays ([L] key)
-  if (debugMode === 1) {
-    fctx.globalAlpha = 0.45;
-    fctx.drawImage(scene.walkCanvas, 0, 0);
-    fctx.globalAlpha = 1.0;
-  } else if (debugMode === 2) {
-    fctx.globalAlpha = 0.65;
-    fctx.drawImage(scene.depthCanvas, 0, 0);
-    fctx.globalAlpha = 1.0;
-  }
-
-  // 4. Blit native 640x360 frame edge-to-edge onto viewport canvas with crisp pixel scaling
-  const vw = window.innerWidth;
-  const vh = window.innerHeight;
-  ctx.fillStyle = "#14111b";
-  ctx.fillRect(0, 0, vw, vh);
-
-  const topLeft = camera.sceneToScreen(0, 0, vw, vh);
-  ctx.imageSmoothingEnabled = false;
-  ctx.drawImage(
-    frameCanvas,
-    Math.round(topLeft.x),
-    Math.round(topLeft.y),
-    Math.round(scene.width * camera.zoom),
-    Math.round(scene.height * camera.zoom)
-  );
-}
-
-requestAnimationFrame(loop);
+boot().catch((err) => {
+  console.error("TPC boot failed:", err);
+});
