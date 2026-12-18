@@ -439,12 +439,12 @@ async function boot() {
       {
         u: player.u, v: player.v, z: player.z,
         shadowRx: 6, shadowRy: 3,
-        spriteFrame: jusseliaSprites.getFrame(player.animT, player.moving),
+        spriteFrame: jusseliaSprites.getFrame(player.facing, player.animT, player.moving),
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
         shadowRx: 5, shadowRy: 2,
-        spriteFrame: spencerSprites.getFrame(spencer.animT, spencer.moving),
+        spriteFrame: spencerSprites.getFrame(spencer.facing, spencer.animT, spencer.moving),
       },
     ];
 
