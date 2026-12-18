@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "zoneId": "z1_post_office",
   "displayName": "US Post Office Lobby \u00b7 78-02 37th Ave",
-  "sceneW": 1280,
-  "sceneH": 720,
+  "sceneW": 1920,
+  "sceneH": 1080,
   "projection": {
-    "originX": 639.0,
-    "originY": 284.0,
-    "tileW": 64,
-    "tileH": 32,
-    "zScalePxPerMeter": 55.4256,
+    "originX": 958.5,
+    "originY": 426.0,
+    "tileW": 96,
+    "tileH": 48,
+    "zScalePxPerMeter": 83.1384,
     "camForwardZ": -0.5
   },
   "worldBounds": {

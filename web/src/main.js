@@ -149,7 +149,8 @@ async function boot() {
     canvas.width = Math.floor(window.innerWidth * dpr);
     canvas.height = Math.floor(window.innerHeight * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.imageSmoothingEnabled = false;
+    ctx.imageSmoothingEnabled = zoneMeta.sceneW >= 1600;
+    if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = "high";
     camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, dpr);
     btnZoom.textContent = camera.getZoomLabel();
   }
@@ -370,7 +371,7 @@ async function boot() {
 
     for (const item of zoneMeta.interactables) {
       const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
-      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= (zoneMeta.sceneW >= 1000 ? 56 : 28)) {
+      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= (zoneMeta.sceneW >= 1600 ? 84 : zoneMeta.sceneW >= 1000 ? 56 : 28)) {
         if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
           openDialogueById(item.dialogueId);
           return;
@@ -554,12 +555,12 @@ async function boot() {
     const actors = [
       {
         u: player.u, v: player.v, z: player.z,
-        shadowRx: zoneMeta.sceneW >= 1000 ? 12 : 6, shadowRy: zoneMeta.sceneW >= 1000 ? 6 : 3,
+        shadowRx: zoneMeta.sceneW >= 1600 ? 18 : zoneMeta.sceneW >= 1000 ? 12 : 6, shadowRy: zoneMeta.sceneW >= 1600 ? 9 : zoneMeta.sceneW >= 1000 ? 6 : 3,
         spriteFrame: jusseliaSprites.getFrame(player.facing, player.animT, player.moving),
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
-        shadowRx: zoneMeta.sceneW >= 1000 ? 10 : 5, shadowRy: zoneMeta.sceneW >= 1000 ? 4 : 2,
+        shadowRx: zoneMeta.sceneW >= 1600 ? 15 : zoneMeta.sceneW >= 1000 ? 10 : 5, shadowRy: zoneMeta.sceneW >= 1600 ? 6 : zoneMeta.sceneW >= 1000 ? 4 : 2,
         spriteFrame: spencerSprites.getFrame(spencer.facing, spencer.animT, spencer.moving),
       },
     ];

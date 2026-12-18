@@ -1,5 +1,5 @@
 {
-  "buildVersion": "1b-hd720-v3",
+  "buildVersion": "1b-opt2-1080p-v4",
   "core": [
     "./",
     "./index.html",

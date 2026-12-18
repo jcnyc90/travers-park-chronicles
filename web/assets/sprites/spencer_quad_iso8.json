@@ -1,7 +1,7 @@
 {
   "id": "spencer",
-  "cellW": 48,
-  "cellH": 48,
+  "cellW": 72,
+  "cellH": 72,
   "cols": 4,
   "rows": 8,
   "dirs": [
@@ -14,7 +14,7 @@
     "w",
     "sw"
   ],
-  "anchorX": 24,
-  "anchorY": 44,
+  "anchorX": 36,
+  "anchorY": 66,
   "fps": 8.5
 }

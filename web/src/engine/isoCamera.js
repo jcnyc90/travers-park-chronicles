@@ -37,10 +37,16 @@ export class IsoCamera25D {
   computeIntegerScale(viewW, viewH, dpr = 1) {
     const mode = this.presets[this.presetIndex];
     const minDim = Math.min(viewW, viewH);
+    const isFHD = this.sceneW >= 1600;
     const isHD = this.sceneW >= 1000;
 
     let target;
-    if (isHD) {
+    if (isFHD) {
+      const autoBase = minDim < 500 ? 0.75 : minDim < 820 ? 0.75 : 1.0;
+      target = autoBase;
+      if (mode === "Close") target = Math.min(1.75, autoBase + 0.5);
+      else if (mode === "Wide") target = Math.max(0.5, autoBase - 0.25);
+    } else if (isHD) {
       const autoBase = minDim < 500 ? 1 : minDim < 820 ? 1 : 1.5;
       target = autoBase;
       if (mode === "Close") target = Math.min(2.5, autoBase + 0.5);

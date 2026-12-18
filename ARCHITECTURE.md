@@ -10,7 +10,7 @@
 1. **Depth16 Standard:** All zones use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)**. The legacy 511px V2.0 encoding (`R * 2 + parity`) is permanently retired.
 2. **iPhone Orientation Parity:** HUD, modals, and camera MUST work cleanly in **both Portrait and Landscape** on iPhone Safari (never landscape-only).
 3. **Episode 1 Clock Scope:** Episode 1 uses **story-triggered time & lighting phases** (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`), while keeping the JSON schema forward-compatible for full Stardew-style daily NPC schedules in Episode 2+.
-4. **HD 1280×720 & Vertical Scale Lock:** All zones render in **HD `1280×720`** (`64.0 ortho-px/m` horizontal, `tileW = 64`, `tileH = 32`, `zScalePxPerMeter = 55.4256`, HD sprites Jusselia `64×80` / Spencer `48×48`) using true `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`), exported in `zone_meta.json` as the single math contract between 3D graybox and Canvas2D runtime.
+4. **Option 2 Smooth Hand-Illustrated Full HD (`1920×1080`) & Vertical Scale Lock:** All zones render in **Smooth Hand-Illustrated 2D Full HD `1920×1080`** (`2K` source art, clean fine dark ink linework + warm gouache shading, zero blocky pixelation; `96.0 ortho-px/m` horizontal, `tileW = 96`, `tileH = 48`, `zScalePxPerMeter = 83.1384`, HD sprites Jusselia `96×120` / Spencer `72×72`) using true `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`), exported in `zone_meta.json` as the single math contract between 3D graybox and Canvas2D runtime.
 5. **Repo Hygiene:** Unused `godot-*` skills are archived in `.agents/skills_archived_godot/`. All runtime code lives under `web/`.
 
 ---
@@ -29,7 +29,7 @@
      sx = originX + (u - v) * (tileW * 0.5)
      sy = originY + (u + v) * (tileH * 0.5) - z * zScalePxPerMeter
      ```
-   - `tileW = 64.0`, `tileH = 32.0` (HD `1280×720` exact `2:1` pixel ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter = 55.4256` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
+   - `tileW = 96.0`, `tileH = 48.0` (Full HD `1920×1080` exact `2:1` ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter = 83.1384` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
    - Screen taps convert `(clientX, clientY) → (sx, sy) → (u, v)` by intersecting the camera ray against the zone's World NavGrid heightmap, then pass `(u, v)` to World-Space A*.
 3. **Baked 2D Art & Depth Space (Pixel Buffers)**
    - Used strictly for drawing and occlusion testing (`base.png`, `depth16.png`, `water.png`).
@@ -171,14 +171,14 @@ Every agent and pipeline script MUST use these exact camelCase keys so no cross-
   "schemaVersion": 1,
   "zoneId": "z1_post_office",
   "displayName": "US Post Office Lobby",
-  "sceneW": 1280,
-  "sceneH": 720,
+  "sceneW": 1920,
+  "sceneH": 1080,
   "projection": {
-    "originX": 639.0,
-    "originY": 284.0,
-    "tileW": 64,
-    "tileH": 32,
-    "zScalePxPerMeter": 55.4256,
+    "originX": 958.5,
+    "originY": 426.0,
+    "tileW": 96,
+    "tileH": 48,
+    "zScalePxPerMeter": 83.1384,
     "camForwardZ": -0.5
   },
   "worldBounds": { "uMin": 0, "uMax": 10, "vMin": 0, "vMax": 10 },

@@ -34,7 +34,8 @@ export class Renderer25D {
     tmp.width = this.w;
     tmp.height = this.h;
     const tctx = tmp.getContext("2d", { willReadFrequently: true });
-    tctx.imageSmoothingEnabled = false;
+    tctx.imageSmoothingEnabled = this.sceneW >= 1600;
+    if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = "high";
     tctx.drawImage(baseImg, 0, 0, this.w, this.h);
     const baseData = tctx.getImageData(0, 0, this.w, this.h);
     this.baseU32 = new Uint32Array(baseData.data.buffer.slice(0));
