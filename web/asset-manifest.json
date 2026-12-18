@@ -1,0 +1,27 @@
+{
+  "buildVersion": "1b-sprites-v2",
+  "core": [
+    "./",
+    "./index.html",
+    "./manifest.json",
+    "./asset-manifest.json",
+    "./src/main.js",
+    "./src/engine/isoCamera.js",
+    "./src/engine/worldPhysics.js",
+    "./src/engine/companionAI.js",
+    "./src/engine/renderer25d.js",
+    "./src/engine/stateMachine.js",
+    "./src/engine/saveSystem.js",
+    "./src/engine/audioBus.js",
+    "./src/engine/spriteFactory.js",
+    "./assets/zones/z1_post_office/base.png",
+    "./assets/zones/z1_post_office/depth16.png",
+    "./assets/zones/z1_post_office/zone_meta.json",
+    "./assets/sprites/jusselia_iso8.png",
+    "./assets/sprites/jusselia_iso8.json",
+    "./assets/sprites/spencer_quad_iso8.png",
+    "./assets/sprites/spencer_quad_iso8.json",
+    "./data/dialogue/z1_post_office.json",
+    "./data/documents/z1_redacted_records.json"
+  ]
+}

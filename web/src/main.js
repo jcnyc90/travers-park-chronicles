@@ -13,7 +13,7 @@ import {
   importSaveInput, resetSave, requestDurableStorage
 } from "./engine/saveSystem.js";
 import { AudioBus } from "./engine/audioBus.js";
-import { buildJusseliaSpriteSet, buildSpencerSpriteSet } from "./engine/spriteFactory.js";
+import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
 const INITIAL_ZONE_ID = "z1_post_office";
 const FIXED_DT = 1 / 60;
@@ -71,14 +71,21 @@ async function boot() {
   const updateBanner = document.getElementById("update-banner");
   if (updateBanner) updateBanner.addEventListener("click", () => location.reload());
 
-  // 1. Load Zone Assets, Dialogue & Inspectable Documents
+  // 1. Load Zone Assets, Real 8-Dir Character Sprite Sheets, Dialogue & Inspectable Documents
   const zoneBase = `./assets/zones/${INITIAL_ZONE_ID}`;
-  const [zoneMeta, baseImg, depthImg, dialogues, documents] = await Promise.all([
+  const [
+    zoneMeta, baseImg, depthImg, dialogues, documents,
+    jusseliaImg, jusseliaMeta, spencerImg, spencerMeta,
+  ] = await Promise.all([
     fetch(`${zoneBase}/zone_meta.json`).then((r) => r.json()),
     loadImage(`${zoneBase}/base.png`),
     loadImage(`${zoneBase}/depth16.png`),
     fetch("./data/dialogue/z1_post_office.json").then((r) => r.json()),
     fetch("./data/documents/z1_redacted_records.json").then((r) => r.json()),
+    loadImage("./assets/sprites/jusselia_iso8.png"),
+    fetch("./assets/sprites/jusselia_iso8.json").then((r) => r.json()),
+    loadImage("./assets/sprites/spencer_quad_iso8.png"),
+    fetch("./assets/sprites/spencer_quad_iso8.json").then((r) => r.json()),
   ]);
 
   zoneTitleEl.textContent = zoneMeta.displayName;
@@ -90,8 +97,8 @@ async function boot() {
   const companionAI = new CompanionAI(0.20);
   const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
   const audio = new AudioBus();
-  const jusseliaSprites = buildJusseliaSpriteSet();
-  const spencerSprites = buildSpencerSpriteSet();
+  const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta);
+  const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta);
 
   let saveState = await loadSave(zoneMeta, physics);
   // If old Phase 1A sandbox save exists, cleanly initialize Zone 1 spawn

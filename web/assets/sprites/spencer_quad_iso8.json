@@ -1,0 +1,20 @@
+{
+  "id": "spencer",
+  "cellW": 24,
+  "cellH": 24,
+  "cols": 4,
+  "rows": 8,
+  "dirs": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "anchorX": 12,
+  "anchorY": 22,
+  "fps": 8.5
+}
