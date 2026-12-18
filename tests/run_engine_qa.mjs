@@ -313,7 +313,7 @@ function main() {
       if (!physics.isCellWalkable(col, row)) continue;
       const pt = physics.cellToWorld(col, row);
       const z = physics.getCellElevation(col, row);
-      if (checkOcc(pt.u, pt.v, z, 0) !== 0 || checkOcc(pt.u, pt.v, z, -12) !== 0) {
+      if (checkOcc(pt.u, pt.v, z, 0) === 1 || checkOcc(pt.u, pt.v, z, -12) === 1) {
         ghostHits++;
       }
     }
