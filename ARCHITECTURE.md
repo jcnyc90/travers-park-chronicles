@@ -1,0 +1,261 @@
+# ARCHITECTURE.md — Travers Park Chronicles Technical Canon
+
+**Status:** Locked & Signed Off by Game Director (2026-12-18)  
+**Companion Docs:** `GAME_DESIGN.md` (story & Episode 1 scope), `AGENTS.md` (agent operating rules)  
+**Rule:** Every agent (Gemini, OpenCode, local Qwen, Colab) MUST follow these contracts verbatim. No Phase 1A engine code may deviate from this specification without explicit Director sign-off.
+
+---
+
+## 1. Signed-Off Architectural Decisions (Locked)
+1. **Depth16 Standard:** All zones use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)**. The legacy 511px V2.0 encoding (`R * 2 + parity`) is permanently retired.
+2. **iPhone Orientation Parity:** HUD, modals, and camera MUST work cleanly in **both Portrait and Landscape** on iPhone Safari (never landscape-only).
+3. **Episode 1 Clock Scope:** Episode 1 uses **story-triggered time & lighting phases** (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`), while keeping the JSON schema forward-compatible for full Stardew-style daily NPC schedules in Episode 2+.
+4. **Vertical Scale Lock:** True `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`, `32.0 ortho-px/m` horizontal, exact Three.js camera `z` projection exported in `zone_meta.json`) is the single math contract between 3D graybox and Canvas2D runtime.
+5. **Repo Hygiene:** Unused `godot-*` skills are archived in `.agents/skills_archived_godot/`. All runtime code lives under `web/`.
+
+---
+
+## 2. Coordinate Systems & Single Source of Truth
+
+### Strict 3-Space Separation (One-Way Pipeline)
+1. **World Space `(u, v, z)` — ONLY Source of Truth (Meters)**
+   - `u` = East-Southeast axis along the 45° room/street grid (meters).
+   - `v` = South-Southwest axis along the 45° room/street grid (meters).
+   - `z` = Elevation above ground floor in meters (`0.0` = main floor).
+   - **Rule:** Physics, collision, A* pathfinding, Spencer's follow AI, interactable radii, doorway triggers, NPC positions, and save files operate **exclusively** in `(u, v, z)`. Never store or simulate physics in 2D screen pixels.
+2. **Projection Space `(sx, sy)` — Pure Read-Only Rendering Math**
+   - Converts World `(u, v, z)` to logical scene pixels `(sx, sy)` using exact constants loaded from `zone_meta.json`:
+     ```text
+     sx = originX + (u - v) * (tileW * 0.5)
+     sy = originY + (u + v) * (tileH * 0.5) - z * zScalePxPerMeter
+     ```
+   - `tileW = 32.0`, `tileH = 16.0` (exact `2:1` pixel ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
+   - Screen taps convert `(clientX, clientY) → (sx, sy) → (u, v)` by intersecting the camera ray against the zone's World NavGrid heightmap, then pass `(u, v)` to World-Space A*.
+3. **Baked 2D Art & Depth Space (Pixel Buffers)**
+   - Used strictly for drawing and occlusion testing (`base.png`, `depth16.png`, `water.png`).
+   - Every Three.js graybox export MUST emit `zone_meta.json` containing `{ sceneW, sceneH, originX, originY, tileW, tileH, zScalePxPerMeter, camForwardZ, worldBounds, navGrid }` so graybox and runtime remain locked `1:1` with zero drift.
+
+---
+
+## 3. Physics, Collision, Elevation & Companion AI
+
+### World-Space Movement & Wall Sliding
+- **8-Dir Keyboard Mapping:** Map screen-relative WASD/Arrows directly to World `(du, dv)` unit vectors:
+  - Up (`W`): `(-1, -1)` | Down (`S`): `(+1, +1)` | Left (`A`): `(-1, +1)` | Right (`D`): `(+1, -1)`
+  - Normalize vector length, multiply by `speedMetersPerSec * dt`.
+- **Collision Capsule:** World-space circle in `(u, v)`: Jusselia `radius = 0.28m`, Spencer `radius = 0.20m`.
+- **Separate-Axis + Doorway Corner-Assist Slide:** Resolve `u` movement first, then `v` independently. If an axis is blocked within `0.22m` of an open doorway edge perpendicular to the block, nudge gently toward the opening so characters never snag on corners or doorframes.
+- **Tap-to-Walk A\*:** Run 8-direction A* on the `0.25m` World `(u, v)` NavGrid. Disallow diagonal corner-cutting if either adjacent cardinal cell is blocked; add a small wall-proximity cost bias so paths stay centered in hallways/sidewalks; apply line-of-sight string-pulling to smooth waypoints.
+
+### Elevation & Stairs
+- Each `0.25m` NavGrid cell stores `{ walkable: bool, floorZ: float, surfaceId: int }`.
+- Stepping from cell A to cell B requires `|floorZ(B) - floorZ(A)| <= 0.32m` (climbs stairs/curbs smoothly, blocks walking off sheer ledges).
+- Bilinearly interpolate `actor.z` across the 4 nearest walkable NavGrid cell centers so actors glide smoothly up stairs without vertical popping.
+
+### Snag-Proof Companion AI (Spencer)
+1. **Distance-Sampled Breadcrumbs:** Record Jusselia's `(u, v, z)` into a ring buffer only when she moves `>= 0.25m` from the previous breadcrumb (never frame-rate dependent).
+2. **Leash & Follow:** When Spencer is `> 0.85m` from Jusselia, he follows the breadcrumb queue at `1.05×` her speed, stopping `0.70m` behind her.
+3. **Stuck Detection & Recovery:** If Spencer advances `< 0.05m` for `0.35s`, run World-Space A* to Jusselia's `(u, v)`. If separated `> 6.0m`, stuck `> 2.5s`, or after a zone transition, softly reposition him to Jusselia's last valid breadcrumb behind her.
+
+---
+
+## 4. 2.5D Rendering, Depth16 & Asset Pipeline Contract
+
+### Per-Zone Asset Bundle (`web/assets/zones/<zone_id>/`)
+All PNGs must be lossless (`imageSmoothingEnabled = false`, zero JPEG ringing):
+- `base.png` — Painted `2:1` isometric pixel art (`1px` `#241d22` structural ink, neutral cool-grey ground albedo `R - B <= 18` for clean real-time lighting shifts).
+- `depth16.png` — Lossless RGBA occluder buffer:
+  - `A = 255`: vertical occluder (walls, counters, railings, tree trunks, canopies); `A = 0`: floors, stairs, rugs (zero foot clipping).
+  - `D = R * 256 + B` (`uint16`, up to `65,535px`, zero overflow on multi-story zones).
+  - `G = 0`: solid hard occlusion; `G = 128`: overhead canopy / awning / 7-train trestle (`2×2` Bayer X-Ray silhouette).
+- `water.png` *(optional)* — `pixel-water-and-25d-layers` channel contract (`R` water type, `G` shoreline SDF, `B` obstacle distance), stepped at `7 FPS` (or `3 FPS` calm puddles).
+- `zone_meta.json` — Camera projection constants, `0.25m` World NavGrid, spawns, exits, interactables, NPC anchors, and lighting preset.
+- **Route A 2.5D Trees:** Keep trees out of 3D grayboxes (`canopy_px == 0`); leave empty stone tree pits in `base.png` and render `1:1` 2.5D tree sprites sorted by trunk `(u, v)` with `2×2` Bayer X-Ray canopies.
+
+### Runtime Rendering Performance Rules
+- **Zero Per-Frame Canvas Allocations:** Load pre-baked sprite sheets (`jusselia_iso8.png`, `spencer_quad_iso8.png`) once at startup into cached offscreen `ImageData` buffers.
+- **Explicit Foot Anchor:** Every character `sprite_meta.json` defines `anchorX = cellW / 2`, `anchorY = cellH - 4` so feet plant on exact projected `(sx, sy)`.
+- **Fast Composite Buffer:** Composite the native logical frame into a single pre-allocated `Uint32Array` buffer (copy base pixels once, blit depth-sorted actors against `depth16` in tight integer loops—never call `getImageData` per actor on the live canvas).
+- **Lighting & Mood Overlays:** Apply Zone 3's bright-sun-to-moody-grey transition via a lightweight color-grading + scrolling 7-train shadow-band pass driven by `zone_meta.json` triggers (`4×4` Bayer shadow dithering at dusk/indoors; clean `1.0` pass-through in bright daylight).
+
+### Cross-Zone Style Lock
+- Store the canonical **Master Style Swatch (`C0`)** and **Cool-Grey Ground Craft Twin** in `references/style_lock/`. Every zone paint pass MUST reference these swatches and pass `audit_map_completeness.py` (`R - B <= 18`, `delta_rb <= 15`).
+
+---
+
+## 5. Data-Driven Game Systems (`web/data/`)
+
+### Top-Level Mode State Machine
+`EXPLORE` ↔ `TRANSITION` | `DIALOGUE` | `DOCUMENT_INSPECT` | `INVENTORY` | `ENCOUNTER` | `SAVE_MODAL`  
+Only the active mode receives input; transitions clear held movement keys and active tap paths.
+
+### Decoupled JSON Contracts (Episode 2+ = Data Only, Zero Engine Rewrites)
+- **Zones (`web/data/zones/<zone_id>.json`):** `spawns`, `exits` (`boundsUV`, `targetZone`, `targetSpawnId`, `transitionStyle`, `requiresFlag`), `interactables`, `lighting` (`preset`, `triggers`).
+- **Dialogue & Emotes (`web/data/dialogue/<id>.json`):** Node graph with `id`, `speaker`, `portrait`, `emote`, `text`, `choices[]`, `conditions` (`hasFlag`, `hasItem`), `effects` (`setFlag`, `addClue`, `giveItem`, `startEncounter`, `setLightingPreset`).
+- **NPCs & Schedules (`web/data/npcs/<id>.json`):** `schedule: [ { phase, zoneId, u, v, facing, dialogueId, patrolWaypoints? } ]` — Episode 1 uses story-triggered phases; Episode 2+ can attach a daily clock without changing engine code.
+- **Resident Evil Inventory, Redacted Documents & Puzzles (`items.json`, `documents.json`, `puzzles.json`):**
+  - Inspectable redacted documents with per-line `redacted` flags, `revealConditionFlag`, and tappable `clueId` highlights that log into the Clue Notebook.
+  - Declarative locked-door / keypad / key-item puzzles (`puzzleId`, `type`, `requiredItemId | solutionCode`, `unlocksExitId`, `onFailDialogueId`, `onSolveEffects`).
+- **EarthBound Encounters (`encounters/<id>.json`, `skills.json`):**
+  - State machine: `PLAYER_MENU → TARGET_SELECT → ACTION_RESOLVE → ENEMY_TURN → VICTORY | REGROUP`.
+  - Rolling Resolve odometer (`resolveCurrent` ticks smoothly toward `resolveTarget` at `~12 pts/sec`; healing or winning before it hits `0` saves the party member).
+
+---
+
+## 6. Save System, Versioning & Offline PWA
+
+### Save Schema & Persistence
+- **Primary Store:** IndexedDB (`tpc_saves_db`) with `localStorage` fallback mirror and `navigator.storage.persist()` requested on first user gesture.
+- **Versioned World-Space Payload:**
+  ```json
+  {
+    "schemaVersion": 1,
+    "episode": 1,
+    "savedAt": "2026-12-18T18:00:00Z",
+    "checksum": "fnv1a-8hex",
+    "zoneId": "z1_post_office",
+    "clock": { "day": 1, "phase": "sunny_morning" },
+    "party": {
+      "jusselia": { "u": 4.5, "v": 6.0, "z": 0, "facing": "ne", "resolve": 40, "maxResolve": 40 },
+      "spencer": { "u": 3.8, "v": 6.2, "z": 0, "facing": "ne" }
+    },
+    "inventory": [],
+    "clues": [],
+    "flags": {}
+  }
+  ```
+- **Migrations & Safety:** Run sequential `MIGRATIONS[v → v+1]` on load; validate checksum, `zoneId`, and walkability of `(u, v)` (snap to zone `default` spawn if invalid). Support 1-tap `.json` file Export/Import + compact base64 Save Code copy/paste.
+
+### Offline PWA (`manifest.json` + `sw.js`)
+- Provide real `192×192` and `512×512` icons in `manifest.json` + `180×180` `apple-touch-icon` in `index.html`. Do NOT lock `"orientation": "landscape"`.
+- Generate `asset-manifest.json` with a `buildVersion` stamp.
+- `sw.js` caching policy: **Network-First** for `index.html`, `asset-manifest.json`, and `data/*.json`; **Cache-First** for versioned PNG/audio assets; precache **core engine + Episode 1 only** (lazy-cache Episode 2+ zones). Surface a non-blocking `"Update ready — Tap to refresh"` pill when a new version activates.
+
+---
+
+## 7. Input, UI & Cross-Device UX Parity
+
+- **Integer Crisp Pixel Zoom:** Use integer scaling (`1×`, `2×`, `3×`, `4×`) calculated from `devicePixelRatio` so every pixel is razor-sharp with zero shimmering. Provide `Auto Crisp`, `Close`, and `Wide` presets.
+- **Responsive Portrait & Landscape:** Use `100dvh` (not `100vh`) and `env(safe-area-inset-*)` on all HUD panels so iPhone Dynamic Island, notch, home indicator, and macOS Dock never clip UI.
+- **Touch & Keyboard Parity:**
+  - Touch: Single tap ground = A* walk with ground-ring feedback; single tap interactable/NPC = walk to approach point and auto-trigger interaction on arrival; all buttons `>= 44×44px` CSS touch targets; `touch-action: none`.
+  - Keyboard: WASD/Arrows, `E`/`Space`/`Enter` (interact), `I`/`Tab` (Inventory & Clue Notebook), `Esc` (close), `L` (dev-only debug overlay, disabled in production).
+- **Readable Typography:** Render dialogue, Clue Notebook, redacted documents, and encounter menus in native HTML/CSS overlays (`>= 15px` body text, `>= 7:1` contrast, max 3 lines per dialogue page)—never on the low-res pixel canvas.
+
+---
+
+## 8. Simulation Determinism, Memory Lifecycle & iOS Audio
+
+### Fixed-Timestep Simulation Loop
+- Physics, Spencer AI, lighting timers, and EarthBound rolling-HP odometers MUST run on a **fixed timestep (`FIXED_DT = 1 / 60`, ~16.67ms)** inside a `requestAnimationFrame` accumulator loop (clamping incoming frame `dt <= 0.05s` to survive tab switches and Low Power Mode).
+- Rendering reads interpolated positions; simulation logic never depends on variable monitor refresh rates (120Hz ProMotion vs. 60Hz vs. 30Hz).
+
+### Active-Zone Memory Lifecycle (EarthBound-Scale Guardrail)
+- Only **one** zone's decoded pixel buffers (`base`, `depth16`, `water`) may live in RAM at a time.
+- Every zone transition MUST call `disposeZone(currentZone)` (clearing references to large `Uint32Array`/`ImageData` buffers and offscreen canvases) before allocating the next zone's buffers—keeping iPhone Safari well below its ~300–500 MB tab memory limit even at 50–100+ zones.
+
+### iOS Safari Audio Contract (`web/src/engine/audioBus.js`)
+- Use **Web Audio API** unlocked on the very first `pointerdown` / `keydown` user gesture.
+- Maintain 3 independent gain buses: `music`, `ambience` (Queens street noise / 7-train rumble), and `sfx`, with smooth `linearRampToValueAtTime` crossfades on zone/mood transitions and a persistent HUD Mute toggle.
+- **Format Lock:** Ship **`.mp3` or `.m4a` (AAC) only** (zero `.ogg` files, which break on iOS Safari).
+
+---
+
+## 9. Locked JSON Field-Name Contract (`zone_meta.json`)
+
+Every agent and pipeline script MUST use these exact camelCase keys so no cross-agent drift occurs:
+
+```json
+{
+  "schemaVersion": 1,
+  "zoneId": "z1_post_office",
+  "displayName": "US Post Office Lobby",
+  "sceneW": 640,
+  "sceneH": 360,
+  "projection": {
+    "originX": 320,
+    "originY": 92,
+    "tileW": 32,
+    "tileH": 16,
+    "zScalePxPerMeter": 27.7128,
+    "camForwardZ": -0.5
+  },
+  "worldBounds": { "uMin": 0, "uMax": 10, "vMin": 0, "vMax": 10 },
+  "navGrid": {
+    "cellSizeMeters": 0.25,
+    "cols": 40,
+    "rows": 40,
+    "walkable": [],
+    "floorZ": [],
+    "surfaceId": []
+  },
+  "spawns": {
+    "default": { "u": 4.5, "v": 6.0, "facing": "ne" }
+  },
+  "exits": [
+    {
+      "id": "to_78th_st",
+      "boundsUV": [4.0, 9.2, 6.0, 9.9],
+      "targetZone": "z2_78th_77th_walk",
+      "targetSpawnId": "from_post_office",
+      "transitionStyle": "door",
+      "requiresFlag": null
+    }
+  ],
+  "interactables": [
+    {
+      "id": "redacted_mail",
+      "label": "Redacted Mail Parcel",
+      "u": 7.15,
+      "v": 5.1,
+      "approachU": 7.15,
+      "approachV": 5.9,
+      "radiusMeters": 1.4,
+      "dialogueId": "z1_redacted_mail"
+    }
+  ],
+  "lighting": {
+    "preset": "sunny_morning",
+    "triggers": []
+  }
+}
+```
+
+---
+
+## 10. Repository Structure
+```text
+travers-park-chronicles/
+├── GAME_DESIGN.md          # Story, Episode 1 scope & pillars
+├── ARCHITECTURE.md         # Locked technical contracts (this file)
+├── AGENTS.md               # Strict AI operating & anti-drift rules
+├── docs/                   # Queens geography briefs & storefront rosters
+├── data/                   # Read-only GIS & digital_twin datasets
+├── references/             # Real Queens photos, character refs, style_lock/
+├── pipeline/               # Offline graybox exporter, asset bakers & QA runners
+├── web/                    # GitHub Pages deploy root (ONLY runtime files)
+│   ├── index.html
+│   ├── manifest.json
+│   ├── sw.js
+│   ├── assets/             # zones/, sprites/, audio/, icons/
+│   ├── data/               # zones/, dialogue/, npcs/, items, documents, encounters
+│   └── src/
+│       ├── engine/         # Generic reusable systems (ZERO hardcoded story/zones)
+│       └── main.js         # Thin bootstrapper (< 150 lines)
+└── tests/                  # Automated Node + Playwright headless QA suite
+```
+
+---
+
+## 11. Mandatory Pre-Handoff Automated QA Gates
+
+*Local Mac Toolchain Note:* QA scripts MUST prepend `/opt/homebrew/bin` to `PATH` so Homebrew Node (`node`) and Google Chrome resolve consistently in non-login shells.
+
+Before any build is handed to the Director for review, `tests/` MUST pass all **7 headless automated checks**:
+1. **Asset & Schema Integrity:** All zone files exist, match dimensions, pass the exact §9 JSON key-name schema, and have zero broken portal/dialogue/item IDs.
+2. **Spawn & Anchor Validity:** Player spawn, Spencer spawn, NPCs, interactables, and exits sit on walkable `(u, v)` cells with valid `floorZ`.
+3. **Graph Reachability:** BFS/A* confirms every interactable, stair/mezzanine area, and exit is reachable from default spawn.
+4. **8-Dir Wall-Sliding & Elevation Stress Test:** Zero deadlocks, zero clipping into blocked cells, zero falling off ledges, zero double-counted `z` under fixed `1/60s` stepping.
+5. **Companion Follow & Anti-Snag Test:** Spencer follows Jusselia around counters, up stairs, and through doorways without snagging.
+6. **Depth16 & Visual Sanity Check:** Headless screenshots verify solid counter/railing occlusion and `2×2` Bayer X-Ray behind tree canopies with zero floor-leak foot clipping.
+7. **Save/Reload & Zero Runtime Errors:** Save → reload restores exact `(u, v, z)` and clues; Export/Import roundtrips cleanly; **0 console errors, 0 uncaught exceptions, 0 404s**, and **0 HUD overlaps** at desktop (`1440×900`) and iPhone (`390×844` portrait + `844×390` landscape).

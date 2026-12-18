@@ -1,0 +1,11 @@
+{
+  "name": "Travers Park Chronicles",
+  "short_name": "Travers Park",
+  "description": "2.5D Isometric Exploration & Mystery RPG set in Jackson Heights, Queens.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14111b",
+  "theme_color": "#1a1622",
+  "icons": []
+}

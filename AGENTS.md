@@ -1,0 +1,50 @@
+# AGENTS.md — Travers Park Chronicles Operating Rules
+
+**Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
+Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
+
+---
+
+## 1. Non-Negotiable Technical & Anti-Drift Rules
+- **Single Source of Truth:** `GAME_DESIGN.md` defines story & Episode 1 scope; `ARCHITECTURE.md` defines all locked technical contracts. Do not contradict either file.
+- **Locked Stack:** **Web (HTML5 / Canvas2D + JS)** hosted free on GitHub Pages, packaged as an **Offline iOS PWA** supporting **both Portrait and Landscape** on iPhone Safari + Mac keyboard. 100% free, open-source toolchain only (zero paid APIs, zero Blender, zero Godot).
+- **World-Space First:** All physics, collision, A* pathfinding, Spencer AI, triggers, and saves MUST run in **World Space `(u, v, z)` meters** — NEVER in 2D screen pixels.
+- **Depth16 Lock:** Use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)** everywhere. Never use the retired 511px V2.0 depth encoding.
+- **Vertical Scale Lock:** Lock `30.0°` Three.js orthographic projection (`32.0 ortho-px/m` horizontal, exact camera `z` projection exported in `zone_meta.json`) as the single math contract between graybox and runtime.
+- **Engine vs. Content Wall:** `web/src/engine/` MUST remain 100% generic and reusable. NEVER hardcode zone names, dialogue text, clues, or story flags inside `web/src/engine/`. All content belongs in `web/data/*.json`.
+- **Episode 1 Clock Scope:** Use story-triggered lighting/time phases (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`) for Episode 1 while preserving schedule-ready JSON schemas for Episode 2+.
+- **Strict Phase Gate:** Complete and pass all 7 automated QA gates + Director visual review for **Phase 1A/1B (Zone 1 — US Post Office Lobby)** before creating any Zone 2 files. When building Zone `K+1`, re-run QA across Zones `1..K` so earlier zones never regress.
+
+---
+
+## 2. Active Skills (`.agents/skills/`)
+Always check and follow the relevant `SKILL.md` before building scenes, characters, or layers:
+- `nb3-pixel-scene-craft` — 3D orthographic graybox → `2:1` isometric painted pixel scene (`uint16` Depth16, cool-grey ground albedo `R - B <= 18`, Route A empty tree pits).
+- `nb3-pixel-character-craft` — 8-direction isometric sprite sheets (Jusselia `iso8`, Spencer `quad_iso8`).
+- `pixel-water-and-25d-layers` — Stepped `7 FPS` pixel water + `2×2` Bayer X-Ray canopies (**use Web Canvas2D path + V6.2 Depth16 encoding per `ARCHITECTURE.md`**).
+*(Legacy Godot 4.7 skills have been archived in `.agents/skills_archived_godot/` — do not use them.)*
+
+---
+
+## 3. Folder Map
+- `GAME_DESIGN.md` — Locked design doc & phased roadmap.
+- `ARCHITECTURE.md` — Locked coordinate math, physics, Depth16, JSON schemas, PWA, and QA contracts.
+- `docs/` — Queens geography briefs, storefront rosters, and NYC public data guide.
+- `data/digital_twin/` & `data/gis/` — Read-only real Jackson Heights street, building, tree, and storefront data.
+- `references/` — Real Queens photos, Jusselia/Spencer character references, and `style_lock/` swatches.
+- `pipeline/` — Offline Three.js graybox exporter, asset bakers, and QA utilities.
+- `web/` — GitHub Pages deploy root (`index.html`, `manifest.json`, `sw.js`, `assets/`, `data/`, `src/`).
+- `tests/` — Automated Node + Playwright headless QA suite.
+
+---
+
+## 4. Mandatory Pre-Handoff Verification, Git Discipline & Review Format
+- **Git Rollback Rule:** Always commit a clean snapshot before starting a new phase or zone, and NEVER force-push. Every agent working in the repo must leave `git status` clean once a milestone passes QA.
+- **Local Toolchain:** Prepend `/opt/homebrew/bin` to `PATH` when invoking `node` / QA runners in non-login shells.
+- **7-Gate QA Requirement:** **Never hand a build to the Game Director until ALL 7 automated QA gates in `ARCHITECTURE.md` §11 pass** (schema integrity, spawn validity, floor/stair graph reachability, fixed-timestep 8-dir wall-sliding & elevation stress test, Spencer anti-snag test, Depth16 visual occlusion check, save/reload roundtrip + 0 console errors + 0 HUD overlaps in desktop, iPhone portrait, and iPhone landscape).
+
+Every review handoff to the Game Director MUST lead with:
+1. **Goal / Objective:** One plain-English sentence stating what this milestone proves.
+2. **Automated QA Status:** `7/7 PASS` + real rendered verification screenshots (desktop & iPhone).
+3. **Pass / Fail Review Checklist:** 3–5 concrete things to test and look for.
+4. **What to Ignore:** Explicit list of temporary placeholders (e.g., graybox colors) so the Director knows exactly what is being approved.

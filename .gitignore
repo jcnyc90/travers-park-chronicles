@@ -1,0 +1,16 @@
+# macOS & Editor
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local AI / Temp Working Renders (keep final game assets tracked)
+pixel_scenes/*/raw/
+pixel_scenes/*/work_domino/
+*.tmp
