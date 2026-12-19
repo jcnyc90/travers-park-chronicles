@@ -1,6 +1,7 @@
 # Milestone A status
 
-**Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.  
+**Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
+
 **Status** · Implementation checkpoint. Six automated gates passed for both zones in the local suite. Gate 6 requires matching geometry and silhouette evidence. The build is pending Director review and real iPhone verification.
 
 ## Implemented
