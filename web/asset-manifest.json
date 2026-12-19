@@ -1,5 +1,5 @@
 {
-  "buildVersion": "3ea0f491d00e8e4330d7",
+  "buildVersion": "7ccfa65d239ed430542f",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -51,16 +51,16 @@
     "./data/dialogue/z2_78th_77th_walk.json": "2c16e61c5306616286eb1a2d991769308b3b31f3c9f6e233d1ae92eeda6e29d8",
     "./data/documents/z1_redacted_records.json": "a22420f792e7b70bc3d6d9b05539f0956e1528b5d585d86f62d34ea75988bb22",
     "./data/episode.json": "cd1e1999ae92800f688f6c0229d4ef35d4c2918c960c5d6047083f57dd18a891",
-    "./index.html": "3966fff61a9a42956c3b2f5b3c3355786b34d03f2cc555a1fb139752e48a4fe5",
+    "./index.html": "fb03fe1e251ee880b2c47c6a84cd47dfdb7c5ef8fe79da0acdb8145775b38b8f",
     "./manifest.json": "7ee481dec4899ee9dbd2c862f937825e89f3e069236af0dd39a51ba4ea6822e8",
     "./src/engine/audioBus.js": "00a4cd9008a83f5d52367300a6efd8fb4fafbdae000c2d814f27b9c8ae647694",
     "./src/engine/companionAI.js": "abd410033ab54263bf433735f4ccba2bdfcdd73d40dd01704ebd91b2588039bb",
-    "./src/engine/isoCamera.js": "9862306f8b2b7fd7be8dfa4a951a1b6a14a08b6953df85be63f9665a737f40e4",
-    "./src/engine/renderer25d.js": "bbe54a411aa7b5fcdc615e8390b3432dc70f5cb114185b849afffe4822c836cf",
+    "./src/engine/isoCamera.js": "a5c98b4984a1228d4d8e989b6250306446abe2a58b2d95987cd22c3dbcc9a275",
+    "./src/engine/renderer25d.js": "2094bf78c80d05d09f7a81e873d9aa1d3fbb22c034ef99d1edd67bbf417bc929",
     "./src/engine/saveSystem.js": "b3fa250cab659a64144147f86a89b56eaf38e3997faa939b0f8dc300daca2bd5",
     "./src/engine/spriteFactory.js": "f8410e1bbe58188cbd4c7595ee394a351d93b50cbf7267acec63d4112e0b19d8",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
-    "./src/engine/worldPhysics.js": "8bb83775a1d02896fa9d320612694cc990d7bd36bebd4d6839c4edd567c8dd1d",
-    "./src/main.js": "5ca1d87e6fa70650b74eb2fb0a10f8e515d65ddc707d95c588bef2b0c32cf691"
+    "./src/engine/worldPhysics.js": "489224975625ffca17a497b93317831dcaef13a435bb05381369305baf7681c1",
+    "./src/main.js": "f921fdd3ea657556643ccd1c32e4ae58b8681808080f2bb6cf3a55c10c6bc35d"
   }
 }

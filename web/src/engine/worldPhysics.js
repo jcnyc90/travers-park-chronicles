@@ -192,7 +192,7 @@ export class WorldPhysics {
   }
 
   /** 8-direction World-Space A* on 0.25m NavGrid with corner-cut prevention & string-pulling */
-  findPath(startU, startV, goalU, goalV, radius = 0.24) {
+  findPath(startU, startV, goalU, goalV, radius = 0.24, maxGoalSnapCells = 6) {
     const startCell = this.worldToCell(startU, startV);
     let goalCell = this.worldToCell(goalU, goalV);
 
@@ -202,11 +202,11 @@ export class WorldPhysics {
       return this.canStandAt(pt.u, pt.v, radius);
     };
 
-    // Snap goal to nearest walkable cell within 6 cells (1.5m) if tapped on a wall/counter
+    // Snap imprecise goals to a nearby cell within the caller's tolerance.
     if (!cellOk(goalCell.col, goalCell.row)) {
       let best = null;
       let bestD = Infinity;
-      for (let rad = 1; rad <= 6; rad++) {
+      for (let rad = 1; rad <= maxGoalSnapCells; rad++) {
         for (let dr = -rad; dr <= rad; dr++) {
           for (let dc = -rad; dc <= rad; dc++) {
             const nc = goalCell.col + dc;

@@ -38,12 +38,13 @@ export class Renderer25D {
     tctx.drawImage(baseImg, 0, 0, this.w, this.h);
     if (signImg) tctx.drawImage(signImg, zoneMeta.signLayer.x, zoneMeta.signLayer.y);
     const baseData = tctx.getImageData(0, 0, this.w, this.h);
-    this.baseU32 = new Uint32Array(baseData.data.buffer.slice(0));
+    this.baseU32 = new Uint32Array(baseData.data.buffer);
 
     // Decode depth16.png once into Uint8ClampedArray
     tctx.clearRect(0, 0, this.w, this.h);
     tctx.drawImage(depthImg, 0, 0, this.w, this.h);
-    this.depthBytes = new Uint8ClampedArray(tctx.getImageData(0, 0, this.w, this.h).data);
+    this.depthBytes = tctx.getImageData(0, 0, this.w, this.h).data;
+    tmp.width = tmp.height = 0;
 
     // Pre-allocate reusable output ImageData
     this.frameImg = this.frameCtx.createImageData(this.w, this.h);
@@ -147,17 +148,7 @@ export class Renderer25D {
     // Commit Uint32Array frame into offscreen logical canvas
     this.frameCtx.putImageData(this.frameImg, 0, 0);
 
-    // 4. Optional Tap-to-Walk ground ring
-    if (tapTarget) {
-      const tp = camera.worldToScene(tapTarget.u, tapTarget.v, tapTarget.z);
-      this.frameCtx.strokeStyle = "#7cf0d4";
-      this.frameCtx.lineWidth = 1;
-      this.frameCtx.beginPath();
-      this.frameCtx.ellipse(Math.round(tp.sx), Math.round(tp.sy), 6, 3, 0, 0, Math.PI * 2);
-      this.frameCtx.stroke();
-    }
-
-    // 5. Optional Lighting/Mood overlay (clean pass-through in sunny_morning per ARCHITECTURE.md)
+    // Optional Lighting/Mood overlay (clean pass-through in sunny_morning per ARCHITECTURE.md)
     if (lightingPreset === "moody_grey") {
       this.frameCtx.fillStyle = "rgba(42, 52, 72, 0.28)";
       this.frameCtx.fillRect(0, 0, this.w, this.h);
@@ -166,14 +157,14 @@ export class Renderer25D {
       this.frameCtx.fillRect(0, 0, this.w, this.h);
     }
 
-    // 6. Optional Dev-Only Debug Overlay
+    // Optional Dev-Only Debug Overlay
     if (this.debugMode === 1 && physics) {
       this._drawNavGridDebug(camera, physics);
     } else if (this.debugMode === 2) {
       this._drawDepthDebug();
     }
 
-    // 7. Blit edge-to-edge onto viewport with exact integer pixel scaling
+    // Blit edge-to-edge onto viewport with exact integer pixel scaling
     viewportCtx.fillStyle = "#14111b";
     viewportCtx.fillRect(0, 0, viewW, viewH);
 
@@ -187,6 +178,25 @@ export class Renderer25D {
       Math.round(this.w * camera.scale),
       Math.round(this.h * camera.scale)
     );
+
+    if (tapTarget) {
+      const { x, y } = camera.sceneToScreen(tapTarget.sx, tapTarget.sy, viewW, viewH);
+      viewportCtx.beginPath();
+      if (tapTarget.blocked) {
+        viewportCtx.moveTo(x - 5, y - 5);
+        viewportCtx.lineTo(x + 5, y + 5);
+        viewportCtx.moveTo(x + 5, y - 5);
+        viewportCtx.lineTo(x - 5, y + 5);
+      } else {
+        viewportCtx.ellipse(x, y, 11, 6, 0, 0, Math.PI * 2);
+      }
+      viewportCtx.lineWidth = 4;
+      viewportCtx.strokeStyle = "#14111b";
+      viewportCtx.stroke();
+      viewportCtx.lineWidth = 2;
+      viewportCtx.strokeStyle = tapTarget.blocked ? "#ffd782" : "#7cf0d4";
+      viewportCtx.stroke();
+    }
   }
 
   _blitShadowEllipse(cx, cy, rx, ry, actorD) {

@@ -17,6 +17,7 @@ export class IsoCamera25D {
     this.sceneW = zoneMeta.sceneW;
     this.sceneH = zoneMeta.sceneH;
     this.proj = { ...zoneMeta.projection };
+    this.floorLevels = [...new Set(zoneMeta.navGrid?.floorZ ?? [0])].sort((a, b) => b - a);
     this.x = this.sceneW * 0.5;
     this.y = this.sceneH * 0.5;
   }
@@ -89,9 +90,19 @@ export class IsoCamera25D {
    * or staircase selects the elevated surface instead of the floor underneath.
    */
   sceneToWorldRay(sx, sy, physics) {
+    // The painted stair treads project at the authored height of each cell.
+    for (const z of this.floorLevels) {
+      const { u, v } = this.sceneToWorldAtZ(sx, sy, z);
+      if (!physics.isWalkablePoint(u, v)) continue;
+      const { col, row } = physics.worldToCell(u, v);
+      if (Math.abs(physics.getCellElevation(col, row) - z) < 1e-6) return { u, v, z };
+    }
+    // An interpolated slope can fall between the authored levels.
     let best = null;
     let bestErr = Infinity;
-    for (let z = 2.0; z >= 0.0; z -= 0.125) {
+    const maxZ = this.floorLevels[0];
+    const minZ = this.floorLevels.at(-1);
+    for (let z = maxZ; z >= minZ; z -= 0.125) {
       const { u, v } = this.sceneToWorldAtZ(sx, sy, z);
       if (!physics.isInsideBounds(u, v)) continue;
       if (!physics.isWalkablePoint(u, v)) continue;

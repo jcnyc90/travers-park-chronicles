@@ -136,6 +136,7 @@ export async function launchChromeCDP() {
 
   async function setViewport(width, height, dpr = 1, mobile = false) {
     await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: dpr, mobile });
+    await send("Emulation.setTouchEmulationEnabled", { enabled: mobile });
     await evalJS(`window.dispatchEvent(new Event("resize")); true;`);
     await new Promise((r) => setTimeout(r, 120));
   }
@@ -401,7 +402,9 @@ async function main() {
           const { sx, sy } = qa.camera.worldToScene(item.u, item.v, qa.physics.getElevation(item.approachU, item.approachV) + 0.6);
           const canvas = document.getElementById("viewport-canvas");
           const point = qa.camera.sceneToScreen(sx, sy, innerWidth, innerHeight);
-          canvas.dispatchEvent(new PointerEvent("pointerdown", { clientX: point.x, clientY: point.y, pointerType: "touch" }));
+          for (const type of ["pointerdown", "pointerup"]) {
+            canvas.dispatchEvent(new PointerEvent(type, { clientX: point.x, clientY: point.y, pointerType: "touch" }));
+          }
           const opened = qa.fsm.is("DIALOGUE");
           for (let i = 0; i < 12 && qa.fsm.is("DIALOGUE"); i++) qa.advanceDialogue();
           return opened;
@@ -411,9 +414,10 @@ async function main() {
           const qa = window.__TPC_QA__;
           const press = (sx, sy) => {
             const {x, y} = qa.camera.sceneToScreen(sx, sy, innerWidth, innerHeight);
-            document.getElementById("viewport-canvas").dispatchEvent(new PointerEvent("pointerdown", {
-              clientX: x, clientY: y, pointerType: "touch",
-            }));
+            const canvas = document.getElementById("viewport-canvas");
+            for (const type of ["pointerdown", "pointerup"]) {
+              canvas.dispatchEvent(new PointerEvent(type, { clientX: x, clientY: y, pointerType: "touch" }));
+            }
           };
           qa.teleportForVisualQA(4.7, 11.8);
           const bench = qa.zoneMeta.interactables.find((item) => item.id === "tree_walk_bench");

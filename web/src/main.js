@@ -17,6 +17,8 @@ import { AudioBus } from "./engine/audioBus.js";
 import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
 const FIXED_DT = 1 / 60;
+const TOUCH_DRAG_THRESHOLD = 12;
+const TAP_FEEDBACK_MS = 450;
 const MOVEMENT_KEYS = new Set(["w", "a", "s", "d", "arrowup", "arrowleft", "arrowdown", "arrowright"]);
 
 async function registerUpdates(persist, showNotice) {
@@ -56,7 +58,7 @@ function loadImage(src) {
 }
 
 async function fetchAsset(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, { signal: AbortSignal.timeout?.(30_000) });
   if (!response.ok) throw new Error(`Could not load ${path}`);
   return response;
 }
@@ -94,6 +96,7 @@ async function boot() {
   const btnInteract = document.getElementById("btn-interact");
   const btnSave = document.getElementById("btn-save");
   const btnMute = document.getElementById("btn-mute");
+  const touchHint = document.getElementById("touch-hint");
   const dialogueBox = document.getElementById("dialogue-box");
   const dialogueSpeaker = document.getElementById("dialogue-speaker");
   const dialogueText = document.getElementById("dialogue-text");
@@ -124,10 +127,10 @@ async function boot() {
   ] = await Promise.all([
     Promise.all(episode.documents.map((id) => readJson(`./data/documents/${id}.json`)))
       .then((bundles) => Object.assign({}, ...bundles)),
-    loadImage("./assets/sprites/jusselia_iso8.png"),
-    fetch("./assets/sprites/jusselia_iso8.json").then((r) => r.json()),
-    loadImage("./assets/sprites/spencer_quad_iso8.png"),
-    fetch("./assets/sprites/spencer_quad_iso8.json").then((r) => r.json()),
+    fetchAsset("./assets/sprites/jusselia_iso8.png").then((r) => r.blob()).then(loadPlate),
+    readJson("./assets/sprites/jusselia_iso8.json"),
+    fetchAsset("./assets/sprites/spencer_quad_iso8.png").then((r) => r.blob()).then(loadPlate),
+    readJson("./assets/sprites/spencer_quad_iso8.json"),
   ]);
 
   const renderer = new Renderer25D();
@@ -159,11 +162,17 @@ async function boot() {
   const keys = new Set();
   let activeDialogue = null;
   let saveTimer = 0;
+  let viewW = 0, viewH = 0, dpr = 1;
+  let touch = null;
+  let tapFeedback = null;
 
   fsm.onChange(() => {
     keys.clear();
     player.path = [];
     player.pendingInteractable = null;
+    touch = null;
+    tapFeedback = null;
+    touchHint.hidden = !fsm.is(GAME_MODES.EXPLORE);
   });
 
   function updateClueBadge() {
@@ -246,6 +255,7 @@ async function boot() {
         : stateAtSpawn(reset ? createDefaultSave(meta) : saveState, meta, nextPhysics, spawnId);
 
       if (nextBundle !== previousBundle) {
+        if (!previousBundle) telemetryLine.textContent = "Opening scene…";
         // Compressed plates are retained for recovery. Only one decoded zone is held by the renderer.
         renderer.disposeZone();
         replacedPlates = true;
@@ -283,21 +293,28 @@ async function boot() {
 
   function resize() {
     if (!zoneMeta || !camera) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.floor(window.innerWidth * dpr);
-    canvas.height = Math.floor(window.innerHeight * dpr);
+    const rect = canvas.getBoundingClientRect();
+    viewW = rect.width;
+    viewH = rect.height;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const width = Math.floor(viewW * dpr);
+    const height = Math.floor(viewH * dpr);
+    if (canvas.width !== width) canvas.width = width;
+    if (canvas.height !== height) canvas.height = height;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.imageSmoothingEnabled = zoneMeta.sceneW >= 1600;
     if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = "high";
-    camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, dpr);
+    camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
     btnZoom.textContent = camera.getZoomLabel();
   }
   window.addEventListener("resize", resize);
+  new ResizeObserver(resize).observe(canvas);
 
   // Determine initial zone (URL ?zone=... override > saved zone > Zone 1)
   const urlZone = qaEnabled ? urlParams.get("zone") : null;
   const initialMeta = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
   saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));
+  telemetryLine.textContent = "Downloading scene…";
   if (urlZone && validZones.has(urlZone)) {
     await loadZone(urlZone, "default", { useFade: false });
   } else {
@@ -539,9 +556,7 @@ async function boot() {
   });
   window.addEventListener("keyup", (e) => keys.delete(e.key.toLowerCase()));
 
-  // Touch & Mouse Tap-to-Walk / Tap-to-Inspect
-  canvas.addEventListener("pointerdown", (e) => {
-    unlockOnce();
+  function handleTap(e) {
     if (!fsm.is(GAME_MODES.EXPLORE) && !fsm.is(GAME_MODES.DIALOGUE)) return;
 
     const rect = canvas.getBoundingClientRect();
@@ -553,7 +568,9 @@ async function boot() {
       const target = item.tapTarget
         || camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
       const distance = Math.hypot(sx - target.sx, sy - target.sy);
-      if (distance <= (item.tapTarget?.radiusPx ?? defaultRadius) && distance < nearest) {
+      const radius = item.tapTarget?.radiusPx ?? defaultRadius;
+      const hitRadius = e.pointerType === "touch" ? Math.min(radius, 24 / camera.scale) : radius;
+      if (distance <= hitRadius && distance < nearest) {
         hit = item;
         nearest = distance;
       }
@@ -568,6 +585,7 @@ async function boot() {
     }
 
     if (hit) {
+      tapFeedback = null;
       if (Math.hypot(player.u - hit.u, player.v - hit.v) <= hit.radiusMeters) {
         openDialogueById(hit.dialogueId);
       } else {
@@ -579,8 +597,51 @@ async function boot() {
 
     const worldPt = camera.sceneToWorldRay(sx, sy, physics);
     player.pendingInteractable = null;
-    player.path = physics.findPath(player.u, player.v, worldPt.u, worldPt.v, player.radius);
+    const snapCells = e.pointerType === "touch" ? 2 : undefined;
+    player.path = physics.findPath(player.u, player.v, worldPt.u, worldPt.v, player.radius, snapCells);
+    tapFeedback = { sx, sy, blocked: player.path.length === 0, until: performance.now() + TAP_FEEDBACK_MS };
+  }
+
+  canvas.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    unlockOnce();
+    if (e.pointerType !== "touch") {
+      handleTap(e);
+      return;
+    }
+    if (touch || (!fsm.is(GAME_MODES.EXPLORE) && !fsm.is(GAME_MODES.DIALOGUE))) return;
+    touch = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, dy: 0, dragging: false };
   });
+  canvas.addEventListener("pointermove", (e) => {
+    if (touch?.id !== e.pointerId) return;
+    const dx = e.clientX - touch.x;
+    const dy = e.clientY - touch.y;
+    const distance = Math.hypot(dx, dy);
+    if (!touch.dragging && distance < TOUCH_DRAG_THRESHOLD) return;
+    if (!touch.dragging && fsm.is(GAME_MODES.DIALOGUE) && activeDialogue?.dismissOnMove) {
+      const gesture = touch;
+      closeDialogue();
+      touch = gesture;
+    }
+    touch.dragging = true;
+    const strength = Math.max(0, Math.min((distance - TOUCH_DRAG_THRESHOLD) / 22, 1));
+    const scale = distance > 0 ? strength / distance : 0;
+    touch.dx = dx * scale;
+    touch.dy = dy * scale;
+    player.path = [];
+    player.pendingInteractable = null;
+    tapFeedback = null;
+  });
+  canvas.addEventListener("pointerup", (e) => {
+    if (touch?.id !== e.pointerId) return;
+    const { dragging, x, y } = touch;
+    touch = null;
+    if (!dragging && Math.hypot(e.clientX - x, e.clientY - y) < TOUCH_DRAG_THRESHOLD) handleTap(e);
+  });
+  canvas.addEventListener("pointercancel", (e) => {
+    if (touch?.id === e.pointerId) touch = null;
+  });
+  window.addEventListener("blur", () => { touch = null; keys.clear(); });
 
   dialogueBox.addEventListener("pointerdown", () => advanceDialogue());
   document.getElementById("btn-close-doc").addEventListener("click", () => {
@@ -602,7 +663,7 @@ async function boot() {
   }
   btnZoom.addEventListener("click", () => {
     camera.cycleZoom();
-    camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
+    camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
     btnZoom.textContent = camera.getZoomLabel();
   });
   btnClues.addEventListener("click", () => {
@@ -702,15 +763,22 @@ async function boot() {
     if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
     if (keys.has("a") || keys.has("arrowleft")) sxIn -= 1;
     if (keys.has("d") || keys.has("arrowright")) sxIn += 1;
+    const steering = touch?.dragging && sxIn === 0 && syIn === 0;
+    if (steering) {
+      sxIn = touch.dx;
+      syIn = touch.dy;
+    }
 
     if (sxIn !== 0 || syIn !== 0) {
       player.path = [];
       player.pendingInteractable = null;
-      const duRaw = syIn + sxIn;
-      const dvRaw = syIn - sxIn;
+      const vertical = steering ? syIn * camera.proj.tileW / camera.proj.tileH : syIn;
+      const duRaw = vertical + sxIn;
+      const dvRaw = vertical - sxIn;
       const len = Math.hypot(duRaw, dvRaw) || 1;
-      const du = (duRaw / len) * player.speed * dt;
-      const dv = (dvRaw / len) * player.speed * dt;
+      const speed = player.speed * (steering ? Math.hypot(sxIn, syIn) : 1);
+      const du = (duRaw / len) * speed * dt;
+      const dv = (dvRaw / len) * speed * dt;
       const res = physics.moveCapsule(player.u, player.v, du, dv, player.radius);
       player.u = res.u;
       player.v = res.v;
@@ -750,8 +818,7 @@ async function boot() {
     companionAI.update(spencer, player, physics, dt);
     checkExitTriggers();
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    camera.follow(player.u, player.v, player.z, window.innerWidth, window.innerHeight, dt, dpr);
+    camera.follow(player.u, player.v, player.z, viewW, viewH, dt, dpr);
 
     saveTimer += dt;
     if (saveTimer >= 3.0) {
@@ -765,13 +832,10 @@ async function boot() {
 
   function renderFrame() {
     if (!zoneMeta || !camera) return;
-    const tapTarget = player.path.length > 0
-      ? {
-          u: player.path[player.path.length - 1].u,
-          v: player.path[player.path.length - 1].v,
-          z: physics.getElevation(player.path[player.path.length - 1].u, player.path[player.path.length - 1].v),
-        }
-      : null;
+    const goal = player.path.at(-1);
+    const tapTarget = goal
+      ? camera.worldToScene(goal.u, goal.v, physics.getElevation(goal.u, goal.v))
+      : tapFeedback?.until > performance.now() ? tapFeedback : null;
 
     const actors = [
       {
@@ -789,7 +853,7 @@ async function boot() {
     ];
 
     renderer.render(
-      ctx, window.innerWidth, window.innerHeight,
+      ctx, viewW, viewH,
       camera, actors, tapTarget, physics,
       saveState.clock.phase
     );
@@ -810,7 +874,7 @@ async function boot() {
     },
     teleportForVisualQA: (u, v) => {
       player.u = u; player.v = v; player.z = physics.getElevation(u, v);
-      camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
+      camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
       renderFrame();
     },
     triggerInspect: handleAction,
@@ -835,8 +899,10 @@ async function boot() {
 }
 
 boot().catch((err) => {
-  const notice = document.getElementById("game-notice");
-  notice.textContent = `Could not open the game. ${err.message}. Reload to try again.`;
+  const notice = document.getElementById("load-error");
+  document.getElementById("telemetry-line").textContent = "Scene could not open";
+  notice.querySelector("p").textContent = `Could not open the game. ${err.message}.`;
   notice.hidden = false;
   console.error("TPC boot failed:", err);
 });
+document.getElementById("retry-load").addEventListener("click", () => location.reload());

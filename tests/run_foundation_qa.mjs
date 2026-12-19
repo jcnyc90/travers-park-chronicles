@@ -55,7 +55,9 @@ function verifyMovement(test) {
     const rect = canvas.getBoundingClientRect();
     const pt = camera.sceneToScreen(sx, sy, rect.width, rect.height);
     check(pt.x >= 0 && pt.x < rect.width && pt.y >= 0 && pt.y < rect.height, "Touch checkpoint is outside the viewport");
-    canvas.dispatchEvent(new PointerEvent("pointerdown", { clientX: rect.left + pt.x, clientY: rect.top + pt.y, pointerType: "touch" }));
+    for (const type of ["pointerdown", "pointerup"]) {
+      canvas.dispatchEvent(new PointerEvent(type, { clientX: rect.left + pt.x, clientY: rect.top + pt.y, pointerType: "touch" }));
+    }
   }
 
   const facings = new Set();
@@ -173,6 +175,49 @@ function verifyMovement(test) {
   return { directions: facings.size, slide: true, tap: true, stairs: true, companion: true, dialogue: true, depthIndependent: true };
 }
 
+async function verifyMobileTouch(chrome, test) {
+  const viewportPoint = await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    qa.teleportForVisualQA(...${JSON.stringify(test.touchFrom ?? test.open)});
+    const rect = document.getElementById("viewport-canvas").getBoundingClientRect();
+    const [u, v] = ${JSON.stringify(test.touch)};
+    const pt = qa.camera.worldToScene(u, v, qa.physics.getElevation(u, v));
+    const ptScreen = qa.camera.sceneToScreen(pt.sx, pt.sy, rect.width, rect.height);
+    return {x: Math.round(rect.left + ptScreen.x), y: Math.round(rect.top + ptScreen.y)};
+  })()`);
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [viewportPoint] });
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  assert(await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    const [u, v] = ${JSON.stringify(test.touch)};
+    for (let i = 0; i < 250 && qa.player.path.length; i++) qa.stepFixed(1);
+    return Math.hypot(qa.player.u - u, qa.player.v - v) < .32 && !qa.player.pendingInteractable;
+  })()`), `${test.id}: native mobile tap missed open floor`);
+
+  const start = await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    qa.teleportForVisualQA(...${JSON.stringify(test.open)});
+    const rect = document.getElementById("viewport-canvas").getBoundingClientRect();
+    return { x: Math.round(rect.left + rect.width / 2 - 55), y: Math.round(rect.top + rect.height * .60) };
+  })()`);
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [start] });
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ ...start, x: start.x + 48 }] });
+  assert(await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    const { u, v } = qa.player;
+    qa.stepFixed(6);
+    return qa.player.u > u + .1 && qa.player.v < v - .1 && !qa.player.path.length
+      && qa.physics.canStandAt(qa.player.u, qa.player.v, qa.player.radius);
+  })()`), `${test.id}: drag did not steer to the right`);
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  assert(await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    const { u, v } = qa.player;
+    qa.stepFixed(6);
+    return qa.player.u === u && qa.player.v === v && !qa.player.path.length;
+  })()`), `${test.id}: released drag kept moving or left a tap path`);
+}
+
 async function verifyScenes(web, cases) {
   const { server, url, failed404s } = await startStaticServer(web);
   const chrome = await launchChromeCDP();
@@ -192,6 +237,7 @@ async function verifyScenes(web, cases) {
         ["desktop",1440,900,1], ["iphone_portrait",390,844,2], ["iphone_landscape",844,390,2],
       ]) {
         await chrome.setViewport(width, height, dpr, dpr > 1);
+        if (dpr > 1) await verifyMobileTouch(chrome, test);
         await chrome.screenshot(path.join(out, `${test.id}-foundation-${label}.png`));
       }
       const checkpoint = await chrome.evalJS(`(async () => {

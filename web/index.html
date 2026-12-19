@@ -44,7 +44,6 @@
       z-index: 10;
     }
     .pill {
-      pointer-events: auto;
       background: rgba(24, 20, 34, 0.88);
       border: 1px solid rgba(255, 240, 214, 0.24);
       border-radius: 10px;
@@ -60,9 +59,10 @@
       flex-wrap: wrap;
       gap: 6px;
       justify-content: flex-end;
-      pointer-events: auto;
+      pointer-events: none;
     }
     button.hud-btn {
+      pointer-events: auto;
       min-width: 44px;
       min-height: 44px;
       background: rgba(32, 27, 46, 0.92);
@@ -79,10 +79,23 @@
       border-color: #ffd782;
       color: #ffd782;
     }
-    #game-notice {
+    #game-notice, #load-error {
       position: fixed; z-index: 50; left: 50%; bottom: calc(70px + env(safe-area-inset-bottom));
       transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px);
       padding: 10px 14px; border-radius: 8px; background: #27202e; color: #f4efe6;
+    }
+    #retry-load { margin-top: 8px; }
+    #touch-hint {
+      display: none;
+      position: fixed;
+      left: 50%;
+      bottom: max(10px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    @media (any-pointer: coarse) {
+      #touch-hint:not([hidden]) { display: block; }
     }
     #update-banner {
       position: fixed;
@@ -229,7 +242,7 @@
   <div class="hud-top">
     <div class="pill" id="telemetry-pill">
       <strong id="zone-title">Travers Park Chronicles</strong>
-      <span id="telemetry-line">Loading World Space...</span>
+      <span id="telemetry-line">Loading game…</span>
     </div>
     <div class="controls-row" id="hud-controls">
       <button class="hud-btn" id="btn-zoom" aria-label="Cycle Zoom">Auto Crisp</button>
@@ -242,6 +255,11 @@
   </div>
 
   <p id="game-notice" role="status" hidden></p>
+  <div id="load-error" role="alert" hidden>
+    <p></p>
+    <button id="retry-load" class="hud-btn">Retry</button>
+  </div>
+  <p id="touch-hint" class="pill" hidden>Tap to walk · Drag to steer</p>
   <button id="update-banner" hidden>Update ready — Tap to refresh</button>
 
   <div id="dialogue-box" role="dialog" aria-live="polite" hidden>
