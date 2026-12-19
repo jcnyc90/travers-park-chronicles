@@ -45,3 +45,9 @@ Create a virtual environment and install `pipeline/painted_geometry/requirements
 4. Return to the Post Office with Spencer, save, and reload. Both actors should resume on valid ground and the clue should remain logged.
 
 During review, ignore the Roosevelt route preview dialogue and the debug button shown in QA captures. The local review build hides debug controls. Zone 3 begins after Director approval.
+
+## Tree Walk review corrections
+
+- Movement or a tap on open pavement dismisses the bench and rowhouse banter. Their tap targets follow the painted bench and plaque. Browser QA opens the bench dialogue from the reported position and taps the sidewalk beside the tree, then verifies Jusselia reaches it and the planter still blocks movement.
+- The Tree Walk uses a thin warm outline where foliage fades the characters. The sprite interiors retain the 42% fade.
+- The corner has a 78 ST blade and a 37 AV blade oriented along the Post Office side. The Julio Rivera memorial blade remains below them. The new street blades are a separate painted-scene layer with matching Depth16 coverage. [NYC corner designation](https://www.nyc.gov/html/om/html/2000a/pr136-00.html)

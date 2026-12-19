@@ -19,7 +19,7 @@ export class Renderer25D {
   }
 
   /** Load decoded PNG images into flat typed arrays, disposing any prior zone first */
-  loadZone(zoneMeta, baseImg, depthImg) {
+  loadZone(zoneMeta, baseImg, depthImg, signImg = null) {
     this.disposeZone();
     this.w = zoneMeta.sceneW;
     this.h = zoneMeta.sceneH;
@@ -36,6 +36,7 @@ export class Renderer25D {
     const tctx = tmp.getContext("2d", { willReadFrequently: true });
     tctx.imageSmoothingEnabled = false;
     tctx.drawImage(baseImg, 0, 0, this.w, this.h);
+    if (signImg) tctx.drawImage(signImg, zoneMeta.signLayer.x, zoneMeta.signLayer.y);
     const baseData = tctx.getImageData(0, 0, this.w, this.h);
     this.baseU32 = new Uint32Array(baseData.data.buffer.slice(0));
 
@@ -85,6 +86,7 @@ export class Renderer25D {
     this.frameU32.set(this.baseU32);
 
     // 2. Sort actors back-to-front by World (u + v)
+    const outlineSoft = this.zone.softOcclusionOutline === true;
     const sorted = [...actors].sort((a, b) => (a.u + a.v) - (b.u + b.v));
 
     // 3. Blit contact shadows + depth16-tested actor sprites
@@ -115,20 +117,27 @@ export class Renderer25D {
           if (wx < 0 || wx >= this.w) continue;
           const px = srcU32[sRowOff + sx];
           const a = px >>> 24;
-          if (a === 0) continue;
+          const edge = outlineSoft && a < 96
+            && ((sx > 0 && (srcU32[sRowOff + sx - 1] >>> 24) >= 96)
+              || (sx < sw - 1 && (srcU32[sRowOff + sx + 1] >>> 24) >= 96)
+              || (sy > 0 && (srcU32[sRowOff + sx - sw] >>> 24) >= 96)
+              || (sy < sh - 1 && (srcU32[sRowOff + sx + sw] >>> 24) >= 96));
+          if (a === 0 && !edge) continue;
 
           const occ = this.sampleDepthOcclusion(wx, wy, actorD);
           if (occ === 1) continue;
-          const effA = occ === 2 ? Math.round(a * 0.42) : a;
+          const rim = occ === 2 && edge;
+          const color = rim ? 0xffcfe6ff : px;
+          const effA = rim ? 208 : occ === 2 ? Math.round(a * 0.42) : a;
           if (effA === 0) continue;
           if (effA === 255) {
             this.frameU32[rowOff + wx] = px;
           } else {
             const dst = this.frameU32[rowOff + wx];
             const invA = 255 - effA;
-            const r = (((px & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
-            const g = ((((px >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
-            const b = ((((px >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
+            const r = (((color & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
+            const g = ((((color >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
+            const b = ((((color >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
             this.frameU32[rowOff + wx] = 0xff000000 | (b << 16) | (g << 8) | r;
           }
         }

@@ -1,5 +1,5 @@
 {
-  "buildVersion": "37cea1da0a05726ac31f",
+  "buildVersion": "3ea0f491d00e8e4330d7",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -14,6 +14,7 @@
     "./assets/zones/z1_post_office/zone_meta.json",
     "./assets/zones/z2_78th_77th_walk/base.png",
     "./assets/zones/z2_78th_77th_walk/depth16.png",
+    "./assets/zones/z2_78th_77th_walk/signs.png",
     "./assets/zones/z2_78th_77th_walk/zone_meta.json",
     "./data/dialogue/z1_post_office.json",
     "./data/dialogue/z2_78th_77th_walk.json",
@@ -43,10 +44,11 @@
     "./assets/zones/z1_post_office/depth16.png": "e64c9b73adab4a2b745f9f61ecd3d148daa89442dc7680bf94781e56407e146f",
     "./assets/zones/z1_post_office/zone_meta.json": "e8ac9251926e55b1d38c7aafee50e670a79e65b8a1be7da19575dfd8ee662185",
     "./assets/zones/z2_78th_77th_walk/base.png": "053537cce25a95c2e99d2e05d7bd512c478f092e6e305cff5c91b103f36ff4d4",
-    "./assets/zones/z2_78th_77th_walk/depth16.png": "6805a503fadfcb17617320a061ea2c277c0e0c9ae45d9641d3216535066722a9",
-    "./assets/zones/z2_78th_77th_walk/zone_meta.json": "361c7230625cecc2582c91b850f58edba3eabebecff0b467fffdecf41076f396",
+    "./assets/zones/z2_78th_77th_walk/depth16.png": "cc020486e14989d8775848ae3210c7e1632231e83c40f6fe2f51119ada23380f",
+    "./assets/zones/z2_78th_77th_walk/signs.png": "4e1a6ab628fc9bb5910d4de89b175b566259711e66b036e7bcfd845493d88d00",
+    "./assets/zones/z2_78th_77th_walk/zone_meta.json": "a9f348745a28c5546132e0a98fb4c4fb92869e8b8929c37102b083cf5741ab95",
     "./data/dialogue/z1_post_office.json": "47583ac985b912838f0809dd0ed5daccabaa60bbdf434a703681991cb7480365",
-    "./data/dialogue/z2_78th_77th_walk.json": "462b98f575898852c137ce71695cd7dc871f40241dbaf0ec312375caee66b791",
+    "./data/dialogue/z2_78th_77th_walk.json": "2c16e61c5306616286eb1a2d991769308b3b31f3c9f6e233d1ae92eeda6e29d8",
     "./data/documents/z1_redacted_records.json": "a22420f792e7b70bc3d6d9b05539f0956e1528b5d585d86f62d34ea75988bb22",
     "./data/episode.json": "cd1e1999ae92800f688f6c0229d4ef35d4c2918c960c5d6047083f57dd18a891",
     "./index.html": "3966fff61a9a42956c3b2f5b3c3355786b34d03f2cc555a1fb139752e48a4fe5",
@@ -54,11 +56,11 @@
     "./src/engine/audioBus.js": "00a4cd9008a83f5d52367300a6efd8fb4fafbdae000c2d814f27b9c8ae647694",
     "./src/engine/companionAI.js": "abd410033ab54263bf433735f4ccba2bdfcdd73d40dd01704ebd91b2588039bb",
     "./src/engine/isoCamera.js": "9862306f8b2b7fd7be8dfa4a951a1b6a14a08b6953df85be63f9665a737f40e4",
-    "./src/engine/renderer25d.js": "ab51544fe2fec39aa1611e174572c0b20151bd5d0c17f5bbfa040072b9173762",
+    "./src/engine/renderer25d.js": "bbe54a411aa7b5fcdc615e8390b3432dc70f5cb114185b849afffe4822c836cf",
     "./src/engine/saveSystem.js": "b3fa250cab659a64144147f86a89b56eaf38e3997faa939b0f8dc300daca2bd5",
     "./src/engine/spriteFactory.js": "f8410e1bbe58188cbd4c7595ee394a351d93b50cbf7267acec63d4112e0b19d8",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
     "./src/engine/worldPhysics.js": "8bb83775a1d02896fa9d320612694cc990d7bd36bebd4d6839c4edd567c8dd1d",
-    "./src/main.js": "c6d745bf611199da9c4120430b08045e8c21dc14572efc65c3bce892c29a08bd"
+    "./src/main.js": "5ca1d87e6fa70650b74eb2fb0a10f8e515d65ddc707d95c588bef2b0c32cf691"
   }
 }

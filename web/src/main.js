@@ -17,6 +17,7 @@ import { AudioBus } from "./engine/audioBus.js";
 import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
 const FIXED_DT = 1 / 60;
+const MOVEMENT_KEYS = new Set(["w", "a", "s", "d", "arrowup", "arrowleft", "arrowdown", "arrowright"]);
 
 async function registerUpdates(persist, showNotice) {
   const worker = navigator.serviceWorker;
@@ -179,7 +180,8 @@ async function boot() {
       readJson(`./data/dialogue/${zoneId}.json`),
     ]);
     if (meta.zoneId !== zoneId) throw new Error("Zone metadata does not match the requested zone");
-    return { meta, baseImg, depthImg, dlgs };
+    const signImg = meta.signLayer ? await fetchAsset(`${zoneBase}/${meta.signLayer.file}`).then((r) => r.blob()) : null;
+    return { meta, baseImg, depthImg, signImg, dlgs };
   }
 
   function stateAtSpawn(state, meta, nextPhysics, spawnId) {
@@ -217,7 +219,8 @@ async function boot() {
     if ([base, depth].some((img) => img.naturalWidth !== bundle.meta.sceneW || img.naturalHeight !== bundle.meta.sceneH)) {
       throw new Error("Zone image dimensions do not match its metadata");
     }
-    renderer.loadZone(bundle.meta, base, depth);
+    const signs = bundle.signImg ? await loadPlate(bundle.signImg) : null;
+    renderer.loadZone(bundle.meta, base, depth, signs);
   }
 
   async function loadZone(zoneId, spawnId = "default", options = {}) {
@@ -396,7 +399,7 @@ async function boot() {
   function openDialogueById(id) {
     const dlg = dialogues[id];
     if (!dlg || !dlg.nodes?.length) return;
-    activeDialogue = { nodes: dlg.nodes, index: 0, pendingDoc: null };
+    activeDialogue = { nodes: dlg.nodes, index: 0, pendingDoc: null, dismissOnMove: dlg.dismissOnMove === true };
     fsm.setMode(GAME_MODES.DIALOGUE);
     renderDialogueNode();
     audio.playBlip(540, 0.05);
@@ -411,6 +414,12 @@ async function boot() {
       const docId = applyEffects(node.effects);
       if (docId) activeDialogue.pendingDoc = docId;
     }
+  }
+
+  function closeDialogue() {
+    activeDialogue = null;
+    dialogueBox.hidden = true;
+    fsm.setMode(GAME_MODES.EXPLORE);
   }
 
   function advanceDialogue() {
@@ -504,6 +513,11 @@ async function boot() {
     unlockOnce();
     const k = e.key.toLowerCase();
     if (fsm.is(GAME_MODES.TRANSITION)) return;
+    if (fsm.is(GAME_MODES.DIALOGUE) && activeDialogue?.dismissOnMove && (MOVEMENT_KEYS.has(k) || k === "escape")) {
+      closeDialogue();
+      if (k === "escape") return;
+      e.preventDefault();
+    }
     if (k === "escape") {
       if (!saveModal.hidden) { saveModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
       if (!docModal.hidden) { docModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
@@ -528,23 +542,39 @@ async function boot() {
   // Touch & Mouse Tap-to-Walk / Tap-to-Inspect
   canvas.addEventListener("pointerdown", (e) => {
     unlockOnce();
-    if (fsm.is(GAME_MODES.DIALOGUE)) { advanceDialogue(); return; }
-    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    if (!fsm.is(GAME_MODES.EXPLORE) && !fsm.is(GAME_MODES.DIALOGUE)) return;
 
     const rect = canvas.getBoundingClientRect();
     const { sx, sy } = camera.screenToScene(e.clientX - rect.left, e.clientY - rect.top, rect.width, rect.height);
-
+    let hit = null;
+    let nearest = Infinity;
+    const defaultRadius = zoneMeta.sceneW >= 1600 ? 84 : zoneMeta.sceneW >= 1000 ? 56 : 28;
     for (const item of zoneMeta.interactables) {
-      const ip = camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
-      if (Math.hypot(sx - ip.sx, sy - ip.sy) <= (zoneMeta.sceneW >= 1600 ? 84 : zoneMeta.sceneW >= 1000 ? 56 : 28)) {
-        if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
-          openDialogueById(item.dialogueId);
-          return;
-        }
-        player.path = physics.findPath(player.u, player.v, item.approachU, item.approachV, player.radius);
-        player.pendingInteractable = item;
+      const target = item.tapTarget
+        || camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
+      const distance = Math.hypot(sx - target.sx, sy - target.sy);
+      if (distance <= (item.tapTarget?.radiusPx ?? defaultRadius) && distance < nearest) {
+        hit = item;
+        nearest = distance;
+      }
+    }
+
+    if (fsm.is(GAME_MODES.DIALOGUE)) {
+      if (!activeDialogue?.dismissOnMove || hit) {
+        advanceDialogue();
         return;
       }
+      closeDialogue();
+    }
+
+    if (hit) {
+      if (Math.hypot(player.u - hit.u, player.v - hit.v) <= hit.radiusMeters) {
+        openDialogueById(hit.dialogueId);
+      } else {
+        player.path = physics.findPath(player.u, player.v, hit.approachU, hit.approachV, player.radius);
+        player.pendingInteractable = hit;
+      }
+      return;
     }
 
     const worldPt = camera.sceneToWorldRay(sx, sy, physics);

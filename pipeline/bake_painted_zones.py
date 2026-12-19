@@ -8,7 +8,7 @@ import tempfile
 
 import cv2
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 GUIDES = ROOT / "pipeline/painted_geometry"
@@ -96,6 +96,32 @@ def contacts_to_nav(source, contacts):
     return updated
 
 
+def paint_signs(spec, layer, classification, target):
+    """Render the vector sign faces as a separate transparent gameplay layer."""
+    x, y = layer["x"], layer["y"]
+    size = (126, 74)
+    layer_image = Image.new("RGBA", size)
+    ids = {prop["id"]: i for i, prop in enumerate(spec["props"], 1)}
+    for sign in spec["signs"]:
+        face = Image.new("RGBA", (130, 52))
+        draw = ImageDraw.Draw(face)
+        draw.rounded_rectangle((0, 0, 129, 51), radius=7, fill="#233e31", outline="#26352b", width=3)
+        draw.rounded_rectangle((5, 5, 124, 46), radius=4, fill="#41705a", outline="#b7c6ae", width=2)
+        font = ImageFont.load_default(size=31)
+        draw.text((65, 25), sign["label"], font=font, fill="#f1edce", anchor="mm",
+                  stroke_fill="#233e31", stroke_width=1)
+        destination = np.asarray(sign["corners"], dtype=np.float32) - np.array([x, y], dtype=np.float32)
+        transform = cv2.getAffineTransform(np.float32([[0, 0], [129, 0], [0, 51]]), destination)
+        warped = cv2.warpAffine(np.asarray(face), transform, size, flags=cv2.INTER_AREA)
+        layer_image.alpha_composite(Image.fromarray(warped))
+        occupied = warped[:, :, 3] >= 128
+        view = classification[y:y + size[1], x:x + size[0]]
+        view[occupied, 0] = ids[sign["prop"]]
+        view[occupied, 1] = 0
+        view[occupied, 3] = 255
+    layer_image.save(target / layer["file"])
+
+
 def bake_zone(zone_id, spec, stage):
     zone = ZONES / zone_id
     guide = GUIDES / zone_id
@@ -120,19 +146,22 @@ def bake_zone(zone_id, spec, stage):
             mask = polygon(contacts.shape, prop["contact"])
             contacts[mask != 0] = index
 
+    metadata = load_json(zone / "zone_meta.json")
+    target = stage / zone_id
+    target.mkdir(parents=True)
+    if spec.get("signs"):
+        paint_signs(spec, metadata["signLayer"], classification, target)
+
     values = np.asarray(depths)[classification[:, :, 0]]
     depth16 = classification.copy()
     depth16[:, :, 0] = values >> 8
     depth16[:, :, 2] = values & 255
 
     source = load_json(guide / "walkable-source.json")
-    metadata = load_json(zone / "zone_meta.json")
     if metadata["projection"] != source["projection"] or metadata["worldBounds"] != source["worldBounds"]:
         raise ValueError(f"{zone_id}: paint guide and production projection differ")
     metadata["navGrid"] = contacts_to_nav(source, contacts)
 
-    target = stage / zone_id
-    target.mkdir(parents=True)
     Image.fromarray(depth16).save(target / "depth16.png")
     Image.fromarray(classification).save(target / "foreground.png")
     Image.fromarray(contacts).convert("RGBA").save(target / "contacts.png")
@@ -170,7 +199,8 @@ def main():
             zone = ZONES / zone_id
             files = {
                 fixture: ("foreground.png", "contacts.png", "paint-reference.json"),
-                zone: ("depth16.png", "zone_meta.json"),
+                zone: ("depth16.png", "zone_meta.json")
+                + ((load_json(zone / "zone_meta.json")["signLayer"]["file"],) if layouts[zone_id].get("signs") else ()),
             }
             for folder, names in files.items():
                 if args.write:

@@ -9,6 +9,10 @@
     "floorChecks":[[1106,953],[1084,966],[1145,936],[993,925],[948,721],[1083,500]]
   },
   "z2_78th_77th_walk": {
+    "signs": [
+      {"label":"78 ST","prop":"street_sign","corners":[[1074,534],[1124,554],[1074,560]]},
+      {"label":"37 AV","prop":"street_sign","corners":[[1128,549],[1191,518],[1128,571]]}
+    ],
     "props": [
       {"id":"near_crown","crop":[0,498,171,780],"locatorDepth":1344,"depth":1344,"foliage":true,"seed":[48,636]},
       {"id":"left_crown","crop":[173,195,437,465],"locatorDepth":1251,"depth":1251,"foliage":true,"seed":[288,329]},

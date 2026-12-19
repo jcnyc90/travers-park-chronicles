@@ -53,6 +53,14 @@ for (const [id, zone] of metadata) {
     }
     assert(manifest.core.includes(`./${file}`), `${file} must ship offline`);
   }
+  if (zone.signLayer) {
+    const {file, x, y} = zone.signLayer;
+    const asset = `assets/zones/${id}/${file}`;
+    const {w, h} = decodePngRGBA(new URL(`../web/${asset}`, import.meta.url));
+    assert(Number.isInteger(x) && Number.isInteger(y) && x >= 0 && y >= 0 && x + w <= zone.sceneW && y + h <= zone.sceneH,
+      `${id}: sign layer extends past the scene`);
+    assert(manifest.core.includes(`./${asset}`), `${asset} must ship offline`);
+  }
   const dialogues = read(`data/dialogue/${id}.json`);
   const unique = new Set();
   const physics = new WorldPhysics(zone);

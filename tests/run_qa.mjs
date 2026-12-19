@@ -382,6 +382,31 @@ async function main() {
           return opened;
         })()`);
         assert(tapped, "Zone 2 touch inspection did not open dialogue");
+        const sidewalk = await chrome.evalJS(`(() => {
+          const qa = window.__TPC_QA__;
+          const press = (sx, sy) => {
+            const {x, y} = qa.camera.sceneToScreen(sx, sy, innerWidth, innerHeight);
+            document.getElementById("viewport-canvas").dispatchEvent(new PointerEvent("pointerdown", {
+              clientX: x, clientY: y, pointerType: "touch",
+            }));
+          };
+          qa.teleportForVisualQA(4.7, 11.8);
+          const bench = qa.zoneMeta.interactables.find((item) => item.id === "tree_walk_bench");
+          press(bench.tapTarget.sx, bench.tapTarget.sy);
+          const benchOpened = qa.fsm.is("DIALOGUE");
+          const {sx, sy} = qa.camera.worldToScene(6.8, 12.5, 0);
+          press(sx, sy);
+          const routed = qa.fsm.is("EXPLORE") && qa.player.path.length > 0 && !qa.player.pendingInteractable;
+          qa.stepFixed(180);
+          return {
+            benchOpened, routed,
+            reached: Math.hypot(qa.player.u - 6.8, qa.player.v - 12.5) < 0.30,
+            walkable: qa.physics.canStandAt(qa.player.u, qa.player.v, qa.player.radius),
+            planterBlocked: !qa.physics.canStandAt(8.5, 13.0, qa.player.radius),
+          };
+        })()`);
+        assert(Object.values(sidewalk).every(Boolean), `Bench-to-tree sidewalk regression: ${JSON.stringify(sidewalk)}`);
+
         await chrome.evalJS(`(() => {
           const qa = window.__TPC_QA__;
           qa.teleportForVisualQA(11.7, 11.2);

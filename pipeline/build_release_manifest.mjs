@@ -28,6 +28,8 @@ for (const id of episode.zones) {
   for (const file of ["base.png", "depth16.png", "zone_meta.json"]) {
     files.add(`assets/zones/${id}/${file}`);
   }
+  const { signLayer } = json(`assets/zones/${id}/zone_meta.json`);
+  if (signLayer) files.add(`assets/zones/${id}/${signLayer.file}`);
   files.add(`data/dialogue/${id}.json`);
 }
 const checksums = Object.fromEntries([...files].sort().map((file) => [`./${file}`, digest(bytes(file))]));
