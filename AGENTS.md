@@ -15,7 +15,7 @@ Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Googl
 - **Engine vs. Content Wall:** `web/src/engine/` MUST remain 100% generic and reusable. NEVER hardcode zone names, dialogue text, clues, or story flags inside `web/src/engine/`. All content belongs in `web/data/*.json`.
 - **Episode 1 Clock Scope:** Use story-triggered lighting/time phases (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`) for Episode 1 while preserving schedule-ready JSON schemas for Episode 2+.
 - **Strict Phase Gate:** Run the plain-map engine checks first, then run the same checks and the seven scene gates on existing zones. Obtain Director visual approval before advancing content. Zones 1 and 2 must pass this sequence before further art work or Zone 3. For later zones, retain the engine checks and regressions across all prior zones. See `ARCHITECTURE.md` §11.
-- **Exterior Proof:** Review the continuous playable blockout against the relevant block dossiers, mapped features, and dated photos before painting. Apply the [exterior blockout approval checks](docs/DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) for street life, layout, signs, and buildings.
+- **Exterior Proof:** Follow the [exterior world build instructions](ARCHITECTURE.md#exterior-world-build-instructions). Review the continuous playable blockout against the relevant block dossiers, mapped features, and dated photos before painting. Apply the [exterior blockout approval checks](docs/DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) for street life, layout, signs, and buildings.
 
 ---
 
