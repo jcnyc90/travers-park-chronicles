@@ -256,6 +256,15 @@ travers-park-chronicles/
 
 *Local Mac Toolchain Note:* QA scripts MUST prepend `/opt/homebrew/bin` to `PATH` so Homebrew Node (`node`) and Google Chrome resolve consistently in non-login shells.
 
+### Engine verification before scene review
+
+The plain test map is generated from world-space geometry under `tests/` and boots a temporary build of the shipping runtime. It has its own HTTP origin and save slot in the browser, two connected rooms, a narrow doorway, a blocker, stairs, a sheer ledge, and a checkpoint. The normal release manifest contains only shipped content. Plain geometry and actor markers are sufficient for this foundation stage.
+
+Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_foundation_qa.mjs`. It must pass the plain map first, including normalized eight-direction movement, wall sliding, touch routing, elevation, Spencer's follow, dialogue input ownership, positions and progress after reload, a failed transition, a failed update, and offline travel. Movement is also replayed with a changed Depth16 buffer to verify that rendering data leaves world state intact. The same core assertions then run against Zones 1 and 2 using scene-specific landmarks.
+
+Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_milestone_a_qa.mjs` for the full review gate. It runs the foundation command first, then checks each painted scene against the seven gates below. Diagnose failures in the engine fixture before tuning scene content. The Director reviews painted-scene fit and feel after both layers of verification are green. Zone 3 work follows that review.
+
+
 Before any build is handed to the Director for review, `tests/` MUST pass all **7 headless automated checks**:
 1. **Asset & Schema Integrity:** All zone files exist, match dimensions, pass the exact §9 JSON key-name schema, and have zero broken portal/dialogue/item IDs.
 2. **Spawn & Anchor Validity:** Player spawn, Spencer spawn, NPCs, interactables, and exits sit on walkable `(u, v)` cells with valid `floorZ`.

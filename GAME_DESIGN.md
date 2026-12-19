@@ -39,11 +39,11 @@ Built episode-by-episode so every chapter ships playable to your friend. **Episo
 
 ## 4. Phased Build Order (Camera & Physics First)
 - **Phase 0 — Setup & Repo Lock:** Folder cleaned, 2.5D isometric skills installed, `GAME_DESIGN.md` & `AGENTS.md` locked, GitHub repo + GitHub Pages initialized.
-- **Phase 1A — World Camera & 2.5D Physics Engine First (`web/`):** Build the reusable HTML5/Canvas2D engine core **before scaling content**:
+- **Phase 1A — Engine Foundation:** Prove the reusable HTML5/Canvas2D runtime in the plain test map before painted-scene review. Run the common engine checks described in [ARCHITECTURE.md §11](ARCHITECTURE.md#11-mandatory-pre-handoff-automated-qa-gates):
   1. Exact 2:1 isometric coordinate projection & smooth panning camera.
   2. Walkable elevation grid, prop collision, keyboard + iPhone tap-to-walk pathfinding, and Spencer follow-AI.
-  3. 2.5D depth-sorting renderer (base plate + elevation sprites + foreground overlay/depth occlusion).
-- **Phase 1B — Single-Zone Vertical Slice Proof:** Wire **Zone 1 (US Post Office Lobby)** into that engine (Three.js 2:1 graybox → painted pixel art via Gemini Neon / Colab ComfyUI → playable walk & behind-the-counter/railing depth check). **Do not build Zone 2 until Phase 1B passes visual & playtest QA.**
+  3. Dialogue input ownership, portal transitions, local progress, and offline recovery. The world remains driven by geometry as its presentation changes.
+- **Phase 1B — Painted-Scene Regression & Director Review:** Run the same engine checks against each playable scene, then verify the painted geometry and occlusion with the seven gates. For the current foundation pass, Zones 1 and 2 both need fresh evidence and Director review before further art work or Zone 3.
 - **Phase 2 — Episode 1 Skeleton (Zones 1–4):** Connect all 4 zones with exits, dialogue box, clue notebook, and local + 1-tap Export/Import saves.
 - **Phase 3 — Gameplay Pillars:** Add sun-to-grey mood lighting shift, Resident Evil clue/key-item puzzle, and 1–2 EarthBound-style encounters.
 - **Phase 4 — Audio, Offline PWA & Friend Ship:** Add Queens ambient audio, Offline PWA Service Worker + iPhone Home Screen icon, iPhone Safari QA, and publish Episode 1 live on GitHub Pages.

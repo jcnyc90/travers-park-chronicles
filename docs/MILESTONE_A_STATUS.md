@@ -51,3 +51,10 @@ During review, ignore the Roosevelt route preview dialogue and the debug button 
 - Movement or a tap on open pavement dismisses the bench and rowhouse banter. Their tap targets follow the painted bench and plaque. Browser QA opens the bench dialogue from the reported position and taps the sidewalk beside the tree, then verifies Jusselia reaches it and the planter still blocks movement.
 - The Tree Walk uses a thin warm outline where foliage fades the characters. The sprite interiors retain the 42% fade.
 - The corner has a 78 ST blade and a 37 AV blade oriented along the Post Office side. The Julio Rivera memorial blade remains below them. The new street blades are a separate painted-scene layer with matching Depth16 coverage. [NYC corner designation](https://www.nyc.gov/html/om/html/2000a/pr136-00.html)
+
+
+## Engine foundation checkpoint
+
+The review order now starts in the generated Workroom and Annex. The test map runs the shipping runtime with plain world-space geometry, a narrow doorway, a solid blocker, stairs, a sheer ledge, and a locked returnable room connection. The same suite then runs with the Post Office and Tree Walk data. The stair test isolates locomotion from portal activation, which is important at the Tree Walk steps. The live portal and offline scenarios exercise the triggers separately.
+
+Run `node tests/run_foundation_qa.mjs` for this ordered proof, or `node tests/run_milestone_a_qa.mjs` for the foundation and painted-scene gates together. Build a playable copy with `node tests/build_plain_map.mjs <empty-destination>` and serve that destination over localhost on its own port. The blue rectangle is the player, the yellow rectangle is the companion, the orange block is the checkpoint desk, and the green floor strip is the portal. The geometry and markers are verification aids. Mobile-sized captures use Chrome emulation.

@@ -34,10 +34,10 @@ function assert(cond, msg) {
   if (!cond) throw new Error(`ASSERTION FAILED: ${msg}`);
 }
 
-function startStaticServer() {
+export function startStaticServer(directory = WEB_DIR) {
   return new Promise((resolve) => {
     const failed404s = [];
-    let webDirectory = WEB_DIR;
+    let webDirectory = directory;
     let missingAsset = null;
     const server = http.createServer((req, res) => {
       const cleanUrl = (req.url || "/").split("?")[0];
@@ -62,7 +62,7 @@ function startStaticServer() {
   });
 }
 
-async function launchChromeCDP() {
+export async function launchChromeCDP() {
   const debugPort = 9222 + Math.floor(Math.random() * 500);
   const userDataDir = fs.mkdtempSync(path.join(tmpdir(), "tpc-qa-chrome-"));
   const proc = spawn(
@@ -159,7 +159,7 @@ async function launchChromeCDP() {
   };
 }
 
-async function until(chrome, expression) {
+export async function until(chrome, expression) {
   for (let i = 0; i < 100; i++) {
     if (await chrome.evalJS(expression).catch(() => false)) return;
     await new Promise((resolve) => setTimeout(resolve, 80));
@@ -194,30 +194,55 @@ async function enterPortal(chrome, id, destination) {
   })()`), "Portal arrival did not place both actors safely");
 }
 
-async function testRecoveryAndOffline() {
-  const { server, url, failed404s, publish } = await startStaticServer();
+export const paintedRoute = {
+  webDir: WEB_DIR,
+  origin: "z1_post_office",
+  destination: "z2_78th_77th_walk",
+  spawn: "from_post_office",
+  forward: "to_78th_st",
+  back: "to_post_office",
+  flag: "inspectedRedactedMail",
+};
+
+export async function testRecoveryAndOffline(route = paintedRoute) {
+  const { webDir, origin, destination, spawn, forward, back, flag } = route;
+  const { server, url, failed404s, publish } = await startStaticServer(webDir);
   const chrome = await launchChromeCDP();
   const revision = fs.mkdtempSync(path.join(tmpdir(), "tpc-release-qa-"));
-  const depthPath = "assets/zones/z2_78th_77th_walk/depth16.png";
+  const depthPath = `assets/zones/${destination}/depth16.png`;
   try {
     await chrome.send("Network.enable");
     await chrome.send("Page.navigate", { url: url + "?qa=1" });
     await until(chrome, "Boolean(window.__TPC_QA__ && navigator.serviceWorker.controller)");
+    const locked = await chrome.evalJS(`(() => {
+      const qa = window.__TPC_QA__;
+      const exit = qa.zoneMeta.exits.find((candidate) => candidate.id === ${JSON.stringify(forward)});
+      const [u0,v0,u1,v1] = exit.boundsUV;
+      qa.teleportForVisualQA((u0+u1)/2, (v0+v1)/2);
+      qa.stepFixed(1);
+      const held = qa.fsm.is("DIALOGUE") && qa.zoneMeta.zoneId === ${JSON.stringify(origin)};
+      for (let i = 0; i < 6 && qa.fsm.is("DIALOGUE"); i++) qa.advanceDialogue();
+      const start = qa.zoneMeta.spawns.default;
+      qa.teleportForVisualQA(start.u, start.v);
+      qa.stepFixed(1);
+      return held && qa.fsm.is("EXPLORE");
+    })()`);
+    assert(locked, "A locked exit failed to hold the player in the origin room");
     // Ask the origin directly so the fault reaches the loader even with an installed cache.
     await chrome.send("Network.setBypassServiceWorker", { bypass: true });
-    publish(WEB_DIR, depthPath);
+    publish(webDir, depthPath);
     const recovery = await chrome.evalJS(`(async () => {
       const qa = window.__TPC_QA__;
       const before = qa.exportSaveJson();
-      try { await qa.loadZone("z2_78th_77th_walk", "from_post_office"); return false; }
+      try { await qa.loadZone(${JSON.stringify(destination)}, ${JSON.stringify(spawn)}); return false; }
       catch { return qa.exportSaveJson() === before && qa.fsm.is("EXPLORE") && qa.renderer.zone === qa.zoneMeta
         && document.getElementById("zone-fade").style.opacity === "0"; }
     })()`);
     assert(recovery, "Failed transition lost prior scene or save");
-    publish(WEB_DIR);
+    publish(webDir);
     await chrome.send("Network.setBypassServiceWorker", { bypass: false });
     const installed = await chrome.evalJS('fetch("./asset-manifest.json").then(r => r.json()).then(x => x.buildVersion)');
-    fs.cpSync(WEB_DIR, path.join(revision, "web"), { recursive: true });
+    fs.cpSync(webDir, path.join(revision, "web"), { recursive: true });
     fs.mkdirSync(path.join(revision, "pipeline"));
     fs.copyFileSync(path.join(ROOT, "pipeline/build_release_manifest.mjs"), path.join(revision, "pipeline/build_release_manifest.mjs"));
     fs.appendFileSync(path.join(revision, "web/data/episode.json"), "\n");
@@ -238,24 +263,24 @@ async function testRecoveryAndOffline() {
     await chrome.evalJS('navigator.serviceWorker.getRegistration().then(r => r.update()).then(() => true)');
     await until(chrome, 'navigator.serviceWorker.getRegistration().then(r => Boolean(r.waiting))');
     await chrome.evalJS(`(async () => {
-      window.__TPC_QA__.getSave().flags.inspectedRedactedMail = true;
+      window.__TPC_QA__.getSave().flags[${JSON.stringify(flag)}] = true;
       await window.__TPC_QA__.persistNow();
       return true;
     })()`);
     await touch(chrome, "update-banner");
-    await until(chrome, `Boolean(window.__TPC_QA__?.getSave().flags.inspectedRedactedMail)
+    await until(chrome, `Boolean(window.__TPC_QA__?.getSave().flags[${JSON.stringify(flag)}])
       && fetch("./asset-manifest.json").then(r => r.json()).then(x => x.buildVersion === "${revised}")`);
 
     server.close();
     server.closeAllConnections();
     await chrome.send("Network.setCacheDisabled", { cacheDisabled: true });
     await chrome.send("Page.reload");
-    await until(chrome, "Boolean(window.__TPC_QA__?.getSave().flags.inspectedRedactedMail)");
-    await enterPortal(chrome, "to_78th_st", "z2_78th_77th_walk");
-    await enterPortal(chrome, "to_post_office", "z1_post_office");
+    await until(chrome, `Boolean(window.__TPC_QA__?.getSave().flags[${JSON.stringify(flag)}])`);
+    await enterPortal(chrome, forward, destination);
+    await enterPortal(chrome, back, origin);
     assert(chrome.consoleErrors.length === 0 && chrome.exceptions.length === 0,
       `Recovery emitted errors: ${chrome.consoleErrors.join(", ")} ${chrome.exceptions.join(", ")}`);
-    console.log("PASS: failed transition recovery, incomplete update isolation, and cold offline round trip");
+    console.log("PASS: locked portal, failed transition recovery, incomplete update isolation, and cold offline round trip");
   } finally {
     server.close();
     chrome.close();
@@ -518,7 +543,9 @@ async function main() {
   }
 }
 
-main().then(testRecoveryAndOffline).catch((err) => {
+if (import.meta.main) main().then(() => {
+  if (!process.argv.includes("--skip-recovery")) return testRecoveryAndOffline();
+}).catch((err) => {
   console.error("\nLIVE CHROME QA FAILED:", err.message);
   process.exit(1);
 });

@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 
-const web = fileURLToPath(new URL("../web/", import.meta.url));
+const web = process.env.TPC_RELEASE_WEB || fileURLToPath(new URL("../web/", import.meta.url));
 const bytes = (file) => fs.readFileSync(path.join(web, file));
 const json = (file) => JSON.parse(bytes(file));
 const digest = (value) => createHash("sha256").update(value).digest("hex");
