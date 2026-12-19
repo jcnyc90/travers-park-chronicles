@@ -1,5 +1,5 @@
 {
-  "buildVersion": "2a-z2-opt2-1080p-v1",
+  "buildVersion": "2a-foundation-reset-v2",
   "core": [
     "./",
     "./index.html",

@@ -118,20 +118,16 @@ export class Renderer25D {
 
           const occ = this.sampleDepthOcclusion(wx, wy, actorD);
           if (occ === 1) continue;
-          if (occ === 2) {
-            if (a >= 128 && ((wx + wy) & 1) === 0) {
-              this.frameU32[rowOff + wx] = xrayColorU32;
-            }
-            continue;
-          }
-          if (a === 255) {
+          const effA = occ === 2 ? Math.round(a * 0.42) : a;
+          if (effA === 0) continue;
+          if (effA === 255) {
             this.frameU32[rowOff + wx] = px;
           } else {
             const dst = this.frameU32[rowOff + wx];
-            const invA = 255 - a;
-            const r = (((px & 255) * a + (dst & 255) * invA) * 257 + 32768) >>> 16;
-            const g = ((((px >>> 8) & 255) * a + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
-            const b = ((((px >>> 16) & 255) * a + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
+            const invA = 255 - effA;
+            const r = (((px & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
+            const g = ((((px >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
+            const b = ((((px >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
             this.frameU32[rowOff + wx] = 0xff000000 | (b << 16) | (g << 8) | r;
           }
         }

@@ -10,7 +10,11 @@
 1. **Depth16 Standard:** All zones use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)**. The legacy 511px V2.0 encoding (`R * 2 + parity`) is permanently retired.
 2. **iPhone Orientation Parity:** HUD, modals, and camera MUST work cleanly in **both Portrait and Landscape** on iPhone Safari (never landscape-only).
 3. **Episode 1 Clock Scope:** Episode 1 uses **story-triggered time & lighting phases** (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`), while keeping the JSON schema forward-compatible for full Stardew-style daily NPC schedules in Episode 2+.
-4. **Option 2 Smooth Hand-Illustrated Full HD (`1920×1080`) & Vertical Scale Lock:** All zones render in **Smooth Hand-Illustrated 2D Full HD `1920×1080`** (`2K` source art, clean fine dark ink linework + warm gouache shading, zero blocky pixelation; `96.0 ortho-px/m` horizontal, `tileW = 96`, `tileH = 48`, `zScalePxPerMeter = 83.1384`, HD sprites Jusselia `96×120` / Spencer `72×72`) using true `30.0°` Three.js orthographic projection (`Azimuth = 45.0°`, `Elevation = 30.0°`), exported in `zone_meta.json` as the single math contract between 3D graybox and Canvas2D runtime.
+4. **Option 2 Smooth Hand-Illustrated Full HD & Universal Human-Scale Ruler (LOCKED 2026-12-18):**
+   - **One Universal Scale Everywhere:** `tileW = 96`, `tileH = 48`, `zScalePxPerMeter = 83.1384` (`30.0°` orthographic isometric, `45.0°` azimuth) is locked identically across **both interiors and exteriors**.
+   - **Full-Scale Scrolling Streets (NO Shrunk Dollhouses):** Never shrink an outdoor city block to fit into `1920×1080`. Small rooms fit `1920×1080`; outdoor street blocks render as **larger scrolling world maps** (e.g., `3200×1800`+) that `IsoCamera25D` pans smoothly across so Jusselia (`1.65m`), Spencer (`0.62m`), doors (`2.15m`), counters (`1.0m`), tables (`0.78m`), sidewalks (`3.5m` wide), and rowhouse stories (`3.2m` per floor) remain 100% consistent in size everywhere.
+   - **Unified Realistic-Cozy Character Proportions:** Every human NPC (postal clerks, neighbors, shopkeepers) MUST match Jusselia's realistic-cozy proportions (`~5.5` heads tall, clean fine dark ink linework, warm gouache shading)—never mixing chibi/big-head NPCs with realistic-proportioned Jusselia.
+   - **Soft Semi-Transparent Occlusion Fade (NO Green Dotted X-Ray):** Walking behind glass doors, awnings, or tree canopies (`G = 128` in `depth16.png`) renders a clean **42% soft semi-transparent fade** through the occluder—permanently retiring the retro green pixelated Bayer X-Ray.
 5. **Repo Hygiene:** Unused `godot-*` skills are archived in `.agents/skills_archived_godot/`. All runtime code lives under `web/`.
 
 ---
@@ -230,10 +234,10 @@ travers-park-chronicles/
 ├── GAME_DESIGN.md          # Story, Episode 1 scope & pillars
 ├── ARCHITECTURE.md         # Locked technical contracts (this file)
 ├── AGENTS.md               # Strict AI operating & anti-drift rules
-├── docs/                   # Queens geography briefs & storefront rosters
-├── data/                   # Read-only GIS & digital_twin datasets
+├── docs/                   # Queens geography briefs, storefront rosters & 397 block dossiers (docs/dossiers/blocks/)
+├── data/                   # Read-only GIS, digital_twin & local full_world_nyc/ (48,859 NYC Open Data records)
 ├── references/             # Real Queens photos, character refs, style_lock/
-├── pipeline/               # Offline graybox exporter, asset bakers & QA runners
+├── pipeline/               # Offline graybox exporter, asset bakers, NYC data & dossier scripts, QA runners
 ├── web/                    # GitHub Pages deploy root (ONLY runtime files)
 │   ├── index.html
 │   ├── manifest.json
