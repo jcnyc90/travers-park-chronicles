@@ -62,14 +62,14 @@ export function startStaticServer(directory = WEB_DIR) {
   });
 }
 
-export async function launchChromeCDP() {
+export async function launchChromeCDP({ webgl = false } = {}) {
   const debugPort = 9222 + Math.floor(Math.random() * 500);
   const userDataDir = fs.mkdtempSync(path.join(tmpdir(), "tpc-qa-chrome-"));
   const proc = spawn(
     CHROME_PATH,
     [
       "--headless=new",
-      "--disable-gpu",
+      ...(webgl ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : ["--disable-gpu"]),
       "--no-sandbox",
       `--remote-debugging-port=${debugPort}`,
       `--user-data-dir=${userDataDir}`,

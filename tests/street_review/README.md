@@ -4,9 +4,9 @@ This separate fixture tests the blockout from the Post Office frontage to the tu
 
 ## Review
 
-- Start at the Post Office frontage. Walk west across 78th Street, pass P.S. 69, and turn south on 77th Street. Use the map and **Walk the route** to see the intended walk. Tap or drag for manual control.
-- The pink neighbor walks without player input and pauses to speak when approached. This behavior and the timing are fictional.
-- Building colors, character blocks and the flat ground height are provisional. Buildings become translucent when they cover Jusselia or Spencer, so the walk stays visible at the fixed camera angle. The two street-name labels are map annotations. The tan crossing is the playable envelope derived between a photographed crossing's mapped ramps, with width from the narrower surveyed ramp. Its markings and curb details await a source comparison. The Post Office starting point is a review point on the public sidewalk. Its door and sign hardware await verified anchors.
+- Start at the Post Office frontage. Walk west across 78th Street, pass P.S. 69, and turn south on 77th Street. Use **Walk the route** and **Walk back** for guided travel or tap and drag for manual control.
+- The pink neighbor walks without player input, pauses to speak when approached, and resumes as the player leaves. This behavior and the timing are fictional.
+- Building colors, character blocks and the flat ground height are provisional. Foreground buildings switch to outlines around the active sidewalk. Actor markers use a dedicated final draw pass for this review. The two street-name labels are map annotations. The tan crossing is the playable envelope derived between a photographed crossing's mapped ramps, with width from the narrower surveyed ramp. Its markings and curb details await a source comparison. The Post Office starting point is a review point on the public sidewalk. Its door and sign hardware await verified anchors.
 
 ## Sources
 
@@ -17,5 +17,7 @@ This separate fixture tests the blockout from the Post Office frontage to the tu
 ## Build
 
 Install `three@0.165.0` and `esbuild@0.25.12` into a disposable npm prefix and run `node tests/street_review/build.mjs <empty-directory> <npm-prefix>`. Serve the result over HTTP. The build embeds its runtime and geometry in one page, including for Safari over Tailscale.
+
+Run `node tests/street_review/verify.mjs <built-preview> <evidence-directory>` to check both guided directions and sample rendered Jusselia and Spencer pixels at each route checkpoint in desktop and both mobile viewports. The browser run also checks that the greeting clears and the party stays on valid ground.
 
 To regenerate `geometry.json`, use a Python environment with NumPy and Shapely. Supply bounded Socrata JSON extracts named `buildings.json`, `sidewalk.json`, and `ramps.json` in the first argument to `derive_geometry.py`. Pass the project `metric_world.json` as the second argument and the extract date with `--extracted-on`. Use bounds west −73.88938, south 40.74830, east −73.88703, north 40.74982 for building footprints, and west −73.88934, south 40.74888, east −73.88708, north 40.74975 for sidewalks and ramps. Use polygon intersection for footprints and sidewalks and a bounding rectangle for ramp points.
