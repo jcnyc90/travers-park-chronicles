@@ -7,7 +7,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import zlib from "node:zlib";
+import { decodePngRGBA, encodePngRGBA } from "./png.mjs";
 import { fileURLToPath } from "node:url";
 
 import { IsoCamera25D } from "../web/src/engine/isoCamera.js";
@@ -23,7 +23,7 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const WEB_DIR = path.join(ROOT, "web");
-const OUT_DIR = path.join(__dirname, "out");
+const OUT_DIR = process.env.TPC_QA_OUT || path.join(__dirname, "out");
 const ZONE_ID = "z1_post_office";
 const ZONE_DIR = path.join(WEB_DIR, "assets/zones", ZONE_ID);
 const SPRITE_DIR = path.join(WEB_DIR, "assets/sprites");
@@ -33,97 +33,7 @@ function assert(cond, msg) {
   if (!cond) throw new Error(`ASSERTION FAILED: ${msg}`);
 }
 
-function decodePngRGBA(filePath) {
-  const buf = fs.readFileSync(filePath);
-  assert(buf.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])), `Invalid PNG: ${filePath}`);
-  let pos = 8;
-  let w = 0, h = 0, colorType = 6;
-  const idatParts = [];
-  while (pos < buf.length) {
-    const len = buf.readUInt32BE(pos);
-    const type = buf.subarray(pos + 4, pos + 8).toString("ascii");
-    const data = buf.subarray(pos + 8, pos + 8 + len);
-    if (type === "IHDR") {
-      w = data.readUInt32BE(0);
-      h = data.readUInt32BE(4);
-      colorType = data[9];
-    } else if (type === "IDAT") {
-      idatParts.push(data);
-    }
-    pos += 12 + len;
-  }
-  const bpp = colorType === 6 ? 4 : colorType === 2 ? 3 : 4;
-  const raw = zlib.inflateSync(Buffer.concat(idatParts));
-  const stride = w * bpp;
-  const recon = new Uint8Array(h * stride);
-  const paeth = (a, b, c) => {
-    const p = a + b - c;
-    const pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
-    return pa <= pb && pa <= pc ? a : pb <= pc ? b : c;
-  };
-  for (let y = 0; y < h; y++) {
-    const filter = raw[y * (stride + 1)];
-    const rowIn = y * (stride + 1) + 1;
-    const rowOut = y * stride;
-    for (let x = 0; x < stride; x++) {
-      const val = raw[rowIn + x];
-      const a = x >= bpp ? recon[rowOut + x - bpp] : 0;
-      const b = y > 0 ? recon[rowOut - stride + x] : 0;
-      const c = x >= bpp && y > 0 ? recon[rowOut - stride + x - bpp] : 0;
-      let out = val;
-      if (filter === 1) out = (val + a) & 255;
-      else if (filter === 2) out = (val + b) & 255;
-      else if (filter === 3) out = (val + ((a + b) >> 1)) & 255;
-      else if (filter === 4) out = (val + paeth(a, b, c)) & 255;
-      recon[rowOut + x] = out;
-    }
-  }
-  const rgba = new Uint8ClampedArray(w * h * 4);
-  if (bpp === 4) rgba.set(recon);
-  else {
-    for (let i = 0, j = 0; i < w * h; i++, j += 3) {
-      rgba[i * 4] = recon[j]; rgba[i * 4 + 1] = recon[j + 1]; rgba[i * 4 + 2] = recon[j + 2]; rgba[i * 4 + 3] = 255;
-    }
-  }
-  return { w, h, rgba };
-}
 
-function encodePngRGBA(filePath, w, h, rgba) {
-  const stride = w * 4;
-  const raw = Buffer.alloc((stride + 1) * h);
-  for (let y = 0; y < h; y++) {
-    raw[y * (stride + 1)] = 0;
-    Buffer.from(rgba.buffer, rgba.byteOffset + y * stride, stride).copy(raw, y * (stride + 1) + 1);
-  }
-  function crc32(b) {
-    let c = 0xffffffff;
-    for (let i = 0; i < b.length; i++) {
-      c ^= b[i];
-      for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xedb88320 & -(c & 1));
-    }
-    return (c ^ 0xffffffff) >>> 0;
-  }
-  function chunk(tag, data) {
-    const len = Buffer.alloc(4);
-    len.writeUInt32BE(data.length, 0);
-    const t = Buffer.from(tag, "ascii");
-    const crcBuf = Buffer.alloc(4);
-    crcBuf.writeUInt32BE(crc32(Buffer.concat([t, data])), 0);
-    return Buffer.concat([len, t, data, crcBuf]);
-  }
-  const ihdr = Buffer.alloc(13);
-  ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;
-  const png = Buffer.concat([
-    Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]),
-    chunk("IHDR", ihdr),
-    chunk("IDAT", zlib.deflateSync(raw)),
-    chunk("IEND", Buffer.alloc(0)),
-  ]);
-  fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, png);
-}
-
-/** Slices a frame directly from an actual PNG sprite sheet + JSON metadata */
 function sliceSpriteFrame(sheetPng, meta, facing = "s", col = 0) {
   const rowIdx = Math.max(0, meta.dirs.indexOf(facing));
   const { cellW, cellH, anchorX, anchorY } = meta;
@@ -149,7 +59,7 @@ function sampleDepthOcclusion(depthPng, wx, wy, actorD) {
   const sceneD = (depthPng.rgba[i] << 8) | depthPng.rgba[i + 2];
   if (sceneD > actorD) {
     const tag = depthPng.rgba[i + 1];
-    return tag >= 100 && tag <= 160 ? 2 : 1;
+    return tag === 128 ? 2 : 1;
   }
   return 0;
 }
@@ -193,17 +103,12 @@ function renderVerificationPng(outPath, basePng, depthPng, camera, spriteSheets,
         const wx = drawX + sx2;
         if (wx < 0 || wx >= w) continue;
         const si = (sy2 * spr.w + sx2) * 4;
-        const a = spr.rgba[si + 3];
+        let a = spr.rgba[si + 3];
         if (a === 0) continue;
         const occ = sampleDepthOcclusion(depthPng, wx, wy, d);
         const di = (wy * w + wx) * 4;
         if (occ === 1) continue;
-        if (occ === 2) {
-          if (a >= 128 && ((wx + wy) & 1) === 0) {
-            out[di] = 122; out[di + 1] = 224; out[di + 2] = 190; out[di + 3] = 255;
-          }
-          continue;
-        }
+        if (occ === 2) a = Math.round(a * 0.42);
         if (a === 255) {
           out[di] = spr.rgba[si]; out[di + 1] = spr.rgba[si + 1]; out[di + 2] = spr.rgba[si + 2]; out[di + 3] = 255;
         } else {
@@ -401,7 +306,7 @@ function main() {
       { kind: "spencer",  u: 11.4, v: 8.1, z: 0.0, facing: "se", col: 1 },
     ]
   );
-  results.push("Gate 6 (Pixel-Exact Depth16, Full-Room Ghost Sweep & 12-Pos Real PNG Sprite Proof): PASS");
+  results.push("Gate 6 smoke cases (Depth16 samples and sprite proof): PASS");
 
   // --- GATE 7: Save/Import Checksum, Wall-Safety & Viewport Scaling ---
   const save = createDefaultSave(zoneMeta);
@@ -431,7 +336,7 @@ function main() {
 
   console.log("\n=== TRAVERS PARK CHRONICLES — LOCKED ZONE 1 QA REPORT ===");
   for (const r of results) console.log("  [OK]", r);
-  console.log("ALL 7/7 AUTOMATED QA GATES PASSED!\n");
+  console.log("Zone 1 engine assertions passed. Full coverage is evaluated by run_milestone_a_qa.mjs.\n");
 }
 
 main();

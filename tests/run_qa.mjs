@@ -7,14 +7,15 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
-import { spawn } from "node:child_process";
+import { spawn, execFileSync } from "node:child_process";
+import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const WEB_DIR = path.join(ROOT, "web");
-const OUT_DIR = path.join(__dirname, "out");
-const CHROME_PATH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const OUT_DIR = process.env.TPC_QA_OUT || path.join(__dirname, "out");
+const CHROME_PATH = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const LOOPBACK_HOST = "127.0.0.1";
 
 function localOrigin(port) {
@@ -36,11 +37,13 @@ function assert(cond, msg) {
 function startStaticServer() {
   return new Promise((resolve) => {
     const failed404s = [];
+    let webDirectory = WEB_DIR;
+    let missingAsset = null;
     const server = http.createServer((req, res) => {
       const cleanUrl = (req.url || "/").split("?")[0];
       const rel = cleanUrl === "/" ? "index.html" : cleanUrl.replace(/^\/+/, "");
-      const filePath = path.join(WEB_DIR, rel);
-      if (!filePath.startsWith(WEB_DIR) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
+      const filePath = path.join(webDirectory, rel);
+      if (rel === missingAsset || !filePath.startsWith(webDirectory + path.sep) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
         failed404s.push(cleanUrl);
         res.writeHead(404);
         res.end("Not Found");
@@ -51,14 +54,17 @@ function startStaticServer() {
     });
     server.listen(0, LOOPBACK_HOST, () => {
       const { port } = server.address();
-      resolve({ server, url: localOrigin(port), failed404s });
+      resolve({
+        server, url: localOrigin(port), failed404s,
+        publish(directory, missing = null) { webDirectory = directory; missingAsset = missing; },
+      });
     });
   });
 }
 
 async function launchChromeCDP() {
   const debugPort = 9222 + Math.floor(Math.random() * 500);
-  const userDataDir = fs.mkdtempSync("/tmp/tpc-qa-chrome-");
+  const userDataDir = fs.mkdtempSync(path.join(tmpdir(), "tpc-qa-chrome-"));
   const proc = spawn(
     CHROME_PATH,
     [
@@ -153,6 +159,110 @@ async function launchChromeCDP() {
   };
 }
 
+async function until(chrome, expression) {
+  for (let i = 0; i < 100; i++) {
+    if (await chrome.evalJS(expression).catch(() => false)) return;
+    await new Promise((resolve) => setTimeout(resolve, 80));
+  }
+  throw new Error(`Timed out waiting for ${expression}`);
+}
+
+async function touch(chrome, id) {
+  const point = await chrome.evalJS(`(() => {
+    const rect = document.getElementById(${JSON.stringify(id)}).getBoundingClientRect();
+    return { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 };
+  })()`);
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [point] });
+  await chrome.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+}
+
+async function enterPortal(chrome, id, destination) {
+  await chrome.evalJS(`(() => {
+    const qa = window.__TPC_QA__;
+    const {boundsUV: [u0,v0,u1,v1]} = qa.zoneMeta.exits.find((ex) => ex.id === ${JSON.stringify(id)});
+    qa.teleportForVisualQA((u0+u1)/2, (v0+v1)/2);
+    qa.stepFixed(1);
+    return true;
+  })()`);
+  await until(chrome, `window.__TPC_QA__?.zoneMeta.zoneId === ${JSON.stringify(destination)}
+    && window.__TPC_QA__.fsm.is("EXPLORE")`);
+  assert(await chrome.evalJS(`(() => {
+    const {physics,player,spencer} = window.__TPC_QA__;
+    return physics.canStandAt(player.u,player.v,0.28)
+      && physics.canStandAt(spencer.u,spencer.v,0.20)
+      && Math.hypot(player.u-spencer.u,player.v-spencer.v)<1;
+  })()`), "Portal arrival did not place both actors safely");
+}
+
+async function testRecoveryAndOffline() {
+  const { server, url, failed404s, publish } = await startStaticServer();
+  const chrome = await launchChromeCDP();
+  const revision = fs.mkdtempSync(path.join(tmpdir(), "tpc-release-qa-"));
+  const depthPath = "assets/zones/z2_78th_77th_walk/depth16.png";
+  try {
+    await chrome.send("Network.enable");
+    await chrome.send("Page.navigate", { url: url + "?qa=1" });
+    await until(chrome, "Boolean(window.__TPC_QA__ && navigator.serviceWorker.controller)");
+    // Ask the origin directly so the fault reaches the loader even with an installed cache.
+    await chrome.send("Network.setBypassServiceWorker", { bypass: true });
+    publish(WEB_DIR, depthPath);
+    const recovery = await chrome.evalJS(`(async () => {
+      const qa = window.__TPC_QA__;
+      const before = qa.exportSaveJson();
+      try { await qa.loadZone("z2_78th_77th_walk", "from_post_office"); return false; }
+      catch { return qa.exportSaveJson() === before && qa.fsm.is("EXPLORE") && qa.renderer.zone === qa.zoneMeta
+        && document.getElementById("zone-fade").style.opacity === "0"; }
+    })()`);
+    assert(recovery, "Failed transition lost prior scene or save");
+    publish(WEB_DIR);
+    await chrome.send("Network.setBypassServiceWorker", { bypass: false });
+    const installed = await chrome.evalJS('fetch("./asset-manifest.json").then(r => r.json()).then(x => x.buildVersion)');
+    fs.cpSync(WEB_DIR, path.join(revision, "web"), { recursive: true });
+    fs.mkdirSync(path.join(revision, "pipeline"));
+    fs.copyFileSync(path.join(ROOT, "pipeline/build_release_manifest.mjs"), path.join(revision, "pipeline/build_release_manifest.mjs"));
+    fs.appendFileSync(path.join(revision, "web/data/episode.json"), "\n");
+    execFileSync(process.execPath, [path.join(revision, "pipeline/build_release_manifest.mjs")]);
+    const revisedWeb = path.join(revision, "web");
+    const revised = JSON.parse(fs.readFileSync(path.join(revisedWeb, "asset-manifest.json"), "utf8")).buildVersion;
+    assert(installed !== revised, "Update fixture must have a different revision");
+
+    const missingRequests = failed404s.length;
+    publish(revisedWeb, depthPath);
+    await chrome.evalJS('navigator.serviceWorker.getRegistration().then(r => r.update()).then(() => true)');
+    await until(chrome, `navigator.serviceWorker.getRegistration().then(async r => !r.installing && !r.waiting
+      && !(await caches.has("tpc-pwa-${revised}")))`);
+    assert(failed404s.length > missingRequests, "Incomplete update did not exercise a missing required asset");
+    assert(await chrome.evalJS(`fetch("./asset-manifest.json").then(r => r.json()).then(x => x.buildVersion === "${installed}")`),
+      "Incomplete release displaced the installed revision");
+    publish(revisedWeb);
+    await chrome.evalJS('navigator.serviceWorker.getRegistration().then(r => r.update()).then(() => true)');
+    await until(chrome, 'navigator.serviceWorker.getRegistration().then(r => Boolean(r.waiting))');
+    await chrome.evalJS(`(async () => {
+      window.__TPC_QA__.getSave().flags.inspectedRedactedMail = true;
+      await window.__TPC_QA__.persistNow();
+      return true;
+    })()`);
+    await touch(chrome, "update-banner");
+    await until(chrome, `Boolean(window.__TPC_QA__?.getSave().flags.inspectedRedactedMail)
+      && fetch("./asset-manifest.json").then(r => r.json()).then(x => x.buildVersion === "${revised}")`);
+
+    server.close();
+    server.closeAllConnections();
+    await chrome.send("Network.setCacheDisabled", { cacheDisabled: true });
+    await chrome.send("Page.reload");
+    await until(chrome, "Boolean(window.__TPC_QA__?.getSave().flags.inspectedRedactedMail)");
+    await enterPortal(chrome, "to_78th_st", "z2_78th_77th_walk");
+    await enterPortal(chrome, "to_post_office", "z1_post_office");
+    assert(chrome.consoleErrors.length === 0 && chrome.exceptions.length === 0,
+      `Recovery emitted errors: ${chrome.consoleErrors.join(", ")} ${chrome.exceptions.join(", ")}`);
+    console.log("PASS: failed transition recovery, incomplete update isolation, and cold offline round trip");
+  } finally {
+    server.close();
+    chrome.close();
+    fs.rmSync(revision, { recursive: true, force: true });
+  }
+}
+
 async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const results = [];
@@ -160,7 +270,7 @@ async function main() {
   const chrome = await launchChromeCDP();
 
   try {
-    await chrome.send("Page.navigate", { url });
+    await chrome.send("Page.navigate", { url: url + "?qa=1" });
     let ready = false;
     for (let i = 0; i < 40; i++) {
       ready = await chrome.evalJS("Boolean(window.__TPC_QA__)");
@@ -209,6 +319,8 @@ async function main() {
     results.push("Gate 6 (Live Desktop Open Floor & Vestibule Screenshots): PASS");
 
     // Gate 7: Live Redacted Document Modal + IndexedDB Reload + Desktop/iPhone Portrait+Landscape HUD
+    await chrome.evalJS('if (window.__TPC_QA__.fsm.is("DIALOGUE")) window.__TPC_QA__.advanceDialogue(); true;');
+    assert(await chrome.evalJS('window.__TPC_QA__.fsm.is("EXPLORE")'), "Parcel scenario did not start in exploration");
     const docRes = await chrome.evalJS(`(async () => {
       const qa = window.__TPC_QA__;
       qa.teleportForVisualQA(7.65, 8.9);
@@ -239,7 +351,7 @@ async function main() {
     const hudCheck = `(() => {
       const vw = window.innerWidth, vh = window.innerHeight;
       const els = [document.getElementById("telemetry-pill"), ...document.querySelectorAll("#hud-controls button")];
-      const rects = els.map((el) => ({ id: el.id, r: el.getBoundingClientRect() }));
+      const rects = els.filter((el) => !el.hidden).map((el) => ({ id: el.id, r: el.getBoundingClientRect() }));
       let oob = 0, overlaps = 0, small = 0;
       for (const item of rects) {
         if (item.r.left < -1 || item.r.top < -1 || item.r.right > vw + 1 || item.r.bottom > vh + 1) oob++;
@@ -254,19 +366,96 @@ async function main() {
       return { vw, vh, oob, overlaps, small };
     })()`;
 
-    await chrome.setViewport(1440, 900, 1, false);
-    const hudD = await chrome.evalJS(hudCheck);
-    assert(hudD.oob === 0 && hudD.overlaps === 0 && hudD.small === 0, `Desktop HUD issue: ${JSON.stringify(hudD)}`);
+    for (const zone of ["z1", "z2"]) {
+      if (zone === "z2") {
+        await enterPortal(chrome, "to_78th_st", "z2_78th_77th_walk");
+        const tapped = await chrome.evalJS(`(() => {
+          const qa = window.__TPC_QA__;
+          const item = qa.zoneMeta.interactables.find((entry) => qa.physics.canStandAt(entry.approachU, entry.approachV));
+          qa.teleportForVisualQA(item.approachU, item.approachV);
+          const { sx, sy } = qa.camera.worldToScene(item.u, item.v, qa.physics.getElevation(item.approachU, item.approachV) + 0.6);
+          const canvas = document.getElementById("viewport-canvas");
+          const point = qa.camera.sceneToScreen(sx, sy, innerWidth, innerHeight);
+          canvas.dispatchEvent(new PointerEvent("pointerdown", { clientX: point.x, clientY: point.y, pointerType: "touch" }));
+          const opened = qa.fsm.is("DIALOGUE");
+          for (let i = 0; i < 12 && qa.fsm.is("DIALOGUE"); i++) qa.advanceDialogue();
+          return opened;
+        })()`);
+        assert(tapped, "Zone 2 touch inspection did not open dialogue");
+        await chrome.evalJS(`(() => {
+          const qa = window.__TPC_QA__;
+          qa.teleportForVisualQA(11.7, 11.2);
+          Object.assign(qa.spencer, {u: 12.15, v: 11.2, z: qa.physics.getElevation(12.15, 11.2)});
+          qa.companionAI.reset(qa.player.u, qa.player.v, qa.player.z);
+          return true;
+        })()`);
+      }
+      for (const [label, width, height, dpr] of [
+        ["desktop", 1440, 900, 1], ["iphone_portrait", 390, 844, 2], ["iphone_landscape", 844, 390, 2],
+      ]) {
+        await chrome.setViewport(width, height, dpr, dpr > 1);
+        const hud = await chrome.evalJS(hudCheck);
+        assert(hud.oob === 0 && hud.overlaps === 0 && hud.small === 0, `${zone} ${label} HUD issue: ${JSON.stringify(hud)}`);
+        await chrome.screenshot(path.join(OUT_DIR, `${zone}_${label}.png`));
+      }
+    }
 
-    await chrome.setViewport(390, 844, 2, true);
-    const hudP = await chrome.evalJS(hudCheck);
-    await chrome.screenshot(path.join(OUT_DIR, "live_iphone_portrait.png"));
-    assert(hudP.oob === 0 && hudP.overlaps === 0 && hudP.small === 0, `iPhone Portrait HUD issue: ${JSON.stringify(hudP)}`);
-
-    await chrome.setViewport(844, 390, 2, true);
-    const hudL = await chrome.evalJS(hudCheck);
-    await chrome.screenshot(path.join(OUT_DIR, "live_iphone_landscape.png"));
-    assert(hudL.oob === 0 && hudL.overlaps === 0 && hudL.small === 0, `iPhone Landscape HUD issue: ${JSON.stringify(hudL)}`);
+    const checkpoint = await chrome.evalJS(`(async () => {
+      const qa = window.__TPC_QA__;
+      qa.getSave().clock.phase = "moody_grey";
+      await qa.persistNow();
+      return JSON.parse(qa.exportSaveJson());
+    })()`);
+    await chrome.send("Page.reload");
+    await until(chrome, 'window.__TPC_QA__?.zoneMeta.zoneId === "z2_78th_77th_walk"');
+    async function verifyCheckpoint() {
+      const actual = await chrome.evalJS(`(() => {
+        const qa = window.__TPC_QA__;
+        const save = qa.getSave();
+        return {
+          zoneId: save.zoneId, clock: save.clock, clues: save.clues, flags: save.flags,
+          actors: [qa.player, qa.spencer].map(({u,v,z}) => ({u,v,z})),
+        };
+      })()`);
+      for (const key of ["zoneId", "clock", "clues", "flags"]) {
+        assert(JSON.stringify(actual[key]) === JSON.stringify(checkpoint[key]), `Checkpoint lost ${key}`);
+      }
+      const actors = Object.values(checkpoint.party);
+      for (const [i, actor] of actual.actors.entries()) {
+        for (const axis of ["u", "v", "z"]) assert(actor[axis] === actors[i][axis], `Checkpoint lost actor ${i} ${axis}: ${actor[axis]} vs ${actors[i][axis]}`);
+      }
+    }
+    await verifyCheckpoint();
+    const code = await chrome.evalJS("window.__TPC_QA__.exportSaveCode()");
+    await enterPortal(chrome, "to_post_office", "z1_post_office");
+    await chrome.evalJS(`(() => {
+      document.getElementById("btn-save").click();
+      return true;
+    })()`);
+    await until(chrome, 'document.getElementById("save-status").textContent === "Progress saved."');
+    await chrome.evalJS(`(() => {
+      const input = document.getElementById("save-file");
+      const transfer = new DataTransfer();
+      transfer.items.add(new File([${JSON.stringify(JSON.stringify(checkpoint))}], "backup.json", {type: "application/json"}));
+      input.files = transfer.files;
+      input.dispatchEvent(new Event("change"));
+      return true;
+    })()`);
+    await until(chrome, 'document.getElementById("save-status").textContent === "Save imported."');
+    await verifyCheckpoint();
+    await chrome.evalJS('document.getElementById("btn-close-modal").click(); true;');
+    await enterPortal(chrome, "to_post_office", "z1_post_office");
+    await chrome.evalJS(`window.__TPC_QA__.importSaveInput(${JSON.stringify(code)})`);
+    await verifyCheckpoint();
+    const invalidImport = await chrome.evalJS(`(async () => {
+      const qa = window.__TPC_QA__;
+      const candidate = ${JSON.stringify(checkpoint)};
+      candidate.checksum = "invalid";
+      try { await qa.importSaveInput(JSON.stringify(candidate)); return false; }
+      catch { return true; }
+    })()`);
+    assert(invalidImport, "Invalid import changed the checkpoint");
+    await verifyCheckpoint();
 
     assert(chrome.consoleErrors.length === 0, `Console errors: ${chrome.consoleErrors.join("; ")}`);
     assert(chrome.exceptions.length === 0, `Uncaught exceptions: ${chrome.exceptions.join("; ")}`);
@@ -275,14 +464,14 @@ async function main() {
 
     console.log("\n=== TRAVERS PARK CHRONICLES — LIVE HEADLESS CHROME QA REPORT ===");
     for (const r of results) console.log("  [OK]", r);
-    console.log("ALL 7/7 LIVE BROWSER QA GATES PASSED!\n");
+    console.log("Live browser assertions passed for the two-zone route.\n");
   } finally {
     chrome.close();
     server.close();
   }
 }
 
-main().catch((err) => {
+main().then(testRecoveryAndOffline).catch((err) => {
   console.error("\nLIVE CHROME QA FAILED:", err.message);
   process.exit(1);
 });

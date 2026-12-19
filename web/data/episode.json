@@ -1,0 +1,13 @@
+{
+  "startZone": "z1_post_office",
+  "zones": [
+    "z1_post_office",
+    "z2_78th_77th_walk"
+  ],
+  "previewExits": [
+    "z2_78th_77th_walk/to_roosevelt_7_train"
+  ],
+  "documents": [
+    "z1_redacted_records"
+  ]
+}

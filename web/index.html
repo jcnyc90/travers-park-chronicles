@@ -8,6 +8,7 @@
   <meta name="apple-mobile-web-app-title" content="Travers Park" />
   <meta name="theme-color" content="#1a1622" />
   <title>Travers Park Chronicles — Jackson Heights</title>
+  <link rel="icon" href="./assets/icons/icon-192.png" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png" />
   <style>
@@ -77,6 +78,11 @@
       background: #483b68;
       border-color: #ffd782;
       color: #ffd782;
+    }
+    #game-notice {
+      position: fixed; z-index: 50; left: 50%; bottom: calc(70px + env(safe-area-inset-bottom));
+      transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px);
+      padding: 10px 14px; border-radius: 8px; background: #27202e; color: #f4efe6;
     }
     #update-banner {
       position: fixed;
@@ -229,12 +235,13 @@
       <button class="hud-btn" id="btn-zoom" aria-label="Cycle Zoom">Auto Crisp</button>
       <button class="hud-btn" id="btn-clues" aria-label="Open Clue Notebook">Clues (0)</button>
       <button class="hud-btn" id="btn-interact" aria-label="Inspect">Inspect</button>
-      <button class="hud-btn" id="btn-debug" aria-label="Cycle Debug Layer">Live</button>
+      <button class="hud-btn" id="btn-debug" hidden aria-label="Cycle Debug Layer">Live</button>
       <button class="hud-btn" id="btn-mute" aria-label="Toggle Sound">Sound</button>
       <button class="hud-btn" id="btn-save" aria-label="Save and Backup">Save</button>
     </div>
   </div>
 
+  <p id="game-notice" role="status" hidden></p>
   <button id="update-banner" hidden>Update ready — Tap to refresh</button>
 
   <div id="dialogue-box" role="dialog" aria-live="polite" hidden>
@@ -278,7 +285,9 @@
       <div class="modal-actions">
         <button class="hud-btn" id="btn-export-copy">Copy Code</button>
         <button class="hud-btn" id="btn-export-file">Download .json</button>
-        <button class="hud-btn" id="btn-import-code">Import</button>
+        <button class="hud-btn" id="btn-import-code">Import Code</button>
+        <button class="hud-btn" id="btn-import-file">Import .json</button>
+        <input type="file" id="save-file" accept=".json,application/json" hidden />
         <button class="hud-btn" id="btn-reset-save">Reset</button>
         <button class="hud-btn" id="btn-close-modal">Close</button>
       </div>

@@ -10,30 +10,38 @@ import { CompanionAI, vectorToIsoFacing } from "./engine/companionAI.js";
 import { Renderer25D } from "./engine/renderer25d.js";
 import { GAME_MODES, GameStateMachine } from "./engine/stateMachine.js";
 import {
-  loadSave, writeSave, exportSaveJson, exportSaveCode,
-  importSaveInput, resetSave, requestDurableStorage
+  createDefaultSave, loadSave, writeSave, exportSaveJson, exportSaveCode,
+  parseSaveInput, validateAndSanitizeSave, requestDurableStorage
 } from "./engine/saveSystem.js";
 import { AudioBus } from "./engine/audioBus.js";
 import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
-const INITIAL_ZONE_ID = "z1_post_office";
-const VALID_ZONES = new Set(["z1_post_office", "z2_78th_77th_walk"]);
 const FIXED_DT = 1 / 60;
 
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").then((reg) => {
-      reg.addEventListener("updatefound", () => {
-        const nw = reg.installing;
-        if (!nw) return;
-        nw.addEventListener("statechange", () => {
-          if (nw.state === "installed" && navigator.serviceWorker.controller) {
-            const banner = document.getElementById("update-banner");
-            if (banner) banner.hidden = false;
-          }
-        });
-      });
-    }).catch(() => {});
+async function registerUpdates(persist, showNotice) {
+  const worker = navigator.serviceWorker;
+  if (!worker) return;
+  const banner = document.getElementById("update-banner");
+  let controlled = Boolean(worker.controller);
+  worker.addEventListener("controllerchange", () => {
+    if (controlled) location.reload();
+    controlled = Boolean(worker.controller);
+  });
+  const registration = await worker.register("./sw.js");
+  function showUpdate() {
+    banner.hidden = !registration.waiting;
+  }
+  showUpdate();
+  registration.addEventListener("updatefound", () => {
+    registration.installing?.addEventListener("statechange", showUpdate);
+  });
+  banner.addEventListener("click", async () => {
+    try {
+      await persist();
+      registration.waiting?.postMessage("ACTIVATE_RELEASE");
+    } catch {
+      showNotice("Progress could not be saved before updating.");
+    }
   });
 }
 
@@ -45,6 +53,28 @@ function loadImage(src) {
     img.src = src;
   });
 }
+
+async function fetchAsset(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${path}`);
+  return response;
+}
+
+async function readJson(path) {
+  return (await fetchAsset(path)).json();
+}
+
+async function loadPlate(blob) {
+  const url = URL.createObjectURL(blob);
+  try {
+    return await loadImage(url);
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
+const urlParams = new URLSearchParams(location.search);
+const qaEnabled = urlParams.has("qa") && ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
 
 function waitMs(ms) {
   return new Promise((r) => setTimeout(r, ms));
@@ -59,6 +89,7 @@ async function boot() {
   const btnZoom = document.getElementById("btn-zoom");
   const btnClues = document.getElementById("btn-clues");
   const btnDebug = document.getElementById("btn-debug");
+  btnDebug.hidden = !qaEnabled;
   const btnInteract = document.getElementById("btn-interact");
   const btnSave = document.getElementById("btn-save");
   const btnMute = document.getElementById("btn-mute");
@@ -75,15 +106,23 @@ async function boot() {
   const saveModal = document.getElementById("save-modal");
   const saveCodeBox = document.getElementById("save-code-box");
   const saveStatus = document.getElementById("save-status");
-  const updateBanner = document.getElementById("update-banner");
-  if (updateBanner) updateBanner.addEventListener("click", () => location.reload());
+  const notice = document.getElementById("game-notice");
+  function showNotice(message) {
+    notice.textContent = message;
+    notice.hidden = !message;
+  }
+  const episode = await readJson("./data/episode.json");
+  const validZones = new Set(episode.zones);
+  const initialZone = episode.startZone;
+  const previewExits = new Set(episode.previewExits);
 
   // 1. Load persistent shared assets (documents + 8-dir HD character sprite sheets)
   const [
     documents,
     jusseliaImg, jusseliaMeta, spencerImg, spencerMeta,
   ] = await Promise.all([
-    fetch("./data/documents/z1_redacted_records.json").then((r) => r.json()),
+    Promise.all(episode.documents.map((id) => readJson(`./data/documents/${id}.json`)))
+      .then((bundles) => Object.assign({}, ...bundles)),
     loadImage("./assets/sprites/jusselia_iso8.png"),
     fetch("./assets/sprites/jusselia_iso8.json").then((r) => r.json()),
     loadImage("./assets/sprites/spencer_quad_iso8.png"),
@@ -101,6 +140,7 @@ async function boot() {
   let camera = null;
   let physics = null;
   let dialogues = {};
+  let activeBundle = null;
   let saveState = null;
   let activeExitBlockedId = null;
 
@@ -133,107 +173,109 @@ async function boot() {
   async function fetchZoneBundle(zoneId) {
     const zoneBase = `./assets/zones/${zoneId}`;
     const [meta, baseImg, depthImg, dlgs] = await Promise.all([
-      fetch(`${zoneBase}/zone_meta.json`).then((r) => r.json()),
-      loadImage(`${zoneBase}/base.png`),
-      loadImage(`${zoneBase}/depth16.png`),
-      fetch(`./data/dialogue/${zoneId}.json`).then((r) => r.json()),
+      readJson(`${zoneBase}/zone_meta.json`),
+      fetchAsset(`${zoneBase}/base.png`).then((r) => r.blob()),
+      fetchAsset(`${zoneBase}/depth16.png`).then((r) => r.blob()),
+      readJson(`./data/dialogue/${zoneId}.json`),
     ]);
+    if (meta.zoneId !== zoneId) throw new Error("Zone metadata does not match the requested zone");
     return { meta, baseImg, depthImg, dlgs };
   }
 
-  function placeActorsAtSpawn(spawnId) {
-    const sp = zoneMeta.spawns[spawnId] || zoneMeta.spawns.default;
-    player.u = sp.u;
-    player.v = sp.v;
-    player.z = physics.getElevation(player.u, player.v);
-    player.facing = sp.facing || "se";
-    player.path = [];
-    player.pendingInteractable = null;
-
-    // Place Spencer cleanly on a valid adjacent cell behind Jusselia
-    let su = sp.u + 0.55;
-    let sv = sp.v + 0.25;
-    if (!physics.canStandAt(su, sv, 0.20)) {
-      const candidates = [
-        [sp.u - 0.55, sp.v + 0.25],
-        [sp.u + 0.25, sp.v + 0.55],
-        [sp.u - 0.25, sp.v - 0.55],
-        [sp.u, sp.v],
-      ];
-      for (const [cu, cv] of candidates) {
-        if (physics.canStandAt(cu, cv, 0.20)) { su = cu; sv = cv; break; }
-      }
+  function stateAtSpawn(state, meta, nextPhysics, spawnId) {
+    const sp = Object.hasOwn(meta.spawns, spawnId) && meta.spawns[spawnId];
+    if (!sp || !nextPhysics.canStandAt(sp.u, sp.v, player.radius)) {
+      throw new Error("Destination spawn is unavailable");
     }
-    spencer.u = su;
-    spencer.v = sv;
-    spencer.z = physics.getElevation(spencer.u, spencer.v);
-    spencer.facing = player.facing;
-    companionAI.reset(player.u, player.v, player.z);
+    const companionSpawn = spawnId === "default" ? meta.spawns.spencer_default : null;
+    const candidates = [
+      companionSpawn,
+      { u: sp.u + 0.55, v: sp.v + 0.25 },
+      { u: sp.u - 0.55, v: sp.v + 0.25 },
+      { u: sp.u + 0.25, v: sp.v + 0.55 },
+      { u: sp.u - 0.25, v: sp.v - 0.55 },
+      sp,
+    ];
+    const companion = candidates.find((p) => p && nextPhysics.canStandAt(p.u, p.v, 0.20));
+    const facing = sp.facing || "se";
+    return {
+      ...state,
+      zoneId: meta.zoneId,
+      party: {
+        jusselia: { ...state.party.jusselia, u: sp.u, v: sp.v, z: nextPhysics.getElevation(sp.u, sp.v), facing },
+        spencer: {
+          u: companion.u, v: companion.v,
+          z: nextPhysics.getElevation(companion.u, companion.v),
+          facing: companion.facing || facing,
+        },
+      },
+    };
   }
 
-  async function loadZone(zoneId, spawnId = "default", { useFade = true, fromSave = false } = {}) {
-    if (!VALID_ZONES.has(zoneId)) zoneId = INITIAL_ZONE_ID;
+  async function loadPlates(bundle) {
+    const [base, depth] = await Promise.all([loadPlate(bundle.baseImg), loadPlate(bundle.depthImg)]);
+    if ([base, depth].some((img) => img.naturalWidth !== bundle.meta.sceneW || img.naturalHeight !== bundle.meta.sceneH)) {
+      throw new Error("Zone image dimensions do not match its metadata");
+    }
+    renderer.loadZone(bundle.meta, base, depth);
+  }
+
+  async function loadZone(zoneId, spawnId = "default", options = {}) {
+    const { useFade = true, fromSave = false, imported = null, reset = false } = options;
+    if (!validZones.has(zoneId)) throw new Error("This zone is unavailable");
+    if (fsm.is(GAME_MODES.TRANSITION)) throw new Error("A zone is already loading");
+    const previousMode = fsm.mode;
+    const previousBundle = activeBundle;
     fsm.setMode(GAME_MODES.TRANSITION);
-    if (useFade && zoneFade) {
-      zoneFade.style.opacity = "1";
-      await waitMs(180);
-    }
-
-    // Explicit disposeZone() before loading next zone buffers (ARCHITECTURE.md §8)
-    renderer.disposeZone();
-    const { meta, baseImg, depthImg, dlgs } = await fetchZoneBundle(zoneId);
-    zoneMeta = meta;
-    dialogues = dlgs;
-    camera = new IsoCamera25D(zoneMeta);
-    physics = new WorldPhysics(zoneMeta);
-    renderer.loadZone(zoneMeta, baseImg, depthImg);
-
-    zoneTitleEl.textContent = zoneMeta.displayName;
-    activeExitBlockedId = null;
-
-    if (fromSave && saveState && saveState.zoneId === zoneMeta.zoneId) {
-      player.u = saveState.party.jusselia.u;
-      player.v = saveState.party.jusselia.v;
-      if (!physics.canStandAt(player.u, player.v, player.radius)) {
-        placeActorsAtSpawn("default");
-      } else {
-        player.z = physics.getElevation(player.u, player.v);
-        player.facing = saveState.party.jusselia.facing || "nw";
-        spencer.u = saveState.party.spencer.u;
-        spencer.v = saveState.party.spencer.v;
-        if (!physics.canStandAt(spencer.u, spencer.v, 0.20)) {
-          spencer.u = player.u; spencer.v = player.v;
-        }
-        spencer.z = physics.getElevation(spencer.u, spencer.v);
-        spencer.facing = saveState.party.spencer.facing || player.facing;
-        companionAI.reset(player.u, player.v, player.z);
+    showNotice("");
+    let replacedPlates = false;
+    try {
+      if (useFade) {
+        zoneFade.style.opacity = "1";
+        await waitMs(180);
       }
-    } else {
-      placeActorsAtSpawn(spawnId);
-    }
+      const nextBundle = previousBundle?.meta.zoneId === zoneId ? previousBundle : await fetchZoneBundle(zoneId);
+      const { meta, dlgs } = nextBundle;
+      const nextPhysics = new WorldPhysics(meta);
+      const nextCamera = new IsoCamera25D(meta);
+      let nextState = imported || fromSave
+        ? validateAndSanitizeSave(imported || saveState, meta, nextPhysics, Boolean(imported))
+        : stateAtSpawn(reset ? createDefaultSave(meta) : saveState, meta, nextPhysics, spawnId);
 
-    if (saveState) {
-      saveState.zoneId = zoneMeta.zoneId;
-      saveState.clock.phase = zoneMeta.lighting?.preset || "sunny_morning";
-    }
+      if (nextBundle !== previousBundle) {
+        // Compressed plates are retained for recovery. Only one decoded zone is held by the renderer.
+        renderer.disposeZone();
+        replacedPlates = true;
+        await loadPlates(nextBundle);
+      }
+      if (!fromSave) nextState = await writeSave(nextState);
 
-    resize();
-    if (window.__TPC_QA__) {
-      window.__TPC_QA__.zoneMeta = zoneMeta;
-      window.__TPC_QA__.camera = camera;
-      window.__TPC_QA__.physics = physics;
+      zoneMeta = meta;
+      activeBundle = nextBundle;
+      dialogues = dlgs;
+      camera = nextCamera;
+      physics = nextPhysics;
+      saveState = nextState;
+      zoneTitleEl.textContent = meta.displayName;
+      activeExitBlockedId = null;
+      Object.assign(player, nextState.party.jusselia);
+      Object.assign(spencer, nextState.party.spencer);
+      companionAI.reset(player.u, player.v, player.z);
+      if (window.__TPC_QA__) Object.assign(window.__TPC_QA__, { zoneMeta, camera, physics });
+      updateClueBadge();
+      resize();
+      fsm.setMode(imported || reset ? previousMode : GAME_MODES.EXPLORE);
+      audio.playBlip(460, 0.06);
+    } catch (error) {
+      if (replacedPlates && previousBundle) {
+        renderer.disposeZone();
+        await loadPlates(previousBundle);
+      }
+      throw error;
+    } finally {
+      if (useFade) zoneFade.style.opacity = "0";
+      if (fsm.is(GAME_MODES.TRANSITION)) fsm.setMode(previousMode);
     }
-
-    if (saveState && !fromSave) {
-      await persistNow();
-    }
-
-    if (useFade && zoneFade) {
-      await waitMs(40);
-      zoneFade.style.opacity = "0";
-    }
-    fsm.setMode(GAME_MODES.EXPLORE);
-    audio.playBlip(460, 0.06);
   }
 
   function resize() {
@@ -250,18 +292,11 @@ async function boot() {
   window.addEventListener("resize", resize);
 
   // Determine initial zone (URL ?zone=... override > saved zone > Zone 1)
-  const urlParams = new URLSearchParams(window.location.search);
-  const urlZone = urlParams.get("zone");
-  const initialMetaRes = await fetch(`./assets/zones/${INITIAL_ZONE_ID}/zone_meta.json`).then((r) => r.json());
-  const tempPhys = new WorldPhysics(initialMetaRes);
-  saveState = await loadSave(initialMetaRes, tempPhys);
-  if (!VALID_ZONES.has(saveState.zoneId)) {
-    saveState = await resetSave(initialMetaRes);
-  }
-  updateClueBadge();
-
-  if (urlZone && VALID_ZONES.has(urlZone)) {
-    await loadZone(urlZone, "default", { useFade: false, fromSave: false });
+  const urlZone = qaEnabled ? urlParams.get("zone") : null;
+  const initialMeta = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
+  saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));
+  if (urlZone && validZones.has(urlZone)) {
+    await loadZone(urlZone, "default", { useFade: false });
   } else {
     await loadZone(saveState.zoneId, "default", { useFade: false, fromSave: true });
   }
@@ -289,7 +324,7 @@ async function boot() {
     }
     if (changed) {
       updateClueBadge();
-      persistNow();
+      autosave();
     }
     return docToOpen;
   }
@@ -418,35 +453,21 @@ async function boot() {
   }
 
   async function persistNow() {
-    if (!zoneMeta || !saveState) return;
-    saveState.zoneId = zoneMeta.zoneId;
-    saveState.party.jusselia.u = Number(player.u.toFixed(3));
-    saveState.party.jusselia.v = Number(player.v.toFixed(3));
-    saveState.party.jusselia.z = Number(player.z.toFixed(3));
-    saveState.party.jusselia.facing = player.facing;
-    saveState.party.spencer.u = Number(spencer.u.toFixed(3));
-    saveState.party.spencer.v = Number(spencer.v.toFixed(3));
-    saveState.party.spencer.z = Number(spencer.z.toFixed(3));
-    saveState.party.spencer.facing = spencer.facing;
-    saveState = await writeSave(saveState);
+    if (!zoneMeta || !saveState || fsm.is(GAME_MODES.TRANSITION)) return;
+    for (const [id, actor] of [["jusselia", player], ["spencer", spencer]]) {
+      Object.assign(saveState.party[id], { u: actor.u, v: actor.v, z: actor.z, facing: actor.facing });
+    }
+    await writeSave(saveState);
   }
 
-  async function syncActorsFromSave() {
-    if (saveState.zoneId !== zoneMeta.zoneId && VALID_ZONES.has(saveState.zoneId)) {
-      await loadZone(saveState.zoneId, "default", { useFade: false, fromSave: true });
-    } else {
-      player.u = saveState.party.jusselia.u;
-      player.v = saveState.party.jusselia.v;
-      player.z = physics.getElevation(player.u, player.v);
-      player.facing = saveState.party.jusselia.facing || "nw";
-      player.path = [];
-      spencer.u = saveState.party.spencer.u;
-      spencer.v = saveState.party.spencer.v;
-      spencer.z = physics.getElevation(spencer.u, spencer.v);
-      spencer.facing = saveState.party.spencer.facing || "nw";
-      companionAI.reset(player.u, player.v, player.z);
-    }
-    updateClueBadge();
+  function autosave() {
+    persistNow().catch(() => showNotice("Progress could not be saved. Use Export to keep a copy."));
+  }
+
+  async function importSaveInput(text) {
+    const imported = parseSaveInput(text);
+    await loadZone(imported?.zoneId, "default", { useFade: false, imported });
+    return saveState;
   }
 
   function checkExitTriggers() {
@@ -464,8 +485,12 @@ async function boot() {
       return;
     }
     const unlocked = !insideAny.requiresFlag || Boolean(saveState.flags[insideAny.requiresFlag]);
-    if (unlocked && VALID_ZONES.has(insideAny.targetZone)) {
-      loadZone(insideAny.targetZone, insideAny.targetSpawnId || "default", { useFade: true, fromSave: false });
+    if (unlocked && !previewExits.has(`${zoneMeta.zoneId}/${insideAny.id}`)) {
+      if (activeExitBlockedId === insideAny.id) return;
+      loadZone(insideAny.targetZone, insideAny.targetSpawnId).catch(() => {
+        activeExitBlockedId = insideAny.id;
+        showNotice("Could not open the next area. Step away from the exit and try again.");
+      });
       return;
     }
     if (activeExitBlockedId !== insideAny.id && insideAny.lockedDialogueId) {
@@ -478,6 +503,7 @@ async function boot() {
   window.addEventListener("keydown", (e) => {
     unlockOnce();
     const k = e.key.toLowerCase();
+    if (fsm.is(GAME_MODES.TRANSITION)) return;
     if (k === "escape") {
       if (!saveModal.hidden) { saveModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
       if (!docModal.hidden) { docModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
@@ -539,6 +565,7 @@ async function boot() {
   // HUD Buttons
   const DEBUG_LABELS = ["Live", "Nav", "Depth"];
   function cycleDebug() {
+    if (!qaEnabled) return;
     renderer.debugMode = (renderer.debugMode + 1) % DEBUG_LABELS.length;
     btnDebug.textContent = DEBUG_LABELS[renderer.debugMode];
     btnDebug.classList.toggle("active", renderer.debugMode !== 0);
@@ -548,7 +575,11 @@ async function boot() {
     camera.snapToTarget(player.u, player.v, player.z, window.innerWidth, window.innerHeight, Math.min(window.devicePixelRatio || 1, 2));
     btnZoom.textContent = camera.getZoomLabel();
   });
-  btnClues.addEventListener("click", () => { unlockOnce(); openClueNotebook(); });
+  btnClues.addEventListener("click", () => {
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    unlockOnce();
+    openClueNotebook();
+  });
   btnDebug.addEventListener("click", cycleDebug);
   btnInteract.addEventListener("click", handleAction);
   btnMute.addEventListener("click", () => {
@@ -560,18 +591,22 @@ async function boot() {
   // Save Modal
   btnSave.addEventListener("click", async () => {
     unlockOnce();
-    await persistNow();
-    saveCodeBox.value = exportSaveCode(saveState);
-    saveStatus.textContent = "Auto-saved to IndexedDB + localStorage.";
-    saveModal.hidden = false;
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
     fsm.setMode(GAME_MODES.SAVE_MODAL);
+    saveModal.hidden = false;
+    await persistNow().then(
+      () => { saveStatus.textContent = "Progress saved."; },
+      () => { saveStatus.textContent = "Browser storage unavailable. Export a copy of your progress."; },
+    );
+    saveCodeBox.value = exportSaveCode(saveState);
   });
   document.getElementById("btn-close-modal").addEventListener("click", () => {
+    if (!fsm.is(GAME_MODES.SAVE_MODAL)) return;
     saveModal.hidden = true;
     fsm.setMode(GAME_MODES.EXPLORE);
   });
   document.getElementById("btn-export-copy").addEventListener("click", async () => {
-    await persistNow();
+    if (!fsm.is(GAME_MODES.SAVE_MODAL)) return;
     const code = exportSaveCode(saveState);
     saveCodeBox.value = code;
     try {
@@ -583,7 +618,7 @@ async function boot() {
     }
   });
   document.getElementById("btn-export-file").addEventListener("click", async () => {
-    await persistNow();
+    if (!fsm.is(GAME_MODES.SAVE_MODAL)) return;
     const blob = new Blob([exportSaveJson(saveState)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -593,21 +628,35 @@ async function boot() {
     URL.revokeObjectURL(url);
     saveStatus.textContent = "Downloaded travers-park-save.json!";
   });
-  document.getElementById("btn-import-code").addEventListener("click", async () => {
+  async function importBackup(readBackup) {
+    if (!fsm.is(GAME_MODES.SAVE_MODAL)) return;
     try {
-      saveState = await importSaveInput(saveCodeBox.value, zoneMeta, physics);
-      await syncActorsFromSave();
-      saveStatus.textContent = "Save imported and verified!";
-    } catch (err) {
-      saveStatus.textContent = `Import failed: ${err.message}`;
+      await importSaveInput(await readBackup());
+      saveCodeBox.value = exportSaveCode(saveState);
+      saveStatus.textContent = "Save imported.";
+    } catch (error) {
+      saveStatus.textContent = `Import failed: ${error.message}`;
     }
+  }
+  document.getElementById("btn-import-code").addEventListener("click", () => importBackup(() => saveCodeBox.value));
+  const saveFile = document.getElementById("save-file");
+  document.getElementById("btn-import-file").addEventListener("click", () => {
+    if (fsm.is(GAME_MODES.SAVE_MODAL)) saveFile.click();
+  });
+  saveFile.addEventListener("change", () => {
+    const [file] = saveFile.files;
+    saveFile.value = "";
+    if (file) importBackup(() => file.text());
   });
   document.getElementById("btn-reset-save").addEventListener("click", async () => {
-    await loadZone(INITIAL_ZONE_ID, "default", { useFade: false, fromSave: false });
-    saveState = await resetSave(zoneMeta);
-    await syncActorsFromSave();
-    saveCodeBox.value = exportSaveCode(saveState);
-    saveStatus.textContent = "Save reset to Zone 1 starting position.";
+    if (!fsm.is(GAME_MODES.SAVE_MODAL)) return;
+    try {
+      await loadZone(initialZone, "default", { useFade: false, reset: true });
+      saveCodeBox.value = exportSaveCode(saveState);
+      saveStatus.textContent = "Save reset to the starting position.";
+    } catch (error) {
+      saveStatus.textContent = `Reset failed: ${error.message}`;
+    }
   });
 
   // Fixed 1/60s Simulation Step
@@ -677,7 +726,7 @@ async function boot() {
     saveTimer += dt;
     if (saveTimer >= 3.0) {
       saveTimer = 0;
-      persistNow();
+      autosave();
     }
 
     telemetryLine.textContent =
@@ -716,18 +765,14 @@ async function boot() {
     );
   }
 
-  window.__TPC_QA__ = {
+  if (qaEnabled) window.__TPC_QA__ = {
     zoneMeta, camera, physics, renderer, companionAI, fsm, player, spencer,
     loadZone,
     getSave: () => saveState,
     persistNow,
     exportSaveJson: () => exportSaveJson(saveState),
     exportSaveCode: () => exportSaveCode(saveState),
-    importSaveInput: async (txt) => {
-      saveState = await importSaveInput(txt, zoneMeta, physics);
-      await syncActorsFromSave();
-      return saveState;
-    },
+    importSaveInput,
     setKeys: (arr) => { keys.clear(); for (const k of arr) keys.add(k); },
     stepFixed: (frames) => {
       for (let i = 0; i < frames; i++) stepSimulation(FIXED_DT);
@@ -756,8 +801,12 @@ async function boot() {
     requestAnimationFrame(rafLoop);
   }
   requestAnimationFrame(rafLoop);
+  registerUpdates(persistNow, showNotice).catch(() => showNotice("Offline setup could not be started."));
 }
 
 boot().catch((err) => {
+  const notice = document.getElementById("game-notice");
+  notice.textContent = `Could not open the game. ${err.message}. Reload to try again.`;
+  notice.hidden = false;
   console.error("TPC boot failed:", err);
 });

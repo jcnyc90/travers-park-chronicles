@@ -1,7 +1,7 @@
 /**
  * High-Performance 2.5D Depth16 Software Compositor (ARCHITECTURE.md §4 & §8)
  * - Pre-allocated Uint32Array frame buffer (zero per-frame canvas allocations or getImageData stalls)
- * - Exact V6.2 uint16 Depth16 occlusion: D = R * 256 + B, G = 0 solid, G = 128 -> 2x2 Bayer X-Ray
+ * - Exact V6.2 uint16 Depth16 occlusion: D = R * 256 + B, G = 0 solid, G = 128 soft fade
  * - Explicit disposeZone() memory unloading for EarthBound-scale iPhone Safari RAM safety
  */
 export class Renderer25D {
@@ -50,6 +50,8 @@ export class Renderer25D {
   }
 
   disposeZone() {
+    this.frameCanvas.width = 0;
+    this.frameCanvas.height = 0;
     this.zone = null;
     this.baseU32 = null;
     this.depthBytes = null;
@@ -70,7 +72,7 @@ export class Renderer25D {
     const sceneD = (this.depthBytes[i] << 8) | this.depthBytes[i + 2];
     if (sceneD > actorD) {
       const tag = this.depthBytes[i + 1];
-      return tag >= 100 && tag <= 160 ? 2 : 1; // 2 = Bayer X-Ray, 1 = solid occluded
+      return tag === 128 ? 2 : 1; // 2 = soft fade, 1 = solid occlusion
     }
     return 0;
   }
@@ -86,7 +88,6 @@ export class Renderer25D {
     const sorted = [...actors].sort((a, b) => (a.u + a.v) - (b.u + b.v));
 
     // 3. Blit contact shadows + depth16-tested actor sprites
-    const xrayColorU32 = 0xffbee07a; // little-endian ABGR for RGB(122, 224, 190) spirit-jade Bayer X-Ray
     for (const actor of sorted) {
       const proj = camera.worldToScene(actor.u, actor.v, actor.z);
       const footX = Math.round(proj.sx);
@@ -216,10 +217,10 @@ export class Renderer25D {
     const dst = img.data;
     for (let i = 0; i < this.depthBytes.length; i += 4) {
       if (this.depthBytes[i + 3] < 128) continue;
-      const isXray = this.depthBytes[i + 1] >= 100 && this.depthBytes[i + 1] <= 160;
-      dst[i] = isXray ? 80 : 230;
-      dst[i + 1] = isXray ? 220 : 90;
-      dst[i + 2] = isXray ? 180 : 120;
+      const isSoft = this.depthBytes[i + 1] === 128;
+      dst[i] = isSoft ? 80 : 230;
+      dst[i + 1] = isSoft ? 220 : 90;
+      dst[i + 2] = isSoft ? 180 : 120;
       dst[i + 3] = 255;
     }
     this.frameCtx.putImageData(img, 0, 0);
