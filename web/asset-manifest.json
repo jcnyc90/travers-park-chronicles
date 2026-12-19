@@ -1,5 +1,5 @@
 {
-  "buildVersion": "7ccfa65d239ed430542f",
+  "buildVersion": "2b08a5b994ea4e5b52ca",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -51,7 +51,7 @@
     "./data/dialogue/z2_78th_77th_walk.json": "2c16e61c5306616286eb1a2d991769308b3b31f3c9f6e233d1ae92eeda6e29d8",
     "./data/documents/z1_redacted_records.json": "a22420f792e7b70bc3d6d9b05539f0956e1528b5d585d86f62d34ea75988bb22",
     "./data/episode.json": "cd1e1999ae92800f688f6c0229d4ef35d4c2918c960c5d6047083f57dd18a891",
-    "./index.html": "fb03fe1e251ee880b2c47c6a84cd47dfdb7c5ef8fe79da0acdb8145775b38b8f",
+    "./index.html": "1aebc8656293cb2570f3083b83dc8b6c0ea37c38b77813d2dc86a373db891f83",
     "./manifest.json": "7ee481dec4899ee9dbd2c862f937825e89f3e069236af0dd39a51ba4ea6822e8",
     "./src/engine/audioBus.js": "00a4cd9008a83f5d52367300a6efd8fb4fafbdae000c2d814f27b9c8ae647694",
     "./src/engine/companionAI.js": "abd410033ab54263bf433735f4ccba2bdfcdd73d40dd01704ebd91b2588039bb",
@@ -61,6 +61,6 @@
     "./src/engine/spriteFactory.js": "f8410e1bbe58188cbd4c7595ee394a351d93b50cbf7267acec63d4112e0b19d8",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
     "./src/engine/worldPhysics.js": "489224975625ffca17a497b93317831dcaef13a435bb05381369305baf7681c1",
-    "./src/main.js": "f921fdd3ea657556643ccd1c32e4ae58b8681808080f2bb6cf3a55c10c6bc35d"
+    "./src/main.js": "7d213bd14c9f1cca6ac222009d91ee71d6cfdd391e6a93c0db8bdc8d0ae7be47"
   }
 }

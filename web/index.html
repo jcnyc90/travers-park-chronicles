@@ -312,6 +312,35 @@
     </div>
   </div>
 
-  <script type="module" src="./src/main.js"></script>
+  <script>
+    (() => {
+      const loadError = document.getElementById("load-error");
+      const status = document.getElementById("telemetry-line");
+      const showError = (message) => {
+        status.textContent = "Game could not open";
+        loadError.querySelector("p").textContent = message;
+        loadError.hidden = false;
+      };
+      const startupTimer = setTimeout(() => {
+        showError("The game code is taking too long to start. Tap Retry.");
+      }, 15_000);
+      document.getElementById("retry-load").addEventListener("click", () => location.reload());
+      document.addEventListener("tpc:boot-start", () => {
+        clearTimeout(startupTimer);
+        loadError.hidden = true;
+        status.textContent = "Reading game data…";
+      }, { once: true });
+      document.addEventListener("tpc:boot-error", (event) => {
+        clearTimeout(startupTimer);
+        showError(event.detail);
+      });
+      document.addEventListener("error", (event) => {
+        if (event.target.id !== "runtime-entry") return;
+        clearTimeout(startupTimer);
+        showError("The game code could not load. Tap Retry.");
+      }, true);
+    })();
+  </script>
+  <script id="runtime-entry" type="module" src="./src/main.js"></script>
 </body>
 </html>

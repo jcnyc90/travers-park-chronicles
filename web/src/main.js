@@ -898,11 +898,11 @@ async function boot() {
   registerUpdates(persistNow, showNotice).catch(() => showNotice("Offline setup could not be started."));
 }
 
-boot().catch((err) => {
-  const notice = document.getElementById("load-error");
-  document.getElementById("telemetry-line").textContent = "Scene could not open";
-  notice.querySelector("p").textContent = `Could not open the game. ${err.message}.`;
-  notice.hidden = false;
-  console.error("TPC boot failed:", err);
-});
-document.getElementById("retry-load").addEventListener("click", () => location.reload());
+document.dispatchEvent(new Event("tpc:boot-start"));
+boot().then(
+  () => document.dispatchEvent(new Event("tpc:boot-ready")),
+  (err) => {
+    document.dispatchEvent(new CustomEvent("tpc:boot-error", { detail: `Could not open the game. ${err.message}.` }));
+    console.error("TPC boot failed:", err);
+  },
+);
