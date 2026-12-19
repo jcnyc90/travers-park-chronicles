@@ -3,6 +3,8 @@
 **Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
 Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
 
+**Resuming work.** Read the [current checkpoint and pending work](docs/MILESTONE_A_STATUS.md#resume-here) for the latest playtest result, task order, and review gates.
+
 ---
 
 ## 1. Non-Negotiable Technical & Anti-Drift Rules

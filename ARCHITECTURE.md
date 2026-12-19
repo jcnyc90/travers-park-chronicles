@@ -266,6 +266,8 @@ travers-park-chronicles/
 
 *Local Mac Toolchain Note:* QA scripts MUST prepend `/opt/homebrew/bin` to `PATH` so Homebrew Node (`node`) and Google Chrome resolve consistently in non-login shells.
 
+The seven gates provide the technical evidence for the [Episode 1 Definition of Done](GAME_DESIGN.md#episode-1-definition-of-done), which also requires a complete chapter playthrough, Director approval, physical iPhone verification, and publication.
+
 ### Engine verification before scene review
 
 The plain test map is generated from world-space geometry under `tests/` and boots a temporary build of the shipping runtime. It has its own HTTP origin and save slot in the browser, two connected rooms, a narrow doorway, a blocker, stairs, a sheer ledge, and a checkpoint. The normal release manifest contains only shipped content. Plain geometry and actor markers are sufficient for this foundation stage.

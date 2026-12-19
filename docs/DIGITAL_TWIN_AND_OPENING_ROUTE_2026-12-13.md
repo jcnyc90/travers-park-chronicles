@@ -40,4 +40,4 @@ Review the Post Office to 77th Street segment as a plain playable exterior befor
 - Prepare one isolated rough playable route. Start with the mail interaction and one redacted-document clue. Make the tree-lined detour, the elevated train pass, the brighter-to-grey transition and the arrival upstairs readable with placeholders. End before specifying the reveal. A reviewable result shows one start-to-arrival run with the route legible, the clue recorded, the train beat understandable and the upstairs entrance working.
 - Keep the saved Slice 1 proof and East paint workspace as references. Route geometry and pacing come before another corner art pass.
 
-See [What Finished Means](WHAT_FINISHED_MEANS.md) for the existing formal Slice 1 and release gates. This brief defines map coverage and the opening proof.
+See the [exterior blockout approval checks](#exterior-blockout-approval) for the opening walk and the [Episode 1 Definition of Done](../GAME_DESIGN.md#episode-1-definition-of-done) for the release gate.

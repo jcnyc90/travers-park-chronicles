@@ -2,7 +2,29 @@
 
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 
-**Status** · 7/7 automated gates pass for both zones. Ready for the Director’s visual review. Physical iPhone verification remains open.
+**Status** · 7/7 automated gates passed for both existing painted zones. The Director confirmed the corrected 37th Avenue graybox worked on an iPhone. The production exterior still needs review, and installed offline testing on an iPhone remains pending.
+
+## Resume here
+
+The active local branch is `codex/milestone-a` in the sibling `travers-park-chronicles-milestone-a` worktree. If starting in the main checkout, use `git worktree list` to find the active worktree. Read its [operating rules](../AGENTS.md), [game design](../GAME_DESIGN.md), and [exterior build instructions](../ARCHITECTURE.md#exterior-world-build-instructions) before implementation.
+
+**Latest playtest.** The Director reached 77th Street in the standalone Three.js graybox. On the corrected preview, they confirmed that the blockout worked and showed Jusselia and Spencer visible at the turn. The fixed camera, mapped route, and neighbor response have a playable proof. The colored blocks and outlines are placeholders. The graybox lives under [`tests/street_review/`](../tests/street_review/README.md). The current painted game is the separate Canvas2D build under `web/`.
+
+**Next milestone.** Prove one representative playable corner in the shipping Canvas2D runtime, from the Post Office frontage through the verified 78th Street crossing. Start by checking the geometry and unverified anchors against the block dossiers and dated references. Keep the first pass plain, then use the existing Jusselia and Spencer sprites and demonstrate one moving neighbor and one working signal on the same ground. Verify camera continuity, street accuracy, visibility, collision, and iPhone controls together. Follow the [exterior approval checks](DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) before final painting or expansion.
+
+### Pending work in dependency order
+
+| System | Status and next tasks | Evidence required |
+| --- | --- | --- |
+| **Continuous outdoor world** | **Graybox proven, production work pending.** Bring the mapped corner into the shipping runtime. Preserve the exterior camera, current walk path, and Spencer’s state across any asset boundary. Choose asset packaging after profiling the representative street. | A continuous, two-way walk through the corner in the shipping runtime on desktop and iPhone. |
+| **Geography, buildings, and collision** | **Layout sourced, detailed placement pending.** Verify the Post Office entrance and façade, sign poles and blades, and curb and crossing details. Keep unresolved positions labeled. Derive artwork, NavGrid, and Depth16 from the approved geometry and projection. Work on this with the continuity proof. | A source-aligned plan and an in-game walk that agrees with the reviewed building scale, features, and walkable surfaces. |
+| **Street life** | **Behavior demonstrated in the fixture, production system pending.** Add data-driven pedestrian routes and responses. Demonstrate a neighbor who moves, reacts on approach, and resumes afterward, plus one working signal on a verified crossing. | Observe movement while standing still, a response on approach, and a return to routine after walking away. |
+| **Story and gameplay** | **Parcel clue and notebook work, Episode 1 loop pending.** After exterior approval, connect Zone 3 and the Zone 4 investigation. Finish key items, inventory and puzzle effects, one or two turn-based encounters, and the ending. | A fresh playthrough from parcel to ending, with the clue, item, and puzzle state surviving a reload. |
+| **Sound, lighting, and release** | **Existing offline engine checks pass, release work pending.** Measure sustained frame time and memory on a physical iPhone during the corner proof. Add neighborhood audio and the train lighting and sound beat as the route expands. Verify HTTPS Home Screen installation, cold offline launch, update recovery, and save backup on an iPhone before release. | Device results for both orientations and installed offline use, including progress restored after a cold launch and an update. |
+
+**Phase gate.** The graybox pass records traversal feedback. Production visual approval for the existing route and the seven automated gates are still required before further final art or Zone 3. Keep the game’s architecture, story scope, and review order in the existing canon. Update this checklist as work is verified.
+
+**Release finish line.** Follow the [Episode 1 Definition of Done](../GAME_DESIGN.md#episode-1-definition-of-done) to close and ship the chapter. The [full-game finish milestone](../GAME_DESIGN.md#full-game-finish-milestone) records the scope decisions that are still open.
 
 ## Implemented
 
@@ -37,7 +59,7 @@ In the full sweep, the runtime matched the paint classification across all **1,8
 
 Create a virtual environment and install `pipeline/painted_geometry/requirements.txt`. Run `python pipeline/bake_painted_zones.py --check` to verify regeneration or `python pipeline/bake_painted_zones.py --output <directory>` to stage a candidate. Use `--write` to publish the masks, contacts, and navigation to the worktree, then regenerate the release manifest and rerun QA. The older 640×360 baker belongs to the prior prototype. Use the Three.js export contract for new zones.
 
-## Director review checklist
+## Existing painted build regression checklist
 
 1. Collect the redacted parcel and log its clue. The Post Office exit should unlock after the clue is logged.
 2. Walk around the parcel and packing tables and through the vestibule. Opaque furniture and frames should hide the appropriate portions of both characters, while the glass fades them.
