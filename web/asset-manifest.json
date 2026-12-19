@@ -1,5 +1,5 @@
 {
-  "buildVersion": "1b-opt2-1080p-v7",
+  "buildVersion": "2a-z2-opt2-1080p-v1",
   "core": [
     "./",
     "./index.html",
@@ -17,11 +17,15 @@
     "./assets/zones/z1_post_office/base.png",
     "./assets/zones/z1_post_office/depth16.png",
     "./assets/zones/z1_post_office/zone_meta.json",
+    "./assets/zones/z2_78th_77th_walk/base.png",
+    "./assets/zones/z2_78th_77th_walk/depth16.png",
+    "./assets/zones/z2_78th_77th_walk/zone_meta.json",
     "./assets/sprites/jusselia_iso8.png",
     "./assets/sprites/jusselia_iso8.json",
     "./assets/sprites/spencer_quad_iso8.png",
     "./assets/sprites/spencer_quad_iso8.json",
     "./data/dialogue/z1_post_office.json",
+    "./data/dialogue/z2_78th_77th_walk.json",
     "./data/documents/z1_redacted_records.json"
   ]
 }

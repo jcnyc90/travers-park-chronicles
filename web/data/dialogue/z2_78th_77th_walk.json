@@ -1,0 +1,97 @@
+{
+  "z2_julio_rivera_corner": {
+    "id": "z2_julio_rivera_corner",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Julio Rivera Corner — 78th Street and 37th Avenue. Every time I pass this sign, I think about how this neighborhood refused to stay quiet in 1990."
+      },
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "People organized right on these blocks when the city wouldn't listen. That's why these records matter so much."
+      }
+    ]
+  },
+  "z2_el_especialito": {
+    "id": "z2_el_especialito",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "A bright yellow El Especialito box stuffed with fresh weekly papers — community classifieds, tenant notices, and half of Roosevelt Avenue's news."
+      },
+      {
+        "speaker": "Spencer",
+        "emote": "bark",
+        "text": "*hopeful sniff* (No bacon inside, just warm newsprint and Queens morning air.)"
+      }
+    ]
+  },
+  "z2_ps69_school": {
+    "id": "z2_ps69_school",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Public School 69 — built in 1923, red brick and carved limestone. Morning recess hasn't started yet, so the yard is still peaceful."
+      }
+    ]
+  },
+  "z2_chhaya_rowhouse": {
+    "id": "z2_chhaya_rowhouse",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "37-43 77th Street — Chhaya Community Development Corp right inside the 1930 Historic District rowhouses. Housing counselors and tenant advocates work out of these blocks every day."
+      },
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "I always take the long way down 77th Street just for these stoops and the tree shade before hitting Roosevelt Avenue."
+      }
+    ]
+  },
+  "z2_tree_walk_bench": {
+    "id": "z2_tree_walk_bench",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Japanese zelkovas and London planetrees arching right over the concrete. Spencer could sit under this dappled light all morning."
+      },
+      {
+        "speaker": "Spencer",
+        "emote": "bark",
+        "text": "*happy tail wag* (Confirmed: best squirrel-watching bench in Jackson Heights.)"
+      }
+    ]
+  },
+  "z2_usps_mailbox": {
+    "id": "z2_usps_mailbox",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Classic blue USPS drop box outside the 78-02 steps. Five years of certified follow-up letters went into a slot just like this one."
+      }
+    ]
+  },
+  "z2_to_roosevelt_preview": {
+    "id": "z2_to_roosevelt_preview",
+    "nodes": [
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "Just south down 77th Street is Roosevelt Avenue and the elevated 7 train — where the sun disappears under the tracks and the lead points near 79-17."
+      },
+      {
+        "speaker": "Jusselia",
+        "emote": "none",
+        "text": "(Zone 3: Under the 7 Train is up next in Phase 2B! You can explore 78th/77th Street or head back up the Post Office steps anytime.)"
+      }
+    ]
+  }
+}
