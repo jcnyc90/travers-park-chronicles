@@ -4,13 +4,14 @@
  * fixed 1/60s World-Space simulation, Resident Evil Redacted Document Inspector, Clue Notebook,
  * 8-dir 360° HD sprites, and explicit disposeZone() memory unloading for iPhone Safari RAM safety.
  */
+import { StreetLife } from "./engine/streetLife.js";
 import { IsoCamera25D } from "./engine/isoCamera.js";
 import { WorldPhysics } from "./engine/worldPhysics.js";
 import { CompanionAI, vectorToIsoFacing } from "./engine/companionAI.js";
 import { Renderer25D } from "./engine/renderer25d.js";
 import { GAME_MODES, GameStateMachine } from "./engine/stateMachine.js";
 import {
-  createDefaultSave, loadSave, writeSave, exportSaveJson, exportSaveCode,
+  useReviewSlot, createDefaultSave, loadSave, writeSave, exportSaveJson, exportSaveCode,
   parseSaveInput, validateAndSanitizeSave, requestDurableStorage
 } from "./engine/saveSystem.js";
 import { AudioBus } from "./engine/audioBus.js";
@@ -91,6 +92,7 @@ async function boot() {
   const zoneTitleEl = document.getElementById("zone-title");
   const btnZoom = document.getElementById("btn-zoom");
   const btnClues = document.getElementById("btn-clues");
+  const mapModal = document.getElementById("map-modal");
   const btnDebug = document.getElementById("btn-debug");
   btnDebug.hidden = !qaEnabled;
   const btnInteract = document.getElementById("btn-interact");
@@ -116,8 +118,14 @@ async function boot() {
     notice.hidden = !message;
   }
   const episode = await readJson("./data/episode.json");
-  const validZones = new Set(episode.zones);
-  const initialZone = episode.startZone;
+  const requested = urlParams.get("review");
+  const review = requested && Object.hasOwn(episode.reviews || {}, requested) && episode.reviews[requested];
+  if (review) useReviewSlot(review);
+  const validZones = new Set(review ? [review] : episode.zones);
+  const initialZone = review || episode.startZone;
+  const guide = document.getElementById("btn-guide");
+  let street = null;
+  let destination = 0;
   const previewExits = new Set(episode.previewExits);
 
   // 1. Load persistent shared assets (documents + 8-dir HD character sprite sheets)
@@ -177,7 +185,8 @@ async function boot() {
 
   function updateClueBadge() {
     if (!saveState) return;
-    btnClues.textContent = `Clues (${saveState.clues.length})`;
+    btnClues.setAttribute("aria-label",street?.data.plan ? "Street plan" : "Open Clue Notebook");
+    btnClues.textContent = street?.data.plan ? "Plan" : `Clues (${saveState.clues.length})`;
   }
 
   async function fetchZoneBundle(zoneId) {
@@ -190,7 +199,8 @@ async function boot() {
     ]);
     if (meta.zoneId !== zoneId) throw new Error("Zone metadata does not match the requested zone");
     const signImg = meta.signLayer ? await fetchAsset(`${zoneBase}/${meta.signLayer.file}`).then((r) => r.blob()) : null;
-    return { meta, baseImg, depthImg, signImg, dlgs };
+    const npc = meta.street ? await readJson(`./data/npcs/${meta.street.npc}.json`) : null;
+    return { meta, baseImg, depthImg, signImg, dlgs, npc };
   }
 
   function stateAtSpawn(state, meta, nextPhysics, spawnId) {
@@ -224,12 +234,8 @@ async function boot() {
   }
 
   async function loadPlates(bundle) {
-    const [base, depth] = await Promise.all([loadPlate(bundle.baseImg), loadPlate(bundle.depthImg)]);
-    if ([base, depth].some((img) => img.naturalWidth !== bundle.meta.sceneW || img.naturalHeight !== bundle.meta.sceneH)) {
-      throw new Error("Zone image dimensions do not match its metadata");
-    }
-    const signs = bundle.signImg ? await loadPlate(bundle.signImg) : null;
-    renderer.loadZone(bundle.meta, base, depth, signs);
+    await renderer.loadZoneBlobs(bundle.meta, bundle, window.createImageBitmap
+      ? blob => createImageBitmap(blob) : loadPlate);
   }
 
   async function loadZone(zoneId, spawnId = "default", options = {}) {
@@ -254,6 +260,8 @@ async function boot() {
         ? validateAndSanitizeSave(imported || saveState, meta, nextPhysics, Boolean(imported))
         : stateAtSpawn(reset ? createDefaultSave(meta) : saveState, meta, nextPhysics, spawnId);
 
+      const nextStreet = meta.street ? new StreetLife(meta, nextPhysics, nextBundle.npc,
+        jusseliaImg, jusseliaMeta, nextState.clock.phase) : null;
       if (nextBundle !== previousBundle) {
         if (!previousBundle) telemetryLine.textContent = "Opening scene…";
         // Compressed plates are retained for recovery. Only one decoded zone is held by the renderer.
@@ -263,6 +271,12 @@ async function boot() {
       }
       if (!fromSave) nextState = await writeSave(nextState);
 
+      street = nextStreet;
+      guide.hidden = !street;
+      if (street) {
+        destination = 0;
+        guide.textContent = street.data.guide[0].label;
+      }
       zoneMeta = meta;
       activeBundle = nextBundle;
       dialogues = dlgs;
@@ -274,7 +288,7 @@ async function boot() {
       Object.assign(player, nextState.party.jusselia);
       Object.assign(spencer, nextState.party.spencer);
       companionAI.reset(player.u, player.v, player.z);
-      if (window.__TPC_QA__) Object.assign(window.__TPC_QA__, { zoneMeta, camera, physics });
+      if (window.__TPC_QA__) Object.assign(window.__TPC_QA__, { zoneMeta, camera, physics, street });
       updateClueBadge();
       resize();
       fsm.setMode(imported || reset ? previousMode : GAME_MODES.EXPLORE);
@@ -296,14 +310,13 @@ async function boot() {
     const rect = canvas.getBoundingClientRect();
     viewW = rect.width;
     viewH = rect.height;
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, zoneMeta.mobileAutoScale ? 3 : 2);
     const width = Math.floor(viewW * dpr);
     const height = Math.floor(viewH * dpr);
     if (canvas.width !== width) canvas.width = width;
     if (canvas.height !== height) canvas.height = height;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.imageSmoothingEnabled = zoneMeta.sceneW >= 1600;
-    if (ctx.imageSmoothingEnabled) ctx.imageSmoothingQuality = "high";
+    ctx.imageSmoothingEnabled = false;
     camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
     btnZoom.textContent = camera.getZoomLabel();
   }
@@ -394,7 +407,19 @@ async function boot() {
     fsm.setMode(GAME_MODES.DOCUMENT_INSPECT);
   }
 
+  function closeMap() {
+    mapModal.hidden = true;
+    fsm.setMode(GAME_MODES.EXPLORE);
+  }
+  document.getElementById("close-map").addEventListener("click",closeMap);
+
   function openClueNotebook() {
+    if (street?.data.plan) {
+      mapModal.querySelector("img").src = `./assets/zones/${zoneMeta.zoneId}/${street.data.plan}`;
+      mapModal.hidden = false;
+      fsm.setMode(GAME_MODES.INVENTORY);
+      return;
+    }
     clueList.innerHTML = "";
     if (saveState.clues.length === 0) {
       const li = document.createElement("li");
@@ -457,6 +482,11 @@ async function boot() {
     }
   }
 
+  function interactionTargets() {
+    const n = street?.neighbor;
+    return n ? [...zoneMeta.interactables,n] : zoneMeta.interactables;
+  }
+
   function handleAction() {
     unlockOnce();
     if (fsm.is(GAME_MODES.DIALOGUE)) {
@@ -466,7 +496,7 @@ async function boot() {
     if (!fsm.is(GAME_MODES.EXPLORE)) return;
     let closest = null;
     let bestD = Infinity;
-    for (const item of zoneMeta.interactables) {
+    for (const item of interactionTargets()) {
       const d = Math.hypot(player.u - item.u, player.v - item.v);
       if (d <= item.radiusMeters && d < bestD) {
         bestD = d;
@@ -536,6 +566,7 @@ async function boot() {
       e.preventDefault();
     }
     if (k === "escape") {
+      if (!mapModal.hidden) { closeMap(); return; }
       if (!saveModal.hidden) { saveModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
       if (!docModal.hidden) { docModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
       if (!clueModal.hidden) { clueModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
@@ -564,9 +595,9 @@ async function boot() {
     let hit = null;
     let nearest = Infinity;
     const defaultRadius = zoneMeta.sceneW >= 1600 ? 84 : zoneMeta.sceneW >= 1000 ? 56 : 28;
-    for (const item of zoneMeta.interactables) {
+    for (const item of interactionTargets()) {
       const target = item.tapTarget
-        || camera.worldToScene(item.u, item.v, physics.getElevation(item.approachU, item.approachV) + 0.6);
+        || camera.worldToScene(item.u, item.v, (item.z ?? physics.getElevation(item.approachU, item.approachV)) + 0.6);
       const distance = Math.hypot(sx - target.sx, sy - target.sy);
       const radius = item.tapTarget?.radiusPx ?? defaultRadius;
       const hitRadius = e.pointerType === "touch" ? Math.min(radius, 24 / camera.scale) : radius;
@@ -589,8 +620,8 @@ async function boot() {
       if (Math.hypot(player.u - hit.u, player.v - hit.v) <= hit.radiusMeters) {
         openDialogueById(hit.dialogueId);
       } else {
-        player.path = physics.findPath(player.u, player.v, hit.approachU, hit.approachV, player.radius);
-        player.pendingInteractable = hit;
+        player.path = physics.findPath(player.u, player.v, hit.approachU ?? hit.u, hit.approachV ?? hit.v, player.radius);
+        player.pendingInteractable = player.path.length ? hit : null;
       }
       return;
     }
@@ -672,6 +703,13 @@ async function boot() {
     openClueNotebook();
   });
   btnDebug.addEventListener("click", cycleDebug);
+  guide.addEventListener("click", () => {
+    if (!street || !fsm.is(GAME_MODES.EXPLORE)) return;
+    unlockOnce();
+    const goal = street.data.guide[destination];
+    player.pendingInteractable = null;
+    player.path = physics.findPath(player.u,player.v,goal.u,goal.v,player.radius);
+  });
   btnInteract.addEventListener("click", handleAction);
   btnMute.addEventListener("click", () => {
     unlockOnce();
@@ -758,6 +796,7 @@ async function boot() {
       return;
     }
 
+    street?.step(player,dt);
     let sxIn = 0, syIn = 0;
     if (keys.has("w") || keys.has("arrowup")) syIn -= 1;
     if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
@@ -785,7 +824,11 @@ async function boot() {
       player.z = res.z;
       player.moving = res.moved;
       player.facing = vectorToIsoFacing(duRaw, dvRaw);
-    } else if (player.path.length > 0) {
+    } else if (player.pendingInteractable && player.pendingInteractable === street?.neighbor
+      && street.neighbor.reacting) {
+      player.moving = false;
+      openDialogueById(street.neighbor.dialogueId);
+    } else if (player.path.length > 0 && !street?.waiting(player)) {
       const wp = player.path[0];
       const vu = wp.u - player.u;
       const vv = wp.v - player.v;
@@ -826,12 +869,22 @@ async function boot() {
       autosave();
     }
 
+    if (street) {
+      const goal = street.data.guide[destination];
+      if (Math.hypot(goal.u-player.u,goal.v-player.v)<.45) {
+        destination = 1-destination;
+        guide.textContent = street.data.guide[destination].label;
+      }
+      const status = street.status(player);
+      if (telemetryLine.textContent !== status) telemetryLine.textContent = status;
+      return;
+    }
     telemetryLine.textContent =
       `World (${player.u.toFixed(1)}m, ${player.v.toFixed(1)}m, z=${player.z.toFixed(2)}m) · Clues: ${saveState.clues.length}`;
   }
 
   function renderFrame() {
-    if (!zoneMeta || !camera) return;
+    if (!zoneMeta || !camera || fsm.is(GAME_MODES.TRANSITION)) return;
     const goal = player.path.at(-1);
     const tapTarget = goal
       ? camera.worldToScene(goal.u, goal.v, physics.getElevation(goal.u, goal.v))
@@ -852,6 +905,7 @@ async function boot() {
       },
     ];
 
+    if (street) actors.push(...street.actors());
     renderer.render(
       ctx, viewW, viewH,
       camera, actors, tapTarget, physics,
@@ -860,7 +914,7 @@ async function boot() {
   }
 
   if (qaEnabled) window.__TPC_QA__ = {
-    zoneMeta, camera, physics, renderer, companionAI, fsm, player, spencer,
+    zoneMeta, camera, physics, street, renderer, companionAI, fsm, player, spencer,
     loadZone,
     getSave: () => saveState,
     persistNow,
@@ -868,9 +922,9 @@ async function boot() {
     exportSaveCode: () => exportSaveCode(saveState),
     importSaveInput,
     setKeys: (arr) => { keys.clear(); for (const k of arr) keys.add(k); },
-    stepFixed: (frames) => {
+    stepFixed: (frames, draw = true) => {
       for (let i = 0; i < frames; i++) stepSimulation(FIXED_DT);
-      renderFrame();
+      if (draw) renderFrame();
     },
     teleportForVisualQA: (u, v) => {
       player.u = u; player.v = v; player.z = physics.getElevation(u, v);

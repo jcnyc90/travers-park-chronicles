@@ -5,7 +5,8 @@ import { WorldPhysics } from "../web/src/engine/worldPhysics.js";
 import { decodePngRGBA } from "./png.mjs";
 
 const read = (file) => JSON.parse(fs.readFileSync(new URL(`../web/${file}`, import.meta.url)));
-const { zones, startZone, documents, previewExits } = read("data/episode.json");
+const { zones, startZone, documents, previewExits, reviews } = read("data/episode.json");
+zones.push(...Object.values(reviews || {}));
 const manifest = read("asset-manifest.json");
 const metadata = new Map(zones.map((id) => [id, read(`assets/zones/${id}/zone_meta.json`)]));
 const docs = Object.assign({}, ...documents.map((id) => read(`data/documents/${id}.json`)));

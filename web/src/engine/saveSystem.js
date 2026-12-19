@@ -6,8 +6,14 @@
  */
 const DB_NAME = "tpc_saves_db";
 const STORE_NAME = "saves";
-const SLOT_KEY = "autosave";
-const LS_MIRROR_KEY = "tpc_save_schema_v1";
+let SLOT_KEY = "autosave";
+let LS_MIRROR_KEY = "tpc_save_schema_v1";
+// Called at boot, before opening either store. Review progress stays separate.
+export function useReviewSlot(id) {
+  SLOT_KEY = 'review:' + id;
+  LS_MIRROR_KEY = 'tpc_save_schema_v1:' + SLOT_KEY;
+}
+
 export const CURRENT_SCHEMA_VERSION = 1;
 
 export function createDefaultSave(zoneMeta) {

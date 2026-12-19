@@ -130,7 +130,8 @@ function verifyMovement(test) {
   }
 
   const item = qa.zoneMeta.interactables.find((it) => it.id === test.inspect);
-  place(item.approachU, item.approachV);
+  if (test.neighbor) place(qa.street.neighbor.u, qa.street.neighbor.v + 1.4);
+  else place(item.approachU, item.approachV);
   key("keydown", "e");
   const opened = qa.fsm.is("DIALOGUE");
   check(opened, "The inspection key did not open dialogue");
@@ -218,11 +219,11 @@ async function verifyMobileTouch(chrome, test) {
   })()`), `${test.id}: released drag kept moving or left a tap path`);
 }
 
-async function verifyScenes(web, cases) {
+async function verifyScenes(web, cases, query = "") {
   const { server, url, failed404s } = await startStaticServer(web);
   const chrome = await launchChromeCDP();
   try {
-    await chrome.send("Page.navigate", { url: url + "?qa=1" });
+    await chrome.send("Page.navigate", { url: url + "?qa=1" + query });
     await until(chrome, "Boolean(window.__TPC_QA__)");
 
     for (const test of cases) {
@@ -270,10 +271,10 @@ async function verifyScenes(web, cases) {
 }
 
 const phase = process.argv[2] || "all";
-assert(["all", "plain", "painted"].includes(phase), "Use all, plain, or painted");
+assert(["all", "plain", "painted", "corner"].includes(phase), "Use all, plain, painted or corner");
 fs.mkdirSync(out, { recursive: true });
 console.log(`Evidence directory: ${out}`);
-if (phase !== "painted") {
+if (phase === "all" || phase === "plain") {
   const temp = fs.mkdtempSync(path.join(tmpdir(), "tpc-foundation-"));
   try {
     const web = buildPlainMap(path.join(temp, "web"));
@@ -284,8 +285,14 @@ if (phase !== "painted") {
     fs.rmSync(temp, { recursive: true, force: true });
   }
 }
-if (phase !== "plain") {
+if (phase === "all" || phase === "painted") {
   await verifyScenes(path.join(root, "web"), painted);
   await testRecoveryAndOffline(paintedRoute);
   console.log("Painted-scene foundation regressions passed");
+}
+if (phase === "corner") {
+  await verifyScenes(path.join(root, "web"), [{
+    id: "z2_corner", open: [113, 10], touch: [111, 10], stairFrom: [129, 11],
+    stair: [131.375, 14.125], height: .56, ambient: true, neighbor: true,
+  }], "&review=corner");
 }

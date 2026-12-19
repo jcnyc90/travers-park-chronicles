@@ -1,5 +1,6 @@
 {
   "startZone": "z1_post_office",
+  "reviews": {"corner":"z2_corner"},
   "zones": [
     "z1_post_office",
     "z2_78th_77th_walk"

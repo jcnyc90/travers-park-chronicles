@@ -14,6 +14,7 @@ export class IsoCamera25D {
   }
 
   setZone(zoneMeta) {
+    this.mobileAutoScale = zoneMeta.mobileAutoScale;
     this.sceneW = zoneMeta.sceneW;
     this.sceneH = zoneMeta.sceneH;
     this.proj = { ...zoneMeta.projection };
@@ -28,7 +29,7 @@ export class IsoCamera25D {
   }
 
   getZoomLabel() {
-    return `${this.presets[this.presetIndex]} (${this.scale}×)`;
+    return `${this.presets[this.presetIndex]} (${Number(this.scale.toFixed(2))}×)`;
   }
 
   /**
@@ -43,10 +44,10 @@ export class IsoCamera25D {
 
     let target;
     if (isFHD) {
-      const autoBase = minDim < 500 ? 0.75 : minDim < 820 ? 0.75 : 1.0;
+      const autoBase = minDim < 820 ? (this.mobileAutoScale ?? 0.75) : 1.0;
       target = autoBase;
       if (mode === "Close") target = Math.min(1.75, autoBase + 0.5);
-      else if (mode === "Wide") target = Math.max(0.5, autoBase - 0.25);
+      else if (mode === "Wide") target = Math.max(this.mobileAutoScale ? 1 / dpr : 0.5, autoBase - 0.25);
     } else if (isHD) {
       const autoBase = minDim < 500 ? 1 : minDim < 820 ? 1 : 1.5;
       target = autoBase;
@@ -119,11 +120,16 @@ export class IsoCamera25D {
     return { u: flat.u, v: flat.v, z: 0 };
   }
 
+  _focusY(sy, viewH) {
+    // Give standing sprites headroom below the top controls on short screens.
+    return this.mobileAutoScale && viewH < 480 ? sy - viewH * 0.135 / this.scale : sy;
+  }
+
   snapToTarget(u, v, z, viewW, viewH, dpr = 1) {
     this.scale = this.computeIntegerScale(viewW, viewH, dpr);
     const pt = this.worldToScene(u, v, z);
     this.x = pt.sx;
-    this.y = pt.sy;
+    this.y = this._focusY(pt.sy, viewH);
     this._clamp(viewW, viewH);
   }
 
@@ -132,7 +138,7 @@ export class IsoCamera25D {
     const pt = this.worldToScene(u, v, z);
     const lerp = 1 - Math.exp(-9.0 * dt);
     this.x += (pt.sx - this.x) * lerp;
-    this.y += (pt.sy - this.y) * lerp;
+    this.y += (this._focusY(pt.sy, viewH) - this.y) * lerp;
     this._clamp(viewW, viewH);
   }
 

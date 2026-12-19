@@ -24,11 +24,13 @@ const files = new Set([
   ...listFiles("assets/sprites").filter((file) => /\.(png|json)$/.test(file)),
   ...episode.documents.map((id) => `data/documents/${id}.json`),
 ]);
-for (const id of episode.zones) {
+for (const id of [...episode.zones, ...Object.values(episode.reviews || {})]) {
   for (const file of ["base.png", "depth16.png", "zone_meta.json"]) {
     files.add(`assets/zones/${id}/${file}`);
   }
-  const { signLayer } = json(`assets/zones/${id}/zone_meta.json`);
+  const { signLayer, street } = json(`assets/zones/${id}/zone_meta.json`);
+  if (street?.plan) files.add(`assets/zones/${id}/${street.plan}`);
+  if (street?.npc) files.add(`data/npcs/${street.npc}.json`);
   if (signLayer) files.add(`assets/zones/${id}/${signLayer.file}`);
   files.add(`data/dialogue/${id}.json`);
 }

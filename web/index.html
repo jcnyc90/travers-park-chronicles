@@ -146,6 +146,9 @@
       z-index: 30;
       padding: max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
     }
+    #street-map { max-width: 100%; max-height: 100%; overflow: auto; touch-action: pan-x pan-y; }
+    #street-map img { display: block; width: clamp(1080px, 92vw, 1620px); }
+    #close-map { position: sticky; left: 0; top: 0; }
     .modal-backdrop[hidden] { display: none; }
     .modal-card {
       width: min(500px, 100%);
@@ -245,6 +248,7 @@
       <span id="telemetry-line">Loading game…</span>
     </div>
     <div class="controls-row" id="hud-controls">
+      <button class="hud-btn active" id="btn-guide" hidden></button>
       <button class="hud-btn" id="btn-zoom" aria-label="Cycle Zoom">Auto Crisp</button>
       <button class="hud-btn" id="btn-clues" aria-label="Open Clue Notebook">Clues (0)</button>
       <button class="hud-btn" id="btn-interact" aria-label="Inspect">Inspect</button>
@@ -254,6 +258,12 @@
     </div>
   </div>
 
+  <div class="modal-backdrop" id="map-modal" role="dialog" aria-label="Street plan" hidden>
+    <div id="street-map">
+      <button id="close-map" class="hud-btn">Back to street</button>
+      <img alt="Street plan and architectural estimates">
+    </div>
+  </div>
   <p id="game-notice" role="status" hidden></p>
   <div id="load-error" role="alert" hidden>
     <p></p>

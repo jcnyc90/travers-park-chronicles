@@ -1,0 +1,317 @@
+{
+  "desktop": {
+    "startPixels": 1570,
+    "out": [
+      {
+        "steps": 93,
+        "peak": 0.8287961229660624,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "minimumPixels": 1571,
+        "u": 124.97086226777142
+      },
+      {
+        "steps": 548,
+        "peak": 0.8287961229670409,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1577,
+        "u": 104.998469853176
+      },
+      {
+        "steps": 643,
+        "peak": 0.8287961229673819,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1567,
+        "u": 92.997704779764
+      },
+      {
+        "steps": 926,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1593,
+        "u": 84.98275337694372
+      },
+      {
+        "steps": 1082,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1400,
+        "u": 77.96425539177136
+      },
+      {
+        "steps": 1171,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1576,
+        "u": 74.19685622319398
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.700000000000273,
+      "plateBytes": 117325824,
+      "frameBytes": 5202736,
+      "canvasPixels": 1296000
+    },
+    "return": [
+      {
+        "steps": 694,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1518,
+        "u": 85.02425920091531
+      },
+      {
+        "steps": 1110,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1772,
+        "u": 103.00227441139248
+      },
+      {
+        "steps": 1617,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1759,
+        "u": 125.00898657197303
+      },
+      {
+        "steps": 1711,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1604,
+        "u": 129.03777442814197
+      }
+    ]
+  },
+  "portrait": {
+    "startPixels": 1570,
+    "out": [
+      {
+        "steps": 91,
+        "peak": 0.8287961229660624,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "minimumPixels": 1599,
+        "u": 124.97086226777142
+      },
+      {
+        "steps": 546,
+        "peak": 0.8287961229670409,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1398,
+        "u": 104.998469853176
+      },
+      {
+        "steps": 641,
+        "peak": 0.8287961229673819,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1595,
+        "u": 92.997704779764
+      },
+      {
+        "steps": 926,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1571,
+        "u": 84.98275337694372
+      },
+      {
+        "steps": 1081,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1566,
+        "u": 77.96425539177136
+      },
+      {
+        "steps": 1170,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1396,
+        "u": 74.19685622319398
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.799999999999955,
+      "plateBytes": 117325824,
+      "frameBytes": 2977264,
+      "canvasPixels": 2962440
+    },
+    "return": [
+      {
+        "steps": 694,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1592,
+        "u": 85.02425920091531
+      },
+      {
+        "steps": 1111,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1759,
+        "u": 103.00227441139248
+      },
+      {
+        "steps": 1618,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1679,
+        "u": 125.00898657197303
+      },
+      {
+        "steps": 1711,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1596,
+        "u": 129.03777442814197
+      }
+    ]
+  },
+  "landscape": {
+    "startPixels": 1570,
+    "out": [
+      {
+        "steps": 93,
+        "peak": 0.8287961229660624,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "minimumPixels": 1599,
+        "u": 124.97086226777142
+      },
+      {
+        "steps": 547,
+        "peak": 0.8287961229670409,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1398,
+        "u": 104.998469853176
+      },
+      {
+        "steps": 643,
+        "peak": 0.8287961229673819,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "minimumPixels": 1595,
+        "u": 92.997704779764
+      },
+      {
+        "steps": 926,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1571,
+        "u": 84.98275337694372
+      },
+      {
+        "steps": 1081,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1566,
+        "u": 77.96425539177136
+      },
+      {
+        "steps": 1171,
+        "peak": 0.8374627896341856,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1396,
+        "u": 74.19685622319398
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.700000000000273,
+      "plateBytes": 117325824,
+      "frameBytes": 2977264,
+      "canvasPixels": 2962440
+    },
+    "return": [
+      {
+        "steps": 693,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1592,
+        "u": 85.02425920091531
+      },
+      {
+        "steps": 1110,
+        "peak": 1.6159446489083307,
+        "reacted": false,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1759,
+        "u": 103.00227441139248
+      },
+      {
+        "steps": 1617,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": false,
+        "held": true,
+        "minimumPixels": 1679,
+        "u": 125.00898657197303
+      },
+      {
+        "steps": 1710,
+        "peak": 1.6159446489083307,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "minimumPixels": 1596,
+        "u": 129.03777442814197
+      }
+    ]
+  }
+}

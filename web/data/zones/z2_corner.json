@@ -1,0 +1,33 @@
+{
+  "zoneId": "z2_corner",
+  "displayName": "37 AV  ·  78 ST  /  Blockout",
+  "spawns": {
+    "default": {"u":129,"v":11,"facing":"nw"},
+    "spencer_default": {"u":129.74,"v":11,"facing":"nw"}
+  },
+  "mobileAutoScale": 0.5,
+  "exits": [],
+  "interactables": [],
+  "lighting": {"preset":"sunny_morning","triggers":[]},
+  "street": {
+    "npc": "morning_neighbor",
+    "plan": "plan.png",
+    "guide": [
+      {"label":"Cross 78 St","u":74,"v":9.6},
+      {"label":"Walk back","u":129,"v":11}
+    ],
+    "signal": {
+      "anchors":[{"u":90.598,"v":10.375},{"u":79.742,"v":9.918}],
+      "height":2.05,
+      "approachRadius":1.45,
+      "cycle":[
+        {"state":"stop","seconds":4,"label":"Wait"},
+        {"state":"walk","seconds":7,"label":"Walk"},
+        {"state":"clear","seconds":5,"label":"Finish crossing"}
+      ]
+    },
+    "hint":"Tap to walk or follow the route",
+    "frontage":"Post Office · Estimated steps",
+    "crossing":"78 St · Simulated signal"
+  }
+}

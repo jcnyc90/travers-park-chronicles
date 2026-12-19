@@ -2,7 +2,7 @@
 
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 
-**Status** · 7/7 automated gates passed for both existing painted zones. The Director confirmed the corrected 37th Avenue graybox worked on an iPhone. The production exterior still needs review, and installed offline testing on an iPhone remains pending.
+**Status** · 7/7 automated gates passed for the plain-to-painted regressions and the new Zone 2 Canvas2D corner review on December 19, 2026. The Director confirmed the corrected 37th Avenue graybox worked on an iPhone. The production exterior still needs review, and installed offline testing on an iPhone remains pending.
 
 ## Resume here
 
@@ -10,17 +10,19 @@ The active local branch is `codex/milestone-a` in the sibling `travers-park-chro
 
 **Latest playtest.** The Director reached 77th Street in the standalone Three.js graybox. On the corrected preview, they confirmed that the blockout worked and showed Jusselia and Spencer visible at the turn. The fixed camera, mapped route, and neighbor response have a playable proof. The colored blocks and outlines are placeholders. The graybox lives under [`tests/street_review/`](../tests/street_review/README.md). The current painted game is the separate Canvas2D build under `web/`.
 
-**Next milestone.** Prove one representative playable corner in the shipping Canvas2D runtime, from the Post Office frontage through the verified 78th Street crossing. Start by checking the geometry and unverified anchors against the block dossiers and dated references. Keep the first pass plain, then use the existing Jusselia and Spencer sprites and demonstrate one moving neighbor and one working signal on the same ground. Verify camera continuity, street accuracy, visibility, collision, and iPhone controls together. Follow the [exterior approval checks](DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) before final painting or expansion.
+**Current build.** Open [the corner review](corner/README.md) using `?review=corner` on the shipping game. Start on the Post Office sidewalk, choose **Cross 78 St**, then **Walk back**. Tap **Plan** for the source comparison. The opt-in review uses its own save slot. Normal story play still opens the painted game. The review ends at the school side of 78th Street.
+
+**Director review next.** Compare the [plan](../web/assets/zones/z2_corner/plan.png), [desktop](corner/desktop.png), [portrait](corner/portrait.png) and [landscape](corner/landscape.png) captures with the continuous walk. Follow the [exterior approval checks](DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval). Confirm the corner, controls and sightlines on a physical iPhone, resolve architectural estimates and review the remaining street to 77th before final paint or Zone 3. No new story zone has been started.
 
 ### Pending work in dependency order
 
 | System | Status and next tasks | Evidence required |
 | --- | --- | --- |
-| **Continuous outdoor world** | **Graybox proven, production work pending.** Bring the mapped corner into the shipping runtime. Preserve the exterior camera, current walk path, and Spencer’s state across any asset boundary. Choose asset packaging after profiling the representative street. | A continuous, two-way walk through the corner in the shipping runtime on desktop and iPhone. |
-| **Geography, buildings, and collision** | **Layout sourced, detailed placement pending.** Verify the Post Office entrance and façade, sign poles and blades, and curb and crossing details. Keep unresolved positions labeled. Derive artwork, NavGrid, and Depth16 from the approved geometry and projection. Work on this with the continuity proof. | A source-aligned plan and an in-game walk that agrees with the reviewed building scale, features, and walkable surfaces. |
-| **Street life** | **Behavior demonstrated in the fixture, production system pending.** Add data-driven pedestrian routes and responses. Demonstrate a neighbor who moves, reacts on approach, and resumes afterward, plus one working signal on a verified crossing. | Observe movement while standing still, a response on approach, and a return to routine after walking away. |
+| **Continuous outdoor world** | **Canvas2D round trip passed in Chrome.** One continuous bundle, no exterior transition. Camera, walk path and Spencer’s breadcrumbs persist. Confirm on device before choosing longer street packaging. | A continuous, two-way walk through the corner in the shipping runtime on desktop and iPhone. |
+| **Geography, buildings, and collision** | **Source comparison and plain export complete.** Three.js geometry supplies the 0.25 m NavGrid and Depth16. Verify the estimated door, steps, actual grade, sign supports, blades and marking limits in the [source notes](corner/README.md). | A source-aligned plan and an in-game walk that agrees with the reviewed building scale, features, and walkable surfaces. |
+| **Street life** | **Shipping runtime behavior passed in both directions.** A scheduled neighbor walks, greets, talks and resumes. The simulated signal holds tap and guided routes on approach. Review the timing and visibility in person. | Observe movement while standing still, a response on approach, and a return to routine after walking away. |
 | **Story and gameplay** | **Parcel clue and notebook work, Episode 1 loop pending.** After exterior approval, connect Zone 3 and the Zone 4 investigation. Finish key items, inventory and puzzle effects, one or two turn-based encounters, and the ending. | A fresh playthrough from parcel to ending, with the clue, item, and puzzle state surviving a reload. |
-| **Sound, lighting, and release** | **Existing offline engine checks pass, release work pending.** Measure sustained frame time and memory on a physical iPhone during the corner proof. Add neighborhood audio and the train lighting and sound beat as the route expands. Verify HTTPS Home Screen installation, cold offline launch, update recovery, and save backup on an iPhone before release. | Device results for both orientations and installed offline use, including progress restored after a cold launch and an update. |
+| **Sound, lighting, and release** | **Chrome offline tests and viewport profiles passed.** Measure sustained frame time and memory on a physical iPhone during the corner proof. Add neighborhood audio and the train lighting and sound beat as the route expands. Verify HTTPS Home Screen installation, cold offline launch, update recovery, and save backup on an iPhone before release. | Device results for both orientations and installed offline use, including progress restored after a cold launch and an update. |
 
 **Phase gate.** The graybox pass records traversal feedback. Production visual approval for the existing route and the seven automated gates are still required before further final art or Zone 3. Keep the game’s architecture, story scope, and review order in the existing canon. Update this checklist as work is verified.
 
@@ -48,6 +50,12 @@ Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_milestone_a_qa.mjs` from the 
 | 7. Live persistence, import, viewport checks, and release recovery | Pass | Pass |
 
 The live browser run includes a parcel and clue roundtrip, touch inspection, desktop and both mobile-sized HUDs, actor position and story phase restore, JSON and code import, failed import preservation, both portal directions, failure recovery, and installation and update behavior. Mobile viewport screenshots come from headless Chrome. The screenshots and marked plates accompany the visual review.
+
+### Corner verification
+
+Release `65493088201dde18811c` passed the same ordered workflow plus `tests/run_foundation_qa.mjs corner`, `tests/audit_corner.mjs` and `tests/run_corner_qa.mjs`. See [recorded camera, timing and actor checks](corner/corner-results.json). The independent geometry sweep matched the complete mask (IoU 1.000), with 103,131 probes across 4,911 walkable cells and zero unexpected occlusions. The 20 centre-foot overlaps matched projected solids. The real browser checked both directions, interaction, touch, signal stops and releases, both character sprites, save isolation, import, offline reload, HUD and errors.
+
+The desktop and 3× phone-sized Chrome runs sampled 180 frames each. Median frame intervals were 16.7 ms, with 95th percentiles of 16.7–16.8 ms. Decoded scene arrays took 111.9 MiB before output, browser or transient storage. These are short Mac browser samples. Physical Safari sustained memory, frame time, device controls, installed offline launch, update recovery and Director sign-off are still pending. The [Episode 1 release checklist](../GAME_DESIGN.md#episode-1-definition-of-done) remains open.
 
 ## Depth16 source and verification
 

@@ -22,6 +22,9 @@ const checks = [
   ["Zone 2 engine", "tests/run_z2_qa.mjs"],
   ["Painted browser route, controls, saves and HUD", "tests/run_qa.mjs", "--skip-recovery"],
   ["Gate 6 · all walkable cells", "tests/audit_depth16.mjs"],
+  ["Corner common engine checks", "tests/run_foundation_qa.mjs", "corner"],
+  ["Corner sources, routes and Depth16 sweep", "tests/audit_corner.mjs"],
+  ["Corner browser walk, signal, neighbor and persistence", "tests/run_corner_qa.mjs"],
 ];
 
 let failed = false;

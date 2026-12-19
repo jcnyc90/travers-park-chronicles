@@ -1,0 +1,6 @@
+{
+  "morning_hello":{
+    "dismissOnMove":true,
+    "nodes":[{"speaker":"Neighbor","text":"Morning, Spencer! Still taking your human for a walk?"}]
+  }
+}

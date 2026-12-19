@@ -18,37 +18,61 @@ export class Renderer25D {
     this.debugMode = 0; // 0 = Live, 1 = NavGrid Walk/Elev, 2 = Depth16
   }
 
-  /** Load decoded PNG images into flat typed arrays, disposing any prior zone first */
-  loadZone(zoneMeta, baseImg, depthImg, signImg = null) {
+  // Decode plates sequentially. A small scratch strip avoids a second
+  // scene-sized backing store, particularly during mobile transitions.
+  async loadZoneBlobs(zoneMeta, bundle, decode) {
     this.disposeZone();
     this.w = zoneMeta.sceneW;
     this.h = zoneMeta.sceneH;
     this.zone = zoneMeta;
-
-    this.frameCanvas.width = this.w;
-    this.frameCanvas.height = this.h;
-    this.frameCtx.imageSmoothingEnabled = false;
-
-    // Decode base.png once into Uint32Array
     const tmp = document.createElement("canvas");
     tmp.width = this.w;
-    tmp.height = this.h;
-    const tctx = tmp.getContext("2d", { willReadFrequently: true });
-    tctx.imageSmoothingEnabled = false;
-    tctx.drawImage(baseImg, 0, 0, this.w, this.h);
-    if (signImg) tctx.drawImage(signImg, zoneMeta.signLayer.x, zoneMeta.signLayer.y);
-    const baseData = tctx.getImageData(0, 0, this.w, this.h);
-    this.baseU32 = new Uint32Array(baseData.data.buffer);
+    tmp.height = Math.min(this.h, 128);
+    const ctx = tmp.getContext("2d", { willReadFrequently: true });
+    const read = async (blob, sign = null) => {
+      const img = await decode(blob);
+      try {
+        if (img.width !== this.w || img.height !== this.h) throw new Error("Plate size mismatch");
+        const bytes = new Uint8ClampedArray(this.w * this.h * 4);
+        for (let y = 0; y < this.h; y += tmp.height) {
+          const h = Math.min(this.h - y, tmp.height);
+          ctx.clearRect(0, 0, this.w, h);
+          ctx.drawImage(img, 0, y, this.w, h, 0, 0, this.w, h);
+          if (sign) ctx.drawImage(sign, zoneMeta.signLayer.x, zoneMeta.signLayer.y - y);
+          bytes.set(ctx.getImageData(0, 0, this.w, h).data, y * this.w * 4);
+        }
+        return bytes;
+      } finally { img.close?.(); }
+    };
+    const sign = bundle.signImg ? await decode(bundle.signImg) : null;
+    try {
+      this.baseU32 = new Uint32Array((await read(bundle.baseImg, sign)).buffer);
+      this.depthBytes = await read(bundle.depthImg);
+    } finally {
+      sign?.close?.();
+      tmp.width = tmp.height = 0;
+    }
+  }
 
-    // Decode depth16.png once into Uint8ClampedArray
-    tctx.clearRect(0, 0, this.w, this.h);
-    tctx.drawImage(depthImg, 0, 0, this.w, this.h);
-    this.depthBytes = tctx.getImageData(0, 0, this.w, this.h).data;
-    tmp.width = tmp.height = 0;
-
-    // Pre-allocate reusable output ImageData
-    this.frameImg = this.frameCtx.createImageData(this.w, this.h);
-    this.frameU32 = new Uint32Array(this.frameImg.data.buffer);
+  // One reusable viewport window. Crossing its bounds never reloads
+  // assets or changes camera, path, or simulation state.
+  _prepareFrame(camera, viewW, viewH) {
+    const w = Math.min(this.w, Math.ceil(viewW / camera.scale) + 2);
+    const h = Math.min(this.h, Math.ceil(viewH / camera.scale) + 2);
+    if (this.frameCanvas.width !== w || this.frameCanvas.height !== h) {
+      this.frameCanvas.width = w;
+      this.frameCanvas.height = h;
+      this.frameImg = this.frameCtx.createImageData(w, h);
+      this.frameU32 = new Uint32Array(this.frameImg.data.buffer);
+    }
+    this.left = Math.max(0, Math.min(this.w - w, Math.floor(camera.x - w / 2)));
+    this.top = Math.max(0, Math.min(this.h - h, Math.floor(camera.y - h / 2)));
+    this.stride = w;
+    this.bottom = this.top + h;
+    for (let y = 0; y < h; y++) {
+      const i = (this.top + y) * this.w + this.left;
+      this.frameU32.set(this.baseU32.subarray(i, i + w), y * w);
+    }
   }
 
   disposeZone() {
@@ -81,10 +105,8 @@ export class Renderer25D {
 
   /** Render complete logical 2.5D frame and blit with crisp integer pixel scaling onto viewport */
   render(viewportCtx, viewW, viewH, camera, actors, tapTarget, physics, lightingPreset = "sunny_morning") {
-    if (!this.baseU32 || !this.frameU32) return;
-
-    // 1. Copy base plate in one fast typed-array memcpy
-    this.frameU32.set(this.baseU32);
+    if (!this.baseU32 || !this.depthBytes) return;
+    this._prepareFrame(camera, viewW, viewH);
 
     // 2. Sort actors back-to-front by World (u + v)
     const outlineSoft = this.zone.softOcclusionOutline === true;
@@ -98,7 +120,7 @@ export class Renderer25D {
       const actorD = Renderer25D.actorDepth16(actor.u, actor.v);
 
       // Soft dark contact shadow on ground surface (only where not occluded)
-      this._blitShadowEllipse(footX, footY, actor.shadowRx || 6, actor.shadowRy || 3, actorD);
+      if (!actor.noShadow) this._blitShadowEllipse(footX, footY, actor.shadowRx || 6, actor.shadowRy || 3, actorD);
 
       const frame = actor.spriteFrame;
       if (!frame) continue;
@@ -110,12 +132,12 @@ export class Renderer25D {
 
       for (let sy = 0; sy < sh; sy++) {
         const wy = drawY + sy;
-        if (wy < 0 || wy >= this.h) continue;
-        const rowOff = wy * this.w;
+        if (wy < this.top || wy >= this.bottom) continue;
+        const rowOff = (wy - this.top) * this.stride - this.left;
         const sRowOff = sy * sw;
         for (let sx = 0; sx < sw; sx++) {
           const wx = drawX + sx;
-          if (wx < 0 || wx >= this.w) continue;
+          if (wx < this.left || wx >= this.left + this.stride) continue;
           const px = srcU32[sRowOff + sx];
           const a = px >>> 24;
           const edge = outlineSoft && a < 96
@@ -168,15 +190,15 @@ export class Renderer25D {
     viewportCtx.fillStyle = "#14111b";
     viewportCtx.fillRect(0, 0, viewW, viewH);
 
-    const topLeft = camera.sceneToScreen(0, 0, viewW, viewH);
-    viewportCtx.imageSmoothingEnabled = this.w >= 1600;
-    if (viewportCtx.imageSmoothingEnabled) viewportCtx.imageSmoothingQuality = "high";
+    const topLeft = camera.sceneToScreen(this.left, this.top, viewW, viewH);
+    viewportCtx.imageSmoothingEnabled = false;
+    const transform = viewportCtx.getTransform();
     viewportCtx.drawImage(
       this.frameCanvas,
-      Math.round(topLeft.x),
-      Math.round(topLeft.y),
-      Math.round(this.w * camera.scale),
-      Math.round(this.h * camera.scale)
+      Math.round(topLeft.x * transform.a) / transform.a,
+      Math.round(topLeft.y * transform.d) / transform.d,
+      this.stride * camera.scale,
+      this.frameCanvas.height * camera.scale
     );
 
     if (tapTarget) {
@@ -202,13 +224,13 @@ export class Renderer25D {
   _blitShadowEllipse(cx, cy, rx, ry, actorD) {
     for (let dy = -ry; dy <= ry; dy++) {
       const wy = cy + dy;
-      if (wy < 0 || wy >= this.h) continue;
+      if (wy < this.top || wy >= this.bottom) continue;
       for (let dx = -rx; dx <= rx; dx++) {
         const wx = cx + dx;
-        if (wx < 0 || wx >= this.w) continue;
+        if (wx < this.left || wx >= this.left + this.stride) continue;
         if ((dx * dx) / (rx * rx) + (dy * dy) / (ry * ry) > 1) continue;
         if (this.sampleDepthOcclusion(wx, wy, actorD) !== 0) continue;
-        const idx = wy * this.w + wx;
+        const idx = (wy - this.top) * this.stride + wx - this.left;
         const dst = this.frameU32[idx];
         const r = ((dst & 255) * 170) >> 8;
         const g = (((dst >>> 8) & 255) * 165) >> 8;
@@ -226,21 +248,23 @@ export class Renderer25D {
         const z = physics.getCellElevation(c, r);
         const sp = camera.worldToScene(pt.u, pt.v, z);
         this.frameCtx.fillStyle = z > 0.05 ? "rgba(255, 200, 80, 0.55)" : "rgba(80, 230, 160, 0.42)";
-        this.frameCtx.fillRect(Math.round(sp.sx) - 1, Math.round(sp.sy) - 1, 2, 2);
+        this.frameCtx.fillRect(Math.round(sp.sx) - this.left - 1, Math.round(sp.sy) - this.top - 1, 2, 2);
       }
     }
   }
 
   _drawDepthDebug() {
-    const img = this.frameCtx.getImageData(0, 0, this.w, this.h);
+    const img = this.frameCtx.getImageData(0, 0, this.stride, this.frameCanvas.height);
     const dst = img.data;
-    for (let i = 0; i < this.depthBytes.length; i += 4) {
+    for (let j = 0; j < dst.length; j += 4) {
+      const row = Math.floor(j / (4 * this.stride));
+      const i = j + 4 * (this.left + this.top * this.w + row * (this.w - this.stride));
       if (this.depthBytes[i + 3] < 128) continue;
       const isSoft = this.depthBytes[i + 1] === 128;
-      dst[i] = isSoft ? 80 : 230;
-      dst[i + 1] = isSoft ? 220 : 90;
-      dst[i + 2] = isSoft ? 180 : 120;
-      dst[i + 3] = 255;
+      dst[j] = isSoft ? 80 : 230;
+      dst[j + 1] = isSoft ? 220 : 90;
+      dst[j + 2] = isSoft ? 180 : 120;
+      dst[j + 3] = 255;
     }
     this.frameCtx.putImageData(img, 0, 0);
   }
