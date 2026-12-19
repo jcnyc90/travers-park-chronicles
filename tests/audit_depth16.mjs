@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { tmpdir } from "node:os";
@@ -16,44 +17,102 @@ let incomplete = false;
 
 function verifyReference(id, zone, renderer, depth, samples) {
   const root = new URL(`./fixtures/zone_geometry/${id}/`, import.meta.url);
-  const metaFile = new URL("zone_meta.json", root);
-  const depthFile = new URL("depth16.png", root);
-  if (!fs.existsSync(metaFile) || !fs.existsSync(depthFile)) {
-    return { status: "BLOCKED", reason: "Independent geometry and foreground references are missing" };
+  const reference = JSON.parse(fs.readFileSync(new URL("paint-reference.json", root), "utf8"));
+  const foreground = decodePngRGBA(new URL("foreground.png", root));
+  const contacts = decodePngRGBA(new URL("contacts.png", root));
+  const source = JSON.parse(fs.readFileSync(new URL(`../pipeline/painted_geometry/${id}/walkable-source.json`, import.meta.url), "utf8"));
+  const paint = fs.readFileSync(new URL(`assets/zones/${id}/base.png`, web));
+  assert.equal(createHash("sha256").update(paint).digest("hex"), reference.baseDigest, `${id}: paint changed since extraction`);
+  for (const key of ["projection", "worldBounds"]) assert.deepEqual(zone[key], source[key], `${id}: ${key} drift`);
+  const { walkable, ...terrain } = zone.navGrid;
+  const { walkable: sourceWalkable, ...sourceTerrain } = source.navGrid;
+  assert.deepEqual(terrain, sourceTerrain, `${id}: source stairs or elevation changed`);
+  for (const layer of [foreground, contacts]) {
+    assert.equal(layer.w, depth.w);
+    assert.equal(layer.h, depth.h);
   }
-  const reference = JSON.parse(fs.readFileSync(metaFile, "utf8"));
-  for (const key of ["projection", "worldBounds", "navGrid"]) {
-    assert.deepEqual(zone[key], reference[key], `${id}: ${key} differs from reference geometry`);
-  }
-  const expected = decodePngRGBA(depthFile);
-  assert.equal(depth.w, expected.w);
-  assert.equal(depth.h, expected.h);
 
+  const expected = new Uint8ClampedArray(depth.rgba.length);
+  const marked = new Set();
+  const occupied = new Set();
   let union = 0;
   let intersection = 0;
-  for (let i = 3; i < depth.rgba.length; i += 4) {
-    const a = depth.rgba[i] >= 128;
-    const b = expected.rgba[i] >= 128;
-    union += Number(a || b);
-    intersection += Number(a && b);
+  let pixelErrors = 0;
+  for (let i = 0; i < expected.length; i += 4) {
+    const prop = foreground.rgba[i];
+    const contact = contacts.rgba[i];
+    const tag = foreground.rgba[i + 1];
+    const alpha = foreground.rgba[i + 3];
+    const visible = depth.rgba[i + 3] === 255;
+    assert(alpha === 0 || alpha === 255, `${id}: foreground mask alpha is invalid`);
+    if (prop) {
+      const spec = reference.props[prop - 1];
+      assert(spec && alpha === 255 && (tag === 0 || tag === 128), `${id}: invalid foreground classification`);
+      marked.add(prop);
+      expected[i] = spec.depth >> 8;
+      expected[i + 1] = tag;
+      expected[i + 2] = spec.depth & 255;
+      expected[i + 3] = 255;
+    } else {
+      assert.equal(alpha, 0, `${id}: occluder pixel lacks a prop ID`);
+    }
+    if (contact) {
+      assert(reference.props[contact - 1]?.contact, `${id}: invalid visible contact classification`);
+      occupied.add(contact);
+    }
+    union += Number(visible || prop > 0);
+    intersection += Number(visible && prop > 0);
+    if (expected[i] !== depth.rgba[i] || expected[i + 1] !== depth.rgba[i + 1]
+      || expected[i + 2] !== depth.rgba[i + 2] || expected[i + 3] !== depth.rgba[i + 3]) {
+      pixelErrors++;
+    }
   }
-  assert(union > 0 && intersection / union >= 0.99, `${id}: foreground silhouette IoU below 0.99`);
-  const referenceRenderer = Object.assign(Object.create(Renderer25D.prototype), {
-    w: expected.w, h: expected.h, depthBytes: expected.rgba,
-  });
+  assert.equal(marked.size, reference.props.length, `${id}: a foreground prop has no silhouette`);
+  assert.equal(occupied.size, reference.props.filter((prop) => prop.contact).length, `${id}: a ground prop has no contact outline`);
+  const silhouetteIoU = intersection / union;
+  assert(silhouetteIoU >= 0.99, `${id}: foreground silhouette IoU below 0.99`);
+  assert.equal(pixelErrors, 0, `${id}: unexpected Depth16 pixels relative to paint extraction`);
+
+  for (const [x, y] of reference.floorChecks) {
+    assert.equal(depth.rgba[(y * depth.w + x) * 4 + 3], 0, `${id}: floor pixel occludes at (${x}, ${y})`);
+  }
+
+  const camera = new IsoCamera25D(zone);
+  const physics = new WorldPhysics(zone);
+  let checkedContacts = 0;
+  for (let n = 0; n < sourceWalkable.length; n++) {
+    const point = physics.cellToWorld(n % terrain.cols, Math.floor(n / terrain.cols));
+    const projected = camera.worldToScene(point.u, point.v, terrain.floorZ[n]);
+    const x = Math.round(projected.sx);
+    const y = Math.round(projected.sy);
+    const covered = x >= 0 && y >= 0 && x < depth.w && y < depth.h && contacts.rgba[(y * depth.w + x) * 4] !== 0;
+    const wantWalkable = sourceWalkable[n] && !covered ? 1 : 0;
+    if (covered) checkedContacts++;
+    assert.equal(walkable[n], wantWalkable, `${id}: projected prop contact does not match nav cell ${n}`);
+  }
+
   let mismatches = 0;
   for (const {u, v, x, y} of samples) {
     const d = Renderer25D.actorDepth16(u, v);
     for (const offset of [0, -12, -24, -36, -48, -60, -72]) {
       for (const dx of [-8, 0, 8]) {
-        const actual = renderer.sampleDepthOcclusion(x + dx, y + offset, d);
-        const target = referenceRenderer.sampleDepthOcclusion(x + dx, y + offset, d);
+        const px = x + dx;
+        const py = y + offset;
+        const actual = renderer.sampleDepthOcclusion(px, py, d);
+        let target = 0;
+        if (px >= 0 && py >= 0 && px < depth.w && py < depth.h) {
+          const i = (py * depth.w + px) * 4;
+          const prop = foreground.rgba[i];
+          if (prop && reference.props[prop - 1].depth > d) {
+            target = foreground.rgba[i + 1] === 128 ? 2 : 1;
+          }
+        }
         if (actual !== target) mismatches++;
       }
     }
   }
-  assert.equal(mismatches, 0, `${id}: occlusion differs from reference at walkable cells`);
-  return {status: "PASS", silhouetteIoU: intersection / union};
+  assert.equal(mismatches, 0, `${id}: occlusion differs from paint classification at walkable cells`);
+  return {status: "PASS", silhouetteIoU, checkedContacts, walkableSamples: samples.length * 21};
 }
 
 function mark(image, x, y, color) {
@@ -112,7 +171,7 @@ for (const id of zones) {
     assert.equal(counts.outside, 0, `${id}: walkable floor projects outside the scene`);
     result = verifyReference(id, zone, renderer, depth, samples);
   } catch (error) {
-    result = {status: "FAIL", reason: error.message};
+    result = {status: error.code === "ENOENT" ? "BLOCKED" : "FAIL", reason: error.message};
   }
   if (result.status !== "PASS") incomplete = true;
   report[id] = {result, counts, overlapping};

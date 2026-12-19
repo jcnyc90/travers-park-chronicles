@@ -1,0 +1,52 @@
+{
+  "source": "Flat paint, perimeter segmentation and visible ground-contact outlines",
+  "baseDigest": "4ed0fbbc4f3abf054958d6049ee4ee33f6a96045e6b2e32e196fcd59b9744859",
+  "props": [
+    {
+      "id": "vestibule",
+      "depth": 1349,
+      "contact": false
+    },
+    {
+      "id": "parcel_table",
+      "depth": 1342,
+      "contact": true
+    },
+    {
+      "id": "cart",
+      "depth": 1353,
+      "contact": true
+    },
+    {
+      "id": "packing_table",
+      "depth": 1285,
+      "contact": true
+    }
+  ],
+  "floorChecks": [
+    [
+      1106,
+      953
+    ],
+    [
+      1084,
+      966
+    ],
+    [
+      1145,
+      936
+    ],
+    [
+      993,
+      925
+    ],
+    [
+      948,
+      721
+    ],
+    [
+      1083,
+      500
+    ]
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "source": "Flat paint, perimeter segmentation and visible ground-contact outlines",
+  "baseDigest": "053537cce25a95c2e99d2e05d7bd512c478f092e6e305cff5c91b103f36ff4d4",
+  "props": [
+    {
+      "id": "near_crown",
+      "depth": 1344,
+      "contact": false
+    },
+    {
+      "id": "left_crown",
+      "depth": 1251,
+      "contact": false
+    },
+    {
+      "id": "center_crown",
+      "depth": 1349,
+      "contact": false
+    },
+    {
+      "id": "right_crown",
+      "depth": 1248,
+      "contact": false
+    },
+    {
+      "id": "near_tree",
+      "depth": 1339,
+      "contact": true
+    },
+    {
+      "id": "left_tree",
+      "depth": 1246,
+      "contact": true
+    },
+    {
+      "id": "center_tree",
+      "depth": 1344,
+      "contact": true
+    },
+    {
+      "id": "right_tree",
+      "depth": 1243,
+      "contact": true
+    },
+    {
+      "id": "bench",
+      "depth": 1298,
+      "contact": true
+    },
+    {
+      "id": "hydrant",
+      "depth": 1320,
+      "contact": true
+    },
+    {
+      "id": "street_sign",
+      "depth": 1374,
+      "contact": true
+    },
+    {
+      "id": "street_sign_77",
+      "depth": 1277,
+      "contact": true
+    },
+    {
+      "id": "mailbox",
+      "depth": 1312,
+      "contact": true
+    },
+    {
+      "id": "newsbox",
+      "depth": 1368,
+      "contact": true
+    },
+    {
+      "id": "bin",
+      "depth": 1365,
+      "contact": true
+    }
+  ],
+  "floorChecks": [
+    [
+      201,
+      440
+    ],
+    [
+      621,
+      636
+    ],
+    [
+      866,
+      757
+    ],
+    [
+      1052,
+      710
+    ],
+    [
+      1485,
+      544
+    ],
+    [
+      1631,
+      583
+    ],
+    [
+      1277,
+      640
+    ]
+  ]
+}

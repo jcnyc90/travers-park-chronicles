@@ -400,6 +400,28 @@ async function main() {
       }
     }
 
+    // Capture the street canopy through the actual canvas compositor.
+    await chrome.setViewport(1440, 900, 1, false);
+    const canopy = await chrome.evalJS(`(() => {
+      const qa = window.__TPC_QA__;
+      qa.teleportForVisualQA(7.6, 11.4);
+      const {sx, sy} = qa.camera.worldToScene(qa.player.u, qa.player.v, qa.player.z);
+      const depth = qa.renderer.constructor.actorDepth16(qa.player.u, qa.player.v);
+      Object.assign(qa.spencer, {u: 7.15, v: 11.4, z: qa.physics.getElevation(7.15, 11.4)});
+      qa.companionAI.reset(qa.player.u, qa.player.v, qa.player.z);
+      qa.stepFixed(1);
+      return qa.renderer.sampleDepthOcclusion(Math.round(sx), Math.round(sy) - 68, depth);
+    })()`);
+    assert(canopy === 2, "Live Tree Walk canopy did not select soft fade");
+    await chrome.screenshot(path.join(OUT_DIR, "live_desktop_tree_canopy.png"));
+    await chrome.evalJS(`(() => {
+      const qa = window.__TPC_QA__;
+      qa.teleportForVisualQA(11.7, 11.2);
+      Object.assign(qa.spencer, {u: 12.15, v: 11.2, z: qa.physics.getElevation(12.15, 11.2)});
+      qa.companionAI.reset(qa.player.u, qa.player.v, qa.player.z);
+      return true;
+    })()`);
+
     const checkpoint = await chrome.evalJS(`(async () => {
       const qa = window.__TPC_QA__;
       qa.getSave().clock.phase = "moody_grey";

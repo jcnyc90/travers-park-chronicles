@@ -2,7 +2,7 @@
 
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 
-**Status** · Implementation checkpoint. Six automated gates passed for both zones in the local suite. Gate 6 requires matching geometry and silhouette evidence. The build is pending Director review and real iPhone verification.
+**Status** · 7/7 automated gates pass for both zones. Ready for the Director’s visual review. Physical iPhone verification remains open.
 
 ## Implemented
 
@@ -22,15 +22,26 @@ Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_milestone_a_qa.mjs` from the 
 | 3. Route reachability | Pass | Pass |
 | 4. Fixed-step wall and elevation checks | Pass | Pass |
 | 5. Spencer follow, stairs, and portal arrival | Pass | Pass |
-| 6. Full Depth16 and silhouette proof | Blocked | Blocked |
+| 6. Full Depth16 and silhouette proof | Pass | Pass |
 | 7. Live persistence, import, viewport checks, and release recovery | Pass | Pass |
 
-The live browser run includes a parcel and clue roundtrip, touch inspection, desktop and both mobile-sized HUDs, actor position and story phase restore, JSON and code import, failed import preservation, both portal directions, failure recovery, and installation and update behavior. Mobile viewport screenshots come from headless Chrome. The screenshots and marked plates are engineering evidence for the current checkpoint.
+The live browser run includes a parcel and clue roundtrip, touch inspection, desktop and both mobile-sized HUDs, actor position and story phase restore, JSON and code import, failed import preservation, both portal directions, failure recovery, and installation and update behavior. Mobile viewport screenshots come from headless Chrome. The screenshots and marked plates accompany the visual review.
 
-## What remains for Gate 6
+## Depth16 source and verification
 
-The sweep covered all **1,856** walkable Post Office cells and **4,809** walkable Tree Walk cells. The current Depth16 files mark **258** and **117** of those projected feet as solidly occluded, respectively. These are **overlap candidates**, including legitimate foreground overlap. The marker maps use pink for solid foot overlap, blue for soft foot overlap, and gold for body-only overlap. The maps are derived from the runtime masks and cannot independently prove that the masks match the paint.
+The existing paintings supplied the foreground and ground-contact evidence. The previous Depth16 data supplied initial object locations and established depth order. The extraction refines the perimeter from painted colors, isolates connected foliage, and records visible contacts separately from the full silhouettes. The checked-in references record the paint digest, silhouettes, contact masks, and labeled open-floor samples. The existing zone projection and authored elevation calibrate the flat images. Depth order in hidden 3D space is an interpretation of the artwork.
 
-The tracked Post Office graybox and bakers belong to the earlier 640×360 pipeline. The shipped plates are 1920×1080, and the current bundles lack matching independent scene geometry or extracted silhouette and footprint references. Restore the matching Three.js authoring sources and export references, or extract exact silhouettes and footprints from the current approved plates under the repository art contract. The QA runner looks for independently produced `zone_meta.json` and `depth16.png` under `tests/fixtures/zone_geometry/<zone_id>/`. Record their provenance with the references. It checks projection and nav agreement, silhouette overlap, and whether occlusion across each walkable cell matches the independent reference.
+In the full sweep, the runtime matched the paint classification across all **1,853** walkable Post Office cells and **4,722** walkable Tree Walk cells, with 21 checks per cell. Projected prop contacts are checked separately against the world-space grid. The Roosevelt preview moved to adjacent open sidewalk after the tree pit was marked blocked.
 
-Finish the reproducible export and the remaining canon reconciliation with that evidence. The older baker overwrites the approved paint and shared manifest if run directly. The current runtime and reference checks use the scale and soft fade in the latest signed-off decision. Zone 3 is gated on the full two-zone pass and the Director's visual approval.
+### Rebuild the existing painted zones
+
+Create a virtual environment and install `pipeline/painted_geometry/requirements.txt`. Run `python pipeline/bake_painted_zones.py --check` to verify regeneration or `python pipeline/bake_painted_zones.py --output <directory>` to stage a candidate. Use `--write` to publish the masks, contacts, and navigation to the worktree, then regenerate the release manifest and rerun QA. The older 640×360 baker belongs to the prior prototype. Use the Three.js export contract for new zones.
+
+## Director review checklist
+
+1. Collect the redacted parcel and log its clue. The Post Office exit should unlock after the clue is logged.
+2. Walk around the parcel and packing tables and through the vestibule. Opaque furniture and frames should hide the appropriate portions of both characters, while the glass fades them.
+3. On the Tree Walk, cross behind the leaves and beside the trunk, bench, and street furniture. Leaves should soften the sprite. Trunks should stay solid, and open sidewalk should never swallow a foot or body.
+4. Return to the Post Office with Spencer, save, and reload. Both actors should resume on valid ground and the clue should remain logged.
+
+During review, ignore the Roosevelt route preview dialogue and the debug button shown in QA captures. The local review build hides debug controls. Zone 3 begins after Director approval.

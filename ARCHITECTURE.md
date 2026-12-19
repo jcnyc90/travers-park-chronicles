@@ -71,10 +71,10 @@ All PNGs must be lossless (`imageSmoothingEnabled = false`, zero JPEG ringing):
 - `depth16.png` — Lossless RGBA occluder buffer:
   - `A = 255`: vertical occluder (walls, counters, railings, tree trunks, canopies); `A = 0`: floors, stairs, rugs (zero foot clipping).
   - `D = R * 256 + B` (`uint16`, up to `65,535px`, zero overflow on multi-story zones).
-  - `G = 0`: solid hard occlusion; `G = 128`: overhead canopy / awning / 7-train trestle (`2×2` Bayer X-Ray silhouette).
+  - `G = 0`: solid hard occlusion; `G = 128`: overhead canopy / awning / 7-train trestle or glazing (42% sprite opacity per §1).
 - `water.png` *(optional)* — `pixel-water-and-25d-layers` channel contract (`R` water type, `G` shoreline SDF, `B` obstacle distance), stepped at `7 FPS` (or `3 FPS` calm puddles).
 - `zone_meta.json` — Camera projection constants, `0.25m` World NavGrid, spawns, exits, interactables, NPC anchors, and lighting preset.
-- **Route A 2.5D Trees:** Keep trees out of 3D grayboxes (`canopy_px == 0`); leave empty stone tree pits in `base.png` and render `1:1` 2.5D tree sprites sorted by trunk `(u, v)` with `2×2` Bayer X-Ray canopies.
+- **Route A 2.5D Trees:** Keep trees out of 3D grayboxes (`canopy_px == 0`); leave empty stone tree pits in `base.png` and render `1:1` 2.5D tree sprites sorted by trunk `(u, v)` with 42% soft-fade canopies.
 
 ### Runtime Rendering Performance Rules
 - **Zero Per-Frame Canvas Allocations:** Load pre-baked sprite sheets (`jusselia_iso8.png`, `spencer_quad_iso8.png`) once at startup into cached offscreen `ImageData` buffers.
@@ -262,5 +262,5 @@ Before any build is handed to the Director for review, `tests/` MUST pass all **
 3. **Graph Reachability:** BFS/A* confirms every interactable, stair/mezzanine area, and exit is reachable from default spawn.
 4. **8-Dir Wall-Sliding & Elevation Stress Test:** Zero deadlocks, zero clipping into blocked cells, zero falling off ledges, zero double-counted `z` under fixed `1/60s` stepping.
 5. **Companion Follow & Anti-Snag Test:** Spencer follows Jusselia around counters, up stairs, and through doorways without snagging.
-6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and `2×2` Bayer X-Ray behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
+6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and 42% soft fade behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
 7. **Save/Reload & Zero Runtime Errors:** Save → reload restores exact `(u, v, z)` and clues; Export/Import roundtrips cleanly; **0 console errors, 0 uncaught exceptions, 0 404s**, and **0 HUD overlaps** at desktop (`1440×900`) and iPhone (`390×844` portrait + `844×390` landscape).
