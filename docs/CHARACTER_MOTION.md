@@ -1,16 +1,20 @@
 # Character motion plan
 
-**Status** · Step 3 is back in review. Josh flagged the abrupt change in detail, marching cadence and crossing feet on December 20. The original eight-frame southeast test is retired. The revised motion test uses the existing character sheets.
+**Status** · Josh rejected the Step 3 revision. Both southeast tests need work.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
 
+Read the [southeast contact review](SE_CONTACT_REVIEW.md) and [inspect the existing poses](corner/se-contact-review.html). The last check missed shoe sliding through landing and push-off, support gaps and overextended legs. Preserve the existing likenesses and pace. Keep work to southeast. Step 4 and expansion remain paused.
+
+### Prior comparisons
+
 [Compare the turn in motion](corner/walk-turn-comparison.mp4). The left half shows the previous test. The right half uses the revised walk. At about 2.4 seconds Jusselia turns toward the camera. At 3.4 seconds she turns down-right. Both halves have the same inputs, world path and camera. The last four seconds replay a walk at quarter speed with the pavement held still.
 
 [Play the revised test on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Desk running. Steer down-right, briefly toward the camera, then down-right again. Half tilt walks, full tilt jogs. On a keyboard try **S + D**, **S**, then **S + D** again. The phone URL is the Desk’s Wi-Fi corner link with `&pilot=se` added. The revised test uses its own save. Story play and the regular corner link are unchanged.
 
-Keep the previous strips out of normal play. Wait for Josh’s read on this revision before adopting it, generating more art, or starting Step 4. Review the face and glasses on turns, foot separation from the front and natural movement at normal speed. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
+Keep the previous strips out of normal play. Josh rejected the revised walk. Retain it only as a comparison. Review the face and glasses on turns, foot separation from the front and natural movement at normal speed. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
 
 [Earlier four-frame and eight-frame comparison](corner/motion-se-comparison.mp4)
 

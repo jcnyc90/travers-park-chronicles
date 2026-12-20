@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 20 · Josh says the revised motion looks worse. He describes robotic, horse-like legs and fast skating. He requested a southeast-only review of existing shoe and paw contacts on fixed pavement, preserving likenesses and speed. [Review findings](SE_CONTACT_REVIEW.md). The revision is rejected.
+
 - December 20 · Josh’s screenshots at 12:21:14 and 12:21:19 show Jusselia changing from her detailed appearance to a chunky pixelated one. He also reports rapid, military-looking steps and crossing legs outside sprint. Treat the southeast pilot as rejected. Compare ordinary walking, jogging and a change of direction at the same zoom. Preserve her recognizable face, proportions, clothing and normal travel pace. “Sprint” is interpreted here as the 3× control.
 
 - December 20 Flintstones walk diagnosis & Step 2/3 approval. After playtesting Step 1 (`600fdba`), Josh reported Jusselia's walk still felt like the Flintstones legs spinning in place. Pixel/timing measurements found two root causes: (1) 6 of 8 directions (`se, e, ne, nw, w, sw`) in the legacy `jusselia_iso8.png` sheet duplicate the same right leg in Col 0 and Col 2 (`open → shut → open → shut` with zero left-leg alternation or knee-bend passing), and (2) `3.6 m/s` (`10.8 m/s` on `3×`) without `3×` stride scaling forced `313–939` leg snaps/min. Josh approved both fixes via choice cards: (a) Step 2 smooth speed-matched Spencer follow with clean U-turns and open-sidewalk side-stepping (single-file in narrow doors/stairs), and (b) Step 3 four-call Pixel Barista Southeast `2×4` walk & jog pilot (`jusselia` walk/jog, `spencer` walk/trot) before expanding to the remaining 7 directions.

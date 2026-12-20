@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 20, 2026 · Southeast contact review after Josh rejected the revised walk
+
+Josh saw a robotic, horse-like or skating walk in the revision. We had measured only the flat middle of each step. [The frame review](SE_CONTACT_REVIEW.md) and [local viewer](corner/se-contact-review.html) cover the current southeast poses and the earlier 32 drawings. The current walking cycle has eight poses with neither foot supporting the body. The level left shoe moves 12 scene pixels right and 6 down from 20 to 35. The earlier Spencer walk switches paws at 5→6 under a single label.
+
+- For future checks, trace each individual shoe from landing to release. Track the matching paw on transitions and allow multiple contacts or none. Check the knee, the heel roll and handoff by eye at gameplay speed. An opaque dot or a steady mid-step alone missed the problem.
+- Review only. The original art, speed, inputs, save files and release remain unchanged. Plain foundation, 7/7 game checks in `.studio/qa-V9Vykk`, live Desk verification and manifest check passed. Verified the review viewer in Chrome, including a phone-size viewport, all 136 pose selections across eight tracks and tick playback. No physical phone or motion approval.
+- Keep the revised walk out of normal play. Next proposal is a single southeast transfer using the original likenesses, with weight always on at least one shoe in the walk. No additional directions or Step 4.
+
 ## December 20, 2026 · Revised walk after Josh’s turn screenshots
 
 Josh’s Mac screenshots at 12:21:14 and 12:21:19 showed a sudden change in character detail. He also saw fast marching and crossing legs outside sprint. The previous straight-line comparison missed the switch between the original sheet and the enlarged southeast drawings. Future motion reviews should include a turn toward the camera and back at the same zoom, slow walking, normal jogging and 3×.

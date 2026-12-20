@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southeast contact review · Travers Park Chronicles</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px 14px 60px;max-width:850px;font:16px/1.45 system-ui;background:#f7f5ed;color:#172e37}
+h1{font-size:clamp(24px,4vw,34px);margin:3px 0 16px;line-height:1.1}h2{font-size:23px;line-height:1.15;margin:5px 0 12px}
+small{font-weight:700;letter-spacing:.08em;color:#336465}button,select{font:inherit;font-weight:600;border:1px solid #93a7a8;border-radius:8px;color:inherit;background:white;padding:8px 12px}
+button{cursor:pointer}button[aria-pressed=true],#play{background:#164a47;color:white}nav,footer{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+main{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-top:14px}canvas{display:block;width:100%;image-rendering:pixelated;background:#bce3d7;border-radius:9px}
+aside{padding:12px 0}p{margin:6px 0 12px}b{color:#903e24}input{accent-color:#195b55}input[type=range]{width:100%;margin:14px 0}
+#details{font-size:14px;color:#485d62}#poses{display:flex;flex-wrap:wrap;gap:4px}#poses button{min-width:38px;padding:5px 6px;font-size:15px}
+@media(max-width:690px){main{display:block}aside{padding:0}nav,footer{font-size:14px}button,select{padding:7px 8px}}
+</style>
+<small>TRAVERS PARK CHRONICLES　 /　 SOUTHEAST</small>
+<h1>Which foot holds the pavement?</h1>
+<nav><select id="version" aria-label="Test"><option>Current review</option><option>Earlier 8 poses</option></select>
+<select id="actor" aria-label="Character"><option>Jusselia</option><option>Spencer</option></select>
+<select id="pace" aria-label="Gait"><option>Walk</option><option>Jog / trot</option></select></nav>
+<main><section>
+<canvas width="256" height="218" aria-label="One cycle projected on fixed pavement"></canvas>
+<input type="range" min="0" value="0" aria-label="Replay tick">
+<footer><button id="play">Play</button><button id="prev">−1 tick</button><button id="next">+1 tick</button>
+<select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value=".25" selected>¼ speed</option></select></footer>
+</section><aside><small id="count"></small><h2 id="support"></h2>
+<p id="label"></p><b id="action"></b><p id="reason"></p>
+<label><input type="checkbox" checked id="marks"> Show contact marks</label></aside></main>
+<h3>Inspect a pose</h3><div id="poses"></div>
+<p id="details">A yellow cross marks the start of a recorded support interval. The red dot follows its recorded point, even if the label is wrong. A blue cross marks a candidate or releasing foot found by eye. A hidden limb stays unconfirmed. Each replay starts over after one cycle. Click a pose to see its first recorded tick. An asterisk marks a cached pose skipped during this run. Those positions use the midpoint of the pose.</p>
+<p id="details2">Captured in Chrome at 60 simulation steps per second, with 3× off. The walk covers 1.8 m/s and the jog 3.6 m/s. Spencer follows at his measured pace. The viewer isolates each actor over the same piece of sidewalk and omits shadows. Playback speed only affects this review.</p>
+<script>
+const tracks=[
+{"row":0,"stride":1.92,"poses":[[9,8,"right","heel",0],[8,8,"right","heel",0],[7,7,"right","heel",0],[6,7,"right","heel",0],[4,6,"right","heel",0],[2,5,"right","flat",0],[0,4,"right","flat",0],[-3,2,"right","flat",0],[-5,1,"right","flat",0],[-7,0,"right","flat",0],[-9,-1,"right","toe",0],[-12,-2,"right","toe",0],[-13,-3,"right","toe",0],[-14,-3,"right","toe",0],[-15,-4,"right","toe",0],[-15,-4,"right","toe",0],[-15,-4,"right","air",0],[-15,-4,"right","air",0],[-14,-4,"right","air",0],[-14,-4,"right","air",0],[17,4,"left","heel",0],[17,4,"left","heel",0],[16,3,"left","heel",0],[15,3,"left","heel",0],[13,2,"left","heel",0],[11,1,"left","flat",0],[8,-1,"left","flat",0],[6,-2,"left","flat",0],[4,-3,"left","flat",0],[1,-4,"left","flat",0],[-1,-5,"left","toe",0],[-3,-6,"left","toe",0],[-5,-7,"left","toe",0],[-6,-8,"left","toe",0],[-7,-8,"left","toe",0],[-7,-8,"left","toe",0],[-7,-8,"left","air",0],[-6,-8,"left","air",0],[-6,-8,"left","air",0],[-5,-8,"left","air",0]],"frames":[[0,0,0],[1,2,0],[1,3,1],[2,5,2],[3,6,3],[3,8,3],[4,9,4],[5,11,5],[5,12,5],[6,13,6],[6,15,7],[7,16,8],[8,18,8],[8,19,9],[9,21,10],[10,22,11],[10,23,11],[11,25,12],[11,26,13],[12,28,13],[13,29,14],[13,31,15],[14,32,16],[15,34,16],[15,35,17],[16,36,18],[16,38,18],[17,39,19],[18,41,20],[18,42,21],[19,44,21],[20,45,22],[20,47,23],[21,48,23],[21,49,24],[22,51,25],[23,52,26],[23,54,26],[24,55,27],[25,57,28],[25,58,29],[26,59,29],[26,61,30],[27,62,31],[28,64,31],[28,65,32],[29,67,33],[30,68,34],[30,70,34],[31,71,35],[31,72,36],[32,74,36],[33,75,37],[33,77,38],[34,78,39],[35,80,39],[35,81,40],[36,83,41],[36,84,41],[37,85,42],[38,87,43],[38,88,44],[39,90,44]]},
+{"row":5,"stride":2.64,"poses":[[9,8,"right","heel",0],[9,8,"right","heel",0],[8,8,"right","heel",0],[7,7,"right","heel",0],[5,6,"right","heel",0],[3,5,"right","heel",0],[1,4,"right","flat",0],[-1,3,"right","flat",0],[-3,2,"right","flat",0],[-6,1,"right","flat",0],[-8,0,"right","flat",0],[-10,-1,"right","toe",0],[-12,-2,"right","toe",0],[-14,-3,"right","toe",0],[-15,-4,"right","toe",0],[-16,-4,"right","toe",0],[-16,-4,"right","toe",0],[-16,-4,"right","air",0],[-16,-4,"right","air",0],[-16,-4,"right","air",0],[-15,-5,"right","air",0],[-15,-5,"right","air",0],[-14,-5,"right","air",0],[-14,-6,"right","air",0],[-13,-6,"right","air",0],[-13,-6,"right","air",0],[-12,-7,"right","air",0],[-11,-7,"right","air",0],[18,4,"left","heel",0],[17,4,"left","heel",0],[17,4,"left","heel",0],[15,3,"left","heel",0],[14,2,"left","heel",0],[12,1,"left","heel",0],[10,0,"left","flat",0],[7,-1,"left","flat",0],[5,-2,"left","flat",0],[3,-3,"left","flat",0],[0,-4,"left","flat",0],[-2,-6,"left","toe",0],[-4,-7,"left","toe",0],[-5,-7,"left","toe",0],[-6,-8,"left","toe",0],[-7,-8,"left","toe",0],[-7,-8,"left","toe",0],[-7,-8,"left","air",0],[-7,-9,"left","air",0],[-7,-9,"left","air",0],[-7,-9,"left","air",0],[-6,-9,"left","air",0],[-6,-9,"left","air",0],[-5,-10,"left","air",0],[-5,-10,"left","air",0],[-4,-11,"left","air",0],[-4,-11,"left","air",0],[-3,-11,"left","air",0]],"frames":[[0,0,0],[1,3,1],[3,6,3],[4,9,4],[5,12,6],[7,14,7],[8,17,9],[9,20,10],[10,23,12],[12,26,13],[13,29,14],[14,32,16],[15,35,17],[17,38,19],[18,40,20],[19,43,22],[21,46,23],[22,49,25],[23,52,26],[24,55,27],[26,58,29],[27,61,30],[28,63,32],[29,66,33],[31,69,35],[32,72,36],[33,75,37],[35,78,39],[36,81,40],[37,84,42],[38,86,43],[40,89,45],[41,92,46],[42,95,48],[43,98,49],[45,101,50],[46,104,52],[47,107,53],[49,110,55],[50,112,56],[51,115,58],[52,118,59],[54,121,61],[55,124,62]]},
+{"row":12,"stride":0.96,"poses":[null,null,null,null],"frames":[[0,0,0],[0,1,1],[0,3,2],[0,5,3],[0,6,4],[0,8,4],[0,10,5],[1,11,6],[1,13,7],[1,14,8],[1,16,9],[1,18,9],[1,19,10],[1,21,11],[2,22,12],[2,24,12],[2,25,13],[2,27,14],[2,29,15],[2,30,16],[2,32,16],[3,33,17],[3,35,18],[3,36,19],[3,38,19],[3,39,20],[3,41,21],[3,43,22],[3,44,23]]},
+{"row":12,"stride":1.16,"poses":[null,null,null,null],"frames":[[0,0,0],[0,3,1],[0,6,3],[0,9,4],[0,12,6],[1,15,7],[1,18,9],[1,21,10],[1,24,12],[2,27,13],[2,30,15],[2,33,16],[2,36,18],[2,39,19],[3,42,21],[3,45,22],[3,48,24],[3,51,25],[3,54,27]]},
+{"row":13,"stride":1.76,"poses":[[9,0,"right","heel",0],[5,0,"right","flat",0],[-1,0,"right","flat",0],[12,0,"right","toe",0],[17,0,"left","heel",0],[13,0,"left","flat",0],[7,0,"left","flat",0],[7,0,"left","toe",0]],"frames":[[0,0,0],[0,2,0],[0,3,1],[0,5,2],[0,6,3],[0,8,3],[0,9,4],[1,11,5],[1,12,5],[1,13,6],[1,15,7],[1,16,8],[1,18,8],[1,19,9],[2,21,10],[2,22,11],[2,23,11],[2,25,12],[2,26,13],[2,28,13],[2,29,14],[3,31,15],[3,32,16],[3,34,16],[3,35,17],[3,36,18],[3,38,18],[3,39,19],[3,41,20],[4,42,21],[4,44,21],[4,45,22],[4,47,23],[4,48,23],[4,49,24],[4,51,25],[5,52,26],[5,54,26],[5,55,27],[5,57,28],[5,58,29],[5,59,29],[5,61,30],[6,62,31],[6,64,31],[6,65,32],[6,67,33],[6,68,34],[6,70,34],[6,71,35],[6,72,36],[7,74,36],[7,75,37],[7,77,38],[7,78,39],[7,80,39],[7,81,40],[7,83,41]]},
+{"row":14,"stride":1.88,"poses":[[11,-4,"right","heel",4],[9,0,"right","flat",0],[0,-4,"right","flat",4],[19,-6,"right","toe",6],[21,-6,"left","heel",6],[18,-4,"left","flat",4],[8,-6,"left","flat",6],[11,-6,"left","toe",6]],"frames":[[0,0,0],[0,3,1],[1,5,3],[1,8,4],[1,11,6],[1,14,7],[2,17,8],[2,20,10],[2,23,11],[2,26,13],[3,28,14],[3,31,16],[3,34,17],[3,37,19],[4,40,20],[4,43,21],[4,46,23],[4,49,24],[5,52,26],[5,54,27],[5,57,29],[5,60,30],[6,63,32],[6,66,33],[6,69,34],[7,72,36],[7,75,37],[7,77,39],[7,80,40]]},
+{"row":15,"stride":1.04,"poses":[[4,0,"right front","heel",0],[12,0,"right front","flat",0],[14,0,"right front","flat",0],[9,0,"right front","toe",0],[6,0,"left front","heel",0],[3,0,"left front","flat",0],[26,0,"left front","flat",0],[22,0,"left front","toe",0]],"frames":[[0,0,0],[0,1,1],[0,3,2],[1,5,3],[1,6,4],[1,8,4],[1,10,5],[2,11,6],[2,13,7],[2,14,8],[2,16,9],[3,18,9],[3,19,10],[3,21,11],[3,22,12],[4,24,12],[4,25,13],[4,27,14],[4,29,15],[5,30,16],[5,32,16],[5,33,17],[5,35,18],[6,36,19],[6,38,19],[6,39,20],[6,41,21],[7,43,22],[7,44,23],[7,46,23],[7,47,24]]},
+{"row":16,"stride":1.28,"poses":[[14,0,"right front","heel",0],[10,-2,"right front","flat",2],[3,-4,"right front","flat",4],[-8,-6,"right front","toe",6],[-10,-6,"left front","heel",6],[22,-6,"left front","flat",6],[13,-6,"left front","flat",6],[14,-2,"left front","toe",2]],"frames":[[0,0,0],[0,3,1],[0,6,3],[1,9,4],[1,12,6],[1,15,7],[2,18,9],[2,21,10],[3,24,12],[3,27,13],[3,30,15],[4,33,16],[4,36,18],[5,39,19],[5,42,21],[5,46,22],[6,49,24],[6,52,25],[7,55,27],[7,58,28],[7,61,30]]}
+];
+const notes=[
+ [
+ ['Right shoe','Check heel point','The near shoe comes forward. The recorded dot is under the middle of the sole.'],
+ ['Right shoe','Keep side, adjust placement','The rear leg disappears. The marked shoe still moves during the hold.'],
+ ['Right shoe','Repose the passing leg','The right leg is straight. The left shoe peeks out. Let the right knee take weight.'],
+ ['Right toe → left shoe','Correct the marker','The dot hits the incoming left shoe. The right toe is on the trailing shoe, near (57,124).',[57,124]],
+ ['Left shoe','Check heel point','The far leg reaches forward. Its sole is flat before the weight settles.'],
+ ['Left shoe','Keep side, adjust placement','The near shoe trails. Match the left sole to the ground through the hold.'],
+ ['Left shoe likely','Separate the shoes','The near shoe covers most of the far sole. Keep the left edge visible.'],
+ ['Right shoe arriving','Correct and repose','The dot sits on the forward right shoe. The trailing left toe vanishes. Show the transfer.']
+ ],[
+ ['Right shoe approaching','Remove heel claim','The reaching shoe is raised. Keep as approach or bring it down to land.'],
+ ['Right shoe','Keep right support','The one unlifted jog pose. The right leg can take the load.'],
+ ['Right shoe leaving','Check release','A raised shoe is marked flat. Show the toe leaving or keep it airborne.'],
+ ['Likely flight','Remove right toe','The dot is on the forward left shoe, with both legs spread. Keep this a transition.'],
+ ['Left shoe approaching','Check landing','Left reaches forward. The whole sprite is raised.'],
+ ['Left load intended','Repose left landing','The left leg extends but has no grounded match to right pose 1. Lower it and bend the knee.'],
+ ['Left release unclear','Separate the shoes','The soles merge under a lifted flat label. Make the push and passing leg readable.'],
+ ['Right shoe returning','Remove left toe','The near right shoe covers the left. Keep as flight if the back foot has released.']
+ ],[
+ ['Left front likely','Check right front','The near front paw curls inward. The farther front paw looks flatter. Hind support is unclear.',[81,122]],
+ ['Right front likely','Check landing time','The near paw reaches down. It is still advancing into pose 2.'],
+ ['Right front','Repose the reach','The near paw extends ahead during the claimed plant. Show a clear landing and a supporting hind leg.'],
+ ['Right front','Extend support','The near foreleg still looks loaded. The other front paw folds back.'],
+ ['Right front','Change left to right','The far front paw is raised. The near front leg is vertical.'],
+ ['Right front → left front','Change left to right','The dot is still on the near right paw. The far paw is reaching forward.'],
+ ['Left front','Start a new contact','The dot switches to the far front paw. Track the releasing right separately near (63,120).',[63,120]],
+ ['Left front likely','Check release','The far paw looks loaded. The near paw folds and the hind feet bunch together.']
+ ],[
+ ['Right front likely','Show opposite hind','A front landing is plausible. A left hind plant cannot be verified.'],
+ ['Right front candidate','Check loading','The straight near foreleg has a lift offset. The opposite rear paw is hidden.'],
+ ['Right front releasing','Check release','The near foreleg still extends down despite the lift. No reliable flat pair.'],
+ ['Likely flight','Remove toe claim','The near limbs bunch together. The mark is at the hind end of the cluster.'],
+ ['Likely flight','Remove heel claim','The marker is under the near hind paw. Both front legs are folded.'],
+ ['Left front reaching','Redraw diagonal landing','The far foreleg reaches down. Show the right hind leg taking weight with it.'],
+ ['Forepaws together','Redraw diagonal support','Both forepaws hang down. The dot is on the near paw. The matching hind plant is missing.'],
+ ['Right front reaching','Redraw push-off','Both front legs reach together. The near paw has the dot. Give the other pair time to release.']
+ ]
+];
+const dog=[
+ ['Right front reaches','Locate landing','The near paw reaches ahead. The far front paw also extends. No confirmed hind support.',[44,68]],
+ ['Right front likely','Check the hold','The near foreleg is more upright. It moves with the body for the full hold.',[40,68]],
+ ['Right front → left front','Repose transfer','The near paw trails while the far paw reaches. A hind plant is unclear.',[35,68]],
+ ['Front pair unclear','Separate the paws','The forelegs overlap. A left front landing is possible. Do not assign a side from the lowest pixel.']
+];
+function readPose(k,i) {
+ if(k>=4)return notes[k-4][i];
+ if(k>=2){
+  const [name,action,why,point]=dog[i];
+  return k===2?dog[i]:[name,'Redraw trot support',why+' The walk drawing does not establish a diagonal pair.',point];
+ }
+ const half=k?28:20, t=i%half, side=i<half?'Right':'Left';
+ if(t>=(k?17:16))return k?['Flight','Check clearance','Flight fits a jog. The departing shoe barely rises at first. Let the trailing knee fold.']:['Neither shoe','Rebuild weight transfer','Both shoes are marked airborne during a walk. Let the next heel land while the trailing toe still holds.'];
+ if(t<(k?6:5))return [side+' heel intended','Repose landing','The shoe stays level and slides forward. Land on the heel and bend the supporting knee.'];
+ if(t<(k?11:10))return [side+' sole','Keep support side','The middle of the step holds best. Keep this reference while adjusting knee compression and the passing leg.'];
+ return [side+' toe intended','Repose push-off','The heel never lifts off the pavement independently. The entire level shoe moves forward before release.'];
+}
+const $=id=>document.getElementById(id), range=document.querySelector('input[type=range]'),g=document.querySelector('canvas').getContext('2d');
+const sheet=new Image();
+let k=0,track,playing=false,step=0,selected=-1,last=0;
+function marker(x,y,ink,dot){
+ g.fillStyle=ink;g.strokeStyle='#162736';g.lineWidth=1;g.beginPath();
+ if(dot)g.arc(x+.5,y+.5,1.65,0,Math.PI*2);
+ else {g.rect(x-3,y-.5,7,2);g.rect(x-.5,y-3,2,7)}
+ g.stroke();g.fill();
+}
+function show(t,pose=-1){
+ const {frames,poses,row,stride}=track;
+ step=(t+frames.length)%frames.length;
+ range.value=step;
+ let [i,x,y]=frames[step];
+ if(pose>=0){i=pose;x=Math.round((i+.5)*48*stride/poses.length);y=Math.round((i+.5)*24*stride/poses.length)}
+ const p=poses[i], [side,action,why,point]=readPose(k,i);
+ g.drawImage(sheet,0,2380,256,218,0,0,256,218);
+ const ax=62+x,ay=134+y;
+ g.drawImage(sheet,i%8*128,(row+Math.floor(i/8))*140,128,140,ax-64,ay-124,128,140);
+ if($('marks').checked){
+  if(p&&p[3]!=='air'){
+   const [j,u,v]=frames.find(([a])=>poses[a][2]===p[2]);
+   marker(62+u+poses[j][0],134+v+poses[j][1],'#ffd75f');
+   marker(ax+p[0],ay+p[1],'#ff4e37',true);
+  }
+  if(point)marker(ax+point[0]-(k>=4?64:36),ay+point[1]-(k>=4?124:68),'#65c9ff');
+ }
+ $('count').textContent='POSE '+i+(pose>=0?'  ·  MIDPOINT':'  ·  TICK '+(step+1)+' / '+frames.length);
+ $('support').textContent=side;
+ $('label').textContent=p?'Recorded '+(p[3]==='air'?'as airborne':p[2]+' '+p[3])+(p[4]?' · lifted '+p[4]+' px':''):'No paw labels in this sheet';
+ $('action').textContent=action;
+ $('reason').textContent=why;
+ selected=pose;
+ for(const [j,b] of [...$('poses').children].entries())b.setAttribute('aria-pressed',j===i);
+}
+function pause(){playing=false;$('play').textContent='Play'}
+function load(){
+ pause();
+ k=$('version').selectedIndex*4+$('actor').selectedIndex*2+$('pace').selectedIndex;
+ track=tracks[k];range.max=track.frames.length-1;
+ $('poses').replaceChildren();
+ track.poses.forEach((_,i)=>{
+  const t=track.frames.findIndex(([p])=>p===i),b=document.createElement('button');
+  b.textContent=i+(t<0?'*':'');
+  b.onclick=()=>{pause();show(t<0?track.frames.findIndex(([p])=>p>i)-1:t,t<0?i:-1)};
+  $('poses').append(b);
+ });
+ show(0);
+}
+function tick(time){
+ if(playing){
+  const interval=1000/(60*Number($('speed').value));
+  const n=Math.floor((time-last)/interval);
+  if(n>0){last+=interval*n;show(step+n)}
+ }
+ requestAnimationFrame(tick);
+}
+$('play').onclick=()=>{if(playing)return pause();playing=true;last=performance.now();$('play').textContent='Pause'};
+$('prev').onclick=()=>{pause();show(step-1)};
+$('next').onclick=()=>{pause();show(step+1)};
+$('marks').onchange=()=>show(step,selected);
+range.oninput=()=>{pause();show(+range.value)};
+for(const s of document.querySelectorAll('nav select'))s.onchange=load;
+sheet.onload=()=>{load();requestAnimationFrame(tick)};
+sheet.src='se-review-poses.png';
+</script></html>
