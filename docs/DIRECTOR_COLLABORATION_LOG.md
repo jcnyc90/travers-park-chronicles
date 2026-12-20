@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 20, 2026 · Path A hand-inked storybook walk & sprint pilot + Visual Glue rules
+
+Josh rejected the 3D-to-pixel prototype because chunky pixel blocks clashed with the locked hand-inked storybook reference art (`foundation_scale_bible.jpg` and `master_style_swatch_c0.png`), and approved switching to **Path A** (hand-inked storybook sprite strips matching the scale bible 1-to-1).
+
+- **Saved Visual Glue rules** · Added [docs/VISUAL_GLUE.md](VISUAL_GLUE.md) locking the five cohesion rules (one hand-inked storybook style, one real-world scale ruler, one 30° camera tilt, upper-left warm light + cool-grey sidewalks, and zero-halo ground contact / zero shape-shifting).
+- **Wired isolated Path A pilot (`?review=corner&pilot=patha`)** · Extracted four clean transparent 8-frame southeast strips (`jusselia_se_patha_walk.png`, `jusselia_se_patha_jog.png`, `spencer_se_patha_walk.png`, `spencer_se_patha_jog.png`) with verified opaque foot/paw contacts, added `pathaClips` to both sprite metadata files and `reviewPilots.patha` to `web/data/episode.json`, and updated `web/src/main.js` so normal story play and `pilot=se` remain untouched. Rebuilt release manifest `876d082527b961be1c48`.
+- **Next** · Josh tests the live `?review=corner&pilot=patha` corner street on Mac and iPhone and clicks **Run all 7 checks** in Director Desk. Once approved, generate the remaining 7 compass directions from these exact sheets.
+
 ## December 20, 2026 · Southeast walk rebuilt for both characters
 
 Josh asked for the two southeast walks at unchanged speed and likeness, followed by a side-by-side review. [Comparison](corner/se-walk-rebuild.mp4) shows the rejected test from 534fd5c on the left and the rebuild on the right. Both characters’ world positions and the camera window matched on all 597 simulation ticks. The same original sheets supply both versions. The new review save is separate. Story, normal corner, other directions and jog drawings are unchanged.

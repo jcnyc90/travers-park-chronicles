@@ -1,19 +1,46 @@
 {
   "startZone": "z1_post_office",
-  "reviewSlots": {"corner":"corner_records"},
+  "reviewSlots": {
+    "corner": "corner_records"
+  },
   "lighting": {
     "sunny_morning": null,
     "moody_grey": "rgba(42, 52, 72, 0.28)",
     "dim_interior": "rgba(26, 20, 40, 0.22)"
   },
   "emptyNotebook": "No clues logged yet. Inspect the parcel on the Post Office counter!",
-  "reviews": {"corner":"z2_corner"},
+  "reviews": {
+    "corner": "z2_corner"
+  },
   "reviewPilots": {
     "se": {
       "slot": "corner_grounded_walk",
       "walkRig": "walk_rig.json",
-      "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
-      "spencer": { "u": 95.95, "v": 10.99, "facing": "se" }
+      "jusselia": {
+        "u": 96.5,
+        "v": 10.5,
+        "facing": "se"
+      },
+      "spencer": {
+        "u": 95.95,
+        "v": 10.99,
+        "facing": "se"
+      }
+    },
+    "patha": {
+      "slot": "corner_patha_storybook",
+      "clipKey": "pathaClips",
+      "clipDir": "se",
+      "jusselia": {
+        "u": 96.5,
+        "v": 10.5,
+        "facing": "se"
+      },
+      "spencer": {
+        "u": 95.95,
+        "v": 10.99,
+        "facing": "se"
+      }
     }
   },
   "zones": [

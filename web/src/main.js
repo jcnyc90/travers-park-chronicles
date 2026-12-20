@@ -52,13 +52,18 @@ async function boot() {
   const companionAI = new CompanionAI(0.20);
   const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
   const audio = new AudioBus();
+  const jMetaEff = pilot?.clipKey && !baseline && jusseliaMeta[pilot.clipKey]
+    ? { ...jusseliaMeta, gaitClips: jusseliaMeta[pilot.clipKey] } : jusseliaMeta;
+  const sMetaEff = pilot?.clipKey && !baseline && spencerMeta[pilot.clipKey]
+    ? { ...spencerMeta, gaitClips: spencerMeta[pilot.clipKey] } : spencerMeta;
+  const clipDir = baseline || pilot?.clipDir || null;
   const [jusseliaClipImgs, spencerClipImgs, walkRig] = await Promise.all([
-    loadSpriteClips(jusseliaMeta, baseline),
-    loadSpriteClips(spencerMeta, baseline),
+    loadSpriteClips(jMetaEff, clipDir),
+    loadSpriteClips(sMetaEff, clipDir),
     pilot?.walkRig && !baseline ? readJson(`./data/${pilot.walkRig}`) : null,
   ]);
-  const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta, jusseliaClipImgs);
-  const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta, spencerClipImgs);
+  const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jMetaEff, jusseliaClipImgs);
+  const spencerSprites = loadSpriteSheetSet(spencerImg, sMetaEff, spencerClipImgs);
 
   const player = {
     u: 0, v: 0, z: 0, facing: "nw",
