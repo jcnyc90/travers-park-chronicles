@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.749141+00:00",
+  "queensTaxBlock": 1588,
+  "blockLabel": "Queens Block 1588 (40 DRIVE, 40 ROAD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "40 DRIVE",
+    "40 ROAD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747703,
+    "latMax": 40.748075,
+    "lonMin": -73.872027,
+    "lonMax": -73.870952
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 21,
+    "streetTrees": 43,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 17,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "94-01 40 DRIVE",
+      "bbl": "4015880051",
+      "bins": [
+        "4039623",
+        "4520110"
+      ],
+      "roof_height_ft": 34.97,
+      "roof_height_m": 10.66,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "94-02 40 ROAD",
+      "bbl": "4015880055",
+      "bins": [
+        "4039624"
+      ],
+      "roof_height_ft": 34.74,
+      "roof_height_m": 10.59,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-05 40 DRIVE",
+      "bbl": "4015880083",
+      "bins": [
+        "4039643",
+        "4556166"
+      ],
+      "roof_height_ft": 32.93,
+      "roof_height_m": 10.04,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-06 40 ROAD",
+      "bbl": "4015880056",
+      "bins": [
+        "4039625"
+      ],
+      "roof_height_ft": 35.32,
+      "roof_height_m": 10.77,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-08 40 ROAD",
+      "bbl": "4015880057",
+      "bins": [
+        "4039626"
+      ],
+      "roof_height_ft": 34.79,
+      "roof_height_m": 10.6,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-09 40 DRIVE",
+      "bbl": "4015880082",
+      "bins": [
+        "4039642",
+        "4471738"
+      ],
+      "roof_height_ft": 34.16,
+      "roof_height_m": 10.41,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-10 40 ROAD",
+      "bbl": "4015880059",
+      "bins": [
+        "4039627"
+      ],
+      "roof_height_ft": 35.23,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-11 40 DRIVE",
+      "bbl": "4015880081",
+      "bins": [
+        "4039641"
+      ],
+      "roof_height_ft": 34.07,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-12 40 ROAD",
+      "bbl": "4015880060",
+      "bins": [
+        "4039628"
+      ],
+      "roof_height_ft": 35.08,
+      "roof_height_m": 10.69,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C5",
+      "zoning": "R5",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "94-13 40 DRIVE",
+      "bbl": "4015880080",
+      "bins": [
+        "4039640"
+      ],
+      "roof_height_ft": 33.12,
+      "roof_height_m": 10.09,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-14 40 ROAD",
+      "bbl": "4015880062",
+      "bins": [
+        "4039629"
+      ],
+      "roof_height_ft": 34.9,
+      "roof_height_m": 10.64,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-15 40 DRIVE",
+      "bbl": "4015880079",
+      "bins": [
+        "4039639"
+      ],
+      "roof_height_ft": 34.25,
+      "roof_height_m": 10.44,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-16 40 ROAD",
+      "bbl": "4015880063",
+      "bins": [
+        "4039630"
+      ],
+      "roof_height_ft": 34.7,
+      "roof_height_m": 10.58,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-17 40 DRIVE",
+      "bbl": "4015880078",
+      "bins": [
+        "4039638"
+      ],
+      "roof_height_ft": 34.12,
+      "roof_height_m": 10.4,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-21 40 DRIVE",
+      "bbl": "4015880077",
+      "bins": [
+        "4039637"
+      ],
+      "roof_height_ft": 33.96,
+      "roof_height_m": 10.35,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-23 40 DRIVE",
+      "bbl": "4015880076",
+      "bins": [
+        "4039636"
+      ],
+      "roof_height_ft": 34.89,
+      "roof_height_m": 10.63,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-24 40 ROAD",
+      "bbl": "4015880064",
+      "bins": [
+        "4039631"
+      ],
+      "roof_height_ft": 35.33,
+      "roof_height_m": 10.77,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-25 40 DRIVE",
+      "bbl": "4015880075",
+      "bins": [
+        "4039635"
+      ],
+      "roof_height_ft": 34.05,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-26 40 ROAD",
+      "bbl": "4015880066",
+      "bins": [
+        "4039632"
+      ],
+      "roof_height_ft": 35.06,
+      "roof_height_m": 10.69,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-28 40 ROAD",
+      "bbl": "4015880067",
+      "bins": [
+        "4039633",
+        "4471737"
+      ],
+      "roof_height_ft": 35.04,
+      "roof_height_m": 10.68,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-29 40 DRIVE",
+      "bbl": "4015880073",
+      "bins": [
+        "4039634",
+        "4520111"
+      ],
+      "roof_height_ft": 33.68,
+      "roof_height_m": 10.27,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 43,
+    "speciesBreakdown": {
+      "pin oak": 17,
+      "Callery pear": 9,
+      "honeylocust": 6,
+      "Japanese tree lilac": 4,
+      "crab apple": 2,
+      "English oak": 1,
+      "American linden": 1,
+      "Unknown": 1,
+      "green ash": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

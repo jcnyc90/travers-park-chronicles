@@ -1,0 +1,409 @@
+{
+  "schema_version": 2,
+  "id": "4029575_90406",
+  "display_name": "35-42 77 STREET",
+  "frontage_streets": [
+    "77 ST"
+  ],
+  "frontage_street_evidence": null,
+  "address": "35-42 77 STREET",
+  "bin": "4029575",
+  "bbl": "4012760026",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.889234115419,
+            40.750006131696
+          ],
+          [
+            -73.889316897113,
+            40.74999707833
+          ],
+          [
+            -73.889351855903,
+            40.749993255046
+          ],
+          [
+            -73.889357930303,
+            40.750025376557
+          ],
+          [
+            -73.889361497475,
+            40.750044240199
+          ],
+          [
+            -73.889376656795,
+            40.750042582518
+          ],
+          [
+            -73.889419921255,
+            40.750037850473
+          ],
+          [
+            -73.889433862534,
+            40.750111573043
+          ],
+          [
+            -73.889434333233,
+            40.750114060695
+          ],
+          [
+            -73.889375914125,
+            40.750120449533
+          ],
+          [
+            -73.889385239972,
+            40.750169770243
+          ],
+          [
+            -73.889281801085,
+            40.750181082988
+          ],
+          [
+            -73.889266846619,
+            40.750182718341
+          ],
+          [
+            -73.889261107954,
+            40.750152371146
+          ],
+          [
+            -73.889260573877,
+            40.750149548445
+          ],
+          [
+            -73.889259182297,
+            40.750149700193
+          ],
+          [
+            -73.889253638476,
+            40.750150306307
+          ],
+          [
+            -73.889251511573,
+            40.750139056932
+          ],
+          [
+            -73.889233205174,
+            40.750042251952
+          ],
+          [
+            -73.88924078839,
+            40.750041421773
+          ],
+          [
+            -73.889234115419,
+            40.750006131696
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          -5.899447723443457,
+          -83.97305305790445
+        ],
+        [
+          -12.962400797746538,
+          -83.92770405411763
+        ],
+        [
+          -15.945093344051163,
+          -83.90854886594927
+        ],
+        [
+          -15.968271484691224,
+          -87.51223839392269
+        ],
+        [
+          -15.981876924519469,
+          -89.62853616510503
+        ],
+        [
+          -17.275270432484287,
+          -89.6202545710228
+        ],
+        [
+          -20.966610938572842,
+          -89.5965035601206
+        ],
+        [
+          -21.019793292125378,
+          -97.86738443855207
+        ],
+        [
+          -21.021610646002433,
+          -98.14647541490554
+        ],
+        [
+          -16.037280942078677,
+          -98.17846397835979
+        ],
+        [
+          -16.072782566182028,
+          -103.7117074891243
+        ],
+        [
+          -7.247349758814433,
+          -103.76839684573476
+        ],
+        [
+          -5.97143329669386,
+          -103.7765745484351
+        ],
+        [
+          -5.949552159824631,
+          -100.37194656525205
+        ],
+        [
+          -5.9474915425070005,
+          -100.05526647324062
+        ],
+        [
+          -5.828768281611437,
+          -100.05598025640978
+        ],
+        [
+          -5.355770960146575,
+          -100.05899717760529
+        ],
+        [
+          -5.3476897859598616,
+          -98.79694273514043
+        ],
+        [
+          -5.277845294745681,
+          -87.93646177777312
+        ],
+        [
+          -5.924859787482667,
+          -87.93221455974452
+        ],
+        [
+          -5.899447723443457,
+          -83.97305305790445
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.75008676216878,
+    "centroid_lon": -73.88932274215678,
+    "ground_elevation_ft": 68.0,
+    "ground_elevation_m": 20.7264,
+    "roof_height_ft": 59.33,
+    "roof_height_m": 18.083784,
+    "floor_count": 5.0,
+    "year_built": 1922.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 68.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 59.33,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 1922.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012760026",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012760026",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029575",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.889234115419,
+                40.750006131696
+              ],
+              [
+                -73.889316897113,
+                40.74999707833
+              ],
+              [
+                -73.889351855903,
+                40.749993255046
+              ],
+              [
+                -73.889357930303,
+                40.750025376557
+              ],
+              [
+                -73.889361497475,
+                40.750044240199
+              ],
+              [
+                -73.889376656795,
+                40.750042582518
+              ],
+              [
+                -73.889419921255,
+                40.750037850473
+              ],
+              [
+                -73.889433862534,
+                40.750111573043
+              ],
+              [
+                -73.889434333233,
+                40.750114060695
+              ],
+              [
+                -73.889375914125,
+                40.750120449533
+              ],
+              [
+                -73.889385239972,
+                40.750169770243
+              ],
+              [
+                -73.889281801085,
+                40.750181082988
+              ],
+              [
+                -73.889266846619,
+                40.750182718341
+              ],
+              [
+                -73.889261107954,
+                40.750152371146
+              ],
+              [
+                -73.889260573877,
+                40.750149548445
+              ],
+              [
+                -73.889259182297,
+                40.750149700193
+              ],
+              [
+                -73.889253638476,
+                40.750150306307
+              ],
+              [
+                -73.889251511573,
+                40.750139056932
+              ],
+              [
+                -73.889233205174,
+                40.750042251952
+              ],
+              [
+                -73.88924078839,
+                40.750041421773
+              ],
+              [
+                -73.889234115419,
+                40.750006131696
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:21:33.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "35-42 77 STREET",
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 5.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 6500.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 249.61737531585644,
+    "along_avenue_extent_m": 15.743765351256751,
+    "cross_street_extent_m": 19.868025682485822,
+    "roof_height_m": 18.083784,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012760026",
+    "mappluto_bbl": "4012760026",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": true
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [],
+  "civic_program_records": []
+}

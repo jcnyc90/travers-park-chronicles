@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/t4f2-8md7.json?%24where=within_box%28location1%2C+40.75015%2C+-73.8894%2C+40.74855%2C+-73.88595%29&%24limit=5000",
+  "retrieved_at_utc": "2026-12-12T05:17:37.255563+00:00",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "status": "retrieved",
+  "observation_date": null
+}

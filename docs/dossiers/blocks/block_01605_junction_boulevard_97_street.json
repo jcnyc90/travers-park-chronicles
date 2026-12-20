@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.025376+00:00",
+  "queensTaxBlock": 1605,
+  "blockLabel": "Queens Block 1605 (JUNCTION BOULEVARD, 97 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "JUNCTION BOULEVARD",
+    "97 STREET",
+    "ROOSEVELT AVENUE",
+    "STREET",
+    "40 ROAD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748235,
+    "latMax": 40.749097,
+    "lonMin": -73.869051,
+    "lonMax": -73.868529
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 7,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 15,
+    "licensedBusinesses": 10,
+    "parkingSignRecords": 1242
+  },
+  "buildings": [
+    {
+      "address": "40-04 97 STREET",
+      "bbl": "4016050002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-05 JUNCTION BOULEVARD",
+      "bbl": "4016050071",
+      "bins": [
+        "4040222"
+      ],
+      "roof_height_ft": 14.35,
+      "roof_height_m": 4.37,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1967,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-06 97 STREET",
+      "bbl": "4016050003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1931,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-07 JUNCTION BOULEVARD",
+      "bbl": "4016050067",
+      "bins": [
+        "4040221"
+      ],
+      "roof_height_ft": 13.22,
+      "roof_height_m": 4.03,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1967,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-10 97 STREET",
+      "bbl": "4016050005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1969,
+      "building_class": "C1",
+      "zoning": "R6B",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "40-13 JUNCTION BOULEVARD",
+      "bbl": "4016050064",
+      "bins": [
+        "4040220"
+      ],
+      "roof_height_ft": 14.22,
+      "roof_height_m": 4.33,
+      "ground_elevation_ft": 63.0,
+      "floors": 1.0,
+      "year_built": 1967,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-23 JUNCTION BOULEVARD",
+      "bbl": "4016050062",
+      "bins": [
+        "4447937"
+      ],
+      "roof_height_ft": 26.0,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 JUNCTION BOULEVARD",
+      "bbl": "4016050058",
+      "bins": [
+        "4040219"
+      ],
+      "roof_height_ft": 32.27,
+      "roof_height_m": 9.84,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S9",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 JUNCTION BOULEVARD",
+      "bbl": "4016050057",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S9",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "40-37 JUNCTION BOULEVARD",
+      "bbl": "4016050056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-02 ROOSEVELT AVENUE",
+      "bbl": "4016050072",
+      "bins": [
+        "4040223"
+      ],
+      "roof_height_ft": 24.8,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "96-09 40 ROAD",
+      "bbl": "4016050012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-12 ROOSEVELT AVENUE",
+      "bbl": "4016050001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "97 STREET",
+      "bbl": "4016050103",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "JUNCTION BOGATI LLC",
+      "address": "40-18 JUNCTION BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "BESOS TAPAS CAFE",
+      "address": "40-13 JUNCTION BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "EL TENAMPA",
+      "address": "96-14 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "MONARCA RESTAURANT",
+      "address": "40-09 JUNCTION BOULEVARD",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "CAFE VALDEZ",
+      "address": "40-15 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TACO VELOZ",
+      "address": "96-06 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "B"
+    },
+    {
+      "name": "MAMA LETI'S CAFE",
+      "address": "40-07 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "NUEVO DON FRANCISCO",
+      "address": "40-56 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "CHARO BROS RESTAURANT",
+      "address": "40-42 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "JUAN BAR",
+      "address": "96-15D ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "ANTIOQUENA BAKERY",
+      "address": "96-08 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "PAPI PICA POLLO",
+      "address": "96-02 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "N"
+    },
+    {
+      "name": "EL QUETZALITO PANADERIA",
+      "address": "40-17 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "MR. CEBAS",
+      "address": "96-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "BOGATI",
+      "address": "40-18 JUNCTION BOULEVARD",
+      "cuisine": "Frozen Desserts",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "9602 SNACKS INC",
+      "category": "Stoop Line Stand",
+      "address": "9604 ROOSEVELT AVE"
+    },
+    {
+      "name": "GOLD TOWER USA, INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "4013A JUNCTION BLVD"
+    },
+    {
+      "name": "CELL PHONES FOR LESS INCORPORATED",
+      "category": "Electronics",
+      "address": "4018 JUNCTION BLVD"
+    },
+    {
+      "name": "JUNCTION SMOKE INC",
+      "category": "Stoop Line Stand",
+      "address": "4022 JUNCTION BLVD"
+    },
+    {
+      "name": "JUNCTION SMOKE INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "4022 JUNCTION BLVD"
+    },
+    {
+      "name": "DIAMOND WIRELESS AND REPAIR PERFUME ESSENCE AND VARIETY INC",
+      "category": "Electronics",
+      "address": "9615E ROOSEVELT AVENUE"
+    },
+    {
+      "name": "JOYERIA WILLIAM JEWELRY INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9615B ROOSEVELT AVE"
+    },
+    {
+      "name": "PINEAPPLE MOBILE INC.",
+      "category": "Electronics",
+      "address": "9605 ROOSEVELT AVE"
+    },
+    {
+      "name": "PINEAPPLE MOBILE INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9605 ROOSEVELT AVE"
+    },
+    {
+      "name": "HUESOCELL INC",
+      "category": "Secondhand Dealer - General",
+      "address": "9607 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "ginkgo": 3,
+      "honeylocust": 2,
+      "Unknown": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 168,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 76,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 70,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 69,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 64,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 50,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 49,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 31,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 29,
+    "NO PARKING ANYTIME <----> (SUPERSEDES R7-40 DON'T USE --R7-40)(SUPERSEDED BY SP-854C)": 28
+  },
+  "missingEvidence": [
+    "40-04 97 STREET: missing NYC Building Footprint roof height",
+    "40-06 97 STREET: missing NYC Building Footprint roof height",
+    "40-10 97 STREET: missing NYC Building Footprint roof height",
+    "40-35 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-37 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "96-09 40 ROAD: missing NYC Building Footprint roof height",
+    "96-12 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "97 STREET: missing NYC Building Footprint roof height",
+    "97 STREET: missing PLUTO year built"
+  ]
+}

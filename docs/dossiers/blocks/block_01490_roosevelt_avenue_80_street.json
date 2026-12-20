@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.713381+00:00",
+  "queensTaxBlock": 1490,
+  "blockLabel": "Queens Block 1490 (ROOSEVELT AVENUE, 80 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "80 STREET",
+    "41 AVENUE",
+    "79 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746263,
+    "latMax": 40.747185,
+    "lonMin": -73.886529,
+    "lonMax": -73.885887
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 13,
+    "streetTrees": 13,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 8,
+    "licensedBusinesses": 4,
+    "parkingSignRecords": 81
+  },
+  "buildings": [
+    {
+      "address": "40-11 79 STREET",
+      "bbl": "4014900053",
+      "bins": [
+        "4431397",
+        "4449554",
+        "4449555"
+      ],
+      "roof_height_ft": 41.98,
+      "roof_height_m": 12.8,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 1926,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 48,
+      "units_total": 48,
+      "historic_district": null
+    },
+    {
+      "address": "40-12 80 STREET",
+      "bbl": "4014900012",
+      "bins": [
+        "4036832"
+      ],
+      "roof_height_ft": 33.41,
+      "roof_height_m": 10.18,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1982,
+      "building_class": "O7",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 80 STREET",
+      "bbl": "4014900013",
+      "bins": [
+        "4036833",
+        "4520007"
+      ],
+      "roof_height_ft": 34.91,
+      "roof_height_m": 10.64,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 80 STREET",
+      "bbl": "4014900014",
+      "bins": [
+        "4036834",
+        "4520008"
+      ],
+      "roof_height_ft": 34.91,
+      "roof_height_m": 10.64,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 80 STREET",
+      "bbl": "4014900015",
+      "bins": [
+        "4036835"
+      ],
+      "roof_height_ft": 34.57,
+      "roof_height_m": 10.54,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 80 STREET",
+      "bbl": "4014900016",
+      "bins": [
+        "4036836"
+      ],
+      "roof_height_ft": 34.57,
+      "roof_height_m": 10.54,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-02 ROOSEVELT AVENUE",
+      "bbl": "4014900001",
+      "bins": [
+        "4036826",
+        "4520006"
+      ],
+      "roof_height_ft": 33.18,
+      "roof_height_m": 10.11,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1932,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "79-04 ROOSEVELT AVENUE",
+      "bbl": "4014900002",
+      "bins": [
+        "4036827"
+      ],
+      "roof_height_ft": 23.41,
+      "roof_height_m": 7.14,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1932,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-11 41 AVENUE",
+      "bbl": "4014900018",
+      "bins": [
+        "4036837"
+      ],
+      "roof_height_ft": 67.19,
+      "roof_height_m": 20.48,
+      "ground_elevation_ft": 71.0,
+      "floors": 6.0,
+      "year_built": 1958,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 353,
+      "units_total": 357,
+      "historic_district": null
+    },
+    {
+      "address": "79-14 ROOSEVELT AVENUE",
+      "bbl": "4014900007",
+      "bins": [
+        "4036828",
+        "4543832"
+      ],
+      "roof_height_ft": 24.57,
+      "roof_height_m": 7.49,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-16 ROOSEVELT AVENUE",
+      "bbl": "4014900008",
+      "bins": [
+        "4036829",
+        "4543830"
+      ],
+      "roof_height_ft": 24.35,
+      "roof_height_m": 7.42,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-18 ROOSEVELT AVENUE",
+      "bbl": "4014900009",
+      "bins": [
+        "4036830",
+        "4543828"
+      ],
+      "roof_height_ft": 23.35,
+      "roof_height_m": 7.12,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-20 ROOSEVELT AVENUE",
+      "bbl": "4014900010",
+      "bins": [
+        "4036831"
+      ],
+      "roof_height_ft": 33.87,
+      "roof_height_m": 10.32,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1932,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMHURST PARKING CORPORATION",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "7911 41 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL ABUELO GOZON",
+      "address": "79-03 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "TRUE COLORS",
+      "address": "79-15 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "EL ENCEBOLLADO DE VICTOR 5",
+      "address": "79-09 ROOSEVELT AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "LOS CHUZOS",
+      "address": "79-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "COSITAS RICAS",
+      "address": "79-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "COATZINGO",
+      "address": "79-11 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "EL TUCANAZO",
+      "address": "79-05 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "79 AMIGO BAR",
+      "address": "79-16 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ELMHURST PARKING CORPORATION",
+      "category": "Garage & Parking Lot",
+      "address": "7911 41 AVENUE"
+    },
+    {
+      "name": "E SMOKE & CONVENIENCE",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7920 ROOSEVELT AVE"
+    },
+    {
+      "name": "MDB JEWELRY 925 SILVER & GOLD CORP",
+      "category": "Secondhand Dealer - General",
+      "address": "7905 ROOSEVELT AVE"
+    },
+    {
+      "name": "Avanti Employment Agency Corp",
+      "category": "Employment Agency",
+      "address": "7915 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 13,
+    "speciesBreakdown": {
+      "pin oak": 6,
+      "Japanese zelkova": 2,
+      "red maple": 1,
+      "ginkgo": 1,
+      "honeylocust": 1,
+      "London planetree": 1,
+      "Unknown": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 16,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 5,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 4,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 4
+  },
+  "missingEvidence": []
+}

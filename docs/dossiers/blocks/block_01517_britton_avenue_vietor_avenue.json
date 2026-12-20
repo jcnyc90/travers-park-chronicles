@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.177182+00:00",
+  "queensTaxBlock": 1517,
+  "blockLabel": "Queens Block 1517 (BRITTON AVENUE, VIETOR AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BRITTON AVENUE",
+    "VIETOR AVENUE",
+    "JUDGE STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744008,
+    "latMax": 40.744293,
+    "lonMin": -73.881363,
+    "lonMax": -73.880666
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 9,
+    "streetTrees": 7,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "42-12 JUDGE STREET",
+      "bbl": "4015170027",
+      "bins": [
+        "4037495"
+      ],
+      "roof_height_ft": 29.17,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-14 JUDGE STREET",
+      "bbl": "4015170029",
+      "bins": [
+        "4037496"
+      ],
+      "roof_height_ft": 31.09,
+      "roof_height_m": 9.48,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-28 BRITTON AVENUE",
+      "bbl": "4015170118",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-30 BRITTON AVENUE",
+      "bbl": "4015170019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-32 BRITTON AVENUE",
+      "bbl": "4015170119",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1979,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-40 BRITTON AVENUE",
+      "bbl": "4015170021",
+      "bins": [
+        "4037494"
+      ],
+      "roof_height_ft": 70.55,
+      "roof_height_m": 21.5,
+      "ground_elevation_ft": 64.0,
+      "floors": 6.0,
+      "year_built": 1963,
+      "building_class": "D7",
+      "zoning": "R7B",
+      "units_res": 69,
+      "units_total": 70,
+      "historic_district": null
+    },
+    {
+      "address": "83-65 VIETOR AVENUE",
+      "bbl": "4015170032",
+      "bins": [
+        "4037499"
+      ],
+      "roof_height_ft": 29.14,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 59.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-67 VIETOR AVENUE",
+      "bbl": "4015170031",
+      "bins": [
+        "4037498"
+      ],
+      "roof_height_ft": 29.43,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-69 VIETOR AVENUE",
+      "bbl": "4015170030",
+      "bins": [
+        "4037497"
+      ],
+      "roof_height_ft": 28.91,
+      "roof_height_m": 8.81,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "littleleaf linden": 1,
+      "Callery pear": 1,
+      "green ash": 1,
+      "crab apple": 1,
+      "scarlet oak": 1,
+      "silver linden": 1,
+      "black locust": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "83-28 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "83-30 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "83-32 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.537276+00:00",
+  "queensTaxBlock": 1264,
+  "blockLabel": "Queens Block 1264 (34 AVENUE, 78 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "34 AVENUE",
+    "78 STREET",
+    "77 STREET",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751638,
+    "latMax": 40.753007,
+    "lonMin": -73.889209,
+    "lonMax": -73.888841
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 4,
+    "streetTrees": 22,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 104
+  },
+  "buildings": [
+    {
+      "address": "34-20 78 STREET",
+      "bbl": "4012640014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 162,
+      "units_total": 162,
+      "historic_district": null
+    },
+    {
+      "address": "34-21 77 STREET",
+      "bbl": "4012640047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 132,
+      "units_total": 135,
+      "historic_district": null
+    },
+    {
+      "address": "77-10 34 AVENUE",
+      "bbl": "4012640001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": null
+    },
+    {
+      "address": "77-11 35 AVENUE",
+      "bbl": "4012640035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1941,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 97,
+      "units_total": 97,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 22,
+    "speciesBreakdown": {
+      "littleleaf linden": 8,
+      "pin oak": 4,
+      "Norway maple": 3,
+      "Callery pear": 1,
+      "American elm": 1,
+      "English oak": 1,
+      "honeylocust": 1,
+      "sawtooth oak": 1,
+      "arborvitae": 1,
+      "American linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 15,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM <-> (SUPERSEDES SP-375C)": 5,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 5,
+    "PAY-BY-CELL LOCATOR NUMBER": 5
+  },
+  "missingEvidence": [
+    "34-20 78 STREET: missing NYC Building Footprint roof height",
+    "34-21 77 STREET: missing NYC Building Footprint roof height",
+    "77-10 34 AVENUE: missing NYC Building Footprint roof height",
+    "77-11 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.906926+00:00",
+  "queensTaxBlock": 1287,
+  "blockLabel": "Queens Block 1287 (77 STREET, 76 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "77 STREET",
+    "76 STREET",
+    "77TH STREET",
+    "ROOSEVELT AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747282,
+    "latMax": 40.749003,
+    "lonMin": -73.889591,
+    "lonMax": -73.888987
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 30,
+    "streetTrees": 36,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 12,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 11,
+    "licensedBusinesses": 10,
+    "parkingSignRecords": 77
+  },
+  "buildings": [
+    {
+      "address": "37-06 77 STREET",
+      "bbl": "4012870010",
+      "bins": [
+        "4029864"
+      ],
+      "roof_height_ft": 13.66,
+      "roof_height_m": 4.16,
+      "ground_elevation_ft": 66.0,
+      "floors": 1.0,
+      "year_built": 2000,
+      "building_class": "M1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-16 77TH STREET",
+      "bbl": "4012870013",
+      "bins": [
+        "4029865"
+      ],
+      "roof_height_ft": 28.0,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 2021,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-17 76 STREET",
+      "bbl": "4012870070",
+      "bins": [
+        "4029891"
+      ],
+      "roof_height_ft": 21.09,
+      "roof_height_m": 6.43,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1972,
+      "building_class": "O7",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-18 77TH STREET",
+      "bbl": "4012870014",
+      "bins": [
+        "4029866"
+      ],
+      "roof_height_ft": 28.0,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 2021,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-20 77 STREET",
+      "bbl": "4012870015",
+      "bins": [
+        "4029867"
+      ],
+      "roof_height_ft": 41.84,
+      "roof_height_m": 12.75,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1989,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-21 76 STREET",
+      "bbl": "4012870068",
+      "bins": [
+        "4029890"
+      ],
+      "roof_height_ft": 39.82,
+      "roof_height_m": 12.14,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "37-22 77 STREET",
+      "bbl": "4012870016",
+      "bins": [
+        "4029868",
+        "4612573"
+      ],
+      "roof_height_ft": 41.22,
+      "roof_height_m": 12.56,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1989,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-23 76 STREET",
+      "bbl": "4012870066",
+      "bins": [
+        "4029889",
+        "4519729"
+      ],
+      "roof_height_ft": 44.14,
+      "roof_height_m": 13.45,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.75,
+      "year_built": 1931,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "37-24 77 STREET",
+      "bbl": "4012870017",
+      "bins": [
+        "4029869"
+      ],
+      "roof_height_ft": 31.1,
+      "roof_height_m": 9.48,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 2004,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-25 76 STREET",
+      "bbl": "4012870064",
+      "bins": [
+        "4029888",
+        "4519728"
+      ],
+      "roof_height_ft": 30.9,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-26 77 STREET",
+      "bbl": "4012870018",
+      "bins": [
+        "4029870"
+      ],
+      "roof_height_ft": 33.31,
+      "roof_height_m": 10.15,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-28 77 STREET",
+      "bbl": "4012870019",
+      "bins": [
+        "4029871",
+        "4613553"
+      ],
+      "roof_height_ft": 28.92,
+      "roof_height_m": 8.82,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-30 77 STREET",
+      "bbl": "4012870020",
+      "bins": [
+        "4029872"
+      ],
+      "roof_height_ft": 32.84,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-31 76 STREET",
+      "bbl": "4012870062",
+      "bins": [
+        "4029887",
+        "4519727"
+      ],
+      "roof_height_ft": 40.99,
+      "roof_height_m": 12.49,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "37-32 77 STREET",
+      "bbl": "4012870021",
+      "bins": [
+        "4029873"
+      ],
+      "roof_height_ft": 36.18,
+      "roof_height_m": 11.03,
+      "ground_elevation_ft": 65.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-33 76 STREET",
+      "bbl": "4012870060",
+      "bins": [
+        "4029886",
+        "4519726"
+      ],
+      "roof_height_ft": 30.17,
+      "roof_height_m": 9.2,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "37-38 77 STREET",
+      "bbl": "4012870024",
+      "bins": [
+        "4029874",
+        "4610687"
+      ],
+      "roof_height_ft": 33.69,
+      "roof_height_m": 10.27,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-39 76 STREET",
+      "bbl": "4012870058",
+      "bins": [
+        "4029885",
+        "4519725"
+      ],
+      "roof_height_ft": 33.76,
+      "roof_height_m": 10.29,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1928,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "37-40 77 STREET",
+      "bbl": "4012870025",
+      "bins": [
+        "4029875",
+        "4519723"
+      ],
+      "roof_height_ft": 33.24,
+      "roof_height_m": 10.13,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-42 77 STREET",
+      "bbl": "4012870026",
+      "bins": [
+        "4029876",
+        "4544872"
+      ],
+      "roof_height_ft": 29.7,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "O2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-43 76 STREET",
+      "bbl": "4012870056",
+      "bins": [
+        "4029884",
+        "4519724"
+      ],
+      "roof_height_ft": 41.82,
+      "roof_height_m": 12.75,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1928,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "37-46 77 STREET",
+      "bbl": "4012870028",
+      "bins": [
+        "4029877",
+        "4544873"
+      ],
+      "roof_height_ft": 32.45,
+      "roof_height_m": 9.89,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-47 76 STREET",
+      "bbl": "4012870054",
+      "bins": [
+        "4029883"
+      ],
+      "roof_height_ft": 36.41,
+      "roof_height_m": 11.1,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-50 77 STREET",
+      "bbl": "4012870030",
+      "bins": [
+        "4029878",
+        "4449492"
+      ],
+      "roof_height_ft": 37.33,
+      "roof_height_m": 11.38,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1927,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "37-51 76 STREET",
+      "bbl": "4012870052",
+      "bins": [
+        "4029882"
+      ],
+      "roof_height_ft": 36.41,
+      "roof_height_m": 11.1,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "O2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "37-54 77 STREET",
+      "bbl": "4012870032",
+      "bins": [
+        "4029879",
+        "4469827"
+      ],
+      "roof_height_ft": 35.54,
+      "roof_height_m": 10.83,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "37-55 76 STREET",
+      "bbl": "4012870050",
+      "bins": [
+        "4029881"
+      ],
+      "roof_height_ft": 38.16,
+      "roof_height_m": 11.63,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C7",
+      "zoning": "R5",
+      "units_res": 15,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "76-01 ROOSEVELT AVENUE",
+      "bbl": "4012870043",
+      "bins": [
+        "4439244",
+        "4439248",
+        "4442955"
+      ],
+      "roof_height_ft": 36.01,
+      "roof_height_m": 10.98,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 27,
+      "historic_district": null
+    },
+    {
+      "address": "76-02 37 AVENUE",
+      "bbl": "4012870001",
+      "bins": [
+        "4029863"
+      ],
+      "roof_height_ft": 15.53,
+      "roof_height_m": 4.73,
+      "ground_elevation_ft": 66.0,
+      "floors": 1.0,
+      "year_built": 1951,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "76-11 ROOSEVELT AVENUE",
+      "bbl": "4012870037",
+      "bins": [
+        "4029880",
+        "4450181"
+      ],
+      "roof_height_ft": 12.97,
+      "roof_height_m": 3.95,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1938,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "QUEENS COMMUNITY HOUSE, INC.",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "37-06 77 STREET"
+    },
+    {
+      "name": "QUEENS COMMUNITY HOUSE INC.",
+      "type": "SENIOR CENTER",
+      "address": "37-06 77 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "DUE FRATELLI",
+      "address": "76-23 37 AVENUE",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "HORNADO ECUATORIANO",
+      "address": "76-18 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "C"
+    },
+    {
+      "name": "ADOBO MEXICAN GRILL",
+      "address": "76-12 ROOSEVELT AVENUE",
+      "cuisine": "Tex-Mex",
+      "grade": null
+    },
+    {
+      "name": "RED CHILLI",
+      "address": "76-05 37 AVENUE",
+      "cuisine": "Indian",
+      "grade": null
+    },
+    {
+      "name": "PIZZERIA PANADERIA MEXICANA",
+      "address": "76-17 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "Z"
+    },
+    {
+      "name": "ROMANTICOS",
+      "address": "76-07 ROOSEVELT AVENUE",
+      "cuisine": "Bottled Beverages",
+      "grade": null
+    },
+    {
+      "name": "TAQUERIA COATZINGO",
+      "address": "76-05 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "C"
+    },
+    {
+      "name": "LHASA TIBET RESTAURANT & BAR",
+      "address": "76-03 37 AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "K & L DELICATESSEN",
+      "address": "76-01 37 AVENUE",
+      "cuisine": "Sandwiches",
+      "grade": null
+    },
+    {
+      "name": "LALIGURAS BISTRO",
+      "address": "37-63 76 STREET",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "C"
+    },
+    {
+      "name": "CLUB EVOLUTION",
+      "address": "76-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "FOODTOWN",
+      "category": "Stoop Line Stand",
+      "address": "7610 37TH AVE"
+    },
+    {
+      "name": "cell nation of 77 inc",
+      "category": "Electronics",
+      "address": "7615 ROOSEVELT AVE"
+    },
+    {
+      "name": "NEW YORK DELI & GROCERY INC.",
+      "category": "Stoop Line Stand",
+      "address": "7601 ROOSEVELT AVE"
+    },
+    {
+      "name": "VANETY'S SERVICES LLC",
+      "category": "Employment Agency",
+      "address": "7603 ROOSEVELT AVE"
+    },
+    {
+      "name": "NEW YORK DELI & GROCERY INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "7601 ROOSEVELT AVE"
+    },
+    {
+      "name": "E Z PAWN CORP.",
+      "category": "Pawnbroker",
+      "address": "7610 ROOSEVELT AVE"
+    },
+    {
+      "name": "ENJOY CONVENIENCE STORE INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "7615 37TH AVE"
+    },
+    {
+      "name": "ENJOY CONVENIENCE STORE INC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7615 37TH AVE"
+    },
+    {
+      "name": "ecoATM",
+      "category": "Secondhand Dealer - General",
+      "address": "7622 ROOSEVELT AVE"
+    },
+    {
+      "name": "E Z PAWN CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "7610 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 36,
+    "speciesBreakdown": {
+      "Japanese zelkova": 8,
+      "Callery pear": 5,
+      "London planetree": 5,
+      "Unknown": 4,
+      "pin oak": 3,
+      "Sophora": 2,
+      "purple-leaf plum": 2,
+      "black locust": 2,
+      "black walnut": 2,
+      "black oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 4,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 8AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES SP-797B)": 4,
+    "2 HMP 10AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-134E)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 4,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 3,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 2
+  },
+  "missingEvidence": []
+}

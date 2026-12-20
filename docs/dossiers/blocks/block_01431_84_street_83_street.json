@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.662891+00:00",
+  "queensTaxBlock": 1431,
+  "blockLabel": "Queens Block 1431 (84 STREET, 83 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "84 STREET",
+    "83 STREET",
+    "34 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754097,
+    "latMax": 40.755428,
+    "lonMin": -73.884101,
+    "lonMax": -73.88341
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 24,
+    "streetTrees": 36,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 12
+  },
+  "buildings": [
+    {
+      "address": "33-07 83 STREET",
+      "bbl": "4014310001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C7",
+      "zoning": "R4",
+      "units_res": 39,
+      "units_total": 44,
+      "historic_district": null
+    },
+    {
+      "address": "33-08 84 STREET",
+      "bbl": "4014310006",
+      "bins": [
+        "4035150"
+      ],
+      "roof_height_ft": 48.5,
+      "roof_height_m": 14.78,
+      "ground_elevation_ft": 74.0,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C7",
+      "zoning": "R4",
+      "units_res": 38,
+      "units_total": 44,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 84 STREET",
+      "bbl": "4014310012",
+      "bins": [
+        "4035151",
+        "4519921"
+      ],
+      "roof_height_ft": 33.18,
+      "roof_height_m": 10.11,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-17 83 STREET",
+      "bbl": "4014310058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-20 84 STREET",
+      "bbl": "4014310014",
+      "bins": [
+        "4035152",
+        "4519922"
+      ],
+      "roof_height_ft": 33.57,
+      "roof_height_m": 10.23,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-21 83 STREET",
+      "bbl": "4014310056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-24 84 STREET",
+      "bbl": "4014310016",
+      "bins": [
+        "4035153",
+        "4519923"
+      ],
+      "roof_height_ft": 34.46,
+      "roof_height_m": 10.5,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-25 83 STREET",
+      "bbl": "4014310054",
+      "bins": [
+        "4470967"
+      ],
+      "roof_height_ft": 15.3,
+      "roof_height_m": 4.66,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-26 84 STREET",
+      "bbl": "4014310018",
+      "bins": [
+        "4035154",
+        "4546469"
+      ],
+      "roof_height_ft": 34.11,
+      "roof_height_m": 10.4,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-27 83 STREET",
+      "bbl": "4014310052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-30 84 STREET",
+      "bbl": "4014310020",
+      "bins": [
+        "4035155",
+        "4546470"
+      ],
+      "roof_height_ft": 33.95,
+      "roof_height_m": 10.35,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-33 83 STREET",
+      "bbl": "4014310050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-34 84 STREET",
+      "bbl": "4014310022",
+      "bins": [
+        "4035156",
+        "4519924"
+      ],
+      "roof_height_ft": 33.25,
+      "roof_height_m": 10.13,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-37 83 STREET",
+      "bbl": "4014310048",
+      "bins": [
+        "4470964"
+      ],
+      "roof_height_ft": 14.39,
+      "roof_height_m": 4.39,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-40 84 STREET",
+      "bbl": "4014310024",
+      "bins": [
+        "4035157",
+        "4519925"
+      ],
+      "roof_height_ft": 32.85,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-41 83 STREET",
+      "bbl": "4014310046",
+      "bins": [
+        "4470963"
+      ],
+      "roof_height_ft": 15.34,
+      "roof_height_m": 4.68,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-43 83 STREET",
+      "bbl": "4014310044",
+      "bins": [
+        "4546471"
+      ],
+      "roof_height_ft": 15.67,
+      "roof_height_m": 4.78,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-44 84 STREET",
+      "bbl": "4014310026",
+      "bins": [
+        "4035158",
+        "4519926"
+      ],
+      "roof_height_ft": 34.22,
+      "roof_height_m": 10.43,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "33-48 84 STREET",
+      "bbl": "4014310028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-49 83 STREET",
+      "bbl": "4014310042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-03 34 AVENUE",
+      "bbl": "4014310040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "83-05 34 AVENUE",
+      "bbl": "4014310037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "83-11 34 AVENUE",
+      "bbl": "4014310035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "83-17 34 AVENUE",
+      "bbl": "4014310032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LA PERRADA DE CHALO",
+      "address": "83-12 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "MANGO CREPES AND MORE",
+      "address": "83-10 NORTHERN BOULEVARD",
+      "cuisine": "French",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 36,
+    "speciesBreakdown": {
+      "Sophora": 9,
+      "London planetree": 8,
+      "honeylocust": 4,
+      "Norway maple": 3,
+      "Callery pear": 2,
+      "pin oak": 2,
+      "red maple": 1,
+      "Japanese zelkova": 1,
+      "Unknown": 1,
+      "Kentucky coffeetree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM--> (SUPERSEDES SP-382CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 1
+  },
+  "missingEvidence": [
+    "33-07 83 STREET: missing NYC Building Footprint roof height",
+    "33-17 83 STREET: missing NYC Building Footprint roof height",
+    "33-21 83 STREET: missing NYC Building Footprint roof height",
+    "33-27 83 STREET: missing NYC Building Footprint roof height",
+    "33-33 83 STREET: missing NYC Building Footprint roof height",
+    "33-48 84 STREET: missing NYC Building Footprint roof height",
+    "33-49 83 STREET: missing NYC Building Footprint roof height",
+    "83-03 34 AVENUE: missing NYC Building Footprint roof height",
+    "83-05 34 AVENUE: missing NYC Building Footprint roof height",
+    "83-11 34 AVENUE: missing NYC Building Footprint roof height",
+    "83-17 34 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

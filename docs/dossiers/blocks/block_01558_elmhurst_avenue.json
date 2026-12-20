@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.493121+00:00",
+  "queensTaxBlock": 1558,
+  "blockLabel": "Queens Block 1558 (ELMHURST AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ELMHURST AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744046,
+    "latMax": 40.744172,
+    "lonMin": -73.878711,
+    "lonMax": -73.878613
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 3,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "86-16 ELMHURST AVENUE",
+      "bbl": "4015580008",
+      "bins": [
+        "4038953"
+      ],
+      "roof_height_ft": 36.48,
+      "roof_height_m": 11.12,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.75,
+      "year_built": 1901,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "86-18 ELMHURST AVENUE",
+      "bbl": "4015580009",
+      "bins": [
+        "4038954"
+      ],
+      "roof_height_ft": 31.58,
+      "roof_height_m": 9.63,
+      "ground_elevation_ft": 53.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "86-20 ELMHURST AVENUE",
+      "bbl": "4015580011",
+      "bins": [
+        "4038955"
+      ],
+      "roof_height_ft": 32.17,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 53.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 3,
+    "speciesBreakdown": {
+      "honeylocust": 3
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.380367+00:00",
+  "queensTaxBlock": 1419,
+  "blockLabel": "Queens Block 1419 (NORTHERN BOULEVARD, 32 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "NORTHERN BOULEVARD",
+    "32 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.756686,
+    "latMax": 40.757627,
+    "lonMin": -73.878642,
+    "lonMax": -73.878471
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 6,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "89-01 NORTHERN BOULEVARD",
+      "bbl": "4014190031",
+      "bins": [
+        "4034842",
+        "4546360",
+        "4546363",
+        "4546364"
+      ],
+      "roof_height_ft": 16.13,
+      "roof_height_m": 4.92,
+      "ground_elevation_ft": 74.0,
+      "floors": 1.0,
+      "year_built": 1953,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "89-02 32 AVENUE",
+      "bbl": "4014190001",
+      "bins": [
+        "4034841",
+        "4519910"
+      ],
+      "roof_height_ft": 73.92,
+      "roof_height_m": 22.53,
+      "ground_elevation_ft": 68.0,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "W1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 6,
+    "speciesBreakdown": {
+      "northern red oak": 2,
+      "Unknown": 1,
+      "American elm": 1,
+      "littleleaf linden": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

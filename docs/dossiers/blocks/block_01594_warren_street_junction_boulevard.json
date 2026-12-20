@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.869424+00:00",
+  "queensTaxBlock": 1594,
+  "blockLabel": "Queens Block 1594 (WARREN STREET, JUNCTION BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "WARREN STREET",
+    "JUNCTION BOULEVARD",
+    "ROOSEVELT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748692,
+    "latMax": 40.74893,
+    "lonMin": -73.869852,
+    "lonMax": -73.869513
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 5,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 11,
+    "parkingSignRecords": 46
+  },
+  "buildings": [
+    {
+      "address": "40-04 JUNCTION BOULEVARD",
+      "bbl": "4015940031",
+      "bins": [
+        "4039788"
+      ],
+      "roof_height_ft": 24.74,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-06 JUNCTION BOULEVARD",
+      "bbl": "4015940032",
+      "bins": [
+        "4039789"
+      ],
+      "roof_height_ft": 20.26,
+      "roof_height_m": 6.18,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "40-11 WARREN STREET",
+      "bbl": "4015940025",
+      "bins": [
+        "4314502"
+      ],
+      "roof_height_ft": 27.78,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "O7",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-13 WARREN STREET",
+      "bbl": "4015940023",
+      "bins": [
+        "4437161"
+      ],
+      "roof_height_ft": 15.43,
+      "roof_height_m": 4.7,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1990,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-40 ROOSEVELT AVENUE",
+      "bbl": "4015940026",
+      "bins": [
+        "4039787"
+      ],
+      "roof_height_ft": 17.1,
+      "roof_height_m": 5.21,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "JING FU HOUSE",
+      "address": "95-49 ROOSEVELT AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    },
+    {
+      "name": "HOMEMADE TAQUERIA",
+      "address": "40-10 JUNCTION BOULEVARD",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "MAMA ROSA'S",
+      "address": "40-06 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "FAMOUS ROTISSERIE AND GRILL",
+      "address": "95-51 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "TASTE OF ITALY",
+      "address": "40-05A JUNCTION BOULEVARD",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "CAFE 2000",
+      "address": "40-08 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "SABOR LATINO",
+      "address": "95-35 40 ROAD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TULCINGO BAKERY",
+      "address": "95-58 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "YO BOBA",
+      "address": "95-48 40 ROAD",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "SPDI NYC, LLC",
+      "category": "Electronics",
+      "address": "9542 ROOSEVELT AVE"
+    },
+    {
+      "name": "WE BUY",
+      "category": "Secondhand Dealer - General",
+      "address": "9554 ROOSEVELT AVE"
+    },
+    {
+      "name": "WE BUY",
+      "category": "Pawnbroker",
+      "address": "9554 ROOSEVELT AVE"
+    },
+    {
+      "name": "APEX NEWS & GROCERY CORP.",
+      "category": "Stoop Line Stand",
+      "address": "9552 ROOSEVELT AVE"
+    },
+    {
+      "name": "APEX NEWS & GROCERY CORP.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9552 ROOSEVELT AVE"
+    },
+    {
+      "name": "MY FUTURE GOURMET DELI CORP.",
+      "category": "Stoop Line Stand",
+      "address": "9540 ROOSEVELT AVE"
+    },
+    {
+      "name": "HAR SIDDHI CORPORATION",
+      "category": "Tobacco Retail Dealer",
+      "address": "4008 JUNCTION BLVD"
+    },
+    {
+      "name": "HAR SIDDHI CORPORATION",
+      "category": "Stoop Line Stand",
+      "address": "4008 JUNCTION BLVD"
+    },
+    {
+      "name": "HAR SIDDHI CORPORATION",
+      "category": "Electronic Cigarette Dealer",
+      "address": "4008 JUNCTION BLVD"
+    },
+    {
+      "name": "Dulce Bloom LLC",
+      "category": "Stoop Line Stand",
+      "address": "95-48 40TH RD"
+    },
+    {
+      "name": "Steven Alexander Carpio Fernandez",
+      "category": "Secondhand Dealer - General",
+      "address": "9551 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 5,
+    "speciesBreakdown": {
+      "Norway maple": 2,
+      "crab apple": 1,
+      "Unknown": 1,
+      "sawtooth oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 9,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 7,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5,
+    "TAXI HAILING (SYMBOL) TAXI STAND --> (SUPERSEDES SP-327BA, SP-433BA, SP555BA & SP-557BA)": 1,
+    "TAXI HAIL (SYMBOL) TAXI STAND MONDAY-FRIDAY 8AM-6PM <->": 1,
+    "TAXI HAIL (SYMBOL) TAXI STAND MONDAY-FRIDAY 8AM-6PM -->": 1,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY -->": 1
+  },
+  "missingEvidence": []
+}

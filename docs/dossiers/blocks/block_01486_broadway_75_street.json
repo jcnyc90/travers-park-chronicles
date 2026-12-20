@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.636258+00:00",
+  "queensTaxBlock": 1486,
+  "blockLabel": "Queens Block 1486 (BROADWAY, 75 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BROADWAY",
+    "75 STREET",
+    "ROOSEVELT AVENUE",
+    "76 STREET",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745488,
+    "latMax": 40.746843,
+    "lonMin": -73.890164,
+    "lonMax": -73.889527
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 24,
+    "streetTrees": 13,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 26,
+    "licensedBusinesses": 16,
+    "parkingSignRecords": 64
+  },
+  "buildings": [
+    {
+      "address": "40-07 75 STREET",
+      "bbl": "4014860023",
+      "bins": [
+        "4036731"
+      ],
+      "roof_height_ft": 55.51,
+      "roof_height_m": 16.92,
+      "ground_elevation_ft": 69.0,
+      "floors": 5.0,
+      "year_built": 1926,
+      "building_class": "C7",
+      "zoning": "R6",
+      "units_res": 17,
+      "units_total": 19,
+      "historic_district": null
+    },
+    {
+      "address": "40-08 76 STREET",
+      "bbl": "4014860032",
+      "bins": [
+        "4036736"
+      ],
+      "roof_height_ft": 68.43,
+      "roof_height_m": 20.86,
+      "ground_elevation_ft": 70.0,
+      "floors": 7.0,
+      "year_built": 2007,
+      "building_class": "D7",
+      "zoning": "R6",
+      "units_res": 10,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "40-15 75 STREET",
+      "bbl": "4014860013",
+      "bins": [
+        "4036730",
+        "4036737"
+      ],
+      "roof_height_ft": 47.18,
+      "roof_height_m": 14.38,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1969,
+      "building_class": "O5",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 76 STREET",
+      "bbl": "4014860036",
+      "bins": [
+        "4467682"
+      ],
+      "roof_height_ft": 59.04,
+      "roof_height_m": 18.0,
+      "ground_elevation_ft": 71.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "O5",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 76 STREET",
+      "bbl": "4014867501",
+      "bins": [
+        "4534014"
+      ],
+      "roof_height_ft": 96.0,
+      "roof_height_m": 29.26,
+      "ground_elevation_ft": 72.0,
+      "floors": 7.0,
+      "year_built": 2004,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 12,
+      "units_total": 23,
+      "historic_district": null
+    },
+    {
+      "address": "40-41 75 STREET",
+      "bbl": "4014860007",
+      "bins": [
+        "4036728"
+      ],
+      "roof_height_ft": 28.9,
+      "roof_height_m": 8.81,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-43 75 STREET",
+      "bbl": "4014860106",
+      "bins": [
+        "4036747"
+      ],
+      "roof_height_ft": 28.43,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 75 STREET",
+      "bbl": "4014860005",
+      "bins": [
+        "4036727"
+      ],
+      "roof_height_ft": 27.79,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "O2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-47 75 STREET",
+      "bbl": "4014860004",
+      "bins": [
+        "4036726"
+      ],
+      "roof_height_ft": 27.79,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "O2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-51 75 STREET",
+      "bbl": "4014860001",
+      "bins": [
+        "4036725",
+        "4520000"
+      ],
+      "roof_height_ft": 40.19,
+      "roof_height_m": 12.25,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-02 ROOSEVELT AVENUE",
+      "bbl": "4014860025",
+      "bins": [
+        "4036732"
+      ],
+      "roof_height_ft": 14.97,
+      "roof_height_m": 4.56,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "75-08 BROADWAY",
+      "bbl": "4014860008",
+      "bins": [
+        "4036729"
+      ],
+      "roof_height_ft": 14.47,
+      "roof_height_m": 4.41,
+      "ground_elevation_ft": 74.0,
+      "floors": 1.0,
+      "year_built": 1940,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "75-12 ROOSEVELT AVENUE",
+      "bbl": "4014860029",
+      "bins": [
+        "4036733"
+      ],
+      "roof_height_ft": 22.59,
+      "roof_height_m": 6.89,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "75-14 ROOSEVELT AVENUE",
+      "bbl": "4014860129",
+      "bins": [
+        "4036748"
+      ],
+      "roof_height_ft": 21.59,
+      "roof_height_m": 6.58,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "75-15 BROADWAY",
+      "bbl": "4014860045",
+      "bins": [
+        "4036744"
+      ],
+      "roof_height_ft": 36.07,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1921,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-16 ROOSEVELT AVENUE",
+      "bbl": "4014860030",
+      "bins": [
+        "4036734"
+      ],
+      "roof_height_ft": 21.67,
+      "roof_height_m": 6.61,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "75-17 41 AVENUE",
+      "bbl": "4014860052",
+      "bins": [
+        "4036746"
+      ],
+      "roof_height_ft": 65.14,
+      "roof_height_m": 19.85,
+      "ground_elevation_ft": 78.0,
+      "floors": 6.0,
+      "year_built": 1927,
+      "building_class": "D7",
+      "zoning": "R6B",
+      "units_res": 42,
+      "units_total": 44,
+      "historic_district": null
+    },
+    {
+      "address": "75-18 ROOSEVELT AVENUE",
+      "bbl": "4014860130",
+      "bins": [
+        "4036749"
+      ],
+      "roof_height_ft": 22.67,
+      "roof_height_m": 6.91,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "75-19 BROADWAY",
+      "bbl": "4014860044",
+      "bins": [
+        "4036743"
+      ],
+      "roof_height_ft": 36.72,
+      "roof_height_m": 11.19,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-20 ROOSEVELT AVENUE",
+      "bbl": "4014860031",
+      "bins": [
+        "4036735"
+      ],
+      "roof_height_ft": 32.41,
+      "roof_height_m": 9.88,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S9",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "75-21 BROADWAY",
+      "bbl": "4014860043",
+      "bins": [
+        "4036742"
+      ],
+      "roof_height_ft": 38.13,
+      "roof_height_m": 11.62,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "O7",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-23 BROADWAY",
+      "bbl": "4014860042",
+      "bins": [
+        "4036741",
+        "4448176"
+      ],
+      "roof_height_ft": 47.0,
+      "roof_height_m": 14.33,
+      "ground_elevation_ft": 76.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C7",
+      "zoning": "R6",
+      "units_res": 7,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "75-24 BROADWAY",
+      "bbl": "4014860048",
+      "bins": [
+        "4036745"
+      ],
+      "roof_height_ft": 21.86,
+      "roof_height_m": 6.66,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1965,
+      "building_class": "O2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-32 BROADWAY",
+      "bbl": "4014860051",
+      "bins": [
+        "4311943"
+      ],
+      "roof_height_ft": 25.11,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 77.0,
+      "floors": 2.0,
+      "year_built": 1988,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMJACK MALL",
+      "type": "MALL",
+      "address": ""
+    },
+    {
+      "name": "MOSAIC PRE-K CENTER AT 75-01 BROADWAY",
+      "type": "PRE-K CENTER",
+      "address": "75-01 BROADWAY"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "BARO 1376",
+      "address": "75-32 BROADWAY",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "C"
+    },
+    {
+      "name": "HORNADO ECUATORIANO",
+      "address": "76-18 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "C"
+    },
+    {
+      "name": "ADOBO MEXICAN GRILL",
+      "address": "76-12 ROOSEVELT AVENUE",
+      "cuisine": "Tex-Mex",
+      "grade": null
+    },
+    {
+      "name": "SPICY TIBET",
+      "address": "75-04 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "B"
+    },
+    {
+      "name": "LALY'S RESTAURANT",
+      "address": "75-19 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "PIZZERIA PANADERIA MEXICANA",
+      "address": "76-17 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "Z"
+    },
+    {
+      "name": "TASTE OF HIMALAYA",
+      "address": "75-16 BROADWAY",
+      "cuisine": "Southeast Asian",
+      "grade": null
+    },
+    {
+      "name": "ROMANTICOS",
+      "address": "76-07 ROOSEVELT AVENUE",
+      "cuisine": "Bottled Beverages",
+      "grade": null
+    },
+    {
+      "name": "SCORPION",
+      "address": "75-16 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "FAY DA BAKERY",
+      "address": "75-08 BROADWAY",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "75 BLUE BAR",
+      "address": "75-18 ROOSEVELT AVENUE",
+      "cuisine": "Bottled Beverages",
+      "grade": "A"
+    },
+    {
+      "name": "TAQUERIA COATZINGO",
+      "address": "76-05 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "C"
+    },
+    {
+      "name": "MIRACALI BAKERY II",
+      "address": "76-04 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "CITY SNOOKER POOL HOUSE",
+      "address": "75-32 BROADWAY",
+      "cuisine": "Bottled Beverages",
+      "grade": "A"
+    },
+    {
+      "name": "SABAY THAI",
+      "address": "75-19 BROADWAY",
+      "cuisine": "Thai",
+      "grade": null
+    },
+    {
+      "name": "KHAMPA KITCHEN",
+      "address": "7515 ROOSEVELT AVE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "ALFONSO'S BAR",
+      "address": "75-15 BROADWAY",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "UPTOP NEW YORK",
+      "address": "75-32 BROADWAY",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "HOMEMADE TAQUERIA",
+      "address": "75-05 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "AROMA BRAZIL",
+      "address": "75-13 ROOSEVELT AVENUE",
+      "cuisine": "Brazilian",
+      "grade": "A"
+    },
+    {
+      "name": "CLUB EVOLUTION",
+      "address": "76-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "LOS ARRIEROS",
+      "address": "76-02 ROOSEVELT AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "DUO GASTROPUB",
+      "address": "40-37 75 STREET",
+      "cuisine": "American",
+      "grade": "A"
+    },
+    {
+      "name": "YULHUNG CAFE",
+      "address": "40-36 75 STREET",
+      "cuisine": "Coffee/Tea",
+      "grade": "N"
+    },
+    {
+      "name": "LA ABUNDANCIA BAKERY & RESTAURANT",
+      "address": "75-02 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "7508 CHICKEN CORP",
+      "address": "75-08 BROADWAY",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ROOSEVELT CANDY GROCERY CORP.",
+      "category": "Tobacco Retail Dealer",
+      "address": "75-08 ROOSEVELT AVE"
+    },
+    {
+      "name": "PLUG-NICK LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "7506 ROOSEVELT AVE"
+    },
+    {
+      "name": "ROOSEVELT CANDY GROCERY CORP.",
+      "category": "Stoop Line Stand",
+      "address": "75-08 ROOSEVELT AVE"
+    },
+    {
+      "name": "ROOSEVELT CANDY GROCERY CORP.",
+      "category": "Electronic Cigarette Dealer",
+      "address": "75-08 ROOSEVELT AVE"
+    },
+    {
+      "name": "EXECUTIVE 7514 WIRELESS INC.",
+      "category": "Electronics",
+      "address": "7514 ROOSEVELT AVE"
+    },
+    {
+      "name": "G MART NY INC.",
+      "category": "Stoop Line Stand",
+      "address": "7501 BROADWAY"
+    },
+    {
+      "name": "VELMEX EMPLOYMENT AGENCY",
+      "category": "Employment Agency",
+      "address": "7512 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "RUPA EMPLOYMENT CORP",
+      "category": "Employment Agency",
+      "address": "7532 BROADWAY"
+    },
+    {
+      "name": "NEW YORK DELI & GROCERY INC.",
+      "category": "Stoop Line Stand",
+      "address": "7601 ROOSEVELT AVE"
+    },
+    {
+      "name": "E Z PAWN CORP.",
+      "category": "Pawnbroker",
+      "address": "7610 ROOSEVELT AVE"
+    },
+    {
+      "name": "VANETY'S SERVICES LLC",
+      "category": "Employment Agency",
+      "address": "7603 ROOSEVELT AVE"
+    },
+    {
+      "name": "NEW YORK DELI & GROCERY INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "7601 ROOSEVELT AVE"
+    },
+    {
+      "name": "ecoATM",
+      "category": "Secondhand Dealer - General",
+      "address": "7622 ROOSEVELT AVE"
+    },
+    {
+      "name": "E Z PAWN CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "7610 ROOSEVELT AVE"
+    },
+    {
+      "name": "OCHOA'S M JEWELRY CORP",
+      "category": "Secondhand Dealer - General",
+      "address": "7517B ROOSEVELT AVE"
+    },
+    {
+      "name": "cell nation of 77 inc",
+      "category": "Electronics",
+      "address": "7615 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 13,
+    "speciesBreakdown": {
+      "Japanese zelkova": 6,
+      "pin oak": 4,
+      "littleleaf linden": 1,
+      "ginkgo": 1,
+      "honeylocust": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 11,
+    "2 HMP 10AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-134E)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 6,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 4,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 8AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES SP-797B)": 4,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 3,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 3,
+    "NO STANDING 7AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES R7-27R)": 3,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2
+  },
+  "missingEvidence": []
+}

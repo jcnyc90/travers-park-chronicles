@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.431493+00:00",
+  "queensTaxBlock": 1368,
+  "blockLabel": "Queens Block 1368 (95 STREET, 25 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "95 STREET",
+    "25 AVENUE",
+    "94 STREET",
+    "ASTORIA BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.763112,
+    "latMax": 40.764095,
+    "lonMin": -73.875306,
+    "lonMax": -73.87446
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 32,
+    "streetTrees": 31,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "25-11 94 STREET",
+      "bbl": "4013680047",
+      "bins": [
+        "4032614"
+      ],
+      "roof_height_ft": 14.69,
+      "roof_height_m": 4.48,
+      "ground_elevation_ft": 47.0,
+      "floors": 1.0,
+      "year_built": 1935,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-12 95 STREET",
+      "bbl": "4013680013",
+      "bins": [
+        "4463507"
+      ],
+      "roof_height_ft": 28.26,
+      "roof_height_m": 8.61,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 2002,
+      "building_class": "B1",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-14 95 STREET",
+      "bbl": "4013680014",
+      "bins": [
+        "4462166",
+        "4463647"
+      ],
+      "roof_height_ft": 28.26,
+      "roof_height_m": 8.61,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 2001,
+      "building_class": "B1",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-15 94 STREET",
+      "bbl": "4013680045",
+      "bins": [
+        "4032613",
+        "4470167"
+      ],
+      "roof_height_ft": 26.6,
+      "roof_height_m": 8.11,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1956,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-18 95 STREET",
+      "bbl": "4013680016",
+      "bins": [
+        "4032596"
+      ],
+      "roof_height_ft": 27.47,
+      "roof_height_m": 8.37,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-21 94 STREET",
+      "bbl": "4013680043",
+      "bins": [
+        "4032612"
+      ],
+      "roof_height_ft": 29.05,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-22 95 STREET",
+      "bbl": "4013680018",
+      "bins": [
+        "4032597",
+        "4543679"
+      ],
+      "roof_height_ft": 22.55,
+      "roof_height_m": 6.87,
+      "ground_elevation_ft": 47.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-25 94 STREET",
+      "bbl": "4013680041",
+      "bins": [
+        "4032611",
+        "4470165"
+      ],
+      "roof_height_ft": 15.16,
+      "roof_height_m": 4.62,
+      "ground_elevation_ft": 46.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-27 94 STREET",
+      "bbl": "4013680142",
+      "bins": [
+        "4032617",
+        "4543681"
+      ],
+      "roof_height_ft": 17.51,
+      "roof_height_m": 5.34,
+      "ground_elevation_ft": 46.0,
+      "floors": 1.0,
+      "year_built": 1945,
+      "building_class": "A2",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-28 95 STREET",
+      "bbl": "4013680020",
+      "bins": [
+        "4032598",
+        "4519829"
+      ],
+      "roof_height_ft": 23.48,
+      "roof_height_m": 7.16,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-30 95 STREET",
+      "bbl": "4013680022",
+      "bins": [
+        "4032599",
+        "4470163"
+      ],
+      "roof_height_ft": 32.01,
+      "roof_height_m": 9.76,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-31 94 STREET",
+      "bbl": "4013680040",
+      "bins": [
+        "4032610"
+      ],
+      "roof_height_ft": 35.43,
+      "roof_height_m": 10.8,
+      "ground_elevation_ft": 44.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "C2",
+      "zoning": "R6B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "25-32 95 STREET",
+      "bbl": "4013680023",
+      "bins": [
+        "4032600",
+        "4470164"
+      ],
+      "roof_height_ft": 32.73,
+      "roof_height_m": 9.98,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R3X",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-33 94 STREET",
+      "bbl": "4013680140",
+      "bins": [
+        "4032616"
+      ],
+      "roof_height_ft": 35.39,
+      "roof_height_m": 10.79,
+      "ground_elevation_ft": 44.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "C2",
+      "zoning": "R6B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "25-36 95 STREET",
+      "bbl": "4013680025",
+      "bins": [
+        "4032601"
+      ],
+      "roof_height_ft": 37.91,
+      "roof_height_m": 11.55,
+      "ground_elevation_ft": 45.0,
+      "floors": 3.0,
+      "year_built": 1921,
+      "building_class": "C2",
+      "zoning": "R6B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "25-38 95 STREET",
+      "bbl": "4013680026",
+      "bins": [
+        "4032602"
+      ],
+      "roof_height_ft": 36.89,
+      "roof_height_m": 11.24,
+      "ground_elevation_ft": 46.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "C2",
+      "zoning": "R6B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "94-01 ASTORIA BOULEVARD",
+      "bbl": "4013680039",
+      "bins": [
+        "4032609"
+      ],
+      "roof_height_ft": 21.65,
+      "roof_height_m": 6.6,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-02 25 AVENUE",
+      "bbl": "4013680001",
+      "bins": [
+        "4032586",
+        "4470158"
+      ],
+      "roof_height_ft": 29.03,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-04 25 AVENUE",
+      "bbl": "4013680002",
+      "bins": [
+        "4032587"
+      ],
+      "roof_height_ft": 22.57,
+      "roof_height_m": 6.88,
+      "ground_elevation_ft": 48.0,
+      "floors": 1.75,
+      "year_built": 1930,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-05 ASTORIA BOULEVARD",
+      "bbl": "4013680038",
+      "bins": [
+        "4032608"
+      ],
+      "roof_height_ft": 21.48,
+      "roof_height_m": 6.55,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-07 ASTORIA BOULEVARD",
+      "bbl": "4013680137",
+      "bins": [
+        "4032615"
+      ],
+      "roof_height_ft": 21.38,
+      "roof_height_m": 6.52,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-08 25 AVENUE",
+      "bbl": "4013680003",
+      "bins": [
+        "4032588",
+        "4543677"
+      ],
+      "roof_height_ft": 25.26,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-09 ASTORIA BOULEVARD",
+      "bbl": "4013680037",
+      "bins": [
+        "4032607"
+      ],
+      "roof_height_ft": 24.59,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-11 ASTORIA BOULEVARD",
+      "bbl": "4013680036",
+      "bins": [
+        "4032606"
+      ],
+      "roof_height_ft": 34.56,
+      "roof_height_m": 10.53,
+      "ground_elevation_ft": 44.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-12 25 AVENUE",
+      "bbl": "4013680005",
+      "bins": [
+        "4032589",
+        "4543678"
+      ],
+      "roof_height_ft": 23.7,
+      "roof_height_m": 7.22,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3X",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-14 25 AVENUE",
+      "bbl": "4013680006",
+      "bins": [
+        "4032590",
+        "4470159"
+      ],
+      "roof_height_ft": 22.7,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3X",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-15 ASTORIA BOULEVARD",
+      "bbl": "4013680035",
+      "bins": [
+        "4032605",
+        "4458745"
+      ],
+      "roof_height_ft": 12.63,
+      "roof_height_m": 3.85,
+      "ground_elevation_ft": 45.0,
+      "floors": 1.0,
+      "year_built": 1949,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-16 25 AVENUE",
+      "bbl": "4013680007",
+      "bins": [
+        "4032591",
+        "4470160"
+      ],
+      "roof_height_ft": 28.85,
+      "roof_height_m": 8.79,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-18 25 AVENUE",
+      "bbl": "4013680009",
+      "bins": [
+        "4032592",
+        "4470161"
+      ],
+      "roof_height_ft": 29.47,
+      "roof_height_m": 8.98,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-19 ASTORIA BOULEVARD",
+      "bbl": "4013680030",
+      "bins": [
+        "4441250"
+      ],
+      "roof_height_ft": 12.4,
+      "roof_height_m": 3.78,
+      "ground_elevation_ft": 46.0,
+      "floors": 1.0,
+      "year_built": 1992,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-20 25 AVENUE",
+      "bbl": "4013680010",
+      "bins": [
+        "4032593"
+      ],
+      "roof_height_ft": 24.81,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-22 25 AVENUE",
+      "bbl": "4013680011",
+      "bins": [
+        "4032594",
+        "4470162"
+      ],
+      "roof_height_ft": 24.81,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R3X",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LUCKY STAR RESTAURNT",
+      "address": "94-19 ASTORIA BOULEVARD",
+      "cuisine": "Chinese",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "JAYLI INTERNATIONAL DELI INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9411 ASTORIA BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 31,
+    "speciesBreakdown": {
+      "cherry": 5,
+      "honeylocust": 4,
+      "American linden": 3,
+      "pin oak": 3,
+      "sweetgum": 2,
+      "red maple": 2,
+      "black locust": 2,
+      "Norway maple": 1,
+      "swamp white oak": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

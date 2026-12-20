@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.924870+00:00",
+  "queensTaxBlock": 1055,
+  "blockLabel": "Queens Block 1055 (30 AVENUE, 25 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "30 AVENUE",
+    "25 AVENUE",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761396,
+    "latMax": 40.762327,
+    "lonMin": -73.890013,
+    "lonMax": -73.889689
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 16,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 225
+  },
+  "buildings": [
+    {
+      "address": "78 STREET",
+      "bbl": "4010550054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "78-01 30 AVENUE",
+      "bbl": "4010550038",
+      "bins": [
+        "4453613"
+      ],
+      "roof_height_ft": 28.44,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 22.0,
+      "floors": 3.0,
+      "year_built": 1996,
+      "building_class": "N2",
+      "zoning": "R4",
+      "units_res": 93,
+      "units_total": 94,
+      "historic_district": null
+    },
+    {
+      "address": "78-02 25 AVENUE",
+      "bbl": "4010550001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "T9",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": "78-02 25 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 16,
+    "speciesBreakdown": {
+      "green ash": 5,
+      "silver linden": 3,
+      "pin oak": 3,
+      "Sophora": 2,
+      "northern red oak": 1,
+      "littleleaf linden": 1,
+      "sugar maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 45,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 29,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 22,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 20,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM <-> (SUPERSEDES SP-379C & SP-454C)": 18,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 17,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-463CA)": 4,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 4,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 4
+  },
+  "missingEvidence": [
+    "78 STREET: missing NYC Building Footprint roof height",
+    "78 STREET: missing PLUTO year built",
+    "78-02 25 AVENUE: missing NYC Building Footprint roof height",
+    "78-02 25 AVENUE: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

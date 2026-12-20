@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.162933+00:00",
+  "queensTaxBlock": 1459,
+  "blockLabel": "Queens Block 1459 (85 STREET, 37 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "85 STREET",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.750304,
+    "latMax": 40.751251,
+    "lonMin": -73.881283,
+    "lonMax": -73.880926
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 15,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 27
+  },
+  "buildings": [
+    {
+      "address": "35-11 85 STREET",
+      "bbl": "4014590001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 9.0,
+      "year_built": 1954,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 348,
+      "units_total": 348,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-65 85 STREET",
+      "bbl": "4014590040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1956,
+      "building_class": "D7",
+      "zoning": "R7-1",
+      "units_res": 63,
+      "units_total": 66,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "85-15 37 AVENUE",
+      "bbl": "4014590035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "NOVA SUSHI & TERIYAKI",
+      "address": "85-17 37 AVENUE",
+      "cuisine": "Other",
+      "grade": "N"
+    },
+    {
+      "name": "POT NOODLE & TEA HOUSE",
+      "address": "85-17 37 AVENUE",
+      "cuisine": "Japanese",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "El Sol Mini Market Corp",
+      "category": "Stoop Line Stand",
+      "address": "8525 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 15,
+    "speciesBreakdown": {
+      "honeylocust": 4,
+      "London planetree": 2,
+      "pin oak": 2,
+      "Sophora": 2,
+      "silver linden": 1,
+      "American hophornbeam": 1,
+      "Unknown": 1,
+      "northern red oak": 1,
+      "Kentucky coffeetree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 8,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 4,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 4,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 6AM-6PM EXCEPT SUNDAY --> (SUPERSEDES SP-579BA)": 2,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "35-11 85 STREET: missing NYC Building Footprint roof height",
+    "35-65 85 STREET: missing NYC Building Footprint roof height",
+    "85-15 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

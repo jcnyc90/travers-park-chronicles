@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.148149+00:00",
+  "queensTaxBlock": 1308,
+  "blockLabel": "Queens Block 1308 (69 STREET, 68 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "69 STREET",
+    "68 STREET",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744011,
+    "latMax": 40.744352,
+    "lonMin": -73.896581,
+    "lonMax": -73.896174
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 11,
+    "streetTrees": 10,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 19
+  },
+  "buildings": [
+    {
+      "address": "41-02 69 STREET",
+      "bbl": "4013080031",
+      "bins": [
+        "4030517"
+      ],
+      "roof_height_ft": 45.2,
+      "roof_height_m": 13.78,
+      "ground_elevation_ft": 61.0,
+      "floors": 4.0,
+      "year_built": 1925,
+      "building_class": "C1",
+      "zoning": "R5D",
+      "units_res": 19,
+      "units_total": 19,
+      "historic_district": null
+    },
+    {
+      "address": "41-06 69 STREET",
+      "bbl": "4013080033",
+      "bins": [
+        "4030518"
+      ],
+      "roof_height_ft": 30.1,
+      "roof_height_m": 9.17,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-08 69 STREET",
+      "bbl": "4013080034",
+      "bins": [
+        "4030519"
+      ],
+      "roof_height_ft": 29.1,
+      "roof_height_m": 8.87,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-10 69 STREET",
+      "bbl": "4013080035",
+      "bins": [
+        "4618108"
+      ],
+      "roof_height_ft": 40.0,
+      "roof_height_m": 12.19,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2016,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 69 STREET",
+      "bbl": "4013080036",
+      "bins": [
+        "4607263"
+      ],
+      "roof_height_ft": 40.0,
+      "roof_height_m": 12.19,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2016,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-13 68 STREET",
+      "bbl": "4013080019",
+      "bins": [
+        "4030515"
+      ],
+      "roof_height_ft": 40.0,
+      "roof_height_m": 12.19,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 2015,
+      "building_class": "C1",
+      "zoning": "R5D",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 69 STREET",
+      "bbl": "4013080037",
+      "bins": [
+        "4431267"
+      ],
+      "roof_height_ft": 30.54,
+      "roof_height_m": 9.31,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1980,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 68 STREET",
+      "bbl": "4013080018",
+      "bins": [
+        "4030514"
+      ],
+      "roof_height_ft": 32.49,
+      "roof_height_m": 9.9,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 68 STREET",
+      "bbl": "4013080017",
+      "bins": [
+        "4030513"
+      ],
+      "roof_height_ft": 30.44,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 68 STREET",
+      "bbl": "4013080016",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "6806 41 AVENUE",
+      "bbl": "4013080021",
+      "bins": [
+        "4030516",
+        "4447611"
+      ],
+      "roof_height_ft": 30.29,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 10,
+    "speciesBreakdown": {
+      "ginkgo": 6,
+      "London planetree": 3,
+      "flowering dogwood": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9AM-10:30AM <-> (SUPERSEDES SP-439C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9AM-10:30AM <-> (SUPERSEDES SP-441C)": 9,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1
+  },
+  "missingEvidence": [
+    "41-19 68 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

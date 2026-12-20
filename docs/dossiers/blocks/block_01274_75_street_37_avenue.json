@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.697937+00:00",
+  "queensTaxBlock": 1274,
+  "blockLabel": "Queens Block 1274 (75 STREET, 37 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "75 STREET",
+    "37 AVENUE",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749246,
+    "latMax": 40.750581,
+    "lonMin": -73.891573,
+    "lonMax": -73.891329
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 12,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 46
+  },
+  "buildings": [
+    {
+      "address": "35-38 75 STREET",
+      "bbl": "4012740020",
+      "bins": [
+        "4029562"
+      ],
+      "roof_height_ft": 62.01,
+      "roof_height_m": 18.9,
+      "ground_elevation_ft": 67.0,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 210,
+      "units_total": 210,
+      "historic_district": null
+    },
+    {
+      "address": "74-09 37 AVENUE",
+      "bbl": "4012740035",
+      "bins": [
+        "4029563"
+      ],
+      "roof_height_ft": 47.9,
+      "roof_height_m": 14.6,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 1949,
+      "building_class": "O5",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 57,
+      "historic_district": null
+    },
+    {
+      "address": "74-10 35 AVENUE",
+      "bbl": "4012740001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1954,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 210,
+      "units_total": 210,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "C & T MEDICAL",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER",
+      "address": "74-15 37 AVENUE"
+    },
+    {
+      "name": "EDUCATIONAL DATA SYSTEMS INC",
+      "type": "CAREERCOMPASS",
+      "address": "74-09 37 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 12,
+    "speciesBreakdown": {
+      "northern red oak": 4,
+      "Callery pear": 2,
+      "honeylocust": 2,
+      "maple": 2,
+      "pin oak": 1,
+      "American linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 4,
+    "30 MMP COMMERCIAL VEHICLES ONLY 9AM-10PM EXCEPT SUNDAY <->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 3,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY -->": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 8AM-4PM --> (SUPERSEDES SP-109BA)": 1
+  },
+  "missingEvidence": [
+    "74-10 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

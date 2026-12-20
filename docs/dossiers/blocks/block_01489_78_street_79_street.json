@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.693938+00:00",
+  "queensTaxBlock": 1489,
+  "blockLabel": "Queens Block 1489 (78 STREET, 79 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "78 STREET",
+    "79 STREET",
+    "41 AVENUE",
+    "ROOSEVELT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745779,
+    "latMax": 40.746997,
+    "lonMin": -73.887364,
+    "lonMax": -73.886867
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 20,
+    "streetTrees": 6,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 133
+  },
+  "buildings": [
+    {
+      "address": "40-12 79 STREET",
+      "bbl": "4014890012",
+      "bins": [
+        "4036808",
+        "4520005"
+      ],
+      "roof_height_ft": 31.33,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-14 79 STREET",
+      "bbl": "4014890013",
+      "bins": [
+        "4036809",
+        "4471362"
+      ],
+      "roof_height_ft": 31.33,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-17 78 STREET",
+      "bbl": "4014890056",
+      "bins": [
+        "4036824",
+        "4471369"
+      ],
+      "roof_height_ft": 32.52,
+      "roof_height_m": 9.91,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 79 STREET",
+      "bbl": "4014890015",
+      "bins": [
+        "4036810",
+        "4471363"
+      ],
+      "roof_height_ft": 31.33,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-19 78 STREET",
+      "bbl": "4014890055",
+      "bins": [
+        "4036823",
+        "4471368"
+      ],
+      "roof_height_ft": 30.95,
+      "roof_height_m": 9.43,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 79 STREET",
+      "bbl": "4014890016",
+      "bins": [
+        "4036811"
+      ],
+      "roof_height_ft": 31.05,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-21 78 STREET",
+      "bbl": "4014890053",
+      "bins": [
+        "4036822",
+        "4471367"
+      ],
+      "roof_height_ft": 29.64,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 79 STREET",
+      "bbl": "4014890017",
+      "bins": [
+        "4036812"
+      ],
+      "roof_height_ft": 29.21,
+      "roof_height_m": 8.9,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 78 STREET",
+      "bbl": "4014890051",
+      "bins": [
+        "4036821",
+        "4471366"
+      ],
+      "roof_height_ft": 34.46,
+      "roof_height_m": 10.5,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-29 78 STREET",
+      "bbl": "4014890049",
+      "bins": [
+        "4036820",
+        "4471365"
+      ],
+      "roof_height_ft": 34.09,
+      "roof_height_m": 10.39,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 78 STREET",
+      "bbl": "4014890048",
+      "bins": [
+        "4036819"
+      ],
+      "roof_height_ft": 31.14,
+      "roof_height_m": 9.49,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 78 STREET",
+      "bbl": "4014890047",
+      "bins": [
+        "4036818",
+        "4613549"
+      ],
+      "roof_height_ft": 31.14,
+      "roof_height_m": 9.49,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-37 78 STREET",
+      "bbl": "4014890045",
+      "bins": [
+        "4036817",
+        "4543827"
+      ],
+      "roof_height_ft": 29.95,
+      "roof_height_m": 9.13,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-39 78 STREET",
+      "bbl": "4014890043",
+      "bins": [
+        "4036816",
+        "4471364"
+      ],
+      "roof_height_ft": 30.36,
+      "roof_height_m": 9.25,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 79 STREET",
+      "bbl": "4014890018",
+      "bins": [
+        "4036813"
+      ],
+      "roof_height_ft": 68.63,
+      "roof_height_m": 20.92,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 1956,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 192,
+      "units_total": 192,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 78 STREET",
+      "bbl": "4014890041",
+      "bins": [
+        "4036815",
+        "4612272"
+      ],
+      "roof_height_ft": 31.99,
+      "roof_height_m": 9.75,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "78-03 41 AVENUE",
+      "bbl": "4014890038",
+      "bins": [
+        "4036814"
+      ],
+      "roof_height_ft": 29.05,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "78-05 41 AVENUE",
+      "bbl": "4014890037",
+      "bins": [
+        "4529558"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "78-07 41 AVENUE",
+      "bbl": "4014890035",
+      "bins": [
+        "4529559"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "78-14 ROOSEVELT AVENUE",
+      "bbl": "4014897501",
+      "bins": [
+        "4036807",
+        "4445032"
+      ],
+      "roof_height_ft": 32.0,
+      "roof_height_m": 9.75,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1967,
+      "building_class": "RC",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "UDI CAREER TRAINING INSTITUTE",
+      "type": "LICENSED PRIVATE SCHOOLS",
+      "address": "78-14 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "ELMHURST ACT PROGRAM",
+      "type": "OUTPATIENT MENTAL HEALTH",
+      "address": "78-07 41 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 6,
+    "speciesBreakdown": {
+      "pin oak": 2,
+      "'Schubert' chokecherry": 2,
+      "Unknown": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 21,
+    "PAY-BY-CELL LOCATOR NUMBER": 19,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 10,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 8,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 4
+  },
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.550188+00:00",
+  "queensTaxBlock": 1761,
+  "blockLabel": "Queens Block 1761 (37 AVENUE, 98 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "37 AVENUE",
+    "98 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751676,
+    "latMax": 40.751943,
+    "lonMin": -73.868807,
+    "lonMax": -73.868536
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 7,
+    "streetTrees": 8,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 14
+  },
+  "buildings": [
+    {
+      "address": "37-11 98 STREET",
+      "bbl": "4017610065",
+      "bins": [
+        "4043952"
+      ],
+      "roof_height_ft": 25.96,
+      "roof_height_m": 7.91,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-13 98 STREET",
+      "bbl": "4017610064",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-02 37 AVENUE",
+      "bbl": "4017610001",
+      "bins": [
+        "4043915"
+      ],
+      "roof_height_ft": 33.13,
+      "roof_height_m": 10.1,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-04 37 AVENUE",
+      "bbl": "4017610002",
+      "bins": [
+        "4043916"
+      ],
+      "roof_height_ft": 28.42,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-06 37 AVENUE",
+      "bbl": "4017610102",
+      "bins": [
+        "4043953"
+      ],
+      "roof_height_ft": 28.42,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-08 37 AVENUE",
+      "bbl": "4017610003",
+      "bins": [
+        "4043917"
+      ],
+      "roof_height_ft": 28.42,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-10 37 AVENUE",
+      "bbl": "4017610004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LA CALETA DEL ENCEBOLLADO",
+      "address": "98-09 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "N"
+    },
+    {
+      "name": "EL ENCEBOLLADO DE VICTOR 4",
+      "address": "98-09 37 AVENUE",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "INTERMEX PRODUCE INC.",
+      "category": "Stoop Line Stand",
+      "address": "9818 37TH AVE"
+    },
+    {
+      "name": "BICICLETAS EL MILAGRO CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "9819 37TH AVE"
+    },
+    {
+      "name": "INTERMEX CARNICERIA INC.",
+      "category": "Stoop Line Stand",
+      "address": "9820 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 8,
+    "speciesBreakdown": {
+      "littleleaf linden": 3,
+      "honeylocust": 2,
+      "silver linden": 1,
+      "Callery pear": 1,
+      "Japanese tree lilac": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 7:30AM-8AM <-> (SUPERSEDES SP-507C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7:30AM-8AM --> (SUPERSEDES SP-848CA)": 3,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 7:30AM-8AM --> (SUPERSEDES SP-507CA)": 1,
+    "NO PARKING 7AM-7PM ALL DAYS --> (SUPERSEDES SP-130CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7:30AM-8AM <-> (SUPERSEDES SP-848C)": 1,
+    "NO PARKING 7AM-7PM ALL DAYS <-> (SUPERSEDES SP-130C)": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "37-13 98 STREET: missing NYC Building Footprint roof height",
+    "98-10 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

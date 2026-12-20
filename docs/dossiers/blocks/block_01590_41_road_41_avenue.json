@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.787239+00:00",
+  "queensTaxBlock": 1590,
+  "blockLabel": "Queens Block 1590 (41 ROAD, 41 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "41 ROAD",
+    "41 AVENUE",
+    "95 STREET",
+    "94 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746322,
+    "latMax": 40.746854,
+    "lonMin": -73.871701,
+    "lonMax": -73.870366
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 30,
+    "streetTrees": 38,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-02 95 STREET",
+      "bbl": "4015900016",
+      "bins": [
+        "4039667",
+        "4556223"
+      ],
+      "roof_height_ft": 34.06,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-06 95 STREET",
+      "bbl": "4015900017",
+      "bins": [
+        "4039668",
+        "4613670"
+      ],
+      "roof_height_ft": 34.35,
+      "roof_height_m": 10.47,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-08 95 STREET",
+      "bbl": "4015900019",
+      "bins": [
+        "4039669",
+        "4615495"
+      ],
+      "roof_height_ft": 31.16,
+      "roof_height_m": 9.5,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-10 95 STREET",
+      "bbl": "4015900020",
+      "bins": [
+        "4039670",
+        "4520116",
+        "4613334"
+      ],
+      "roof_height_ft": 28.64,
+      "roof_height_m": 8.73,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 95 STREET",
+      "bbl": "4015900022",
+      "bins": [
+        "4039671"
+      ],
+      "roof_height_ft": 28.64,
+      "roof_height_m": 8.73,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 95 STREET",
+      "bbl": "4015900023",
+      "bins": [
+        "4039672",
+        "4556225"
+      ],
+      "roof_height_ft": 28.37,
+      "roof_height_m": 8.65,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 94 STREET",
+      "bbl": "4015900043",
+      "bins": [
+        "4039687",
+        "4556245"
+      ],
+      "roof_height_ft": 32.05,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-16 95 STREET",
+      "bbl": "4015900024",
+      "bins": [
+        "4039673"
+      ],
+      "roof_height_ft": 28.32,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 95 STREET",
+      "bbl": "4015900026",
+      "bins": [
+        "4039674"
+      ],
+      "roof_height_ft": 27.35,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-20 95 STREET",
+      "bbl": "4015900027",
+      "bins": [
+        "4039675",
+        "4556227"
+      ],
+      "roof_height_ft": 27.35,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-02 41 AVENUE",
+      "bbl": "4015900001",
+      "bins": [
+        "4039658"
+      ],
+      "roof_height_ft": 45.51,
+      "roof_height_m": 13.87,
+      "ground_elevation_ft": 59.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R4",
+      "units_res": 19,
+      "units_total": 19,
+      "historic_district": null
+    },
+    {
+      "address": "94-04 41 AVENUE",
+      "bbl": "4015900003",
+      "bins": [
+        "4039659",
+        "4556184"
+      ],
+      "roof_height_ft": 35.97,
+      "roof_height_m": 10.96,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-05 41 ROAD",
+      "bbl": "4015900042",
+      "bins": [
+        "4039686",
+        "4520117"
+      ],
+      "roof_height_ft": 34.02,
+      "roof_height_m": 10.37,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-07 41 ROAD",
+      "bbl": "4015900041",
+      "bins": [
+        "4039685"
+      ],
+      "roof_height_ft": 34.59,
+      "roof_height_m": 10.54,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-08 41 AVENUE",
+      "bbl": "4015900005",
+      "bins": [
+        "4039660",
+        "4520115"
+      ],
+      "roof_height_ft": 37.56,
+      "roof_height_m": 11.45,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "94-11 41 ROAD",
+      "bbl": "4015900040",
+      "bins": [
+        "4039684",
+        "4615445"
+      ],
+      "roof_height_ft": 34.2,
+      "roof_height_m": 10.42,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-13 41 ROAD",
+      "bbl": "4015900039",
+      "bins": [
+        "4039683",
+        "4471747"
+      ],
+      "roof_height_ft": 35.38,
+      "roof_height_m": 10.78,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "94-14 41 AVENUE",
+      "bbl": "4015900007",
+      "bins": [
+        "4039661",
+        "4471743"
+      ],
+      "roof_height_ft": 35.25,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-15 41 ROAD",
+      "bbl": "4015900038",
+      "bins": [
+        "4039682"
+      ],
+      "roof_height_ft": 32.83,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-17 41 ROAD",
+      "bbl": "4015900037",
+      "bins": [
+        "4039681"
+      ],
+      "roof_height_ft": 32.66,
+      "roof_height_m": 9.95,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-18 41 AVENUE",
+      "bbl": "4015900009",
+      "bins": [
+        "4039662"
+      ],
+      "roof_height_ft": 34.33,
+      "roof_height_m": 10.46,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-19 41 ROAD",
+      "bbl": "4015900035",
+      "bins": [
+        "4039680"
+      ],
+      "roof_height_ft": 34.29,
+      "roof_height_m": 10.45,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-22 41 AVENUE",
+      "bbl": "4015900011",
+      "bins": [
+        "4039663"
+      ],
+      "roof_height_ft": 34.18,
+      "roof_height_m": 10.42,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-23 41 ROAD",
+      "bbl": "4015900034",
+      "bins": [
+        "4039679"
+      ],
+      "roof_height_ft": 34.34,
+      "roof_height_m": 10.47,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-24 41 AVENUE",
+      "bbl": "4015900013",
+      "bins": [
+        "4039664",
+        "4556207"
+      ],
+      "roof_height_ft": 35.44,
+      "roof_height_m": 10.8,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-25 41 ROAD",
+      "bbl": "4015900033",
+      "bins": [
+        "4039678"
+      ],
+      "roof_height_ft": 34.34,
+      "roof_height_m": 10.47,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-28 41 AVENUE",
+      "bbl": "4015900014",
+      "bins": [
+        "4039665",
+        "4556213"
+      ],
+      "roof_height_ft": 35.43,
+      "roof_height_m": 10.8,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-29 41 ROAD",
+      "bbl": "4015900032",
+      "bins": [
+        "4039677",
+        "4471745",
+        "4471746"
+      ],
+      "roof_height_ft": 33.79,
+      "roof_height_m": 10.3,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "94-30 41 AVENUE",
+      "bbl": "4015900015",
+      "bins": [
+        "4039666",
+        "4471744"
+      ],
+      "roof_height_ft": 34.78,
+      "roof_height_m": 10.6,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-31 41 ROAD",
+      "bbl": "4015900030",
+      "bins": [
+        "4039676",
+        "4556237"
+      ],
+      "roof_height_ft": 34.8,
+      "roof_height_m": 10.61,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MOVING UP CHILDREN CENTER",
+      "type": "DAY CARE",
+      "address": "40-69 94 STREET"
+    },
+    {
+      "name": "MOVING UP CHILDREN CENTER INC.",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "40-69 94 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 38,
+    "speciesBreakdown": {
+      "honeylocust": 18,
+      "green ash": 7,
+      "pin oak": 4,
+      "cherry": 3,
+      "Unknown": 1,
+      "blackgum": 1,
+      "littleleaf linden": 1,
+      "Norway maple": 1,
+      "London planetree": 1,
+      "swamp white oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

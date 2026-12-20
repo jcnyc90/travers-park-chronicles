@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.618519+00:00",
+  "queensTaxBlock": 1485,
+  "blockLabel": "Queens Block 1485 (74 STREET, 75 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "74 STREET",
+    "75 STREET",
+    "BROADWAY",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745384,
+    "latMax": 40.746666,
+    "lonMin": -73.89111,
+    "lonMax": -73.890516
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 18,
+    "streetTrees": 15,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 16,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 12,
+    "licensedBusinesses": 8,
+    "parkingSignRecords": 97
+  },
+  "buildings": [
+    {
+      "address": "40-15 74 STREET",
+      "bbl": "4014857502",
+      "bins": [
+        "4618361"
+      ],
+      "roof_height_ft": 68.0,
+      "roof_height_m": 20.73,
+      "ground_elevation_ft": 69.0,
+      "floors": 6.0,
+      "year_built": 2017,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 10,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "40-19 74 STREET",
+      "bbl": "4014850018",
+      "bins": [
+        "4036714"
+      ],
+      "roof_height_ft": 31.13,
+      "roof_height_m": 9.49,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1980,
+      "building_class": "C2",
+      "zoning": "R6",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-21 74 STREET",
+      "bbl": "4014850017",
+      "bins": [
+        "4036713"
+      ],
+      "roof_height_ft": 30.61,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1980,
+      "building_class": "S4",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-23 74 STREET",
+      "bbl": "4014850015",
+      "bins": [
+        "4036712"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 2017,
+      "building_class": "D7",
+      "zoning": "R6",
+      "units_res": 8,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 74 STREET",
+      "bbl": "4014850014",
+      "bins": [
+        "4036711"
+      ],
+      "roof_height_ft": 29.86,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-27 74 STREET",
+      "bbl": "4014850013",
+      "bins": [
+        "4036710"
+      ],
+      "roof_height_ft": 29.86,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-29 74 STREET",
+      "bbl": "4014850012",
+      "bins": [
+        "4036709"
+      ],
+      "roof_height_ft": 29.54,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-30 75 STREET",
+      "bbl": "4014850037",
+      "bins": [
+        "4036718",
+        "4036719"
+      ],
+      "roof_height_ft": 69.55,
+      "roof_height_m": 21.2,
+      "ground_elevation_ft": 71.0,
+      "floors": 7.0,
+      "year_built": 1962,
+      "building_class": "D7",
+      "zoning": "R7X",
+      "units_res": 74,
+      "units_total": 78,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 74 STREET",
+      "bbl": "4014850010",
+      "bins": [
+        "4036708"
+      ],
+      "roof_height_ft": 32.73,
+      "roof_height_m": 9.98,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-37 74 STREET",
+      "bbl": "4014850008",
+      "bins": [
+        "4036707"
+      ],
+      "roof_height_ft": 30.49,
+      "roof_height_m": 9.29,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "O8",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 75 STREET",
+      "bbl": "4014857501",
+      "bins": [
+        "4596385"
+      ],
+      "roof_height_ft": 84.18,
+      "roof_height_m": 25.66,
+      "ground_elevation_ft": 72.0,
+      "floors": 8.0,
+      "year_built": 2008,
+      "building_class": "RM",
+      "zoning": "R7X",
+      "units_res": 58,
+      "units_total": 91,
+      "historic_district": null
+    },
+    {
+      "address": "40-41 74 STREET",
+      "bbl": "4014850006",
+      "bins": [
+        "4036706",
+        "4543661"
+      ],
+      "roof_height_ft": 36.13,
+      "roof_height_m": 11.01,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 74 STREET",
+      "bbl": "4014850004",
+      "bins": [
+        "4036705",
+        "4519998"
+      ],
+      "roof_height_ft": 36.41,
+      "roof_height_m": 11.1,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1932,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-46 75 STREET",
+      "bbl": "4014850049",
+      "bins": [
+        "4036723",
+        "4441805"
+      ],
+      "roof_height_ft": 36.58,
+      "roof_height_m": 11.15,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1923,
+      "building_class": "O8",
+      "zoning": "R7X",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-49 74 STREET",
+      "bbl": "4014850001",
+      "bins": [
+        "4036704",
+        "4519997"
+      ],
+      "roof_height_ft": 34.27,
+      "roof_height_m": 10.45,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-52 75 STREET",
+      "bbl": "4014850051",
+      "bins": [
+        "4036724"
+      ],
+      "roof_height_ft": 69.36,
+      "roof_height_m": 21.14,
+      "ground_elevation_ft": 71.0,
+      "floors": 6.0,
+      "year_built": 1962,
+      "building_class": "D1",
+      "zoning": "R7X",
+      "units_res": 47,
+      "units_total": 47,
+      "historic_district": null
+    },
+    {
+      "address": "74-22 BROADWAY",
+      "bbl": "4014850035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1952,
+      "building_class": "K2",
+      "zoning": "R7X",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "75 STREET",
+      "bbl": "4014850023",
+      "bins": [
+        "4036717"
+      ],
+      "roof_height_ft": 47.32,
+      "roof_height_m": 14.42,
+      "ground_elevation_ft": 70.0,
+      "floors": null,
+      "year_built": 1960,
+      "building_class": "U0",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMJACK MALL",
+      "type": "MALL",
+      "address": ""
+    },
+    {
+      "name": "ACE INSTITUTE OF TECHNOLOGY",
+      "type": "LICENSED PRIVATE SCHOOLS",
+      "address": "40-42 75 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "TONG'S REST",
+      "address": "74-20 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "NEPALI BHANCHHA GHAR",
+      "address": "74-11 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "NY LHASALIANG FEN",
+      "address": "74-17 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "CHUNG KI WA",
+      "address": "40-06 74 STREET",
+      "cuisine": "Korean",
+      "grade": "Z"
+    },
+    {
+      "name": "GURY'S MARKET",
+      "address": "74-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "MR. CEBA'S",
+      "address": "74-20 ROOSEVELT AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "FOOD JUNCTION",
+      "address": "74-17 ROOSEVELT AVENUE",
+      "cuisine": "Pizza",
+      "grade": "B"
+    },
+    {
+      "name": "MB BAR BOUTIQUE",
+      "address": "40-08 74 STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "DUNKIN' / BASKIN ROBBINS",
+      "address": "74-13 ROOSEVELT AVENUE",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "DUO GASTROPUB",
+      "address": "40-37 75 STREET",
+      "cuisine": "American",
+      "grade": "A"
+    },
+    {
+      "name": "YULHUNG CAFE",
+      "address": "40-36 75 STREET",
+      "cuisine": "Coffee/Tea",
+      "grade": "N"
+    },
+    {
+      "name": "HUONG XUAN",
+      "address": "40-10 74 STREET",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "CASH FOR GOLD JEWELRY INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "7428 BROADWAY"
+    },
+    {
+      "name": "HELPING HANDS EMPLOYMENT SERVICES",
+      "category": "Employment Agency",
+      "address": "7432 BROADWAY"
+    },
+    {
+      "name": "CASH FOR GOLD JEWELRY INC",
+      "category": "Pawnbroker",
+      "address": "7428 BROADWAY"
+    },
+    {
+      "name": "QUEENS GOURMET AND SMOKE",
+      "category": "Stoop Line Stand",
+      "address": "7410 BROADWAY"
+    },
+    {
+      "name": "PRONTO FOOD MART",
+      "category": "Tobacco Retail Dealer",
+      "address": "4004 74TH ST"
+    },
+    {
+      "name": "PRONTO FOOD MART",
+      "category": "Electronic Cigarette Dealer",
+      "address": "4004 74TH ST"
+    },
+    {
+      "name": "SHERPA JOB EMPLOYMENT AND CONSULTANCY INC",
+      "category": "Employment Agency",
+      "address": "4016 74 STREET"
+    },
+    {
+      "name": "NYC SOLUTION STAFFING AGENCY CORPORATION",
+      "category": "Employment Agency",
+      "address": "4016 74TH ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 15,
+    "speciesBreakdown": {
+      "Japanese zelkova": 4,
+      "cherry": 3,
+      "pin oak": 2,
+      "red maple": 1,
+      "American elm": 1,
+      "green ash": 1,
+      "Norway maple": 1,
+      "European hornbeam": 1,
+      "honeylocust": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 15,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM <-> (SUPERSEDES SP-375C)": 12,
+    "PAY-BY-CELL LOCATOR NUMBER": 8,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 4,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 4
+  },
+  "missingEvidence": [
+    "74-22 BROADWAY: missing NYC Building Footprint roof height"
+  ]
+}

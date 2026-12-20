@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.101215+00:00",
+  "queensTaxBlock": 1304,
+  "blockLabel": "Queens Block 1304 (73 STREET, 72 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "73 STREET",
+    "72 STREET",
+    "ROOSEVELT AVENUE",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745109,
+    "latMax": 40.746585,
+    "lonMin": -73.893218,
+    "lonMax": -73.8923
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 32,
+    "streetTrees": 27,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 11,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 4,
+    "licensedBusinesses": 5,
+    "parkingSignRecords": 44
+  },
+  "buildings": [
+    {
+      "address": "40-04 73 STREET",
+      "bbl": "4013040044",
+      "bins": [
+        "4030420"
+      ],
+      "roof_height_ft": 30.28,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-06 73 STREET",
+      "bbl": "4013040045",
+      "bins": [
+        "4030421"
+      ],
+      "roof_height_ft": 32.27,
+      "roof_height_m": 9.84,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "C0",
+      "zoning": "R6",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-08 73 STREET",
+      "bbl": "4013040046",
+      "bins": [
+        "4030422",
+        "4519762"
+      ],
+      "roof_height_ft": 31.34,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-10 73 STREET",
+      "bbl": "4013040047",
+      "bins": [
+        "4030423",
+        "4469933"
+      ],
+      "roof_height_ft": 35.24,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-11 72 STREET",
+      "bbl": "4013040025",
+      "bins": [
+        "4030415"
+      ],
+      "roof_height_ft": 63.57,
+      "roof_height_m": 19.38,
+      "ground_elevation_ft": 66.0,
+      "floors": 6.0,
+      "year_built": 1965,
+      "building_class": "D1",
+      "zoning": "R6B",
+      "units_res": 46,
+      "units_total": 46,
+      "historic_district": null
+    },
+    {
+      "address": "40-12 73 STREET",
+      "bbl": "4013040049",
+      "bins": [
+        "4030424",
+        "4449498"
+      ],
+      "roof_height_ft": 43.21,
+      "roof_height_m": 13.17,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 1926,
+      "building_class": "C6",
+      "zoning": "R5",
+      "units_res": 43,
+      "units_total": 43,
+      "historic_district": null
+    },
+    {
+      "address": "40-19 72 STREET",
+      "bbl": "4013040021",
+      "bins": [
+        "4030414"
+      ],
+      "roof_height_ft": 67.4,
+      "roof_height_m": 20.54,
+      "ground_elevation_ft": 65.0,
+      "floors": 6.0,
+      "year_built": 1965,
+      "building_class": "D1",
+      "zoning": "R6B",
+      "units_res": 54,
+      "units_total": 54,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 73 STREET",
+      "bbl": "4013040053",
+      "bins": [
+        "4030425"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 72 STREET",
+      "bbl": "4013047501",
+      "bins": [
+        "4469932",
+        "4593908"
+      ],
+      "roof_height_ft": 45.0,
+      "roof_height_m": 13.72,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.0,
+      "year_built": 2008,
+      "building_class": "RM",
+      "zoning": "R6B",
+      "units_res": 16,
+      "units_total": 17,
+      "historic_district": null
+    },
+    {
+      "address": "40-26 73 STREET",
+      "bbl": "4013040054",
+      "bins": [
+        "4458582"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-28 73 STREET",
+      "bbl": "4013040055",
+      "bins": [
+        "4030426"
+      ],
+      "roof_height_ft": 30.14,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-28A 73 STREET",
+      "bbl": "4013040056",
+      "bins": [
+        "4030427"
+      ],
+      "roof_height_ft": 29.14,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 65.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-29 72 STREET",
+      "bbl": "4013040016",
+      "bins": [
+        "4030411"
+      ],
+      "roof_height_ft": 54.71,
+      "roof_height_m": 16.68,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "C7",
+      "zoning": "R6B",
+      "units_res": 8,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "40-30 73 STREET",
+      "bbl": "4013040057",
+      "bins": [
+        "4030428"
+      ],
+      "roof_height_ft": 53.63,
+      "roof_height_m": 16.35,
+      "ground_elevation_ft": 63.0,
+      "floors": 4.0,
+      "year_built": 1925,
+      "building_class": "C1",
+      "zoning": "R6B",
+      "units_res": 51,
+      "units_total": 51,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 72 STREET",
+      "bbl": "4013040007",
+      "bins": [
+        "4030405"
+      ],
+      "roof_height_ft": 86.87,
+      "roof_height_m": 26.48,
+      "ground_elevation_ft": 63.0,
+      "floors": 7.0,
+      "year_built": 1991,
+      "building_class": "D1",
+      "zoning": "R6B",
+      "units_res": 35,
+      "units_total": 35,
+      "historic_district": null
+    },
+    {
+      "address": "40-36 73 STREET",
+      "bbl": "4013040060",
+      "bins": [
+        "4030429",
+        "4469934"
+      ],
+      "roof_height_ft": 32.07,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 73 STREET",
+      "bbl": "4013040062",
+      "bins": [
+        "4030430",
+        "4469935"
+      ],
+      "roof_height_ft": 30.42,
+      "roof_height_m": 9.27,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-44 73 STREET",
+      "bbl": "4013040064",
+      "bins": [
+        "4030431",
+        "4469936"
+      ],
+      "roof_height_ft": 31.63,
+      "roof_height_m": 9.64,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 72 STREET",
+      "bbl": "4013040006",
+      "bins": [
+        "4030404"
+      ],
+      "roof_height_ft": 30.67,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-46 73 STREET",
+      "bbl": "4013040065",
+      "bins": [
+        "4030432"
+      ],
+      "roof_height_ft": 30.78,
+      "roof_height_m": 9.38,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-47 72 STREET",
+      "bbl": "4013040004",
+      "bins": [
+        "4030403"
+      ],
+      "roof_height_ft": 30.22,
+      "roof_height_m": 9.21,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-48 73 STREET",
+      "bbl": "4013040066",
+      "bins": [
+        "4030433"
+      ],
+      "roof_height_ft": 31.29,
+      "roof_height_m": 9.54,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-49 72 STREET",
+      "bbl": "4013040003",
+      "bins": [
+        "4030402"
+      ],
+      "roof_height_ft": 32.04,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-50 73 STREET",
+      "bbl": "4013040067",
+      "bins": [
+        "4030434",
+        "4543594"
+      ],
+      "roof_height_ft": 31.72,
+      "roof_height_m": 9.67,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-51 72 STREET",
+      "bbl": "4013040001",
+      "bins": [
+        "4030401"
+      ],
+      "roof_height_ft": 40.52,
+      "roof_height_m": 12.35,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-52 73 STREET",
+      "bbl": "4013040068",
+      "bins": [
+        "4030435",
+        "4469937"
+      ],
+      "roof_height_ft": 32.2,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "72-02 ROOSEVELT AVENUE",
+      "bbl": "4013040032",
+      "bins": [
+        "4030416"
+      ],
+      "roof_height_ft": 22.16,
+      "roof_height_m": 6.75,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.0,
+      "year_built": 1960,
+      "building_class": "G4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "72-15 41 AVENUE",
+      "bbl": "4013040071",
+      "bins": [
+        "4030436"
+      ],
+      "roof_height_ft": 48.43,
+      "roof_height_m": 14.76,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6B",
+      "units_res": 63,
+      "units_total": 63,
+      "historic_district": null
+    },
+    {
+      "address": "72-16 ROOSEVELT AVENUE",
+      "bbl": "4013040039",
+      "bins": [
+        "4030417",
+        "4449497"
+      ],
+      "roof_height_ft": 22.87,
+      "roof_height_m": 6.97,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "72-20 ROOSEVELT AVENUE",
+      "bbl": "4013040041",
+      "bins": [
+        "4030418"
+      ],
+      "roof_height_ft": 24.1,
+      "roof_height_m": 7.35,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "72-22 ROOSEVELT AVENUE",
+      "bbl": "4013040043",
+      "bins": [
+        "4030419"
+      ],
+      "roof_height_ft": 22.84,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "ROOSEVELT AVENUE",
+      "bbl": "4013040138",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "DRUM DESIS RISING UP AND MOVING INC",
+      "type": "HATE CRIMES PREVENTION",
+      "address": "72-18 ROOSEVELT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "NOMADS BREWS & BAR",
+      "address": "72-22 ROOSEVELT AVENUE",
+      "cuisine": "Indian",
+      "grade": "N"
+    },
+    {
+      "name": "AAMA'S KITCHEN",
+      "address": "72-19 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "A"
+    },
+    {
+      "name": "HIMALAYAN YAK",
+      "address": "72-20 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "ANNAPURNA THAKALI KITCHEN",
+      "address": "72-24 ROOSEVELT AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "AKOTA GROCERY & HALAL MEAT",
+      "category": "Stoop Line Stand",
+      "address": "4004 73RD ST"
+    },
+    {
+      "name": "AKOTA GROCERY & HALAL MEAT",
+      "category": "Tobacco Retail Dealer",
+      "address": "4004 73RD ST"
+    },
+    {
+      "name": "SUNOCO",
+      "category": "Secondhand Dealer - General",
+      "address": "7202 ROOSEVELT AVE"
+    },
+    {
+      "name": "PLATINUM CAR PARK LLC",
+      "category": "Garage & Parking Lot",
+      "address": "4007 73RD ST"
+    },
+    {
+      "name": "PINEAPPLE WIRELESS INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "7316A ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 27,
+    "speciesBreakdown": {
+      "honeylocust": 10,
+      "cherry": 10,
+      "littleleaf linden": 5,
+      "Unknown": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 9,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 4,
+    "2 HMP 10AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-134E)": 3,
+    "NO STANDING 7AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES R7-27R)": 3,
+    "NO STANDING MONDAY-FRIDAY 7AM-9AM <-> (SUPERSEDES R7-30R)": 2,
+    "NO STANDING MONDAY-FRIDAY 7AM-9AM --> (SUPERSEDES R7-30RA)": 2,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 2,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 2,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 2
+  },
+  "missingEvidence": [
+    "ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "ROOSEVELT AVENUE: missing PLUTO year built"
+  ]
+}

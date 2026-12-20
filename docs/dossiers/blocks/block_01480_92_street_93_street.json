@@ -1,0 +1,1097 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.529011+00:00",
+  "queensTaxBlock": 1480,
+  "blockLabel": "Queens Block 1480 (92 STREET, 93 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "92 STREET",
+    "93 STREET",
+    "ROOSEVELT AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748867,
+    "latMax": 40.750627,
+    "lonMin": -73.87471,
+    "lonMax": -73.873891
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 54,
+    "streetTrees": 58,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 18,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 4,
+    "parkingSignRecords": 52
+  },
+  "buildings": [
+    {
+      "address": "37-03 92 STREET",
+      "bbl": "4014800078",
+      "bins": [
+        "4036483"
+      ],
+      "roof_height_ft": 20.0,
+      "roof_height_m": 6.1,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 2015,
+      "building_class": "O2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-07 92 STREET",
+      "bbl": "4014800076",
+      "bins": [
+        "4036482",
+        "4471260"
+      ],
+      "roof_height_ft": 33.55,
+      "roof_height_m": 10.23,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-11 92 STREET",
+      "bbl": "4014800074",
+      "bins": [
+        "4036481",
+        "4519984"
+      ],
+      "roof_height_ft": 32.9,
+      "roof_height_m": 10.03,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-15 92 STREET",
+      "bbl": "4014800072",
+      "bins": [
+        "4036480",
+        "4547052"
+      ],
+      "roof_height_ft": 32.17,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-21 92 STREET",
+      "bbl": "4014800067",
+      "bins": [
+        "4036479",
+        "4471259"
+      ],
+      "roof_height_ft": 33.61,
+      "roof_height_m": 10.24,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-22 93 STREET",
+      "bbl": "4014800015",
+      "bins": [
+        "4036435"
+      ],
+      "roof_height_ft": 24.45,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-23 92 STREET",
+      "bbl": "4014800066",
+      "bins": [
+        "4036478",
+        "4471258"
+      ],
+      "roof_height_ft": 35.02,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-24 93 STREET",
+      "bbl": "4014800017",
+      "bins": [
+        "4036436"
+      ],
+      "roof_height_ft": 24.47,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-26 93 STREET",
+      "bbl": "4014800018",
+      "bins": [
+        "4036437",
+        "4611881"
+      ],
+      "roof_height_ft": 24.47,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-27 92 STREET",
+      "bbl": "4014800065",
+      "bins": [
+        "4036477",
+        "4471257"
+      ],
+      "roof_height_ft": 32.45,
+      "roof_height_m": 9.89,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-28 93 STREET",
+      "bbl": "4014800019",
+      "bins": [
+        "4036438",
+        "4471249"
+      ],
+      "roof_height_ft": 25.37,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-29 92 STREET",
+      "bbl": "4014800064",
+      "bins": [
+        "4036476",
+        "4547050"
+      ],
+      "roof_height_ft": 32.95,
+      "roof_height_m": 10.04,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-30 93 STREET",
+      "bbl": "4014800020",
+      "bins": [
+        "4036439",
+        "4471250"
+      ],
+      "roof_height_ft": 28.68,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-31 92 STREET",
+      "bbl": "4014800063",
+      "bins": [
+        "4036475",
+        "4547049"
+      ],
+      "roof_height_ft": 32.36,
+      "roof_height_m": 9.86,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-32 93 STREET",
+      "bbl": "4014800021",
+      "bins": [
+        "4036440",
+        "4610850"
+      ],
+      "roof_height_ft": 29.21,
+      "roof_height_m": 8.9,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-33 92 STREET",
+      "bbl": "4014800062",
+      "bins": [
+        "4036474",
+        "4547047"
+      ],
+      "roof_height_ft": 31.28,
+      "roof_height_m": 9.53,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-34 93 STREET",
+      "bbl": "4014800022",
+      "bins": [
+        "4036441",
+        "4471251"
+      ],
+      "roof_height_ft": 30.57,
+      "roof_height_m": 9.32,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-36 93 STREET",
+      "bbl": "4014800023",
+      "bins": [
+        "4036442",
+        "4611784"
+      ],
+      "roof_height_ft": 29.29,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-37 92 STREET",
+      "bbl": "4014800061",
+      "bins": [
+        "4036473",
+        "4547046"
+      ],
+      "roof_height_ft": 31.93,
+      "roof_height_m": 9.73,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-38 93 STREET",
+      "bbl": "4014800024",
+      "bins": [
+        "4036443",
+        "4471252"
+      ],
+      "roof_height_ft": 29.59,
+      "roof_height_m": 9.02,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-39 92 STREET",
+      "bbl": "4014800060",
+      "bins": [
+        "4036472",
+        "4547045"
+      ],
+      "roof_height_ft": 31.26,
+      "roof_height_m": 9.53,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-40 93 STREET",
+      "bbl": "4014800025",
+      "bins": [
+        "4036444",
+        "4610908"
+      ],
+      "roof_height_ft": 28.43,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-41 92 STREET",
+      "bbl": "4014800059",
+      "bins": [
+        "4036471",
+        "4610839"
+      ],
+      "roof_height_ft": 31.4,
+      "roof_height_m": 9.57,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-42 93 STREET",
+      "bbl": "4014800026",
+      "bins": [
+        "4036445",
+        "4584565"
+      ],
+      "roof_height_ft": 29.41,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-43 92 STREET",
+      "bbl": "4014800057",
+      "bins": [
+        "4036470",
+        "4471256"
+      ],
+      "roof_height_ft": 30.9,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-44 93 STREET",
+      "bbl": "4014800027",
+      "bins": [
+        "4036446"
+      ],
+      "roof_height_ft": 28.75,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-46 93 STREET",
+      "bbl": "4014800028",
+      "bins": [
+        "4036447"
+      ],
+      "roof_height_ft": 29.78,
+      "roof_height_m": 9.08,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-47 92 STREET",
+      "bbl": "4014800055",
+      "bins": [
+        "4036469",
+        "4471255"
+      ],
+      "roof_height_ft": 32.31,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-49 92 STREET",
+      "bbl": "4014800054",
+      "bins": [
+        "4036468",
+        "4547044"
+      ],
+      "roof_height_ft": 31.87,
+      "roof_height_m": 9.71,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-50 93 STREET",
+      "bbl": "4014800029",
+      "bins": [
+        "4036448",
+        "4547036"
+      ],
+      "roof_height_ft": 29.21,
+      "roof_height_m": 8.9,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-51 92 STREET",
+      "bbl": "4014800053",
+      "bins": [
+        "4036467",
+        "4547043"
+      ],
+      "roof_height_ft": 31.99,
+      "roof_height_m": 9.75,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-52 93 STREET",
+      "bbl": "4014800030",
+      "bins": [
+        "4036449",
+        "4547037"
+      ],
+      "roof_height_ft": 29.35,
+      "roof_height_m": 8.95,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-53 92 STREET",
+      "bbl": "4014800052",
+      "bins": [
+        "4036466",
+        "4547040"
+      ],
+      "roof_height_ft": 32.28,
+      "roof_height_m": 9.84,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-54 93 STREET",
+      "bbl": "4014800031",
+      "bins": [
+        "4036450",
+        "4547038"
+      ],
+      "roof_height_ft": 29.04,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-56 93 STREET",
+      "bbl": "4014800032",
+      "bins": [
+        "4036451",
+        "4547039"
+      ],
+      "roof_height_ft": 29.3,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-57 92 STREET",
+      "bbl": "4014800051",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-58 93 STREET",
+      "bbl": "4014800033",
+      "bins": [
+        "4036452",
+        "4611777"
+      ],
+      "roof_height_ft": 28.3,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-59 92 STREET",
+      "bbl": "4014800050",
+      "bins": [
+        "4036464"
+      ],
+      "roof_height_ft": 31.04,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-60 93 STREET",
+      "bbl": "4014800034",
+      "bins": [
+        "4036453"
+      ],
+      "roof_height_ft": 28.92,
+      "roof_height_m": 8.82,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-01 ROOSEVELT AVENUE",
+      "bbl": "4014800045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "92-02 37 AVENUE",
+      "bbl": "4014800001",
+      "bins": [
+        "4036430"
+      ],
+      "roof_height_ft": 45.64,
+      "roof_height_m": 13.91,
+      "ground_elevation_ft": 71.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C7",
+      "zoning": "R5",
+      "units_res": 11,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "92-03 ROOSEVELT AVENUE",
+      "bbl": "4014800044",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1929,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-05 ROOSEVELT AVENUE",
+      "bbl": "4014800043",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "92-07 ROOSEVELT AVENUE",
+      "bbl": "4014800042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1929,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-09 ROOSEVELT AVENUE",
+      "bbl": "4014800041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1929,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-11 ROOSEVELT AVENUE",
+      "bbl": "4014800040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "O8",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-12 37 AVENUE",
+      "bbl": "4014800006",
+      "bins": [
+        "4462413"
+      ],
+      "roof_height_ft": 38.68,
+      "roof_height_m": 11.79,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 2000,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "92-13 ROOSEVELT AVENUE",
+      "bbl": "4014800039",
+      "bins": [
+        "4036457"
+      ],
+      "roof_height_ft": 22.6,
+      "roof_height_m": 6.89,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-15 ROOSEVELT AVENUE",
+      "bbl": "4014800038",
+      "bins": [
+        "4036456"
+      ],
+      "roof_height_ft": 22.4,
+      "roof_height_m": 6.83,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "92-16 37 AVENUE",
+      "bbl": "4014800008",
+      "bins": [
+        "4036432",
+        "4519981"
+      ],
+      "roof_height_ft": 36.76,
+      "roof_height_m": 11.2,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-17 ROOSEVELT AVENUE",
+      "bbl": "4014800037",
+      "bins": [
+        "4036455"
+      ],
+      "roof_height_ft": 22.02,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-18 37 AVENUE",
+      "bbl": "4014800009",
+      "bins": [
+        "4036433",
+        "4519982"
+      ],
+      "roof_height_ft": 37.15,
+      "roof_height_m": 11.32,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-19 ROOSEVELT AVENUE",
+      "bbl": "4014800036",
+      "bins": [
+        "4036454"
+      ],
+      "roof_height_ft": 23.13,
+      "roof_height_m": 7.05,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "92-20 37 AVENUE",
+      "bbl": "4014800010",
+      "bins": [
+        "4036434",
+        "4519983"
+      ],
+      "roof_height_ft": 37.94,
+      "roof_height_m": 11.56,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LA HUECA",
+      "address": "93-21 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "LA RUANA PAISA",
+      "address": "92-03 37 AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "LA NUEVA DELICIA",
+      "address": "93-16B 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "LETY'S SPORT BAR",
+      "address": "37-69 93 STREET",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "LAS AMERICAS BAKERY",
+      "address": "93-04 37 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "LA PANTERA 93",
+      "address": "92-13 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "BARZOLA",
+      "address": "92-12 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "SALUD PERFECTA",
+      "address": "92-11 37 AVENUE",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": null
+    },
+    {
+      "name": "EL QUETZALITO MARKET Y PANADERIA",
+      "address": "92-05 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "KING SALOMON BIKE SHOP CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "3764 93RD ST"
+    },
+    {
+      "name": "JOSELYN'S BRIDAL & FLOWER SHOP INC.",
+      "category": "Stoop Line Stand",
+      "address": "9305 37TH AVE"
+    },
+    {
+      "name": "GROCERY EL ROCIO CORP",
+      "category": "Stoop Line Stand",
+      "address": "9215 37 AVENUE"
+    },
+    {
+      "name": "LAS DELICIAS CORP.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9209 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 58,
+    "speciesBreakdown": {
+      "pin oak": 12,
+      "swamp white oak": 9,
+      "Japanese zelkova": 7,
+      "green ash": 6,
+      "Norway maple": 5,
+      "honeylocust": 4,
+      "London planetree": 3,
+      "northern red oak": 2,
+      "black oak": 2,
+      "silver maple": 2
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 14,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-9AM <-> (SUPERSEDES SP-579C)": 2,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY -->": 2,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY --> (SUPERSEDES SP-146EBA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8AM-8:30AM <-> (SUPERSEDES SP-574C)": 1,
+    "NO PARKING ANYTIME <-> (SUPERSEDES SP-854C)": 1
+  },
+  "missingEvidence": [
+    "37-57 92 STREET: missing NYC Building Footprint roof height",
+    "92-01 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "92-03 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "92-05 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "92-07 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "92-09 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "92-11 ROOSEVELT AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

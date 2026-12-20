@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.862098+00:00",
+  "queensTaxBlock": 1050,
+  "blockLabel": "Queens Block 1050 (75 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "75 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761345,
+    "latMax": 40.761345,
+    "lonMin": -73.894003,
+    "lonMax": -73.894003
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "25-06 75 STREET",
+      "bbl": "4010500002",
+      "bins": [
+        "4437060"
+      ],
+      "roof_height_ft": 55.0,
+      "roof_height_m": 16.76,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1966,
+      "building_class": "W3",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LEXINGTON HEARING & SPEECH CENTER INC",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER",
+      "address": "74-20 25 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

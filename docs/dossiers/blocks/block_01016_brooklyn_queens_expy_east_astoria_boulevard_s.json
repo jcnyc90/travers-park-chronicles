@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.632346+00:00",
+  "queensTaxBlock": 1016,
+  "blockLabel": "Queens Block 1016 (BROOKLYN-QUEENS EXPY EAST, ASTORIA BOULEVARD S)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BROOKLYN-QUEENS EXPY EAST",
+    "ASTORIA BOULEVARD S"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.763151,
+    "latMax": 40.766031,
+    "lonMin": -73.896667,
+    "lonMax": -73.894851
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "401"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 16,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "72-02 ASTORIA BOULEVARD S",
+      "bbl": "4010160310",
+      "bins": [
+        "4022509",
+        "4547976",
+        "4547979",
+        "4547980"
+      ],
+      "roof_height_ft": 33.56,
+      "roof_height_m": 10.23,
+      "ground_elevation_ft": 36.0,
+      "floors": 1.0,
+      "year_built": 1959,
+      "building_class": "Z8",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "BROOKLYN-QUEENS EXPY EAST",
+      "bbl": "4010160225",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V9",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "BROOKLYN-QUEENS EXPY EAST",
+      "bbl": "4010160227",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V9",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 16,
+    "speciesBreakdown": {
+      "honeylocust": 10,
+      "pin oak": 5,
+      "Unknown": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "BROOKLYN-QUEENS EXPY EAST: missing NYC Building Footprint roof height",
+    "BROOKLYN-QUEENS EXPY EAST: missing PLUTO year built",
+    "BROOKLYN-QUEENS EXPY EAST: missing NYC Building Footprint roof height",
+    "BROOKLYN-QUEENS EXPY EAST: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

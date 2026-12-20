@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "id": "4029864_1061536",
+  "display_name": "Jewish Center of Jackson Heights",
+  "frontage_streets": [
+    "77 ST"
+  ],
+  "frontage_street_evidence": null,
+  "address": "37-06 77 STREET",
+  "bin": "4029864",
+  "bbl": "4012870010",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.889286188893,
+            40.748855419441
+          ],
+          [
+            -73.889334444368,
+            40.74912460304
+          ],
+          [
+            -73.889176602749,
+            40.749140968383
+          ],
+          [
+            -73.889128347899,
+            40.748871784719
+          ],
+          [
+            -73.889286188893,
+            40.748855419441
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          -27.63300123553054,
+          42.027470874024736
+        ],
+        [
+          -27.605598877952723,
+          11.858375567156736
+        ],
+        [
+          -14.152059742847843,
+          11.870582702367322
+        ],
+        [
+          -14.179515375582849,
+          42.03967798272369
+        ],
+        [
+          -27.63300123553054,
+          42.027470874024736
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.748998193984576,
+    "centroid_lon": -73.88923139599316,
+    "ground_elevation_ft": 66.0,
+    "ground_elevation_m": 20.1168,
+    "roof_height_ft": 13.66,
+    "roof_height_m": 4.163568000000001,
+    "floor_count": 1.0,
+    "year_built": 2000.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 66.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 13.66,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 2000.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012870010",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012870010",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029864",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.889286188893,
+                40.748855419441
+              ],
+              [
+                -73.889334444368,
+                40.74912460304
+              ],
+              [
+                -73.889176602749,
+                40.749140968383
+              ],
+              [
+                -73.889128347899,
+                40.748871784719
+              ],
+              [
+                -73.889286188893,
+                40.748855419441
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2017-08-22T18:00:36.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "37-06 77 STREET",
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 1.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 4500.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 405.8806354007619,
+    "along_avenue_extent_m": 13.480941492682696,
+    "cross_street_extent_m": 30.181302415566954,
+    "roof_height_m": 4.163568000000001,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012870010",
+    "mappluto_bbl": "4012870010",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": true
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [],
+  "civic_program_records": [
+    {
+      "id": "local_56",
+      "name": "Queens Community House, Inc.",
+      "category": "public",
+      "address": "37-06 77 Street",
+      "bin": null,
+      "bbl": null,
+      "lat": 40.748998,
+      "lon": -73.889231,
+      "record_kind": "civic_program",
+      "source": "NYC FacDB (ji82-xba5)",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "provenance": {
+        "source": "/Users/computer/Projects/travers-park-chronicles/data/gis/verified_storefront_catalog_78th_79th.json",
+        "date": null,
+        "confidence": "cached_source_reported",
+        "sha256": "60f936e14f1138f3da62c5496d42969eaf31c3ba9d16f0122e21cc1fd7b8dba6",
+        "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+      },
+      "tenant_date_status": "unknown",
+      "match": {
+        "method": "exact_normalized_address+polygon_edge_3m",
+        "edge_distance_m": 0.0,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": 3,
+        "source_point_status": "within_or_near_footprint",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    }
+  ]
+}

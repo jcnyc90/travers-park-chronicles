@@ -1,0 +1,544 @@
+{
+  "schema_version": 2,
+  "id": "4029588_73276",
+  "display_name": "77-01 37 AVENUE",
+  "frontage_streets": [
+    "37 AVE"
+  ],
+  "frontage_street_evidence": null,
+  "address": "77-01 37 AVENUE",
+  "bin": "4029588",
+  "bbl": "4012770036",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.888914074493,
+            40.749651502849
+          ],
+          [
+            -73.888822723692,
+            40.749660645811
+          ],
+          [
+            -73.888797427089,
+            40.749663177931
+          ],
+          [
+            -73.888795548794,
+            40.749663365224
+          ],
+          [
+            -73.888763213905,
+            40.749666601942
+          ],
+          [
+            -73.888760154111,
+            40.749648921136
+          ],
+          [
+            -73.88875398175,
+            40.749613256002
+          ],
+          [
+            -73.888353866731,
+            40.74965330074
+          ],
+          [
+            -73.888364215009,
+            40.74971310713
+          ],
+          [
+            -73.888343146319,
+            40.749715215507
+          ],
+          [
+            -73.888205665682,
+            40.749728974278
+          ],
+          [
+            -73.888168492651,
+            40.749514155585
+          ],
+          [
+            -73.888158565586,
+            40.749456781853
+          ],
+          [
+            -73.888568593267,
+            40.749415745119
+          ],
+          [
+            -73.888870260032,
+            40.749385553497
+          ],
+          [
+            -73.888916245311,
+            40.749651285219
+          ],
+          [
+            -73.888914074493,
+            40.749651502849
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          15.522808893183338,
+          -41.28224676515526
+        ],
+        [
+          23.304081353770975,
+          -41.23904370478703
+        ],
+        [
+          25.458853291311613,
+          -41.227110518866226
+        ],
+        [
+          25.61883614236177,
+          -41.226145352223675
+        ],
+        [
+          28.373132594974553,
+          -41.2109013458978
+        ],
+        [
+          28.362148080075496,
+          -39.230563117852725
+        ],
+        [
+          28.340011087970723,
+          -35.23588786024756
+        ],
+        [
+          62.42183817312969,
+          -35.04651762335256
+        ],
+        [
+          62.459132784118985,
+          -41.74511176327573
+        ],
+        [
+          64.25376171015564,
+          -41.73511353871367
+        ],
+        [
+          75.9643618356709,
+          -41.66996698516445
+        ],
+        [
+          75.83065678914737,
+          -17.609238366907924
+        ],
+        [
+          75.79485480370562,
+          -11.183116592235537
+        ],
+        [
+          40.86866784603035,
+          -11.37718868689698
+        ],
+        [
+          15.17267206548932,
+          -11.519976815391885
+        ],
+        [
+          15.33789289986387,
+          -41.283233717857826
+        ],
+        [
+          15.522808893183338,
+          -41.28224676515526
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.74954163479629,
+    "centroid_lon": -73.88853319669612,
+    "ground_elevation_ft": 66.0,
+    "ground_elevation_m": 20.1168,
+    "roof_height_ft": 13.91,
+    "roof_height_m": 4.239768000000001,
+    "floor_count": 1.0,
+    "year_built": 1937.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 66.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 13.91,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 1937.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012770036",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012770036",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029588",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.888914074493,
+                40.749651502849
+              ],
+              [
+                -73.888822723692,
+                40.749660645811
+              ],
+              [
+                -73.888797427089,
+                40.749663177931
+              ],
+              [
+                -73.888795548794,
+                40.749663365224
+              ],
+              [
+                -73.888763213905,
+                40.749666601942
+              ],
+              [
+                -73.888760154111,
+                40.749648921136
+              ],
+              [
+                -73.88875398175,
+                40.749613256002
+              ],
+              [
+                -73.888353866731,
+                40.74965330074
+              ],
+              [
+                -73.888364215009,
+                40.74971310713
+              ],
+              [
+                -73.888343146319,
+                40.749715215507
+              ],
+              [
+                -73.888205665682,
+                40.749728974278
+              ],
+              [
+                -73.888168492651,
+                40.749514155585
+              ],
+              [
+                -73.888158565586,
+                40.749456781853
+              ],
+              [
+                -73.888568593267,
+                40.749415745119
+              ],
+              [
+                -73.888870260032,
+                40.749385553497
+              ],
+              [
+                -73.888916245311,
+                40.749651285219
+              ],
+              [
+                -73.888914074493,
+                40.749651502849
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:16:34.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "77-01 37 AVENUE",
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 1.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 20000.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 1610.5059922590412,
+    "along_avenue_extent_m": 60.79168977018158,
+    "cross_street_extent_m": 30.561995171040195,
+    "roof_height_m": 4.239768000000001,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012770036",
+    "mappluto_bbl": "4012770036",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": true
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [
+    {
+      "id": "43nn-pn8j_71",
+      "name": "LETY BAKERY",
+      "category": "Bakery Products/Desserts",
+      "address": "77-07 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749278255812,
+      "lon": -73.88879524033,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2026-07-13T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 12.640097995386634,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "43nn-pn8j_73",
+      "name": "AREPA LADY",
+      "category": "Latin American",
+      "address": "77-17 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749283678848,
+      "lon": -73.888726657578,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2024-07-01T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 12.798741897554523,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "43nn-pn8j_77",
+      "name": "NEW PEKING KITCHEN",
+      "category": "Chinese",
+      "address": "77-15 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749283692848,
+      "lon": -73.888741094116,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2025-08-14T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 12.638123121603824,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "43nn-pn8j_80",
+      "name": "LAKESIDE NYC",
+      "category": "Asian/Asian Fusion",
+      "address": "77-05A 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749275525044,
+      "lon": -73.888809681465,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2025-06-27T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 12.781626875053933,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "43nn-pn8j_82",
+      "name": "THE SISTER PIZZA",
+      "category": "Pizza",
+      "address": "77-09 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749278241819,
+      "lon": -73.888780803794,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2025-05-13T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 12.800715978686771,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "w7w3-xahh_86",
+      "name": "BD CRAFTS HOME AND GARDEN INC",
+      "category": null,
+      "address": "7715A 37TH AVE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749290581876345,
+      "lon": -73.88874161505406,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/w7w3-xahh.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2022-03-22T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 11.873902465927232,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "w7w3-xahh_93",
+      "name": "CHENG HUI GROCERY INC",
+      "category": null,
+      "address": "7719 37TH AVE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "lat": 40.749293298729356,
+      "lon": -73.88871273752886,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/w7w3-xahh.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2017-03-14T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 11.892981374004727,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    }
+  ],
+  "civic_program_records": []
+}

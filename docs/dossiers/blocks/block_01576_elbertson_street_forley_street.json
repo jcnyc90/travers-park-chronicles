@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.698222+00:00",
+  "queensTaxBlock": 1576,
+  "blockLabel": "Queens Block 1576 (ELBERTSON STREET, FORLEY STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ELBERTSON STREET",
+    "FORLEY STREET",
+    "LAMONT AVENUE",
+    "43 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744116,
+    "latMax": 40.74496,
+    "lonMin": -73.873434,
+    "lonMax": -73.871752
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 40,
+    "streetTrees": 41,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "43-05 FORLEY STREET",
+      "bbl": "4015760001",
+      "bins": [
+        "4039370"
+      ],
+      "roof_height_ft": 43.82,
+      "roof_height_m": 13.36,
+      "ground_elevation_ft": 59.0,
+      "floors": 4.0,
+      "year_built": 1936,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "43-10 ELBERTSON STREET",
+      "bbl": "4015760013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-11 FORLEY STREET",
+      "bbl": "4015760058",
+      "bins": [
+        "4039408"
+      ],
+      "roof_height_ft": 28.76,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-12 ELBERTSON STREET",
+      "bbl": "4015760014",
+      "bins": [
+        "4609276"
+      ],
+      "roof_height_ft": 10.92,
+      "roof_height_m": 3.33,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-13 FORLEY STREET",
+      "bbl": "4015760057",
+      "bins": [
+        "4039407",
+        "4471717"
+      ],
+      "roof_height_ft": 30.06,
+      "roof_height_m": 9.16,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-14 ELBERTSON STREET",
+      "bbl": "4015760015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-17 FORLEY STREET",
+      "bbl": "4015760056",
+      "bins": [
+        "4039406",
+        "4471716"
+      ],
+      "roof_height_ft": 29.41,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-18 ELBERTSON STREET",
+      "bbl": "4015760016",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-19 FORLEY STREET",
+      "bbl": "4015760055",
+      "bins": [
+        "4039405"
+      ],
+      "roof_height_ft": 28.23,
+      "roof_height_m": 8.6,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-20 ELBERTSON STREET",
+      "bbl": "4015760017",
+      "bins": [
+        "4039381",
+        "4556056"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-21 FORLEY STREET",
+      "bbl": "4015760053",
+      "bins": [
+        "4039404"
+      ],
+      "roof_height_ft": 28.56,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-22 ELBERTSON STREET",
+      "bbl": "4015760018",
+      "bins": [
+        "4039382",
+        "4471712"
+      ],
+      "roof_height_ft": 28.01,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-23 FORLEY STREET",
+      "bbl": "4015760052",
+      "bins": [
+        "4039403",
+        "4611865"
+      ],
+      "roof_height_ft": 29.45,
+      "roof_height_m": 8.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-24 ELBERTSON STREET",
+      "bbl": "4015760020",
+      "bins": [
+        "4039383",
+        "4471713"
+      ],
+      "roof_height_ft": 27.47,
+      "roof_height_m": 8.37,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-25 FORLEY STREET",
+      "bbl": "4015760050",
+      "bins": [
+        "4039402",
+        "4471715"
+      ],
+      "roof_height_ft": 29.54,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-26 ELBERTSON STREET",
+      "bbl": "4015760022",
+      "bins": [
+        "4314494"
+      ],
+      "roof_height_ft": 32.26,
+      "roof_height_m": 9.83,
+      "ground_elevation_ft": 59.0,
+      "floors": 3.0,
+      "year_built": 1987,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-27 FORLEY STREET",
+      "bbl": "4015760048",
+      "bins": [
+        "4039401",
+        "4556057"
+      ],
+      "roof_height_ft": 30.43,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-29 FORLEY STREET",
+      "bbl": "4015760047",
+      "bins": [
+        "4039400",
+        "4471714"
+      ],
+      "roof_height_ft": 28.87,
+      "roof_height_m": 8.8,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-30 ELBERTSON STREET",
+      "bbl": "4015760023",
+      "bins": [
+        "4039384"
+      ],
+      "roof_height_ft": 33.93,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-32 ELBERTSON STREET",
+      "bbl": "4015760024",
+      "bins": [
+        "4039385",
+        "4612395"
+      ],
+      "roof_height_ft": 33.82,
+      "roof_height_m": 10.31,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-34 ELBERTSON STREET",
+      "bbl": "4015760025",
+      "bins": [
+        "4039386",
+        "4613292"
+      ],
+      "roof_height_ft": 30.6,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-35 FORLEY STREET",
+      "bbl": "4015760046",
+      "bins": [
+        "4039399"
+      ],
+      "roof_height_ft": 27.86,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-37 FORLEY STREET",
+      "bbl": "4015760043",
+      "bins": [
+        "4039398"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-38 ELBERTSON STREET",
+      "bbl": "4015760027",
+      "bins": [
+        "4039387"
+      ],
+      "roof_height_ft": 34.57,
+      "roof_height_m": 10.54,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-40 ELBERTSON STREET",
+      "bbl": "4015760028",
+      "bins": [
+        "4039388"
+      ],
+      "roof_height_ft": 33.74,
+      "roof_height_m": 10.28,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-42 ELBERTSON STREET",
+      "bbl": "4015760029",
+      "bins": [
+        "4039389"
+      ],
+      "roof_height_ft": 32.95,
+      "roof_height_m": 10.04,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-44 ELBERTSON STREET",
+      "bbl": "4015760030",
+      "bins": [
+        "4039390"
+      ],
+      "roof_height_ft": 32.99,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-50 ELBERTSON STREET",
+      "bbl": "4015760032",
+      "bins": [
+        "4039391"
+      ],
+      "roof_height_ft": 29.75,
+      "roof_height_m": 9.07,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-52 ELBERTSON STREET",
+      "bbl": "4015760034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-08 LAMONT AVENUE",
+      "bbl": "4015760004",
+      "bins": [
+        "4039371"
+      ],
+      "roof_height_ft": 31.83,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 59.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-10 LAMONT AVENUE",
+      "bbl": "4015760005",
+      "bins": [
+        "4039372"
+      ],
+      "roof_height_ft": 31.53,
+      "roof_height_m": 9.61,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1969,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-12 LAMONT AVENUE",
+      "bbl": "4015760007",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-14 LAMONT AVENUE",
+      "bbl": "4015760009",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "92-16 LAMONT AVENUE",
+      "bbl": "4015760010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "92-20 LAMONT AVENUE",
+      "bbl": "4015760012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-05 43 AVENUE",
+      "bbl": "4015760042",
+      "bins": [
+        "4039397"
+      ],
+      "roof_height_ft": 33.6,
+      "roof_height_m": 10.24,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "93-07 43 AVENUE",
+      "bbl": "4015760041",
+      "bins": [
+        "4039396"
+      ],
+      "roof_height_ft": 33.97,
+      "roof_height_m": 10.35,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-09 43 AVENUE",
+      "bbl": "4015760040",
+      "bins": [
+        "4039395"
+      ],
+      "roof_height_ft": 32.94,
+      "roof_height_m": 10.04,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-11 43 AVENUE",
+      "bbl": "4015760038",
+      "bins": [
+        "4039394"
+      ],
+      "roof_height_ft": 33.45,
+      "roof_height_m": 10.2,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-15 43 AVENUE",
+      "bbl": "4015760037",
+      "bins": [
+        "4039393"
+      ],
+      "roof_height_ft": 34.19,
+      "roof_height_m": 10.42,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 41,
+    "speciesBreakdown": {
+      "green ash": 21,
+      "pin oak": 4,
+      "littleleaf linden": 3,
+      "Norway maple": 3,
+      "Unknown": 2,
+      "red maple": 2,
+      "cherry": 2,
+      "honeylocust": 1,
+      "eastern redbud": 1,
+      "American linden": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "43-10 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "43-14 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "43-18 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "43-52 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "92-12 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "92-14 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "92-16 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "92-20 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

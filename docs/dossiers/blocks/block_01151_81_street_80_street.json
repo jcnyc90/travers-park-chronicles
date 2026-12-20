@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.788447+00:00",
+  "queensTaxBlock": 1151,
+  "blockLabel": "Queens Block 1151 (81 STREET, 80 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "81 STREET",
+    "80 STREET",
+    "32 AVENUE",
+    "31 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.757688,
+    "latMax": 40.758967,
+    "lonMin": -73.887628,
+    "lonMax": -73.886995
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 42,
+    "streetTrees": 45,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 9,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "31-01 80 STREET",
+      "bbl": "4011510001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-03 80 STREET",
+      "bbl": "4011510055",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-05 80 STREET",
+      "bbl": "4011510054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-07 80 STREET",
+      "bbl": "4011510053",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-08 81 STREET",
+      "bbl": "4011510011",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1960,
+      "building_class": "K4",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-09 80 STREET",
+      "bbl": "4011510052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-10 81 STREET",
+      "bbl": "4011510013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-11 80 STREET",
+      "bbl": "4011510051",
+      "bins": [
+        "4025833"
+      ],
+      "roof_height_ft": 26.99,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 41.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-12 81 STREET",
+      "bbl": "4011510014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-14 81 STREET",
+      "bbl": "4011510015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-15 80 STREET",
+      "bbl": "4011510050",
+      "bins": [
+        "4025832",
+        "4469398"
+      ],
+      "roof_height_ft": 25.45,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 42.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-16 81 STREET",
+      "bbl": "4011510016",
+      "bins": [
+        "4025804",
+        "4469382"
+      ],
+      "roof_height_ft": 24.9,
+      "roof_height_m": 7.59,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-17 80 STREET",
+      "bbl": "4011510049",
+      "bins": [
+        "4025831",
+        "4469397"
+      ],
+      "roof_height_ft": 25.29,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 44.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-18 81 STREET",
+      "bbl": "4011510017",
+      "bins": [
+        "4025805",
+        "4469383"
+      ],
+      "roof_height_ft": 25.83,
+      "roof_height_m": 7.87,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-20 81 STREET",
+      "bbl": "4011510018",
+      "bins": [
+        "4025806",
+        "4469384"
+      ],
+      "roof_height_ft": 24.81,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-21 80 STREET",
+      "bbl": "4011510048",
+      "bins": [
+        "4025830"
+      ],
+      "roof_height_ft": 23.21,
+      "roof_height_m": 7.07,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-23 80 STREET",
+      "bbl": "4011510047",
+      "bins": [
+        "4025829",
+        "4469396"
+      ],
+      "roof_height_ft": 24.45,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-24 81 STREET",
+      "bbl": "4011510019",
+      "bins": [
+        "4025807",
+        "4519628"
+      ],
+      "roof_height_ft": 27.99,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "31-25 80 STREET",
+      "bbl": "4011510046",
+      "bins": [
+        "4025828",
+        "4469395"
+      ],
+      "roof_height_ft": 23.58,
+      "roof_height_m": 7.19,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-26 81 STREET",
+      "bbl": "4011510020",
+      "bins": [
+        "4025808",
+        "4469385"
+      ],
+      "roof_height_ft": 27.35,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-27 80 STREET",
+      "bbl": "4011510045",
+      "bins": [
+        "4025827",
+        "4519633"
+      ],
+      "roof_height_ft": 25.09,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-28 81 STREET",
+      "bbl": "4011510021",
+      "bins": [
+        "4025809"
+      ],
+      "roof_height_ft": 29.11,
+      "roof_height_m": 8.87,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-30 81 STREET",
+      "bbl": "4011510022",
+      "bins": [
+        "4025810",
+        "4469386"
+      ],
+      "roof_height_ft": 27.47,
+      "roof_height_m": 8.37,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-31 80 STREET",
+      "bbl": "4011510044",
+      "bins": [
+        "4025826",
+        "4519632"
+      ],
+      "roof_height_ft": 23.15,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "31-32 81 STREET",
+      "bbl": "4011510023",
+      "bins": [
+        "4025811",
+        "4469387"
+      ],
+      "roof_height_ft": 28.98,
+      "roof_height_m": 8.83,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-33 80 STREET",
+      "bbl": "4011510043",
+      "bins": [
+        "4025825",
+        "4469394"
+      ],
+      "roof_height_ft": 24.27,
+      "roof_height_m": 7.4,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-36 81 STREET",
+      "bbl": "4011510024",
+      "bins": [
+        "4025812",
+        "4469388"
+      ],
+      "roof_height_ft": 27.77,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-37 80 STREET",
+      "bbl": "4011510042",
+      "bins": [
+        "4025824"
+      ],
+      "roof_height_ft": 24.04,
+      "roof_height_m": 7.33,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-38 81 STREET",
+      "bbl": "4011510025",
+      "bins": [
+        "4025813",
+        "4469389"
+      ],
+      "roof_height_ft": 27.63,
+      "roof_height_m": 8.42,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-39 80 STREET",
+      "bbl": "4011510041",
+      "bins": [
+        "4025823",
+        "4469393"
+      ],
+      "roof_height_ft": 24.22,
+      "roof_height_m": 7.38,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-40 81 STREET",
+      "bbl": "4011510026",
+      "bins": [
+        "4025814",
+        "4469390"
+      ],
+      "roof_height_ft": 24.82,
+      "roof_height_m": 7.57,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-42 81 STREET",
+      "bbl": "4011510027",
+      "bins": [
+        "4025815",
+        "4519629"
+      ],
+      "roof_height_ft": 25.04,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "31-44 81 STREET",
+      "bbl": "4011510028",
+      "bins": [
+        "4025816",
+        "4469391"
+      ],
+      "roof_height_ft": 24.92,
+      "roof_height_m": 7.6,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-46 81 STREET",
+      "bbl": "4011510029",
+      "bins": [
+        "4025817",
+        "4519630"
+      ],
+      "roof_height_ft": 25.75,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "31-48 81 STREET",
+      "bbl": "4011510030",
+      "bins": [
+        "4025818",
+        "4519631"
+      ],
+      "roof_height_ft": 27.81,
+      "roof_height_m": 8.48,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-01 32 AVENUE",
+      "bbl": "4011510039",
+      "bins": [
+        "4025822",
+        "4549600"
+      ],
+      "roof_height_ft": 26.56,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-03 32 AVENUE",
+      "bbl": "4011510038",
+      "bins": [
+        "4025821",
+        "4469392"
+      ],
+      "roof_height_ft": 25.0,
+      "roof_height_m": 7.62,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-07 32 AVENUE",
+      "bbl": "4011510037",
+      "bins": [
+        "4025820",
+        "4545399"
+      ],
+      "roof_height_ft": 24.48,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-09 32 AVENUE",
+      "bbl": "4011510035",
+      "bins": [
+        "4025819"
+      ],
+      "roof_height_ft": 23.59,
+      "roof_height_m": 7.19,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-10 31 AVENUE",
+      "bbl": "4011510004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-14 31 AVENUE",
+      "bbl": "4011510006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-18 31 AVENUE",
+      "bbl": "4011510008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1960,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "KING RIVER",
+      "address": "80-18 31 AVENUE",
+      "cuisine": "Chinese",
+      "grade": "N"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "NG MINI MARKET CORP.",
+      "category": "Tobacco Retail Dealer",
+      "address": "3106 81ST ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 45,
+    "speciesBreakdown": {
+      "London planetree": 9,
+      "Norway maple": 6,
+      "swamp white oak": 6,
+      "Japanese zelkova": 3,
+      "honeylocust": 3,
+      "red maple": 3,
+      "Unknown": 2,
+      "pin oak": 2,
+      "silver maple": 2,
+      "cherry": 2
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "31-01 80 STREET: missing NYC Building Footprint roof height",
+    "31-03 80 STREET: missing NYC Building Footprint roof height",
+    "31-05 80 STREET: missing NYC Building Footprint roof height",
+    "31-07 80 STREET: missing NYC Building Footprint roof height",
+    "31-08 81 STREET: missing NYC Building Footprint roof height",
+    "31-09 80 STREET: missing NYC Building Footprint roof height",
+    "31-10 81 STREET: missing NYC Building Footprint roof height",
+    "31-12 81 STREET: missing NYC Building Footprint roof height",
+    "31-14 81 STREET: missing NYC Building Footprint roof height",
+    "80-10 31 AVENUE: missing NYC Building Footprint roof height",
+    "80-14 31 AVENUE: missing NYC Building Footprint roof height",
+    "80-18 31 AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

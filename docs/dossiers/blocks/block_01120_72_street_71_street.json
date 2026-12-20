@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.453359+00:00",
+  "queensTaxBlock": 1120,
+  "blockLabel": "Queens Block 1120 (72 STREET, 71 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "72 STREET",
+    "71 STREET",
+    "31 AVENUE",
+    "30 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.758399,
+    "latMax": 40.760068,
+    "lonMin": -73.896441,
+    "lonMax": -73.895523
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 61,
+    "streetTrees": 49,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "30-02 72 STREET",
+      "bbl": "4011200011",
+      "bins": [
+        "4024671"
+      ],
+      "roof_height_ft": 20.04,
+      "roof_height_m": 6.11,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-04 72 STREET",
+      "bbl": "4011200012",
+      "bins": [
+        "4024672"
+      ],
+      "roof_height_ft": 20.97,
+      "roof_height_m": 6.39,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-06 72 STREET",
+      "bbl": "4011200013",
+      "bins": [
+        "4024673"
+      ],
+      "roof_height_ft": 20.97,
+      "roof_height_m": 6.39,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-08 72 STREET",
+      "bbl": "4011200014",
+      "bins": [
+        "4024674"
+      ],
+      "roof_height_ft": 21.97,
+      "roof_height_m": 6.7,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-10 72 STREET",
+      "bbl": "4011200015",
+      "bins": [
+        "4024675"
+      ],
+      "roof_height_ft": 23.0,
+      "roof_height_m": 7.01,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-11 71 STREET",
+      "bbl": "4011200072",
+      "bins": [
+        "4024726"
+      ],
+      "roof_height_ft": 28.84,
+      "roof_height_m": 8.79,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-12 72 STREET",
+      "bbl": "4011200016",
+      "bins": [
+        "4024676"
+      ],
+      "roof_height_ft": 21.0,
+      "roof_height_m": 6.4,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-14 72 STREET",
+      "bbl": "4011200017",
+      "bins": [
+        "4024677"
+      ],
+      "roof_height_ft": 20.87,
+      "roof_height_m": 6.36,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-15 71 STREET",
+      "bbl": "4011200071",
+      "bins": [
+        "4024725"
+      ],
+      "roof_height_ft": 28.77,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-16 72 STREET",
+      "bbl": "4011200018",
+      "bins": [
+        "4024678"
+      ],
+      "roof_height_ft": 20.85,
+      "roof_height_m": 6.36,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-17 71 STREET",
+      "bbl": "4011200070",
+      "bins": [
+        "4024724"
+      ],
+      "roof_height_ft": 28.82,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-18 72 STREET",
+      "bbl": "4011200019",
+      "bins": [
+        "4024679"
+      ],
+      "roof_height_ft": 20.85,
+      "roof_height_m": 6.36,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-19 71 STREET",
+      "bbl": "4011200069",
+      "bins": [
+        "4024723"
+      ],
+      "roof_height_ft": 27.82,
+      "roof_height_m": 8.48,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-20 72 STREET",
+      "bbl": "4011200020",
+      "bins": [
+        "4024680"
+      ],
+      "roof_height_ft": 20.85,
+      "roof_height_m": 6.36,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-21 71 STREET",
+      "bbl": "4011200068",
+      "bins": [
+        "4024722"
+      ],
+      "roof_height_ft": 28.19,
+      "roof_height_m": 8.59,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-22 72 STREET",
+      "bbl": "4011200022",
+      "bins": [
+        "4024681"
+      ],
+      "roof_height_ft": 21.44,
+      "roof_height_m": 6.53,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-23 71 STREET",
+      "bbl": "4011200067",
+      "bins": [
+        "4024721"
+      ],
+      "roof_height_ft": 28.0,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-24 72 STREET",
+      "bbl": "4011200023",
+      "bins": [
+        "4024682"
+      ],
+      "roof_height_ft": 22.82,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-25 71 STREET",
+      "bbl": "4011200066",
+      "bins": [
+        "4024720"
+      ],
+      "roof_height_ft": 28.97,
+      "roof_height_m": 8.83,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-26 72 STREET",
+      "bbl": "4011200024",
+      "bins": [
+        "4024683"
+      ],
+      "roof_height_ft": 22.82,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-27 71 STREET",
+      "bbl": "4011200065",
+      "bins": [
+        "4024719"
+      ],
+      "roof_height_ft": 27.87,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-29 71 STREET",
+      "bbl": "4011200064",
+      "bins": [
+        "4024718"
+      ],
+      "roof_height_ft": 27.82,
+      "roof_height_m": 8.48,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-30 72 STREET",
+      "bbl": "4011200025",
+      "bins": [
+        "4024684"
+      ],
+      "roof_height_ft": 28.3,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-31 71 STREET",
+      "bbl": "4011200063",
+      "bins": [
+        "4024717"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-32 72 STREET",
+      "bbl": "4011200026",
+      "bins": [
+        "4024685"
+      ],
+      "roof_height_ft": 28.33,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-33 71 STREET",
+      "bbl": "4011200060",
+      "bins": [
+        "4024716"
+      ],
+      "roof_height_ft": 27.25,
+      "roof_height_m": 8.31,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-34 72 STREET",
+      "bbl": "4011200027",
+      "bins": [
+        "4024686"
+      ],
+      "roof_height_ft": 28.33,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-35 71 STREET",
+      "bbl": "4011200059",
+      "bins": [
+        "4024715"
+      ],
+      "roof_height_ft": 28.51,
+      "roof_height_m": 8.69,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-36 72 STREET",
+      "bbl": "4011200028",
+      "bins": [
+        "4024687"
+      ],
+      "roof_height_ft": 28.33,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-37 71 STREET",
+      "bbl": "4011200058",
+      "bins": [
+        "4024714"
+      ],
+      "roof_height_ft": 27.48,
+      "roof_height_m": 8.38,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-38 72 STREET",
+      "bbl": "4011200029",
+      "bins": [
+        "4024688"
+      ],
+      "roof_height_ft": 28.7,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-39 71 STREET",
+      "bbl": "4011200056",
+      "bins": [
+        "4024713"
+      ],
+      "roof_height_ft": 27.48,
+      "roof_height_m": 8.38,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-40 72 STREET",
+      "bbl": "4011200030",
+      "bins": [
+        "4024689"
+      ],
+      "roof_height_ft": 28.67,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-41 71 STREET",
+      "bbl": "4011200055",
+      "bins": [
+        "4024712"
+      ],
+      "roof_height_ft": 27.5,
+      "roof_height_m": 8.38,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-43 71 STREET",
+      "bbl": "4011200054",
+      "bins": [
+        "4024711"
+      ],
+      "roof_height_ft": 28.48,
+      "roof_height_m": 8.68,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-44 72 STREET",
+      "bbl": "4011200031",
+      "bins": [
+        "4024690"
+      ],
+      "roof_height_ft": 27.9,
+      "roof_height_m": 8.5,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-46 72 STREET",
+      "bbl": "4011200032",
+      "bins": [
+        "4024691"
+      ],
+      "roof_height_ft": 27.9,
+      "roof_height_m": 8.5,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-47 71 STREET",
+      "bbl": "4011200053",
+      "bins": [
+        "4024710"
+      ],
+      "roof_height_ft": 27.77,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-48 72 STREET",
+      "bbl": "4011200033",
+      "bins": [
+        "4024692"
+      ],
+      "roof_height_ft": 28.84,
+      "roof_height_m": 8.79,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-49 71 STREET",
+      "bbl": "4011200052",
+      "bins": [
+        "4024709"
+      ],
+      "roof_height_ft": 27.77,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-50 72 STREET",
+      "bbl": "4011200034",
+      "bins": [
+        "4024693"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-51 71 STREET",
+      "bbl": "4011200051",
+      "bins": [
+        "4024708"
+      ],
+      "roof_height_ft": 27.77,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-52 72 STREET",
+      "bbl": "4011200035",
+      "bins": [
+        "4024694"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-53 71 STREET",
+      "bbl": "4011200050",
+      "bins": [
+        "4024707"
+      ],
+      "roof_height_ft": 27.74,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-54 72 STREET",
+      "bbl": "4011200036",
+      "bins": [
+        "4024695"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-55 71 STREET",
+      "bbl": "4011200049",
+      "bins": [
+        "4024706"
+      ],
+      "roof_height_ft": 27.64,
+      "roof_height_m": 8.42,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-57 71 STREET",
+      "bbl": "4011200048",
+      "bins": [
+        "4024705"
+      ],
+      "roof_height_ft": 27.64,
+      "roof_height_m": 8.42,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-01 31 AVENUE",
+      "bbl": "4011200046",
+      "bins": [
+        "4024704"
+      ],
+      "roof_height_ft": 28.69,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-02 30 AVENUE",
+      "bbl": "4011200073",
+      "bins": [
+        "4024727"
+      ],
+      "roof_height_ft": 29.02,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-03 31 AVENUE",
+      "bbl": "4011200045",
+      "bins": [
+        "4024703"
+      ],
+      "roof_height_ft": 27.67,
+      "roof_height_m": 8.43,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-04 30 AVENUE",
+      "bbl": "4011200074",
+      "bins": [
+        "4024728"
+      ],
+      "roof_height_ft": 28.02,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-05 31 AVENUE",
+      "bbl": "4011200044",
+      "bins": [
+        "4024702"
+      ],
+      "roof_height_ft": 27.67,
+      "roof_height_m": 8.43,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-06 30 AVENUE",
+      "bbl": "4011200075",
+      "bins": [
+        "4024729"
+      ],
+      "roof_height_ft": 30.01,
+      "roof_height_m": 9.15,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "71-07 31 AVENUE",
+      "bbl": "4011200043",
+      "bins": [
+        "4024701"
+      ],
+      "roof_height_ft": 28.67,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-08 30 AVENUE",
+      "bbl": "4011200076",
+      "bins": [
+        "4024730"
+      ],
+      "roof_height_ft": 29.99,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-09 31 AVENUE",
+      "bbl": "4011200042",
+      "bins": [
+        "4024700"
+      ],
+      "roof_height_ft": 27.67,
+      "roof_height_m": 8.43,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-10 30 AVENUE",
+      "bbl": "4011200077",
+      "bins": [
+        "4024731"
+      ],
+      "roof_height_ft": 28.96,
+      "roof_height_m": 8.83,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-11 31 AVENUE",
+      "bbl": "4011200041",
+      "bins": [
+        "4024699"
+      ],
+      "roof_height_ft": 27.72,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-15 31 AVENUE",
+      "bbl": "4011200040",
+      "bins": [
+        "4024698"
+      ],
+      "roof_height_ft": 27.71,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-17 31 AVENUE",
+      "bbl": "4011200039",
+      "bins": [
+        "4024697"
+      ],
+      "roof_height_ft": 27.71,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-19 31 AVENUE",
+      "bbl": "4011200038",
+      "bins": [
+        "4024696"
+      ],
+      "roof_height_ft": 28.69,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 49,
+    "speciesBreakdown": {
+      "Norway maple": 20,
+      "Unknown": 7,
+      "London planetree": 5,
+      "pin oak": 4,
+      "silver maple": 3,
+      "Callery pear": 3,
+      "Kentucky coffeetree": 2,
+      "sweetgum": 2,
+      "red maple": 1,
+      "sycamore maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

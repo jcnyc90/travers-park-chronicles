@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24where=borough%3D%27Queens%27+AND+%28upper%28on_street%29+like+%27%2537+AVE%25%27+OR+upper%28on_street%29+like+%27%2537TH+AVE%25%27%29+AND+%28upper%28from_street%29+like+%27%2577%25%27+OR+upper%28from_street%29+like+%27%2578%25%27+OR+upper%28from_street%29+like+%27%2579%25%27+OR+upper%28from_street%29+like+%27%2580%25%27+OR+upper%28to_street%29+like+%27%2577%25%27+OR+upper%28to_street%29+like+%27%2578%25%27+OR+upper%28to_street%29+like+%27%2579%25%27%29&%24limit=250",
+  "retrieved_at_utc": "2026-12-12T05:13:39.128094+00:00",
+  "sha256": "0586bfaf0c3c5470a27682ba31a98d948cbf3c994d8e1c89ba780c98b8b30591",
+  "status": "retrieved",
+  "observation_date": null
+}

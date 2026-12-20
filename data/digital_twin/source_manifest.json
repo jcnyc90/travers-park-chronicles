@@ -1,0 +1,110 @@
+{
+  "requests": [
+    {
+      "url": "https://data.cityofnewyork.us/api/views/5zhs-2jue.json",
+      "retrieved_at_utc": "2026-12-12T05:13:13.196927+00:00",
+      "sha256": "e4f4f95e872f2ff448f1ff71091338d16cb44528e7f2c67d43f25c3beb134d68",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/schema_5zhs_2jue_v2_43758ee7e2a11d21.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.8894+40.74855%2C-73.88595+40.74855%2C-73.88595+40.75015%2C-73.8894+40.75015%2C-73.8894+40.74855%29%29%27%29&%24limit=5000",
+      "retrieved_at_utc": "2026-12-12T05:13:13.583182+00:00",
+      "sha256": "372631b6a4fb4b0d5bd4ab8ea1ad25dd25bd51f74c916d2e33ed22f66a3615f0",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_5zhs_2jue_77_80_intersecting_footprints_v2_a72b77af985ac885.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin+in+%28%274029892%27%2C%274029915%27%2C%274029968%27%29&%24limit=100",
+      "retrieved_at_utc": "2026-12-12T05:13:13.782968+00:00",
+      "sha256": "180e7055345d9a844c90d7dea41c01c61256bbe21bf490aa2a5383c59573b660",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_5zhs_2jue_anchor_identity_v2_655fb87f406727bf.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=mappluto_bbl+in+%28%274012880001%27%2C%274012890001%27%2C%274012900001%27%29&%24limit=5000",
+      "retrieved_at_utc": "2026-12-12T05:13:14.052778+00:00",
+      "sha256": "9711a125a4cbe542c1321a9f28958c4ce5748c913c810f62f2ac7e36e1955a72",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_5zhs_2jue_complete_anchor_lots_v2_74318e16043fcf9c.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24where=latitude+%3E%3D+40.74855+AND+latitude+%3C%3D+40.75015+AND+longitude+%3E%3D+-73.8894+AND+longitude+%3C%3D+-73.88595&%24limit=5000",
+      "retrieved_at_utc": "2026-12-12T05:13:14.669342+00:00",
+      "sha256": "58c2bc8c2dd7da06eac18157352f48cd189d470dfc3b4957812454a756c0c16a",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_43nn_pn8j_77_80_tenant_inventory_v2_deddf1bfe1e0b3c9.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/w7w3-xahh.json?%24where=latitude+%3E%3D+40.74855+AND+latitude+%3C%3D+40.75015+AND+longitude+%3E%3D+-73.8894+AND+longitude+%3C%3D+-73.88595&%24limit=5000",
+      "retrieved_at_utc": "2026-12-12T05:13:14.970107+00:00",
+      "sha256": "1fde1dcc9150f409c551f2ba03cccd41de22a97eb706c07b88e29a6989a2f44b",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_w7w3_xahh_77_80_tenant_inventory_v2_f8529edd7a600b69.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24where=zipcode%3D%2711372%27+AND+latitude+%3E%3D+40.74855+AND+latitude+%3C%3D+40.75015+AND+longitude+%3E%3D+-73.8894+AND+longitude+%3C%3D+-73.88595&%24select=tree_id%2Cspc_common%2Cspc_latin%2Ctree_dbh%2Cstatus%2Chealth%2Ccurb_loc%2Caddress%2Clatitude%2Clongitude&%24limit=300",
+      "retrieved_at_utc": "2026-12-12T05:13:26.682788+00:00",
+      "sha256": "ca4abe6b967a3e3f7bf4e81627b207e3eba5a2ea2f06f75b44c2aa3590acfd02",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_uvpi_gqnh_trees_37th_77_80_v2_25fcbc776c3807b7.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/5bgh-vtsn.json?%24where=within_box%28the_geom%2C+40.75015%2C+-73.8894%2C+40.74855%2C+-73.88595%29&%24limit=200",
+      "retrieved_at_utc": "2026-12-12T05:13:27.035396+00:00",
+      "sha256": "0f8a0c157fb1f73842450d854e7f75d35a2df2f7c7d987dd144029636385cf54",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_5bgh_vtsn_hydrants_37th_77_80_v2_589e00fe7b61c789.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/api/views/t4f2-8md7.json",
+      "retrieved_at_utc": "2026-12-12T05:16:43.659339+00:00",
+      "sha256": "30654e6edab92ae62594be07c638feeab1bbb5221c76efcef0cdc954ab4dca7a",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/schema_t4f2_8md7_v2_c6f23eec7f67e92d.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/t4f2-8md7.json?%24where=within_box%28location1%2C+40.75015%2C+-73.8894%2C+40.74855%2C+-73.88595%29&%24limit=5000",
+      "retrieved_at_utc": "2026-12-12T05:17:37.255563+00:00",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_t4f2_8md7_bus_shelters_37th_77_80_location1_v2_03bfcc8c3e6df6a7.json",
+      "access": "live"
+    },
+    {
+      "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24where=borough%3D%27Queens%27+AND+%28upper%28on_street%29+like+%27%2537+AVE%25%27+OR+upper%28on_street%29+like+%27%2537TH+AVE%25%27%29+AND+%28upper%28from_street%29+like+%27%2577%25%27+OR+upper%28from_street%29+like+%27%2578%25%27+OR+upper%28from_street%29+like+%27%2579%25%27+OR+upper%28from_street%29+like+%27%2580%25%27+OR+upper%28to_street%29+like+%27%2577%25%27+OR+upper%28to_street%29+like+%27%2578%25%27+OR+upper%28to_street%29+like+%27%2579%25%27%29&%24limit=250",
+      "retrieved_at_utc": "2026-12-12T05:13:39.128094+00:00",
+      "sha256": "0586bfaf0c3c5470a27682ba31a98d948cbf3c994d8e1c89ba780c98b8b30591",
+      "status": "retrieved",
+      "observation_date": null,
+      "cache": "data_reference/digital_twin/cache/socrata_nfid_uabd_dot_signs_37th_77_80_v2_9e6b538f52524959.json",
+      "access": "cache"
+    },
+    {
+      "url": "https://overpass-api.de/api/interpreter",
+      "status": "unavailable",
+      "error": "The read operation timed out",
+      "retrieved_at_utc": null
+    }
+  ],
+  "note": "Retrieval is distinct from observation date. Empty/unavailable optional sources do not establish absence. See request status and remaining research gaps."
+}

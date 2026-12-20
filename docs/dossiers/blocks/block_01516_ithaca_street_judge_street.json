@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.159348+00:00",
+  "queensTaxBlock": 1516,
+  "blockLabel": "Queens Block 1516 (ITHACA STREET, JUDGE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ITHACA STREET",
+    "JUDGE STREET",
+    "BRITTON AVENUE",
+    "ELMHURST AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744104,
+    "latMax": 40.745031,
+    "lonMin": -73.880929,
+    "lonMax": -73.879114
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 37,
+    "streetTrees": 13,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-12 ITHACA STREET",
+      "bbl": "4015160012",
+      "bins": [
+        "4037447",
+        "4520043"
+      ],
+      "roof_height_ft": 25.54,
+      "roof_height_m": 7.78,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1924,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 ITHACA STREET",
+      "bbl": "4015160013",
+      "bins": [
+        "4037448",
+        "4543985"
+      ],
+      "roof_height_ft": 25.89,
+      "roof_height_m": 7.89,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 ITHACA STREET",
+      "bbl": "4015160014",
+      "bins": [
+        "4037449",
+        "4471477"
+      ],
+      "roof_height_ft": 26.32,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-20 ITHACA STREET",
+      "bbl": "4015160015",
+      "bins": [
+        "4037450"
+      ],
+      "roof_height_ft": 25.53,
+      "roof_height_m": 7.78,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 ITHACA STREET",
+      "bbl": "4015160016",
+      "bins": [
+        "4037451"
+      ],
+      "roof_height_ft": 25.05,
+      "roof_height_m": 7.64,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-24 ITHACA STREET",
+      "bbl": "4015160017",
+      "bins": [
+        "4037452"
+      ],
+      "roof_height_ft": 26.28,
+      "roof_height_m": 8.01,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 ITHACA STREET",
+      "bbl": "4015160018",
+      "bins": [
+        "4037453"
+      ],
+      "roof_height_ft": 26.68,
+      "roof_height_m": 8.13,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-28 ITHACA STREET",
+      "bbl": "4015160019",
+      "bins": [
+        "4037454"
+      ],
+      "roof_height_ft": 27.69,
+      "roof_height_m": 8.44,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 ITHACA STREET",
+      "bbl": "4015160020",
+      "bins": [
+        "4037455"
+      ],
+      "roof_height_ft": 24.67,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 ITHACA STREET",
+      "bbl": "4015160021",
+      "bins": [
+        "4037456"
+      ],
+      "roof_height_ft": 25.09,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 ITHACA STREET",
+      "bbl": "4015160022",
+      "bins": [
+        "4037457"
+      ],
+      "roof_height_ft": 24.68,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-36 ITHACA STREET",
+      "bbl": "4015160023",
+      "bins": [
+        "4037458"
+      ],
+      "roof_height_ft": 25.3,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-38 ITHACA STREET",
+      "bbl": "4015160024",
+      "bins": [
+        "4037459"
+      ],
+      "roof_height_ft": 25.12,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-40 ITHACA STREET",
+      "bbl": "4015160025",
+      "bins": [
+        "4037460"
+      ],
+      "roof_height_ft": 25.43,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-42 ITHACA STREET",
+      "bbl": "4015160026",
+      "bins": [
+        "4037461"
+      ],
+      "roof_height_ft": 24.66,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-44 ITHACA STREET",
+      "bbl": "4015160027",
+      "bins": [
+        "4037462"
+      ],
+      "roof_height_ft": 24.82,
+      "roof_height_m": 7.57,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-46 ITHACA STREET",
+      "bbl": "4015160028",
+      "bins": [
+        "4037463"
+      ],
+      "roof_height_ft": 26.21,
+      "roof_height_m": 7.99,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-48 ITHACA STREET",
+      "bbl": "4015160029",
+      "bins": [
+        "4037464"
+      ],
+      "roof_height_ft": 25.46,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-01 JUDGE STREET",
+      "bbl": "4015160001",
+      "bins": [
+        "4037441"
+      ],
+      "roof_height_ft": 30.13,
+      "roof_height_m": 9.18,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-05 JUDGE STREET",
+      "bbl": "4015160003",
+      "bins": [
+        "4037442",
+        "4611016"
+      ],
+      "roof_height_ft": 33.41,
+      "roof_height_m": 10.18,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-09 JUDGE STREET",
+      "bbl": "4015160061",
+      "bins": [
+        "4037477"
+      ],
+      "roof_height_ft": 33.36,
+      "roof_height_m": 10.17,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-15 JUDGE STREET",
+      "bbl": "4015160058",
+      "bins": [
+        "4037476"
+      ],
+      "roof_height_ft": 34.23,
+      "roof_height_m": 10.43,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-17 JUDGE STREET",
+      "bbl": "4015160055",
+      "bins": [
+        "4037475"
+      ],
+      "roof_height_ft": 44.74,
+      "roof_height_m": 13.64,
+      "ground_elevation_ft": 63.0,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 19,
+      "units_total": 19,
+      "historic_district": null
+    },
+    {
+      "address": "42-21 JUDGE STREET",
+      "bbl": "4015160054",
+      "bins": [
+        "4037474",
+        "4615428"
+      ],
+      "roof_height_ft": 29.74,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-23 JUDGE STREET",
+      "bbl": "4015160053",
+      "bins": [
+        "4037473",
+        "4471479"
+      ],
+      "roof_height_ft": 30.01,
+      "roof_height_m": 9.15,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R7B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-29 JUDGE STREET",
+      "bbl": "4015160049",
+      "bins": [
+        "4037472"
+      ],
+      "roof_height_ft": 65.81,
+      "roof_height_m": 20.06,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 1941,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 41,
+      "units_total": 41,
+      "historic_district": null
+    },
+    {
+      "address": "42-35 JUDGE STREET",
+      "bbl": "4015160048",
+      "bins": [
+        "4037471"
+      ],
+      "roof_height_ft": 28.7,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-37 JUDGE STREET",
+      "bbl": "4015160046",
+      "bins": [
+        "4037470",
+        "4610961"
+      ],
+      "roof_height_ft": 28.4,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-39 JUDGE STREET",
+      "bbl": "4015167501",
+      "bins": [
+        "4037469",
+        "4471478"
+      ],
+      "roof_height_ft": 32.43,
+      "roof_height_m": 9.88,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 2018,
+      "building_class": "R1",
+      "zoning": "R7B",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "42-41 JUDGE STREET",
+      "bbl": "4015160044",
+      "bins": [
+        "4037468"
+      ],
+      "roof_height_ft": 35.26,
+      "roof_height_m": 10.75,
+      "ground_elevation_ft": 57.0,
+      "floors": 6.0,
+      "year_built": 2020,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "42-45 JUDGE STREET",
+      "bbl": "4015160041",
+      "bins": [
+        "4037467"
+      ],
+      "roof_height_ft": 36.9,
+      "roof_height_m": 11.25,
+      "ground_elevation_ft": 57.0,
+      "floors": 4.0,
+      "year_built": 1964,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 21,
+      "units_total": 21,
+      "historic_district": null
+    },
+    {
+      "address": "84-12 BRITTON AVENUE",
+      "bbl": "4015160006",
+      "bins": [
+        "4037443"
+      ],
+      "roof_height_ft": 36.49,
+      "roof_height_m": 11.12,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-16 BRITTON AVENUE",
+      "bbl": "4015160007",
+      "bins": [
+        "4037444"
+      ],
+      "roof_height_ft": 37.67,
+      "roof_height_m": 11.48,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-18 BRITTON AVENUE",
+      "bbl": "4015160009",
+      "bins": [
+        "4037445",
+        "4471476"
+      ],
+      "roof_height_ft": 38.56,
+      "roof_height_m": 11.75,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-20 BRITTON AVENUE",
+      "bbl": "4015160010",
+      "bins": [
+        "4037446"
+      ],
+      "roof_height_ft": 38.58,
+      "roof_height_m": 11.76,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "86-15 ELMHURST AVENUE",
+      "bbl": "4015160033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": null
+    },
+    {
+      "address": "86-19 ELMHURST AVENUE",
+      "bbl": "4015160031",
+      "bins": [
+        "4037465"
+      ],
+      "roof_height_ft": 64.63,
+      "roof_height_m": 19.7,
+      "ground_elevation_ft": 55.0,
+      "floors": 6.0,
+      "year_built": 1964,
+      "building_class": "D1",
+      "zoning": "R5",
+      "units_res": 38,
+      "units_total": 38,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 13,
+    "speciesBreakdown": {
+      "honeylocust": 6,
+      "ginkgo": 3,
+      "Cornelian cherry": 1,
+      "littleleaf linden": 1,
+      "green ash": 1,
+      "scarlet oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "86-15 ELMHURST AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

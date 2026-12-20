@@ -1,0 +1,361 @@
+{
+  "schema_version": 2,
+  "id": "4029916_270802",
+  "display_name": "37-14 79 STREET",
+  "frontage_streets": [
+    "79 ST"
+  ],
+  "frontage_street_evidence": null,
+  "address": "37-14 79 STREET",
+  "bin": "4029916",
+  "bbl": "4012890013",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.887220156903,
+            40.748947838646
+          ],
+          [
+            -73.887256251734,
+            40.748944165693
+          ],
+          [
+            -73.887315338386,
+            40.748938154095
+          ],
+          [
+            -73.887320601375,
+            40.748937618939
+          ],
+          [
+            -73.887326140566,
+            40.748969105183
+          ],
+          [
+            -73.887327930282,
+            40.748979276359
+          ],
+          [
+            -73.887319766959,
+            40.748980106746
+          ],
+          [
+            -73.887320841248,
+            40.748986217737
+          ],
+          [
+            -73.887294658923,
+            40.748988881035
+          ],
+          [
+            -73.887293604567,
+            40.74898288803
+          ],
+          [
+            -73.887223313286,
+            40.748990039495
+          ],
+          [
+            -73.887221858975,
+            40.748990187556
+          ],
+          [
+            -73.887219351525,
+            40.748975933676
+          ],
+          [
+            -73.887215629049,
+            40.748954776221
+          ],
+          [
+            -73.887218929668,
+            40.748954440862
+          ],
+          [
+            -73.887221276934,
+            40.748954201825
+          ],
+          [
+            -73.887220156903,
+            40.748947838646
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          146.62490055060906,
+          55.58642657467996
+        ],
+        [
+          143.54942699279644,
+          55.57599621120285
+        ],
+        [
+          138.51494133224298,
+          55.55881555491018
+        ],
+        [
+          138.06651239113125,
+          55.55725097660044
+        ],
+        [
+          138.07852149951745,
+          52.02959840707793
+        ],
+        [
+          138.08237071360665,
+          50.8900370964844
+        ],
+        [
+          138.7779251710622,
+          50.89242905109279
+        ],
+        [
+          138.780321377493,
+          50.20777544924573
+        ],
+        [
+          141.01118145006802,
+          50.21544854689468
+        ],
+        [
+          141.0088991521128,
+          50.88689270295156
+        ],
+        [
+          146.99807490682392,
+          50.90734399706973
+        ],
+        [
+          147.12199111556404,
+          50.90775626288343
+        ],
+        [
+          147.11654186397848,
+          52.50472926114542
+        ],
+        [
+          147.10850307318404,
+          54.87517026273748
+        ],
+        [
+          146.8272802512393,
+          54.874160724567524
+        ],
+        [
+          146.62727781235165,
+          54.87350255672137
+        ],
+        [
+          146.62490055060906,
+          55.58642657467996
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.74896471108856,
+    "centroid_lon": -73.88727288110226,
+    "ground_elevation_ft": 62.0,
+    "ground_elevation_m": 18.8976,
+    "roof_height_ft": 34.95,
+    "roof_height_m": 10.65276,
+    "floor_count": 3.0,
+    "year_built": 1927.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 62.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 34.95,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 1927.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012890013",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012890013",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029916",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.887220156903,
+                40.748947838646
+              ],
+              [
+                -73.887256251734,
+                40.748944165693
+              ],
+              [
+                -73.887315338386,
+                40.748938154095
+              ],
+              [
+                -73.887320601375,
+                40.748937618939
+              ],
+              [
+                -73.887326140566,
+                40.748969105183
+              ],
+              [
+                -73.887327930282,
+                40.748979276359
+              ],
+              [
+                -73.887319766959,
+                40.748980106746
+              ],
+              [
+                -73.887320841248,
+                40.748986217737
+              ],
+              [
+                -73.887294658923,
+                40.748988881035
+              ],
+              [
+                -73.887293604567,
+                40.74898288803
+              ],
+              [
+                -73.887223313286,
+                40.748990039495
+              ],
+              [
+                -73.887221858975,
+                40.748990187556
+              ],
+              [
+                -73.887219351525,
+                40.748975933676
+              ],
+              [
+                -73.887215629049,
+                40.748954776221
+              ],
+              [
+                -73.887218929668,
+                40.748954440862
+              ],
+              [
+                -73.887221276934,
+                40.748954201825
+              ],
+              [
+                -73.887220156903,
+                40.748947838646
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:17:18.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "37-14 79 STREET",
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 3.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 2858.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 43.454642433146546,
+    "along_avenue_extent_m": 9.055478724432788,
+    "cross_street_extent_m": 5.3786511254342315,
+    "roof_height_m": 10.65276,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012890013",
+    "mappluto_bbl": "4012890013",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": true
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [],
+  "civic_program_records": []
+}

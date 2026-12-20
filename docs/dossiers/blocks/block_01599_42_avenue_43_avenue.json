@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.957210+00:00",
+  "queensTaxBlock": 1599,
+  "blockLabel": "Queens Block 1599 (42 AVENUE, 43 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "42 AVENUE",
+    "43 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.74548,
+    "latMax": 40.745967,
+    "lonMin": -73.869407,
+    "lonMax": -73.868645
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 20,
+    "streetTrees": 16,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "95-01 43 AVENUE",
+      "bbl": "4015990062",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-03 43 AVENUE",
+      "bbl": "4015990061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-05 43 AVENUE",
+      "bbl": "4015990060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-06 42 AVENUE",
+      "bbl": "4015990030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-07 43 AVENUE",
+      "bbl": "4015990059",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-08 42 AVENUE",
+      "bbl": "4015990031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-09 43 AVENUE",
+      "bbl": "4015990058",
+      "bins": [
+        "4039927"
+      ],
+      "roof_height_ft": 19.55,
+      "roof_height_m": 5.96,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-11 43 AVENUE",
+      "bbl": "4015990057",
+      "bins": [
+        "4039926",
+        "4471785"
+      ],
+      "roof_height_ft": 27.56,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 38.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-12 42 AVENUE",
+      "bbl": "4015990032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-13 43 AVENUE",
+      "bbl": "4015990056",
+      "bins": [
+        "4039925",
+        "4471784"
+      ],
+      "roof_height_ft": 27.85,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 38.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-14 42 AVENUE",
+      "bbl": "4015990033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-16 42 AVENUE",
+      "bbl": "4015990034",
+      "bins": [
+        "4471783"
+      ],
+      "roof_height_ft": 12.8,
+      "roof_height_m": 3.9,
+      "ground_elevation_ft": 42.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-17 43 AVENUE",
+      "bbl": "4015990055",
+      "bins": [
+        "4039924"
+      ],
+      "roof_height_ft": 29.48,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 38.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-18 42 AVENUE",
+      "bbl": "4015990035",
+      "bins": [
+        "4430217"
+      ],
+      "roof_height_ft": 41.06,
+      "roof_height_m": 12.52,
+      "ground_elevation_ft": 43.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "95-19 43 AVENUE",
+      "bbl": "4015990053",
+      "bins": [
+        "4039923"
+      ],
+      "roof_height_ft": 28.48,
+      "roof_height_m": 8.68,
+      "ground_elevation_ft": 39.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-20 42 AVENUE",
+      "bbl": "4015990036",
+      "bins": [
+        "4314503"
+      ],
+      "roof_height_ft": 41.06,
+      "roof_height_m": 12.52,
+      "ground_elevation_ft": 43.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "95-22 42 AVENUE",
+      "bbl": "4015990037",
+      "bins": [
+        "4314504"
+      ],
+      "roof_height_ft": 41.06,
+      "roof_height_m": 12.52,
+      "ground_elevation_ft": 43.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "95-24 42 AVENUE",
+      "bbl": "4015990138",
+      "bins": [
+        "4314505"
+      ],
+      "roof_height_ft": 41.06,
+      "roof_height_m": 12.52,
+      "ground_elevation_ft": 43.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "95-26 42 AVENUE",
+      "bbl": "4015990039",
+      "bins": [
+        "4039915"
+      ],
+      "roof_height_ft": 28.52,
+      "roof_height_m": 8.69,
+      "ground_elevation_ft": 43.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-28 42 AVENUE",
+      "bbl": "4015990040",
+      "bins": [
+        "4039916"
+      ],
+      "roof_height_ft": 35.2,
+      "roof_height_m": 10.73,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 16,
+    "speciesBreakdown": {
+      "sawtooth oak": 6,
+      "Kentucky coffeetree": 2,
+      "pin oak": 1,
+      "London planetree": 1,
+      "Callery pear": 1,
+      "Unknown": 1,
+      "honeylocust": 1,
+      "littleleaf linden": 1,
+      "tulip-poplar": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "95-01 43 AVENUE: missing NYC Building Footprint roof height",
+    "95-03 43 AVENUE: missing NYC Building Footprint roof height",
+    "95-05 43 AVENUE: missing NYC Building Footprint roof height",
+    "95-06 42 AVENUE: missing NYC Building Footprint roof height",
+    "95-07 43 AVENUE: missing NYC Building Footprint roof height",
+    "95-08 42 AVENUE: missing NYC Building Footprint roof height",
+    "95-12 42 AVENUE: missing NYC Building Footprint roof height",
+    "95-14 42 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

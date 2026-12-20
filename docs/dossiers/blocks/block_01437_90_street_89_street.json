@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.770680+00:00",
+  "queensTaxBlock": 1437,
+  "blockLabel": "Queens Block 1437 (90 STREET, 89 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "90 STREET",
+    "89 STREET",
+    "NORTHERN BOULEVARD",
+    "34 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754739,
+    "latMax": 40.756054,
+    "lonMin": -73.878671,
+    "lonMax": -73.877969
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 40,
+    "streetTrees": 46,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 12,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 15
+  },
+  "buildings": [
+    {
+      "address": "33-11 89 STREET",
+      "bbl": "4014370059",
+      "bins": [
+        "4035440"
+      ],
+      "roof_height_ft": 42.9,
+      "roof_height_m": 13.08,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-14 90 STREET",
+      "bbl": "4014370011",
+      "bins": [
+        "4035411",
+        "4470991"
+      ],
+      "roof_height_ft": 39.1,
+      "roof_height_m": 11.92,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-15 89 STREET",
+      "bbl": "4014370057",
+      "bins": [
+        "4035439"
+      ],
+      "roof_height_ft": 43.56,
+      "roof_height_m": 13.28,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 90 STREET",
+      "bbl": "4014370012",
+      "bins": [
+        "4035412",
+        "4612778"
+      ],
+      "roof_height_ft": 31.38,
+      "roof_height_m": 9.56,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-17 89 STREET",
+      "bbl": "4014370056",
+      "bins": [
+        "4035438"
+      ],
+      "roof_height_ft": 43.56,
+      "roof_height_m": 13.28,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-18 90 STREET",
+      "bbl": "4014370013",
+      "bins": [
+        "4035413",
+        "4470992"
+      ],
+      "roof_height_ft": 29.96,
+      "roof_height_m": 9.13,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-20 90 STREET",
+      "bbl": "4014370014",
+      "bins": [
+        "4035414",
+        "4546664"
+      ],
+      "roof_height_ft": 31.04,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-21 89 STREET",
+      "bbl": "4014370054",
+      "bins": [
+        "4035437"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-22 90 STREET",
+      "bbl": "4014370015",
+      "bins": [
+        "4035415",
+        "4546665",
+        "4610948"
+      ],
+      "roof_height_ft": 41.89,
+      "roof_height_m": 12.77,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-23 89 STREET",
+      "bbl": "4014370053",
+      "bins": [
+        "4035436"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-24 90 STREET",
+      "bbl": "4014370016",
+      "bins": [
+        "4035416",
+        "4470993",
+        "4546667"
+      ],
+      "roof_height_ft": 40.52,
+      "roof_height_m": 12.35,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-26 90 STREET",
+      "bbl": "4014370017",
+      "bins": [
+        "4035417",
+        "4470994"
+      ],
+      "roof_height_ft": 29.92,
+      "roof_height_m": 9.12,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-27 89 STREET",
+      "bbl": "4014370051",
+      "bins": [
+        "4035435"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-28 90 STREET",
+      "bbl": "4014370018",
+      "bins": [
+        "4035418",
+        "4611004"
+      ],
+      "roof_height_ft": 28.92,
+      "roof_height_m": 8.81,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-29 89 STREET",
+      "bbl": "4014370050",
+      "bins": [
+        "4035434"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-30 90 STREET",
+      "bbl": "4014370019",
+      "bins": [
+        "4035419",
+        "4470995"
+      ],
+      "roof_height_ft": 29.67,
+      "roof_height_m": 9.04,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-31 89 STREET",
+      "bbl": "4014370049",
+      "bins": [
+        "4035433"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-32 90 STREET",
+      "bbl": "4014370020",
+      "bins": [
+        "4035420",
+        "4615400"
+      ],
+      "roof_height_ft": 30.21,
+      "roof_height_m": 9.21,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-33 89 STREET",
+      "bbl": "4014370048",
+      "bins": [
+        "4035432"
+      ],
+      "roof_height_ft": 44.06,
+      "roof_height_m": 13.43,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-34 90 STREET",
+      "bbl": "4014370021",
+      "bins": [
+        "4035421",
+        "4470996"
+      ],
+      "roof_height_ft": 39.26,
+      "roof_height_m": 11.97,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-37 89 STREET",
+      "bbl": "4014370047",
+      "bins": [
+        "4035431"
+      ],
+      "roof_height_ft": 42.93,
+      "roof_height_m": 13.09,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-38 90 STREET",
+      "bbl": "4014370022",
+      "bins": [
+        "4035422",
+        "4615416"
+      ],
+      "roof_height_ft": 38.89,
+      "roof_height_m": 11.85,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-39 89 STREET",
+      "bbl": "4014370045",
+      "bins": [
+        "4035430"
+      ],
+      "roof_height_ft": 42.89,
+      "roof_height_m": 13.07,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-40 90 STREET",
+      "bbl": "4014370024",
+      "bins": [
+        "4035423",
+        "4470997"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-41 89 STREET",
+      "bbl": "4014370044",
+      "bins": [
+        "4035429"
+      ],
+      "roof_height_ft": 43.14,
+      "roof_height_m": 13.15,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-42 90 STREET",
+      "bbl": "4014370025",
+      "bins": [
+        "4035424",
+        "4546676"
+      ],
+      "roof_height_ft": 29.42,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-44 90 STREET",
+      "bbl": "4014370027",
+      "bins": [
+        "4035425",
+        "4470998"
+      ],
+      "roof_height_ft": 29.92,
+      "roof_height_m": 9.12,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-45 89 STREET",
+      "bbl": "4014370042",
+      "bins": [
+        "4035428"
+      ],
+      "roof_height_ft": 42.14,
+      "roof_height_m": 12.84,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-46 90 STREET",
+      "bbl": "4014370029",
+      "bins": [
+        "4035426"
+      ],
+      "roof_height_ft": 38.81,
+      "roof_height_m": 11.83,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "89-02 NORTHERN BOULEVARD",
+      "bbl": "4014370001",
+      "bins": [
+        "4035401"
+      ],
+      "roof_height_ft": 33.75,
+      "roof_height_m": 10.29,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1927,
+      "building_class": "S9",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "89-04 NORTHERN BOULEVARD",
+      "bbl": "4014370002",
+      "bins": [
+        "4035402"
+      ],
+      "roof_height_ft": 33.43,
+      "roof_height_m": 10.19,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-06 NORTHERN BOULEVARD",
+      "bbl": "4014370003",
+      "bins": [
+        "4035403"
+      ],
+      "roof_height_ft": 33.44,
+      "roof_height_m": 10.19,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-07 34 AVENUE",
+      "bbl": "4014370032",
+      "bins": [
+        "4035427"
+      ],
+      "roof_height_ft": 67.93,
+      "roof_height_m": 20.71,
+      "ground_elevation_ft": 70.0,
+      "floors": 6.0,
+      "year_built": 1930,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 133,
+      "units_total": 133,
+      "historic_district": null
+    },
+    {
+      "address": "89-08 NORTHERN BOULEVARD",
+      "bbl": "4014370004",
+      "bins": [
+        "4035404"
+      ],
+      "roof_height_ft": 34.42,
+      "roof_height_m": 10.49,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-10 NORTHERN BOULEVARD",
+      "bbl": "4014370005",
+      "bins": [
+        "4035405"
+      ],
+      "roof_height_ft": 34.4,
+      "roof_height_m": 10.49,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-12 NORTHERN BOULEVARD",
+      "bbl": "4014370006",
+      "bins": [
+        "4035406"
+      ],
+      "roof_height_ft": 34.14,
+      "roof_height_m": 10.41,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-14 NORTHERN BOULEVARD",
+      "bbl": "4014370007",
+      "bins": [
+        "4035407"
+      ],
+      "roof_height_ft": 33.89,
+      "roof_height_m": 10.33,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-16 NORTHERN BOULEVARD",
+      "bbl": "4014370008",
+      "bins": [
+        "4035408"
+      ],
+      "roof_height_ft": 34.0,
+      "roof_height_m": 10.36,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-18 NORTHERN BOULEVARD",
+      "bbl": "4014370009",
+      "bins": [
+        "4035409"
+      ],
+      "roof_height_ft": 33.65,
+      "roof_height_m": 10.26,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-20 NORTHERN BOULEVARD",
+      "bbl": "4014370010",
+      "bins": [
+        "4035410"
+      ],
+      "roof_height_ft": 33.72,
+      "roof_height_m": 10.28,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1927,
+      "building_class": "S9",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL PATACON PAISA RESTAURANT INC.",
+      "address": "89-05 NORTHERN BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "OM WOK RESTAURANT",
+      "address": "8917 NORTHERN BLVD",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "KENNEDY CHICKEN PIZZA & KABAB",
+      "address": "89-21 NORTHERN BOULEVARD",
+      "cuisine": "Chicken",
+      "grade": null
+    },
+    {
+      "name": "PIZZA SAM",
+      "address": "89-06 NORTHERN BOULEVARD",
+      "cuisine": "Pizza",
+      "grade": null
+    },
+    {
+      "name": "EL POLLO INKA PERU",
+      "address": "89-12 NORTHERN BOULEVARD",
+      "cuisine": "Peruvian",
+      "grade": "B"
+    },
+    {
+      "name": "RIAZOR BLUES",
+      "address": "89-05 NORTHERN BOULEVARD",
+      "cuisine": "Tapas",
+      "grade": null
+    },
+    {
+      "name": "MING STAR",
+      "address": "89-16 NORTHERN BOULEVARD",
+      "cuisine": "Chinese",
+      "grade": "A"
+    },
+    {
+      "name": "LA MONTANA BAKERY",
+      "address": "33-08 90 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "QUE RICO TACO",
+      "address": "33-07 89 STREET",
+      "cuisine": "Tex-Mex",
+      "grade": "A"
+    },
+    {
+      "name": "BAGEL HOUSE",
+      "address": "89-18 NORTHERN BOULEVARD",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "BLESSDAY HERBALIFE NUTRITION CLUB",
+      "address": "33-12 90 STREET",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": "A"
+    },
+    {
+      "name": "EL GALAN",
+      "address": "89-02 NORTHERN BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ZIBBER FOOD CORP",
+      "category": "Stoop Line Stand",
+      "address": "8920 NORTHERN BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 46,
+    "speciesBreakdown": {
+      "Sophora": 10,
+      "Norway maple": 6,
+      "American elm": 5,
+      "Callery pear": 4,
+      "London planetree": 4,
+      "Unknown": 3,
+      "honeylocust": 2,
+      "empress tree": 2,
+      "ginkgo": 2,
+      "crimson king maple": 2
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM --> (SUPERSEDES SP-400CA & SP-465CA)": 2,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-850CA)": 1
+  },
+  "missingEvidence": []
+}

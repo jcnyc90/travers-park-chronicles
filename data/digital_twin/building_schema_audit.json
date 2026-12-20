@@ -1,0 +1,103 @@
+{
+  "dataset": "5zhs-2jue",
+  "source": "https://data.cityofnewyork.us/api/views/5zhs-2jue.json",
+  "rows_updated_at_unix": 1796592964,
+  "all_columns": {
+    "the_geom": {
+      "name": "the_geom",
+      "dataTypeName": "multipolygon",
+      "description": "Geometry column used for mapping"
+    },
+    "name": {
+      "name": "NAME",
+      "dataTypeName": "text",
+      "description": "Building name (limited to commonly known names). This field has not been actively maintained since the original creation of this dataset."
+    },
+    "bin": {
+      "name": "BIN",
+      "dataTypeName": "number",
+      "description": "Building Identification Number. A number assigned by City Planning and used by Dept. of Buildings to reference information pertaining to an individual building. The first digit is a borough code (1 = Manhattan, 2 = The Bronx, 3 = Brooklyn, 4 = Queens, 5 = Staten Island). The remaining 6 digits are unique for buildings within that borough. In some cases where these 6 digits are all zeros (e.g. 1000000, 2000000, etc.) the BIN is unassigned or unknown."
+    },
+    "doitt_id": {
+      "name": "DOITT_ID",
+      "dataTypeName": "number",
+      "description": "Consistent unique identifier assigned by OTI (formerly DOITT)."
+    },
+    "shape_area": {
+      "name": "SHAPE_AREA",
+      "dataTypeName": "number",
+      "description": "Measures the enclosed area within a polygon."
+    },
+    "base_bbl": {
+      "name": "BASE_BBL",
+      "dataTypeName": "text",
+      "description": "Borough, block, and lot number for the tax lot that the footprint is physically located within."
+    },
+    "objectid": {
+      "name": "OBJECTID",
+      "dataTypeName": "number",
+      "description": null
+    },
+    "construction_year": {
+      "name": "Construction Year",
+      "dataTypeName": "number",
+      "description": null
+    },
+    "feature_code": {
+      "name": "Feature Code",
+      "dataTypeName": "number",
+      "description": null
+    },
+    "geom_source": {
+      "name": "Geometry Source",
+      "dataTypeName": "text",
+      "description": null
+    },
+    "ground_elevation": {
+      "name": "Ground Elevation",
+      "dataTypeName": "number",
+      "description": null
+    },
+    "height_roof": {
+      "name": "Height Roof",
+      "dataTypeName": "number",
+      "description": null
+    },
+    "last_edited_date": {
+      "name": "LAST_EDITED_DATE",
+      "dataTypeName": "date",
+      "description": null
+    },
+    "last_status_type": {
+      "name": "LAST_STATUS_TYPE",
+      "dataTypeName": "text",
+      "description": null
+    },
+    "mappluto_bbl": {
+      "name": "Map Pluto BBL",
+      "dataTypeName": "text",
+      "description": null
+    },
+    "shape_length": {
+      "name": "Length",
+      "dataTypeName": "number",
+      "description": null
+    }
+  },
+  "field_mapping": {
+    "ground_elevation_ft": "ground_elevation",
+    "roof_height_ft": "height_roof",
+    "year_built": "construction_year",
+    "base_bbl": "base_bbl",
+    "mappluto_bbl": "mappluto_bbl"
+  },
+  "rejected_legacy_fields": [
+    "groundelev",
+    "heightroof",
+    "cnstrct_yr",
+    "mpluto_bbl"
+  ],
+  "legacy_origin": "NYC metadata lists shapefile aliases GROUNDELEV/HEIGHTROOF/CNSTRCT_YR/MPLUTO_BBL; these are not the Socrata API field names.",
+  "metadata_documentation": "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md",
+  "source_date_note": "Retrieval and record edit dates are not field survey dates."
+}

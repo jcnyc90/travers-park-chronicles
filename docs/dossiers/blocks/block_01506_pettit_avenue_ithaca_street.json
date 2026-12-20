@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.992772+00:00",
+  "queensTaxBlock": 1506,
+  "blockLabel": "Queens Block 1506 (PETTIT AVENUE, ITHACA STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "PETTIT AVENUE",
+    "ITHACA STREET",
+    "BAXTER AVENUE",
+    "JUDGE STREET",
+    "BRITTON AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745029,
+    "latMax": 40.746219,
+    "lonMin": -73.8835,
+    "lonMax": -73.881025
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 46,
+    "streetTrees": 49,
+    "fireHydrants": 10,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 4,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-12 ITHACA STREET",
+      "bbl": "4015060012",
+      "bins": [
+        "4037190"
+      ],
+      "roof_height_ft": 37.02,
+      "roof_height_m": 11.28,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-14 ITHACA STREET",
+      "bbl": "4015060013",
+      "bins": [
+        "4037191"
+      ],
+      "roof_height_ft": 37.97,
+      "roof_height_m": 11.57,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 ITHACA STREET",
+      "bbl": "4015060014",
+      "bins": [
+        "4037192"
+      ],
+      "roof_height_ft": 37.79,
+      "roof_height_m": 11.52,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 ITHACA STREET",
+      "bbl": "4015060015",
+      "bins": [
+        "4037193"
+      ],
+      "roof_height_ft": 37.57,
+      "roof_height_m": 11.45,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 ITHACA STREET",
+      "bbl": "4015060016",
+      "bins": [
+        "4037194"
+      ],
+      "roof_height_ft": 27.86,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 ITHACA STREET",
+      "bbl": "4015060017",
+      "bins": [
+        "4037195"
+      ],
+      "roof_height_ft": 26.56,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-26 ITHACA STREET",
+      "bbl": "4015060018",
+      "bins": [
+        "4037196"
+      ],
+      "roof_height_ft": 25.35,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-30 ITHACA STREET",
+      "bbl": "4015060019",
+      "bins": [
+        "4037197"
+      ],
+      "roof_height_ft": 28.44,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-32 ITHACA STREET",
+      "bbl": "4015060120",
+      "bins": [
+        "4037226"
+      ],
+      "roof_height_ft": 28.66,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1968,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-34 ITHACA STREET",
+      "bbl": "4015060021",
+      "bins": [
+        "4037198"
+      ],
+      "roof_height_ft": 28.75,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1968,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-56 ITHACA STREET",
+      "bbl": "4015060045",
+      "bins": [
+        "4037218"
+      ],
+      "roof_height_ft": 32.9,
+      "roof_height_m": 10.03,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-58 ITHACA STREET",
+      "bbl": "4015060046",
+      "bins": [
+        "4037219"
+      ],
+      "roof_height_ft": 31.71,
+      "roof_height_m": 9.67,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-66 ITHACA STREET",
+      "bbl": "4015060047",
+      "bins": [
+        "4037220"
+      ],
+      "roof_height_ft": 65.0,
+      "roof_height_m": 19.81,
+      "ground_elevation_ft": 70.0,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D4",
+      "zoning": "R5",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": null
+    },
+    {
+      "address": "41-11 JUDGE STREET",
+      "bbl": "4015060034",
+      "bins": [
+        "4037209"
+      ],
+      "roof_height_ft": 32.14,
+      "roof_height_m": 9.8,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 JUDGE STREET",
+      "bbl": "4015060033",
+      "bins": [
+        "4037208"
+      ],
+      "roof_height_ft": 34.33,
+      "roof_height_m": 10.46,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 JUDGE STREET",
+      "bbl": "4015060032",
+      "bins": [
+        "4037207"
+      ],
+      "roof_height_ft": 34.2,
+      "roof_height_m": 10.42,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 JUDGE STREET",
+      "bbl": "4015060031",
+      "bins": [
+        "4037206"
+      ],
+      "roof_height_ft": 35.91,
+      "roof_height_m": 10.95,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 JUDGE STREET",
+      "bbl": "4015060030",
+      "bins": [
+        "4037205"
+      ],
+      "roof_height_ft": 35.45,
+      "roof_height_m": 10.81,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-23 JUDGE STREET",
+      "bbl": "4015060029",
+      "bins": [
+        "4037204"
+      ],
+      "roof_height_ft": 35.73,
+      "roof_height_m": 10.89,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-53 JUDGE STREET",
+      "bbl": "4015060075",
+      "bins": [
+        "4037225"
+      ],
+      "roof_height_ft": 31.26,
+      "roof_height_m": 9.53,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-67 JUDGE STREET",
+      "bbl": "4015060062",
+      "bins": [
+        "4037224"
+      ],
+      "roof_height_ft": 66.86,
+      "roof_height_m": 20.38,
+      "ground_elevation_ft": 72.0,
+      "floors": 6.0,
+      "year_built": 1963,
+      "building_class": "D4",
+      "zoning": "R5",
+      "units_res": 123,
+      "units_total": 123,
+      "historic_district": null
+    },
+    {
+      "address": "81-30 BAXTER AVENUE",
+      "bbl": "4015067501",
+      "bins": [
+        "4037182"
+      ],
+      "roof_height_ft": 27.33,
+      "roof_height_m": 8.33,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1975,
+      "building_class": "RA",
+      "zoning": "R7B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "81-34 BAXTER AVENUE",
+      "bbl": "4015060004",
+      "bins": [
+        "4037183"
+      ],
+      "roof_height_ft": 45.18,
+      "roof_height_m": 13.77,
+      "ground_elevation_ft": 68.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C7",
+      "zoning": "R7B",
+      "units_res": 14,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "81-36 BAXTER AVENUE",
+      "bbl": "4015060006",
+      "bins": [
+        "4037184"
+      ],
+      "roof_height_ft": 35.51,
+      "roof_height_m": 10.82,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "O5",
+      "zoning": "R7B",
+      "units_res": 1,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "81-38 BAXTER AVENUE",
+      "bbl": "4015060007",
+      "bins": [
+        "4037185"
+      ],
+      "roof_height_ft": 38.42,
+      "roof_height_m": 11.71,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "K4",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "81-40 BAXTER AVENUE",
+      "bbl": "4015060008",
+      "bins": [
+        "4037186"
+      ],
+      "roof_height_ft": 38.64,
+      "roof_height_m": 11.78,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "C2",
+      "zoning": "R7B",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "81-42 BAXTER AVENUE",
+      "bbl": "4015060009",
+      "bins": [
+        "4037187"
+      ],
+      "roof_height_ft": 39.09,
+      "roof_height_m": 11.91,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "S4",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "81-46 BAXTER AVENUE",
+      "bbl": "4015060010",
+      "bins": [
+        "4037188"
+      ],
+      "roof_height_ft": 38.46,
+      "roof_height_m": 11.72,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "S9",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "81-48 BAXTER AVENUE",
+      "bbl": "4015060011",
+      "bins": [
+        "4037189"
+      ],
+      "roof_height_ft": 38.09,
+      "roof_height_m": 11.61,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "S9",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "83-01 PETTIT AVENUE",
+      "bbl": "4015060027",
+      "bins": [
+        "4037203",
+        "4612595"
+      ],
+      "roof_height_ft": 30.6,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-02 PETTIT AVENUE",
+      "bbl": "4015060036",
+      "bins": [
+        "4037210",
+        "4471423"
+      ],
+      "roof_height_ft": 33.45,
+      "roof_height_m": 10.2,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-03 PETTIT AVENUE",
+      "bbl": "4015060026",
+      "bins": [
+        "4037202",
+        "4471422"
+      ],
+      "roof_height_ft": 30.6,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-04 PETTIT AVENUE",
+      "bbl": "4015060037",
+      "bins": [
+        "4037211"
+      ],
+      "roof_height_ft": 33.94,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-07 PETTIT AVENUE",
+      "bbl": "4015060025",
+      "bins": [
+        "4037201"
+      ],
+      "roof_height_ft": 37.05,
+      "roof_height_m": 11.29,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-08 PETTIT AVENUE",
+      "bbl": "4015060038",
+      "bins": [
+        "4037212",
+        "4543938"
+      ],
+      "roof_height_ft": 31.86,
+      "roof_height_m": 9.71,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-09 PETTIT AVENUE",
+      "bbl": "4015060023",
+      "bins": [
+        "4037200",
+        "4471421",
+        "4543934"
+      ],
+      "roof_height_ft": 37.36,
+      "roof_height_m": 11.39,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-10 PETTIT AVENUE",
+      "bbl": "4015060039",
+      "bins": [
+        "4037213",
+        "4612780"
+      ],
+      "roof_height_ft": 34.63,
+      "roof_height_m": 10.56,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-12 PETTIT AVENUE",
+      "bbl": "4015060040",
+      "bins": [
+        "4037214"
+      ],
+      "roof_height_ft": 33.69,
+      "roof_height_m": 10.27,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1968,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "83-14 PETTIT AVENUE",
+      "bbl": "4015060041",
+      "bins": [
+        "4037215",
+        "4543941"
+      ],
+      "roof_height_ft": 28.1,
+      "roof_height_m": 8.56,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-15 PETTIT AVENUE",
+      "bbl": "4015060022",
+      "bins": [
+        "4037199"
+      ],
+      "roof_height_ft": 36.9,
+      "roof_height_m": 11.25,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-16 PETTIT AVENUE",
+      "bbl": "4015060042",
+      "bins": [
+        "4037216",
+        "4543944"
+      ],
+      "roof_height_ft": 29.44,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-20 PETTIT AVENUE",
+      "bbl": "4015060043",
+      "bins": [
+        "4037217",
+        "4520035"
+      ],
+      "roof_height_ft": 31.38,
+      "roof_height_m": 9.56,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-11 BRITTON AVENUE",
+      "bbl": "4015060058",
+      "bins": [
+        "4037223"
+      ],
+      "roof_height_ft": 34.88,
+      "roof_height_m": 10.63,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-15 BRITTON AVENUE",
+      "bbl": "4015060057",
+      "bins": [
+        "4037222"
+      ],
+      "roof_height_ft": 28.45,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-17 BRITTON AVENUE",
+      "bbl": "4015060056",
+      "bins": [
+        "4037221"
+      ],
+      "roof_height_ft": 29.72,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "84-19 BRITTON AVENUE",
+      "bbl": "4015060055",
+      "bins": [
+        "4431411"
+      ],
+      "roof_height_ft": 29.81,
+      "roof_height_m": 9.09,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LITTLE FRIENDS SCHOOL ELMHURST INC.",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "85-03 BRITTON AVENUE"
+    },
+    {
+      "name": "LITTLE FRIENDS SCHOOL ELMHURST INC",
+      "type": "DAY CARE",
+      "address": "85-03 BRITTON AVENUE"
+    },
+    {
+      "name": "DUNNINGHAM TRIANGLE",
+      "type": "TRIANGLE/PLAZA",
+      "address": "82 ST., ITHACA ST., BAXTER AVE."
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "CHEONG HEI RESTAURANT",
+      "address": "81-48 BAXTER AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    },
+    {
+      "name": "LOUIE'S PIZZERIA",
+      "address": "81-34 BAXTER AVENUE",
+      "cuisine": "Pizza",
+      "grade": null
+    },
+    {
+      "name": "GUAYACO'S",
+      "address": "81-42 BAXTER AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "MG WELLNESS & NUTRITION (HERBALIFE)",
+      "address": "41-08 JUDGE STREET",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "BUDGET PAWN BROKERS, INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "8138 BAXTER AVENUE"
+    },
+    {
+      "name": "BUDGET PAWN BROKERS, INC.",
+      "category": "Pawnbroker",
+      "address": "8138 BAXTER AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 49,
+    "speciesBreakdown": {
+      "Callery pear": 12,
+      "ginkgo": 9,
+      "London planetree": 8,
+      "sweetgum": 5,
+      "Unknown": 3,
+      "pin oak": 2,
+      "Amur cork tree": 2,
+      "Cornelian cherry": 1,
+      "honeylocust": 1,
+      "flowering dogwood": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.995211+00:00",
+  "queensTaxBlock": 1175,
+  "blockLabel": "Queens Block 1175 (79 STREET, 80 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "79 STREET",
+    "80 STREET",
+    "32 AVENUE",
+    "NORTHERN BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.755564,
+    "latMax": 40.75723,
+    "lonMin": -73.88836,
+    "lonMax": -73.887562
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 51,
+    "streetTrees": 57,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 4,
+    "parkingSignRecords": 61
+  },
+  "buildings": [
+    {
+      "address": "32-11 79 STREET",
+      "bbl": "4011750070",
+      "bins": [
+        "4026865"
+      ],
+      "roof_height_ft": 28.97,
+      "roof_height_m": 8.83,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-12 80 STREET",
+      "bbl": "4011750010",
+      "bins": [
+        "4026823",
+        "4469489"
+      ],
+      "roof_height_ft": 28.62,
+      "roof_height_m": 8.72,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-13 79 STREET",
+      "bbl": "4011750069",
+      "bins": [
+        "4026864"
+      ],
+      "roof_height_ft": 26.77,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-15 79 STREET",
+      "bbl": "4011750068",
+      "bins": [
+        "4026863"
+      ],
+      "roof_height_ft": 26.49,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-16 80 STREET",
+      "bbl": "4011750011",
+      "bins": [
+        "4026824",
+        "4442757"
+      ],
+      "roof_height_ft": 28.46,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-18 80 STREET",
+      "bbl": "4011750012",
+      "bins": [
+        "4026825",
+        "4469490"
+      ],
+      "roof_height_ft": 27.64,
+      "roof_height_m": 8.42,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-19 79 STREET",
+      "bbl": "4011750067",
+      "bins": [
+        "4026862"
+      ],
+      "roof_height_ft": 26.77,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-20 80 STREET",
+      "bbl": "4011750014",
+      "bins": [
+        "4026826",
+        "4519645"
+      ],
+      "roof_height_ft": 25.35,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-21 79 STREET",
+      "bbl": "4011750066",
+      "bins": [
+        "4026861"
+      ],
+      "roof_height_ft": 25.77,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "32-24 80 STREET",
+      "bbl": "4011750016",
+      "bins": [
+        "4026827",
+        "4469491"
+      ],
+      "roof_height_ft": 24.54,
+      "roof_height_m": 7.48,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-26 80 STREET",
+      "bbl": "4011750018",
+      "bins": [
+        "4026828",
+        "4469492"
+      ],
+      "roof_height_ft": 23.36,
+      "roof_height_m": 7.12,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-27 79 STREET",
+      "bbl": "4011750065",
+      "bins": [
+        "4026860",
+        "4519647"
+      ],
+      "roof_height_ft": 25.23,
+      "roof_height_m": 7.69,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-28 80 STREET",
+      "bbl": "4011750019",
+      "bins": [
+        "4026829",
+        "4545417"
+      ],
+      "roof_height_ft": 23.73,
+      "roof_height_m": 7.23,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-29 79 STREET",
+      "bbl": "4011750063",
+      "bins": [
+        "4026859",
+        "4545425"
+      ],
+      "roof_height_ft": 25.12,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-30 80 STREET",
+      "bbl": "4011750020",
+      "bins": [
+        "4026830",
+        "4469493"
+      ],
+      "roof_height_ft": 23.7,
+      "roof_height_m": 7.22,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-31 79 STREET",
+      "bbl": "4011750062",
+      "bins": [
+        "4026858",
+        "4469499"
+      ],
+      "roof_height_ft": 25.02,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-33 79 STREET",
+      "bbl": "4011750060",
+      "bins": [
+        "4026857"
+      ],
+      "roof_height_ft": 25.44,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-34 80 STREET",
+      "bbl": "4011750021",
+      "bins": [
+        "4026831"
+      ],
+      "roof_height_ft": 23.99,
+      "roof_height_m": 7.31,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-35 79 STREET",
+      "bbl": "4011750058",
+      "bins": [
+        "4026856"
+      ],
+      "roof_height_ft": 25.36,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-36 80 STREET",
+      "bbl": "4011750022",
+      "bins": [
+        "4026832"
+      ],
+      "roof_height_ft": 23.83,
+      "roof_height_m": 7.26,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-37 79 STREET",
+      "bbl": "4011750057",
+      "bins": [
+        "4026855",
+        "4545424"
+      ],
+      "roof_height_ft": 25.49,
+      "roof_height_m": 7.77,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-38 80 STREET",
+      "bbl": "4011750023",
+      "bins": [
+        "4026833",
+        "4469494"
+      ],
+      "roof_height_ft": 23.65,
+      "roof_height_m": 7.21,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-39 79 STREET",
+      "bbl": "4011750056",
+      "bins": [
+        "4026854",
+        "4611017"
+      ],
+      "roof_height_ft": 25.62,
+      "roof_height_m": 7.81,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-40 80 STREET",
+      "bbl": "4011750025",
+      "bins": [
+        "4026834"
+      ],
+      "roof_height_ft": 23.75,
+      "roof_height_m": 7.24,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-41 79 STREET",
+      "bbl": "4011750055",
+      "bins": [
+        "4026853",
+        "4545423"
+      ],
+      "roof_height_ft": 25.62,
+      "roof_height_m": 7.81,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-42 80 STREET",
+      "bbl": "4011750026",
+      "bins": [
+        "4026835"
+      ],
+      "roof_height_ft": 23.54,
+      "roof_height_m": 7.17,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-43 79 STREET",
+      "bbl": "4011750054",
+      "bins": [
+        "4026852"
+      ],
+      "roof_height_ft": 22.6,
+      "roof_height_m": 6.89,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-44 80 STREET",
+      "bbl": "4011750027",
+      "bins": [
+        "4026836"
+      ],
+      "roof_height_ft": 23.08,
+      "roof_height_m": 7.03,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-45 79 STREET",
+      "bbl": "4011750053",
+      "bins": [
+        "4026851",
+        "4545422"
+      ],
+      "roof_height_ft": 22.83,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-46 80 STREET",
+      "bbl": "4011750028",
+      "bins": [
+        "4026837",
+        "4469495"
+      ],
+      "roof_height_ft": 24.0,
+      "roof_height_m": 7.32,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-47 79 STREET",
+      "bbl": "4011750052",
+      "bins": [
+        "4026850"
+      ],
+      "roof_height_ft": 24.38,
+      "roof_height_m": 7.43,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-49 79 STREET",
+      "bbl": "4011750051",
+      "bins": [
+        "4611771"
+      ],
+      "roof_height_ft": 11.13,
+      "roof_height_m": 3.39,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-50 80 STREET",
+      "bbl": "4011750029",
+      "bins": [
+        "4026838",
+        "4545418"
+      ],
+      "roof_height_ft": 24.52,
+      "roof_height_m": 7.47,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-51 79 STREET",
+      "bbl": "4011750050",
+      "bins": [
+        "4026848"
+      ],
+      "roof_height_ft": 22.4,
+      "roof_height_m": 6.83,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-52 80 STREET",
+      "bbl": "4011750030",
+      "bins": [
+        "4026839",
+        "4469496"
+      ],
+      "roof_height_ft": 24.21,
+      "roof_height_m": 7.38,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "32-53 79 STREET",
+      "bbl": "4011750049",
+      "bins": [
+        "4026847"
+      ],
+      "roof_height_ft": 23.15,
+      "roof_height_m": 7.05,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-54 80 STREET",
+      "bbl": "4011750032",
+      "bins": [
+        "4026840",
+        "4545419"
+      ],
+      "roof_height_ft": 24.1,
+      "roof_height_m": 7.35,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-55 79 STREET",
+      "bbl": "4011750047",
+      "bins": [
+        "4545420"
+      ],
+      "roof_height_ft": 12.89,
+      "roof_height_m": 3.93,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-56 80 STREET",
+      "bbl": "4011750033",
+      "bins": [
+        "4469497"
+      ],
+      "roof_height_ft": 12.07,
+      "roof_height_m": 3.68,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-57 79 STREET",
+      "bbl": "4011750046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-58 80 STREET",
+      "bbl": "4011750035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-01 NORTHERN BOULEVARD",
+      "bbl": "4011750041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1941,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "79-02 32 AVENUE",
+      "bbl": "4011750001",
+      "bins": [
+        "4026815",
+        "4469485"
+      ],
+      "roof_height_ft": 27.0,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-04 32 AVENUE",
+      "bbl": "4011750002",
+      "bins": [
+        "4026816",
+        "4469486"
+      ],
+      "roof_height_ft": 25.1,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-08 32 AVENUE",
+      "bbl": "4011750003",
+      "bins": [
+        "4026817",
+        "4545415"
+      ],
+      "roof_height_ft": 25.88,
+      "roof_height_m": 7.89,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-10 32 AVENUE",
+      "bbl": "4011750004",
+      "bins": [
+        "4026818"
+      ],
+      "roof_height_ft": 24.75,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-11 NORTHERN BOULEVARD",
+      "bbl": "4011750036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1924,
+      "building_class": "C7",
+      "zoning": "R4",
+      "units_res": 39,
+      "units_total": 46,
+      "historic_district": null
+    },
+    {
+      "address": "79-12 32 AVENUE",
+      "bbl": "4011750005",
+      "bins": [
+        "4026819",
+        "4608017"
+      ],
+      "roof_height_ft": 24.84,
+      "roof_height_m": 7.57,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-16 32 AVENUE",
+      "bbl": "4011750006",
+      "bins": [
+        "4026820",
+        "4469487"
+      ],
+      "roof_height_ft": 24.88,
+      "roof_height_m": 7.58,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-18 32 AVENUE",
+      "bbl": "4011750007",
+      "bins": [
+        "4026821",
+        "4545416"
+      ],
+      "roof_height_ft": 24.78,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-20 32 AVENUE",
+      "bbl": "4011750008",
+      "bins": [
+        "4026822",
+        "4469488"
+      ],
+      "roof_height_ft": 25.03,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "78-15 NORTHERN BLVD TEXTILE DROP-OFF SITE",
+      "type": "TEXTILES",
+      "address": "78-15 NORTHERN BLVD, FLUSHING, NY, 11354, USA"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "AA NY Market Corp",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7923 NORTHERN BLVD"
+    },
+    {
+      "name": "AA NY Market Corp",
+      "category": "Tobacco Retail Dealer",
+      "address": "7923 NORTHERN BLVD"
+    },
+    {
+      "name": "7-ELEVEN STORE 27493",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7901 NORTHERN BLVD"
+    },
+    {
+      "name": "AK Prime Construction LLC",
+      "category": "Home Improvement Contractor",
+      "address": "3214 79TH ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 57,
+    "speciesBreakdown": {
+      "London planetree": 13,
+      "sycamore maple": 13,
+      "Callery pear": 12,
+      "pin oak": 5,
+      "Japanese zelkova": 3,
+      "littleleaf linden": 2,
+      "Norway maple": 2,
+      "silver maple": 1,
+      "magnolia": 1,
+      "silver linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "TRUCK (SYMBOL) FARMERS MARKET ONLY SUNDAY 6AM-6PM <->": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 5,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 5,
+    "NO STANDING SCHOOL DAYS 7AM-6PM --> (SUPERSEDES PS-87GA )": 2,
+    "NLZ (SYMBOL) LOADING ONLY MONDAY-FRIDAY 7AM-7PM -->": 1,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY --> (SUPERSEDES SP-3BA & SP-83BA)": 1
+  },
+  "missingEvidence": [
+    "32-57 79 STREET: missing NYC Building Footprint roof height",
+    "32-58 80 STREET: missing NYC Building Footprint roof height",
+    "79-01 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "79-11 NORTHERN BOULEVARD: missing NYC Building Footprint roof height"
+  ]
+}

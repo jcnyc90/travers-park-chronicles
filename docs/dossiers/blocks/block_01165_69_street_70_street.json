@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.835389+00:00",
+  "queensTaxBlock": 1165,
+  "blockLabel": "Queens Block 1165 (69 STREET, 70 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "69 STREET",
+    "70 STREET",
+    "32 AVENUE",
+    "NORTHERN BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754615,
+    "latMax": 40.756298,
+    "lonMin": -73.897555,
+    "lonMax": -73.896944
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 23,
+    "streetTrees": 48,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 34
+  },
+  "buildings": [
+    {
+      "address": "32-01 69 STREET",
+      "bbl": "4011650006",
+      "bins": [
+        "4026279",
+        "4609578"
+      ],
+      "roof_height_ft": 23.63,
+      "roof_height_m": 7.2,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-03 69 STREET",
+      "bbl": "4011650005",
+      "bins": [
+        "4026278"
+      ],
+      "roof_height_ft": 22.29,
+      "roof_height_m": 6.79,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-05 69 STREET",
+      "bbl": "4011650004",
+      "bins": [
+        "4026277"
+      ],
+      "roof_height_ft": 23.34,
+      "roof_height_m": 7.11,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-07 69 STREET",
+      "bbl": "4011650003",
+      "bins": [
+        "4026276"
+      ],
+      "roof_height_ft": 25.4,
+      "roof_height_m": 7.74,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-09 69 STREET",
+      "bbl": "4011650002",
+      "bins": [
+        "4026275"
+      ],
+      "roof_height_ft": 25.69,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-10 70 STREET",
+      "bbl": "4011650111",
+      "bins": [
+        "4026296"
+      ],
+      "roof_height_ft": 26.8,
+      "roof_height_m": 8.17,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-11 69 STREET",
+      "bbl": "4011650001",
+      "bins": [
+        "4026274"
+      ],
+      "roof_height_ft": 25.71,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-12 70 STREET",
+      "bbl": "4011650012",
+      "bins": [
+        "4026285"
+      ],
+      "roof_height_ft": 29.06,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-14 70 STREET",
+      "bbl": "4011650013",
+      "bins": [
+        "4026286"
+      ],
+      "roof_height_ft": 29.19,
+      "roof_height_m": 8.9,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-15 69 STREET",
+      "bbl": "4011650083",
+      "bins": [
+        "4026295"
+      ],
+      "roof_height_ft": 25.03,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-16 70 STREET",
+      "bbl": "4011650014",
+      "bins": [
+        "4026287"
+      ],
+      "roof_height_ft": 29.12,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-18 70 STREET",
+      "bbl": "4011650015",
+      "bins": [
+        "4026288"
+      ],
+      "roof_height_ft": 29.61,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-20 70 STREET",
+      "bbl": "4011650016",
+      "bins": [
+        "4026289"
+      ],
+      "roof_height_ft": 30.27,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-25 69 STREET",
+      "bbl": "4011650071",
+      "bins": [
+        "4026294"
+      ],
+      "roof_height_ft": 63.4,
+      "roof_height_m": 19.32,
+      "ground_elevation_ft": 30.0,
+      "floors": 6.0,
+      "year_built": 1965,
+      "building_class": "D1",
+      "zoning": "R4",
+      "units_res": 74,
+      "units_total": 74,
+      "historic_district": null
+    },
+    {
+      "address": "32-30 70 STREET",
+      "bbl": "4011650017",
+      "bins": [
+        "4026290"
+      ],
+      "roof_height_ft": 63.16,
+      "roof_height_m": 19.25,
+      "ground_elevation_ft": 29.0,
+      "floors": 6.0,
+      "year_built": 1964,
+      "building_class": "D1",
+      "zoning": "R4",
+      "units_res": 74,
+      "units_total": 74,
+      "historic_district": null
+    },
+    {
+      "address": "32-45 69 STREET",
+      "bbl": "4011650058",
+      "bins": [
+        "4026293"
+      ],
+      "roof_height_ft": 66.44,
+      "roof_height_m": 20.25,
+      "ground_elevation_ft": 28.0,
+      "floors": 6.0,
+      "year_built": 1965,
+      "building_class": "D1",
+      "zoning": "R4",
+      "units_res": 74,
+      "units_total": 74,
+      "historic_district": null
+    },
+    {
+      "address": "32-50 70 STREET",
+      "bbl": "4011650027",
+      "bins": [
+        "4026291"
+      ],
+      "roof_height_ft": 63.67,
+      "roof_height_m": 19.41,
+      "ground_elevation_ft": 28.0,
+      "floors": 6.0,
+      "year_built": 1964,
+      "building_class": "D1",
+      "zoning": "R4",
+      "units_res": 73,
+      "units_total": 74,
+      "historic_district": null
+    },
+    {
+      "address": "69-01 NORTHERN BOULEVARD",
+      "bbl": "4011650045",
+      "bins": [
+        "4026292"
+      ],
+      "roof_height_ft": 60.65,
+      "roof_height_m": 18.49,
+      "ground_elevation_ft": 28.0,
+      "floors": 6.0,
+      "year_built": 1962,
+      "building_class": "D7",
+      "zoning": "R4",
+      "units_res": 75,
+      "units_total": 84,
+      "historic_district": null
+    },
+    {
+      "address": "69-12 32 AVENUE",
+      "bbl": "4011650007",
+      "bins": [
+        "4026280"
+      ],
+      "roof_height_ft": 25.16,
+      "roof_height_m": 7.67,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "69-14 32 AVENUE",
+      "bbl": "4011650008",
+      "bins": [
+        "4026281"
+      ],
+      "roof_height_ft": 26.84,
+      "roof_height_m": 8.18,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "69-16 32 AVENUE",
+      "bbl": "4011650009",
+      "bins": [
+        "4026282"
+      ],
+      "roof_height_ft": 26.76,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "69-18 32 AVENUE",
+      "bbl": "4011650010",
+      "bins": [
+        "4026283"
+      ],
+      "roof_height_ft": 26.61,
+      "roof_height_m": 8.11,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "69-20 32 AVENUE",
+      "bbl": "4011650011",
+      "bins": [
+        "4026284"
+      ],
+      "roof_height_ft": 24.79,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "MARUTI 6903 CORP",
+      "category": "Electronic Cigarette Dealer",
+      "address": "6903 NORTHERN BOULEVARD"
+    },
+    {
+      "name": "DHAKA BAZAR HALAL MEAT & FISH INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "6917 NORTHERN BOULEVARD"
+    },
+    {
+      "name": "MARUTI 6903 CORP",
+      "category": "Tobacco Retail Dealer",
+      "address": "6903 NORTHERN BOULEVARD"
+    }
+  ],
+  "streetTrees": {
+    "total": 48,
+    "speciesBreakdown": {
+      "London planetree": 13,
+      "littleleaf linden": 11,
+      "Sophora": 9,
+      "Unknown": 3,
+      "Norway maple": 3,
+      "Callery pear": 2,
+      "American linden": 2,
+      "pin oak": 2,
+      "silver linden": 2,
+      "Persian ironwood": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM <-> (SUPERSEDES SP-379C & SP-454C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 3,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 1
+  },
+  "missingEvidence": []
+}

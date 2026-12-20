@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.761507+00:00",
+  "queensTaxBlock": 1278,
+  "blockLabel": "Queens Block 1278 (78 STREET, 79 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "78 STREET",
+    "79 STREET",
+    "37 AVENUE",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.74963,
+    "latMax": 40.751197,
+    "lonMin": -73.888021,
+    "lonMax": -73.887424
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 56,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 179
+  },
+  "buildings": [
+    {
+      "address": "35-15 78 STREET",
+      "bbl": "4012780070",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-16 79 STREET",
+      "bbl": "4012780014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-25 78 STREET",
+      "bbl": "4012780066",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-26 79 STREET",
+      "bbl": "4012780018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-31 78 STREET",
+      "bbl": "4012780062",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-36 79 STREET",
+      "bbl": "4012780023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-37 78 STREET",
+      "bbl": "4012780058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-45 78 STREET",
+      "bbl": "4012780054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-46 79 STREET",
+      "bbl": "4012780027",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-55 78 STREET",
+      "bbl": "4012780050",
+      "bins": [
+        "4029656"
+      ],
+      "roof_height_ft": 58.4,
+      "roof_height_m": 17.8,
+      "ground_elevation_ft": 68.0,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-56 79 STREET",
+      "bbl": "4012780032",
+      "bins": [
+        "4029653"
+      ],
+      "roof_height_ft": 56.55,
+      "roof_height_m": 17.24,
+      "ground_elevation_ft": 68.0,
+      "floors": 5.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "78-01 37 AVENUE",
+      "bbl": "4012780044",
+      "bins": [
+        "4029655"
+      ],
+      "roof_height_ft": 15.7,
+      "roof_height_m": 4.79,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.0,
+      "year_built": 1941,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "78-12 35 AVENUE",
+      "bbl": "4012780001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "78-19 37 AVENUE",
+      "bbl": "4012780038",
+      "bins": [
+        "4029654"
+      ],
+      "roof_height_ft": 27.51,
+      "roof_height_m": 8.39,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1947,
+      "building_class": "K2",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "JACKSON HEIGHTS BEAUTIFICATION GROUP",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "78-27 37 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "NAMASTE FOOD BAZAAR, INC.",
+      "category": "Stoop Line Stand",
+      "address": "7809 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 56,
+    "speciesBreakdown": {
+      "London planetree": 14,
+      "Norway maple": 12,
+      "Japanese zelkova": 4,
+      "honeylocust": 4,
+      "pin oak": 3,
+      "Unknown": 3,
+      "ginkgo": 3,
+      "green ash": 2,
+      "American linden": 2,
+      "littleleaf linden": 2
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 25,
+    "PAY-BY-CELL LOCATOR NUMBER": 24,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 21,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 15,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 13,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 11,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5
+  },
+  "missingEvidence": [
+    "35-15 78 STREET: missing NYC Building Footprint roof height",
+    "35-16 79 STREET: missing NYC Building Footprint roof height",
+    "35-25 78 STREET: missing NYC Building Footprint roof height",
+    "35-26 79 STREET: missing NYC Building Footprint roof height",
+    "35-31 78 STREET: missing NYC Building Footprint roof height",
+    "35-36 79 STREET: missing NYC Building Footprint roof height",
+    "35-37 78 STREET: missing NYC Building Footprint roof height",
+    "35-45 78 STREET: missing NYC Building Footprint roof height",
+    "35-46 79 STREET: missing NYC Building Footprint roof height",
+    "78-12 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

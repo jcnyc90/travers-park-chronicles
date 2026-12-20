@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.953381+00:00",
+  "queensTaxBlock": 1448,
+  "blockLabel": "Queens Block 1448 (88 STREET, 87 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "88 STREET",
+    "87 STREET",
+    "34 AVENUE",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.752586,
+    "latMax": 40.753978,
+    "lonMin": -73.880014,
+    "lonMax": -73.879478
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 35,
+    "streetTrees": 42,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 32
+  },
+  "buildings": [
+    {
+      "address": "34-13 87 STREET",
+      "bbl": "4014480059",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-14 88 STREET",
+      "bbl": "4014480012",
+      "bins": [
+        "4035616",
+        "4613045"
+      ],
+      "roof_height_ft": 33.93,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-15 87 STREET",
+      "bbl": "4014480058",
+      "bins": [
+        "4471036"
+      ],
+      "roof_height_ft": 16.13,
+      "roof_height_m": 4.92,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-16 88 STREET",
+      "bbl": "4014480014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-17 87 STREET",
+      "bbl": "4014480057",
+      "bins": [
+        "4035647",
+        "4615248"
+      ],
+      "roof_height_ft": 28.34,
+      "roof_height_m": 8.64,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-18 88 STREET",
+      "bbl": "4014480015",
+      "bins": [
+        "4611867"
+      ],
+      "roof_height_ft": 16.53,
+      "roof_height_m": 5.04,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-19 87 STREET",
+      "bbl": "4014480056",
+      "bins": [
+        "4035646",
+        "4471035"
+      ],
+      "roof_height_ft": 29.02,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-20 88 STREET",
+      "bbl": "4014480016",
+      "bins": [
+        "4035619",
+        "4471021"
+      ],
+      "roof_height_ft": 28.71,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-21 87 STREET",
+      "bbl": "4014480055",
+      "bins": [
+        "4615249"
+      ],
+      "roof_height_ft": 15.5,
+      "roof_height_m": 4.72,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-22 88 STREET",
+      "bbl": "4014480017",
+      "bins": [
+        "4035620"
+      ],
+      "roof_height_ft": 29.31,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-23 87 STREET",
+      "bbl": "4014480054",
+      "bins": [
+        "4035644",
+        "4471034"
+      ],
+      "roof_height_ft": 31.8,
+      "roof_height_m": 9.69,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-24 88 STREET",
+      "bbl": "4014480018",
+      "bins": [
+        "4471022"
+      ],
+      "roof_height_ft": 16.43,
+      "roof_height_m": 5.01,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-27 87 STREET",
+      "bbl": "4014480052",
+      "bins": [
+        "4035643",
+        "4615250"
+      ],
+      "roof_height_ft": 27.6,
+      "roof_height_m": 8.41,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-28 88 STREET",
+      "bbl": "4014480020",
+      "bins": [
+        "4035622",
+        "4546781"
+      ],
+      "roof_height_ft": 34.43,
+      "roof_height_m": 10.49,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-29 87 STREET",
+      "bbl": "4014480051",
+      "bins": [
+        "4035642",
+        "4471033"
+      ],
+      "roof_height_ft": 29.49,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-30 88 STREET",
+      "bbl": "4014480021",
+      "bins": [
+        "4471023"
+      ],
+      "roof_height_ft": 15.13,
+      "roof_height_m": 4.61,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-32 88 STREET",
+      "bbl": "4014480022",
+      "bins": [
+        "4035624"
+      ],
+      "roof_height_ft": 33.42,
+      "roof_height_m": 10.19,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-33 87 STREET",
+      "bbl": "4014480050",
+      "bins": [
+        "4615251"
+      ],
+      "roof_height_ft": 15.07,
+      "roof_height_m": 4.59,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-34 88 STREET",
+      "bbl": "4014480023",
+      "bins": [
+        "4610910"
+      ],
+      "roof_height_ft": 16.67,
+      "roof_height_m": 5.08,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-35 87 STREET",
+      "bbl": "4014480049",
+      "bins": [
+        "4035640"
+      ],
+      "roof_height_ft": 29.25,
+      "roof_height_m": 8.92,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-36 88 STREET",
+      "bbl": "4014480024",
+      "bins": [
+        "4035626"
+      ],
+      "roof_height_ft": 34.9,
+      "roof_height_m": 10.64,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-38 88 STREET",
+      "bbl": "4014480026",
+      "bins": [
+        "4035627",
+        "4610672"
+      ],
+      "roof_height_ft": 34.87,
+      "roof_height_m": 10.63,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-39 87 STREET",
+      "bbl": "4014480047",
+      "bins": [
+        "4035639",
+        "4546784"
+      ],
+      "roof_height_ft": 32.11,
+      "roof_height_m": 9.79,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-41 87 STREET",
+      "bbl": "4014480046",
+      "bins": [
+        "4471031"
+      ],
+      "roof_height_ft": 15.53,
+      "roof_height_m": 4.73,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-42 88 STREET",
+      "bbl": "4014480027",
+      "bins": [
+        "4035628"
+      ],
+      "roof_height_ft": 27.64,
+      "roof_height_m": 8.42,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-43 87 STREET",
+      "bbl": "4014480045",
+      "bins": [
+        "4035637",
+        "4609257"
+      ],
+      "roof_height_ft": 29.18,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-44 88 STREET",
+      "bbl": "4014480028",
+      "bins": [
+        "4035629",
+        "4613049"
+      ],
+      "roof_height_ft": 27.67,
+      "roof_height_m": 8.43,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-45 87 STREET",
+      "bbl": "4014480044",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-46 88 STREET",
+      "bbl": "4014480029",
+      "bins": [
+        "4035630"
+      ],
+      "roof_height_ft": 28.39,
+      "roof_height_m": 8.65,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-47 87 STREET",
+      "bbl": "4014480043",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-48 88 STREET",
+      "bbl": "4014480030",
+      "bins": [
+        "4035631"
+      ],
+      "roof_height_ft": 28.35,
+      "roof_height_m": 8.64,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-49 87 STREET",
+      "bbl": "4014480041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-50 88 STREET",
+      "bbl": "4014480031",
+      "bins": [
+        "4471028"
+      ],
+      "roof_height_ft": 15.5,
+      "roof_height_m": 4.72,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "87-07 35 AVENUE",
+      "bbl": "4014480032",
+      "bins": [
+        "4035633"
+      ],
+      "roof_height_ft": 62.11,
+      "roof_height_m": 18.93,
+      "ground_elevation_ft": 66.0,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "87-10 34 AVENUE",
+      "bbl": "4014480001",
+      "bins": [
+        "4035615"
+      ],
+      "roof_height_ft": 60.01,
+      "roof_height_m": 18.29,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 90,
+      "units_total": 90,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 42,
+    "speciesBreakdown": {
+      "London planetree": 13,
+      "pin oak": 3,
+      "Unknown": 3,
+      "black oak": 3,
+      "Norway maple": 3,
+      "hedge maple": 2,
+      "silver linden": 2,
+      "sweetgum": 2,
+      "ginkgo": 2,
+      "littleleaf linden": 2
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 1,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 1
+  },
+  "missingEvidence": [
+    "34-13 87 STREET: missing NYC Building Footprint roof height",
+    "34-16 88 STREET: missing NYC Building Footprint roof height",
+    "34-45 87 STREET: missing NYC Building Footprint roof height",
+    "34-47 87 STREET: missing NYC Building Footprint roof height",
+    "34-49 87 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

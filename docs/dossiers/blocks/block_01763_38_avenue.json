@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.566342+00:00",
+  "queensTaxBlock": 1763,
+  "blockLabel": "Queens Block 1763 (38 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "38 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749752,
+    "latMax": 40.749783,
+    "lonMin": -73.868595,
+    "lonMax": -73.868511
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 7,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "97-02 38 AVENUE",
+      "bbl": "4017630001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": null,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "97-04 38 AVENUE",
+      "bbl": "4017630002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "Unknown": 2,
+      "Japanese zelkova": 2,
+      "cherry": 1,
+      "honeylocust": 1,
+      "silver maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "97-02 38 AVENUE: missing NYC Building Footprint roof height",
+    "97-02 38 AVENUE: missing PLUTO year built",
+    "97-04 38 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

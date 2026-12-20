@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.126472+00:00",
+  "queensTaxBlock": 1457,
+  "blockLabel": "Queens Block 1457 (84 STREET, 35 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "84 STREET",
+    "35 AVENUE",
+    "83 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.750171,
+    "latMax": 40.751558,
+    "lonMin": -73.883393,
+    "lonMax": -73.882824
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 11,
+    "streetTrees": 47,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 22
+  },
+  "buildings": [
+    {
+      "address": "35-33 83 STREET",
+      "bbl": "4014570056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1931,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 72,
+      "units_total": 72,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-34 84 STREET",
+      "bbl": "4014570018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1931,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 70,
+      "units_total": 70,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-46 84 STREET",
+      "bbl": "4014570029",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1951,
+      "building_class": "B9",
+      "zoning": "R7-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-48 84 STREET",
+      "bbl": "4014570030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1951,
+      "building_class": "B9",
+      "zoning": "R7-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-49 83 STREET",
+      "bbl": "4014570048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 29,
+      "units_total": 29,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-50 84 STREET",
+      "bbl": "4014570031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1951,
+      "building_class": "C0",
+      "zoning": "R7-1",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-52 84 STREET",
+      "bbl": "4014570032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1951,
+      "building_class": "B3",
+      "zoning": "R7-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-54 84 STREET",
+      "bbl": "4014570033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1951,
+      "building_class": "A5",
+      "zoning": "R7-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-64 84 STREET",
+      "bbl": "4014570034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1931,
+      "building_class": "D6",
+      "zoning": "R7-1",
+      "units_res": 110,
+      "units_total": 122,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-10 35 AVENUE",
+      "bbl": "4014570006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1930,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 67,
+      "units_total": 67,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-12 35 AVENUE",
+      "bbl": "4014570001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1930,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "MEHBOOB GROCERY INC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "8309 37TH AVE"
+    },
+    {
+      "name": "MARIA C ZAPATA",
+      "category": "Secondhand Dealer - General",
+      "address": "8305 37 AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 47,
+    "speciesBreakdown": {
+      "Sophora": 16,
+      "Norway maple": 5,
+      "honeylocust": 4,
+      "Callery pear": 4,
+      "swamp white oak": 3,
+      "Unknown": 2,
+      "paper birch": 2,
+      "American linden": 2,
+      "littleleaf linden": 2,
+      "silver linden": 2
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 3,
+    "NO PARKING ANYTIME <-> (SUPERSEDES SP-854C)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 2,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 2,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 1,
+    "NLZ (SYMBOL) LOADING ONLY MONDAY-FRIDAY 7AM-7PM -->": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM --> (SUPERSEDES SP-387CA)": 1
+  },
+  "missingEvidence": [
+    "35-33 83 STREET: missing NYC Building Footprint roof height",
+    "35-34 84 STREET: missing NYC Building Footprint roof height",
+    "35-46 84 STREET: missing NYC Building Footprint roof height",
+    "35-48 84 STREET: missing NYC Building Footprint roof height",
+    "35-49 83 STREET: missing NYC Building Footprint roof height",
+    "35-50 84 STREET: missing NYC Building Footprint roof height",
+    "35-52 84 STREET: missing NYC Building Footprint roof height",
+    "35-54 84 STREET: missing NYC Building Footprint roof height",
+    "35-64 84 STREET: missing NYC Building Footprint roof height",
+    "83-10 35 AVENUE: missing NYC Building Footprint roof height",
+    "83-12 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

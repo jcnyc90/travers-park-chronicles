@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.959298+00:00",
+  "queensTaxBlock": 1504,
+  "blockLabel": "Queens Block 1504 (GLEANE STREET, HAMPTON STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "GLEANE STREET",
+    "HAMPTON STREET",
+    "BRITTON AVENUE",
+    "BAXTER AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746041,
+    "latMax": 40.747431,
+    "lonMin": -73.882548,
+    "lonMax": -73.880067
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 33,
+    "streetTrees": 53,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 11,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 3,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-05 HAMPTON STREET",
+      "bbl": "4015040001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1963,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 122,
+      "units_total": 122,
+      "historic_district": null
+    },
+    {
+      "address": "40-15 HAMPTON STREET",
+      "bbl": "4015040080",
+      "bins": [
+        "4037151"
+      ],
+      "roof_height_ft": 63.93,
+      "roof_height_m": 19.49,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 GLEANE STREET",
+      "bbl": "4015040014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 GLEANE STREET",
+      "bbl": "4015040017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "O8",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 HAMPTON STREET",
+      "bbl": "4015040074",
+      "bins": [
+        "4037150"
+      ],
+      "roof_height_ft": 62.28,
+      "roof_height_m": 18.98,
+      "ground_elevation_ft": 70.0,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": null
+    },
+    {
+      "address": "40-28 GLEANE STREET",
+      "bbl": "4015040021",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 HAMPTON STREET",
+      "bbl": "4015040068",
+      "bins": [
+        "4037149"
+      ],
+      "roof_height_ft": 62.58,
+      "roof_height_m": 19.07,
+      "ground_elevation_ft": 69.0,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": null
+    },
+    {
+      "address": "40-36 GLEANE STREET",
+      "bbl": "4015040024",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 GLEANE STREET",
+      "bbl": "4015040027",
+      "bins": [
+        "4613693"
+      ],
+      "roof_height_ft": 11.97,
+      "roof_height_m": 3.65,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-44 GLEANE STREET",
+      "bbl": "4015040029",
+      "bins": [
+        "4617403"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 2017,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 HAMPTON STREET",
+      "bbl": "4015040062",
+      "bins": [
+        "4037148"
+      ],
+      "roof_height_ft": 63.27,
+      "roof_height_m": 19.28,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": null
+    },
+    {
+      "address": "40-48 GLEANE STREET",
+      "bbl": "4015040032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 2017,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-52 GLEANE STREET",
+      "bbl": "4015040034",
+      "bins": [
+        "4037131"
+      ],
+      "roof_height_ft": 29.94,
+      "roof_height_m": 9.13,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-56 GLEANE STREET",
+      "bbl": "4015040036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-59 HAMPTON STREET",
+      "bbl": "4015040058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1938,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 27,
+      "units_total": 27,
+      "historic_district": null
+    },
+    {
+      "address": "40-60 GLEANE STREET",
+      "bbl": "4015040038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-62 GLEANE STREET",
+      "bbl": "4015040039",
+      "bins": [
+        "4037134"
+      ],
+      "roof_height_ft": 29.81,
+      "roof_height_m": 9.09,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-64 GLEANE STREET",
+      "bbl": "4015040041",
+      "bins": [
+        "4471414"
+      ],
+      "roof_height_ft": 10.58,
+      "roof_height_m": 3.22,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-66 GLEANE STREET",
+      "bbl": "4015040042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-67 HAMPTON STREET",
+      "bbl": "4015040054",
+      "bins": [
+        "4037146"
+      ],
+      "roof_height_ft": 43.53,
+      "roof_height_m": 13.27,
+      "ground_elevation_ft": 67.0,
+      "floors": 4.0,
+      "year_built": 1938,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 27,
+      "units_total": 27,
+      "historic_district": null
+    },
+    {
+      "address": "40-67G HAMPTON STREET",
+      "bbl": "4015040139",
+      "bins": [
+        "4037152"
+      ],
+      "roof_height_ft": 10.94,
+      "roof_height_m": 3.33,
+      "ground_elevation_ft": 67.0,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "G1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "40-72 GLEANE STREET",
+      "bbl": "4015040044",
+      "bins": [
+        "4037137",
+        "4471416"
+      ],
+      "roof_height_ft": 30.75,
+      "roof_height_m": 9.37,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-74 GLEANE STREET",
+      "bbl": "4015040045",
+      "bins": [
+        "4037138"
+      ],
+      "roof_height_ft": 30.39,
+      "roof_height_m": 9.26,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R7B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-02 BAXTER AVENUE",
+      "bbl": "4015040009",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1971,
+      "building_class": "K7",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "85-27 BRITTON AVENUE",
+      "bbl": "4015040052",
+      "bins": [
+        "4037145"
+      ],
+      "roof_height_ft": 37.13,
+      "roof_height_m": 11.32,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "S4",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "85-29 BRITTON AVENUE",
+      "bbl": "4015040051",
+      "bins": [
+        "4037144"
+      ],
+      "roof_height_ft": 35.4,
+      "roof_height_m": 10.79,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "C2",
+      "zoning": "R7B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "85-31 BRITTON AVENUE",
+      "bbl": "4015040050",
+      "bins": [
+        "4037143"
+      ],
+      "roof_height_ft": 35.04,
+      "roof_height_m": 10.68,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "C2",
+      "zoning": "R7B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "85-35 BRITTON AVENUE",
+      "bbl": "4015040049",
+      "bins": [
+        "4037142"
+      ],
+      "roof_height_ft": 34.7,
+      "roof_height_m": 10.58,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "C2",
+      "zoning": "R7B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "85-37 BRITTON AVENUE",
+      "bbl": "4015040048",
+      "bins": [
+        "4037141"
+      ],
+      "roof_height_ft": 35.09,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1917,
+      "building_class": "C2",
+      "zoning": "R7B",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "85-41 BRITTON AVENUE",
+      "bbl": "4015040147",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "S3",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "85-43 BRITTON AVENUE",
+      "bbl": "4015040047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "S3",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "85-45 BRITTON AVENUE",
+      "bbl": "4015040146",
+      "bins": [
+        "4626338"
+      ],
+      "roof_height_ft": 43.64,
+      "roof_height_m": 13.3,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "S3",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "HAMPTON STREET",
+      "bbl": "4015040138",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "G7",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "TERRAZA 7 FOOD DROP-OFF SITE",
+      "type": "COMPOST",
+      "address": "40-19 GLEANE STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "PRONTITO",
+      "address": "40-25 FORLEY STREET",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "TERRAZA 7",
+      "address": "40-19 GLEANE STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TRADICION Y SABORES",
+      "address": "40-08 HAMPTON STREET",
+      "cuisine": "Latin American",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 53,
+    "speciesBreakdown": {
+      "green ash": 11,
+      "Callery pear": 10,
+      "honeylocust": 10,
+      "Unknown": 6,
+      "ginkgo": 6,
+      "sweetgum": 4,
+      "dawn redwood": 2,
+      "pin oak": 1,
+      "Japanese zelkova": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "40-05 HAMPTON STREET: missing NYC Building Footprint roof height",
+    "40-16 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-24 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-28 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-36 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-48 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-56 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-59 HAMPTON STREET: missing NYC Building Footprint roof height",
+    "40-60 GLEANE STREET: missing NYC Building Footprint roof height",
+    "40-66 GLEANE STREET: missing NYC Building Footprint roof height",
+    "83-02 BAXTER AVENUE: missing NYC Building Footprint roof height",
+    "85-41 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "85-43 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "HAMPTON STREET: missing NYC Building Footprint roof height",
+    "HAMPTON STREET: missing PLUTO year built",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

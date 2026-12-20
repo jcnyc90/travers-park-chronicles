@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.479799+00:00",
+  "queensTaxBlock": 1740,
+  "blockLabel": "Queens Block 1740 (35 AVENUE, 99 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "35 AVENUE",
+    "99 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.753535,
+    "latMax": 40.753787,
+    "lonMin": -73.868738,
+    "lonMax": -73.868518
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 9,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 10
+  },
+  "buildings": [
+    {
+      "address": "35-13 99 STREET",
+      "bbl": "4017400053",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1996,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-15 99 STREET",
+      "bbl": "4017400052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-02 35 AVENUE",
+      "bbl": "4017400001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-04 35 AVENUE",
+      "bbl": "4017400002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-08 35 AVENUE",
+      "bbl": "4017400003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 9,
+    "speciesBreakdown": {
+      "littleleaf linden": 3,
+      "silver linden": 2,
+      "cherry": 1,
+      "Unknown": 1,
+      "Norway maple": 1,
+      "eastern redbud": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM--> (SUPERSEDES SP-382CA)": 1
+  },
+  "missingEvidence": [
+    "35-13 99 STREET: missing NYC Building Footprint roof height",
+    "35-15 99 STREET: missing NYC Building Footprint roof height",
+    "99-02 35 AVENUE: missing NYC Building Footprint roof height",
+    "99-04 35 AVENUE: missing NYC Building Footprint roof height",
+    "99-08 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

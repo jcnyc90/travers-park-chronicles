@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.306459+00:00",
+  "queensTaxBlock": 1714,
+  "blockLabel": "Queens Block 1714 (NORTHERN BOULEVARD, 100 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "NORTHERN BOULEVARD",
+    "100 STREET",
+    "99 STREET",
+    "34 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.755983,
+    "latMax": 40.757045,
+    "lonMin": -73.869327,
+    "lonMax": -73.868598
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 26,
+    "streetTrees": 22,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 4,
+    "restaurantsAndBakeries": 4,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 22
+  },
+  "buildings": [
+    {
+      "address": "33-11 99 STREET",
+      "bbl": "4017140055",
+      "bins": [
+        "4042503"
+      ],
+      "roof_height_ft": 25.88,
+      "roof_height_m": 7.89,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-12 100 STREET",
+      "bbl": "4017140011",
+      "bins": [
+        "4042490",
+        "4548626"
+      ],
+      "roof_height_ft": 25.31,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-13 99 STREET",
+      "bbl": "4017140054",
+      "bins": [
+        "4042502",
+        "4613709"
+      ],
+      "roof_height_ft": 27.0,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 100 STREET",
+      "bbl": "4017140012",
+      "bins": [
+        "4042491",
+        "4472154"
+      ],
+      "roof_height_ft": 24.89,
+      "roof_height_m": 7.59,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-17 99 STREET",
+      "bbl": "4017140053",
+      "bins": [
+        "4042501"
+      ],
+      "roof_height_ft": 25.46,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-18 100 STREET",
+      "bbl": "4017140013",
+      "bins": [
+        "4042492",
+        "4472155"
+      ],
+      "roof_height_ft": 23.9,
+      "roof_height_m": 7.28,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-19 99 STREET",
+      "bbl": "4017140052",
+      "bins": [
+        "4042500"
+      ],
+      "roof_height_ft": 25.46,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-20 100 STREET",
+      "bbl": "4017140015",
+      "bins": [
+        "4042493",
+        "4472156"
+      ],
+      "roof_height_ft": 25.52,
+      "roof_height_m": 7.78,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-21 99 STREET",
+      "bbl": "4017140051",
+      "bins": [
+        "4042499"
+      ],
+      "roof_height_ft": 27.33,
+      "roof_height_m": 8.33,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R5A",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "33-23 99 STREET",
+      "bbl": "4017140050",
+      "bins": [
+        "4042498",
+        "4548637"
+      ],
+      "roof_height_ft": 24.98,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-24 100 STREET",
+      "bbl": "4017140016",
+      "bins": [
+        "4042494",
+        "4614080"
+      ],
+      "roof_height_ft": 23.99,
+      "roof_height_m": 7.31,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-26 100 STREET",
+      "bbl": "4017140017",
+      "bins": [
+        "4042495"
+      ],
+      "roof_height_ft": 24.75,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-27 99 STREET",
+      "bbl": "4017140049",
+      "bins": [
+        "4042497",
+        "4472157"
+      ],
+      "roof_height_ft": 25.67,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-28 100 STREET",
+      "bbl": "4017140117",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-01 34 AVENUE",
+      "bbl": "4017140018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1992,
+      "building_class": "W1",
+      "zoning": "R5A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-02 NORTHERN BOULEVARD",
+      "bbl": "4017140001",
+      "bins": [
+        "4042481"
+      ],
+      "roof_height_ft": 33.46,
+      "roof_height_m": 10.2,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1933,
+      "building_class": "C2",
+      "zoning": "R6A",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "99-04 NORTHERN BOULEVARD",
+      "bbl": "4017140002",
+      "bins": [
+        "4042482"
+      ],
+      "roof_height_ft": 33.4,
+      "roof_height_m": 10.18,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S3",
+      "zoning": "R6A",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "99-06 NORTHERN BOULEVARD",
+      "bbl": "4017140003",
+      "bins": [
+        "4042483"
+      ],
+      "roof_height_ft": 33.31,
+      "roof_height_m": 10.15,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S4",
+      "zoning": "R6A",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "99-08 NORTHERN BOULEVARD",
+      "bbl": "4017140004",
+      "bins": [
+        "4042484"
+      ],
+      "roof_height_ft": 32.18,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S4",
+      "zoning": "R6A",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "99-10 NORTHERN BOULEVARD",
+      "bbl": "4017140104",
+      "bins": [
+        "4042504"
+      ],
+      "roof_height_ft": 32.68,
+      "roof_height_m": 9.96,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S3",
+      "zoning": "R6A",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "99-12 NORTHERN BOULEVARD",
+      "bbl": "4017140005",
+      "bins": [
+        "4042485"
+      ],
+      "roof_height_ft": 32.67,
+      "roof_height_m": 9.96,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-14 NORTHERN BOULEVARD",
+      "bbl": "4017140006",
+      "bins": [
+        "4042486"
+      ],
+      "roof_height_ft": 32.34,
+      "roof_height_m": 9.86,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-16 NORTHERN BOULEVARD",
+      "bbl": "4017140007",
+      "bins": [
+        "4042487"
+      ],
+      "roof_height_ft": 32.33,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S4",
+      "zoning": "R6A",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "99-18 NORTHERN BOULEVARD",
+      "bbl": "4017140008",
+      "bins": [
+        "4042488",
+        "4548624"
+      ],
+      "roof_height_ft": 32.25,
+      "roof_height_m": 9.83,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-20 NORTHERN BOULEVARD",
+      "bbl": "4017140108",
+      "bins": [
+        "4042505",
+        "4548641"
+      ],
+      "roof_height_ft": 32.33,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-22 NORTHERN BOULEVARD",
+      "bbl": "4017140009",
+      "bins": [
+        "4042489"
+      ],
+      "roof_height_ft": 32.07,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 77.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S9",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "P.S. 92 HARRY T. STEWART, SR.",
+      "type": "COMPASS ELEMENTARY",
+      "address": "99-01 34 AVENUE"
+    },
+    {
+      "name": "P.S. 092 HARRY T. STEWART SR.",
+      "type": "ELEMENTARY SCHOOL - PUBLIC",
+      "address": "99-01 34 AVENUE"
+    },
+    {
+      "name": "P.S. 092 HARRY T. STEWART SR.",
+      "type": "DOE UNIVERSAL PRE-K",
+      "address": "99-01 34 AVENUE"
+    },
+    {
+      "name": "COALITION FOR HISPANIC FAMILY SERVICES",
+      "type": "COMPASS ELEMENTARY",
+      "address": "99-01 34 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL TRI MX",
+      "address": "99-12 NORTHERN BOULEVARD",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "LA ESQUINA DEL SABOR",
+      "address": "99-01 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "PAPA JOHN'S",
+      "address": "99-06 NORTHERN BOULEVARD",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "PARISCIEN BAKERY",
+      "address": "99-21 NORTHERN BOULEVARD",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "B"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "CIBAO GROCERY",
+      "category": "Stoop Line Stand",
+      "address": "9904 NORTHERN BOULEVARD"
+    },
+    {
+      "name": "BLOOMS & GREENS INC",
+      "category": "Stoop Line Stand",
+      "address": "9910 NORTHERN BOULEVARD"
+    }
+  ],
+  "streetTrees": {
+    "total": 22,
+    "speciesBreakdown": {
+      "London planetree": 8,
+      "cockspur hawthorn": 4,
+      "English oak": 2,
+      "pin oak": 1,
+      "golden raintree": 1,
+      "Norway maple": 1,
+      "hawthorn": 1,
+      "serviceberry": 1,
+      "Callery pear": 1,
+      "honeylocust": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 7,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM--> (SUPERSEDES SP-382CA)": 2,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-850CA)": 1
+  },
+  "missingEvidence": [
+    "33-28 100 STREET: missing NYC Building Footprint roof height",
+    "99-01 34 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

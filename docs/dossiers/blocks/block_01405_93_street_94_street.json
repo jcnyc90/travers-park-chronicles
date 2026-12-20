@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.058303+00:00",
+  "queensTaxBlock": 1405,
+  "blockLabel": "Queens Block 1405 (93 STREET, 94 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "93 STREET",
+    "94 STREET",
+    "JACKSON MILL ROAD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.758765,
+    "latMax": 40.760225,
+    "lonMin": -73.875487,
+    "lonMax": -73.874843
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 47,
+    "streetTrees": 46,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 11,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "31-03 93 STREET",
+      "bbl": "4014050004",
+      "bins": [
+        "4034155",
+        "4546043"
+      ],
+      "roof_height_ft": 28.31,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-04 94 STREET",
+      "bbl": "4014050006",
+      "bins": [
+        "4034156",
+        "4470613"
+      ],
+      "roof_height_ft": 27.15,
+      "roof_height_m": 8.28,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-05 93 STREET",
+      "bbl": "4014050003",
+      "bins": [
+        "4034154",
+        "4470612"
+      ],
+      "roof_height_ft": 27.07,
+      "roof_height_m": 8.25,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-06 94 STREET",
+      "bbl": "4014050008",
+      "bins": [
+        "4034157",
+        "4470614"
+      ],
+      "roof_height_ft": 26.15,
+      "roof_height_m": 7.97,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-07 93 STREET",
+      "bbl": "4014050002",
+      "bins": [
+        "4034153",
+        "4470611"
+      ],
+      "roof_height_ft": 26.07,
+      "roof_height_m": 7.95,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-08 94 STREET",
+      "bbl": "4014050009",
+      "bins": [
+        "4034158",
+        "4470615"
+      ],
+      "roof_height_ft": 24.76,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-09 93 STREET",
+      "bbl": "4014050001",
+      "bins": [
+        "4034152",
+        "4519880"
+      ],
+      "roof_height_ft": 27.51,
+      "roof_height_m": 8.39,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-10 94 STREET",
+      "bbl": "4014050010",
+      "bins": [
+        "4034159",
+        "4470616"
+      ],
+      "roof_height_ft": 25.68,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-11 93 STREET",
+      "bbl": "4014050062",
+      "bins": [
+        "4034197"
+      ],
+      "roof_height_ft": 26.78,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-12 94 STREET",
+      "bbl": "4014050011",
+      "bins": [
+        "4034160",
+        "4470617"
+      ],
+      "roof_height_ft": 24.68,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-13 93 STREET",
+      "bbl": "4014050061",
+      "bins": [
+        "4034196"
+      ],
+      "roof_height_ft": 25.78,
+      "roof_height_m": 7.86,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-14 94 STREET",
+      "bbl": "4014050012",
+      "bins": [
+        "4034161",
+        "4470618"
+      ],
+      "roof_height_ft": 23.68,
+      "roof_height_m": 7.22,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-15 93 STREET",
+      "bbl": "4014050060",
+      "bins": [
+        "4034195"
+      ],
+      "roof_height_ft": 26.2,
+      "roof_height_m": 7.99,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-16 94 STREET",
+      "bbl": "4014050013",
+      "bins": [
+        "4470619"
+      ],
+      "roof_height_ft": 9.97,
+      "roof_height_m": 3.04,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-17 93 STREET",
+      "bbl": "4014050059",
+      "bins": [
+        "4034194",
+        "4546070"
+      ],
+      "roof_height_ft": 25.66,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-18 94 STREET",
+      "bbl": "4014050014",
+      "bins": [
+        "4034163",
+        "4546047"
+      ],
+      "roof_height_ft": 24.48,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-19 93 STREET",
+      "bbl": "4014050058",
+      "bins": [
+        "4034193",
+        "4546064"
+      ],
+      "roof_height_ft": 25.66,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-20 94 STREET",
+      "bbl": "4014050015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-21 93 STREET",
+      "bbl": "4014050057",
+      "bins": [
+        "4034192",
+        "4546060"
+      ],
+      "roof_height_ft": 26.48,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-22 94 STREET",
+      "bbl": "4014050016",
+      "bins": [
+        "4470620"
+      ],
+      "roof_height_ft": 10.6,
+      "roof_height_m": 3.23,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-23 93 STREET",
+      "bbl": "4014050056",
+      "bins": [
+        "4034191",
+        "4470632"
+      ],
+      "roof_height_ft": 26.48,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-24 94 STREET",
+      "bbl": "4014050017",
+      "bins": [
+        "4610955"
+      ],
+      "roof_height_ft": 10.43,
+      "roof_height_m": 3.18,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-25 93 STREET",
+      "bbl": "4014050055",
+      "bins": [
+        "4034190",
+        "4470631"
+      ],
+      "roof_height_ft": 25.48,
+      "roof_height_m": 7.77,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-26 94 STREET",
+      "bbl": "4014050018",
+      "bins": [
+        "4470621"
+      ],
+      "roof_height_ft": 9.27,
+      "roof_height_m": 2.83,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-27 93 STREET",
+      "bbl": "4014050054",
+      "bins": [
+        "4034189",
+        "4613699"
+      ],
+      "roof_height_ft": 26.69,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-28 94 STREET",
+      "bbl": "4014050019",
+      "bins": [
+        "4034168",
+        "4470622"
+      ],
+      "roof_height_ft": 25.15,
+      "roof_height_m": 7.67,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-29 93 STREET",
+      "bbl": "4014050053",
+      "bins": [
+        "4034188",
+        "4470630"
+      ],
+      "roof_height_ft": 25.69,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-30 94 STREET",
+      "bbl": "4014050020",
+      "bins": [
+        "4034169"
+      ],
+      "roof_height_ft": 25.15,
+      "roof_height_m": 7.67,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-31 93 STREET",
+      "bbl": "4014050052",
+      "bins": [
+        "4034187",
+        "4470629"
+      ],
+      "roof_height_ft": 25.98,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-32 94 STREET",
+      "bbl": "4014050021",
+      "bins": [
+        "4034170",
+        "4546050"
+      ],
+      "roof_height_ft": 24.15,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-33 93 STREET",
+      "bbl": "4014050051",
+      "bins": [
+        "4034186"
+      ],
+      "roof_height_ft": 26.35,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-34 94 STREET",
+      "bbl": "4014050022",
+      "bins": [
+        "4034171",
+        "4546052"
+      ],
+      "roof_height_ft": 25.68,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-35 93 STREET",
+      "bbl": "4014050050",
+      "bins": [
+        "4034185",
+        "4470628"
+      ],
+      "roof_height_ft": 25.99,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-36 94 STREET",
+      "bbl": "4014050023",
+      "bins": [
+        "4034172"
+      ],
+      "roof_height_ft": 25.68,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-37 93 STREET",
+      "bbl": "4014050049",
+      "bins": [
+        "4034184",
+        "4470627"
+      ],
+      "roof_height_ft": 25.99,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-38 94 STREET",
+      "bbl": "4014050024",
+      "bins": [
+        "4034173",
+        "4470623"
+      ],
+      "roof_height_ft": 24.68,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-39 93 STREET",
+      "bbl": "4014050048",
+      "bins": [
+        "4034183",
+        "4519883"
+      ],
+      "roof_height_ft": 25.72,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-40 94 STREET",
+      "bbl": "4014050025",
+      "bins": [
+        "4034174",
+        "4546055"
+      ],
+      "roof_height_ft": 25.93,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-41 93 STREET",
+      "bbl": "4014050047",
+      "bins": [
+        "4034182"
+      ],
+      "roof_height_ft": 25.72,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-42 94 STREET",
+      "bbl": "4014050026",
+      "bins": [
+        "4470624"
+      ],
+      "roof_height_ft": 9.37,
+      "roof_height_m": 2.86,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-43 93 STREET",
+      "bbl": "4014050046",
+      "bins": [
+        "4034181"
+      ],
+      "roof_height_ft": 26.43,
+      "roof_height_m": 8.06,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-44 94 STREET",
+      "bbl": "4014050027",
+      "bins": [
+        "4519882"
+      ],
+      "roof_height_ft": 10.34,
+      "roof_height_m": 3.15,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-45 93 STREET",
+      "bbl": "4014050045",
+      "bins": [
+        "4034180"
+      ],
+      "roof_height_ft": 25.92,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-46 94 STREET",
+      "bbl": "4014050028",
+      "bins": [
+        "4546056"
+      ],
+      "roof_height_ft": 12.49,
+      "roof_height_m": 3.81,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-47 93 STREET",
+      "bbl": "4014050044",
+      "bins": [
+        "4034179",
+        "4470626"
+      ],
+      "roof_height_ft": 25.92,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-49 93 STREET",
+      "bbl": "4014050042",
+      "bins": [
+        "4034178",
+        "4470625"
+      ],
+      "roof_height_ft": 24.96,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "JACKSON MILL ROAD",
+      "bbl": "4014050030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "VETERANS PLAZA",
+      "type": "TRIANGLE/PLAZA",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 46,
+    "speciesBreakdown": {
+      "Unknown": 7,
+      "honeylocust": 7,
+      "Norway maple": 6,
+      "red maple": 6,
+      "pin oak": 4,
+      "London planetree": 4,
+      "Japanese zelkova": 3,
+      "flowering dogwood": 3,
+      "Sophora": 1,
+      "Chinese elm": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "31-20 94 STREET: missing NYC Building Footprint roof height",
+    "JACKSON MILL ROAD: missing NYC Building Footprint roof height",
+    "JACKSON MILL ROAD: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

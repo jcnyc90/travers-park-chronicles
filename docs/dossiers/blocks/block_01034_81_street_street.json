@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.707185+00:00",
+  "queensTaxBlock": 1034,
+  "blockLabel": "Queens Block 1034 (81 STREET, STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "81 STREET",
+    "STREET",
+    "ASTORIA BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765379,
+    "latMax": 40.76606,
+    "lonMin": -73.887909,
+    "lonMax": -73.887567
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 9,
+    "streetTrees": 20,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 142
+  },
+  "buildings": [
+    {
+      "address": "23-35 81 STREET",
+      "bbl": "4010340054",
+      "bins": [
+        "4022751"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "23-39 81 STREET",
+      "bbl": "4010340051",
+      "bins": [
+        "4022750"
+      ],
+      "roof_height_ft": 26.9,
+      "roof_height_m": 8.2,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "23-41 81 STREET",
+      "bbl": "4010340049",
+      "bins": [
+        "4022749",
+        "4519579"
+      ],
+      "roof_height_ft": 27.55,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1974,
+      "building_class": "C1",
+      "zoning": "R4",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "23-49 81 STREET",
+      "bbl": "4010340047",
+      "bins": [
+        "4022748"
+      ],
+      "roof_height_ft": 19.54,
+      "roof_height_m": 5.96,
+      "ground_elevation_ft": 31.0,
+      "floors": 1.0,
+      "year_built": 1910,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "81-07 ASTORIA BOULEVARD",
+      "bbl": "4010340044",
+      "bins": [
+        "4543132"
+      ],
+      "roof_height_ft": 26.56,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 2006,
+      "building_class": "S1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82 STREET",
+      "bbl": "4010340030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "T9",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "82 STREET",
+      "bbl": "4010340025",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V7",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "82 STREET",
+      "bbl": "4010340001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q0",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "ASTORIA BOULEVARD",
+      "bbl": "4010340045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": ""
+    },
+    {
+      "name": "LAGUARDIA LANDING LIGHTS PARK",
+      "type": "AIRPORT",
+      "address": "2334 82 STREET"
+    },
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 20,
+    "speciesBreakdown": {
+      "honeylocust": 8,
+      "Callery pear": 8,
+      "Unknown": 2,
+      "mulberry": 1,
+      "cherry": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 19,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 8,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "PAY-BY-CELL LOCATOR NUMBER": 4
+  },
+  "missingEvidence": [
+    "82 STREET: missing NYC Building Footprint roof height",
+    "82 STREET: missing PLUTO year built",
+    "82 STREET: missing NYC Building Footprint roof height",
+    "82 STREET: missing PLUTO year built",
+    "82 STREET: missing NYC Building Footprint roof height",
+    "82 STREET: missing PLUTO year built",
+    "ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "ASTORIA BOULEVARD: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

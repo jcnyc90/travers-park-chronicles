@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.390328+00:00",
+  "queensTaxBlock": 1109,
+  "blockLabel": "Queens Block 1109 (24 AVENUE, 98 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "24 AVENUE",
+    "98 STREET",
+    "99 STREET",
+    "25 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765482,
+    "latMax": 40.766388,
+    "lonMin": -73.871876,
+    "lonMax": -73.870313
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 17,
+    "streetTrees": 27,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "24-05 99 STREET",
+      "bbl": "4011090101",
+      "bins": [
+        "4024492"
+      ],
+      "roof_height_ft": 22.64,
+      "roof_height_m": 6.9,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.67,
+      "year_built": 1950,
+      "building_class": "A2",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-13 98 STREET",
+      "bbl": "4011090053",
+      "bins": [
+        "4024491"
+      ],
+      "roof_height_ft": 23.99,
+      "roof_height_m": 7.31,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-15 98 STREET",
+      "bbl": "4011090051",
+      "bins": [
+        "4024490"
+      ],
+      "roof_height_ft": 23.99,
+      "roof_height_m": 7.31,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-17 98 STREET",
+      "bbl": "4011090050",
+      "bins": [
+        "4024489"
+      ],
+      "roof_height_ft": 25.95,
+      "roof_height_m": 7.91,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-19 98 STREET",
+      "bbl": "4011090048",
+      "bins": [
+        "4024488"
+      ],
+      "roof_height_ft": 24.95,
+      "roof_height_m": 7.6,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-01 25 AVENUE",
+      "bbl": "4011090016",
+      "bins": [
+        "4024487",
+        "4519618"
+      ],
+      "roof_height_ft": 72.03,
+      "roof_height_m": 21.95,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.0,
+      "year_built": 1937,
+      "building_class": "W1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "98-04 24 AVENUE",
+      "bbl": "4011090001",
+      "bins": [
+        "4024481"
+      ],
+      "roof_height_ft": 25.53,
+      "roof_height_m": 7.78,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-08 24 AVENUE",
+      "bbl": "4011090004",
+      "bins": [
+        "4024482"
+      ],
+      "roof_height_ft": 29.06,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-10 24 AVENUE",
+      "bbl": "4011090005",
+      "bins": [
+        "4024483"
+      ],
+      "roof_height_ft": 29.17,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-12 24 AVENUE",
+      "bbl": "4011090006",
+      "bins": [
+        "4024484"
+      ],
+      "roof_height_ft": 27.78,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-16 24 AVENUE",
+      "bbl": "4011090007",
+      "bins": [
+        "4024485"
+      ],
+      "roof_height_ft": 27.78,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-18 24 AVENUE",
+      "bbl": "4011090009",
+      "bins": [
+        "4024486"
+      ],
+      "roof_height_ft": 26.33,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-06 24 AVENUE",
+      "bbl": "4011090103",
+      "bins": [
+        "4024493"
+      ],
+      "roof_height_ft": 18.55,
+      "roof_height_m": 5.65,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-10 24 AVENUE",
+      "bbl": "4011090105",
+      "bins": [
+        "4024494"
+      ],
+      "roof_height_ft": 28.59,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-14 24 AVENUE",
+      "bbl": "4011090106",
+      "bins": [
+        "4024495"
+      ],
+      "roof_height_ft": 26.74,
+      "roof_height_m": 8.15,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-18 24 AVENUE",
+      "bbl": "4011090107",
+      "bins": [
+        "4024496"
+      ],
+      "roof_height_ft": 24.46,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 68.0,
+      "floors": 1.75,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-20 24 AVENUE",
+      "bbl": "4011090109",
+      "bins": [
+        "4469344"
+      ],
+      "roof_height_ft": 11.45,
+      "roof_height_m": 3.49,
+      "ground_elevation_ft": 68.0,
+      "floors": 1.75,
+      "year_built": 1940,
+      "building_class": "B9",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 27,
+    "speciesBreakdown": {
+      "London planetree": 10,
+      "Norway maple": 8,
+      "crimson king maple": 2,
+      "Amur maple": 2,
+      "silver maple": 1,
+      "littleleaf linden": 1,
+      "silver linden": 1,
+      "Japanese tree lilac": 1,
+      "northern red oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

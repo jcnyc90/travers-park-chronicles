@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.044809+00:00",
+  "queensTaxBlock": 1643,
+  "blockLabel": "Queens Block 1643 (HUMPHREYS STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "HUMPHREYS STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765011,
+    "latMax": 40.765487,
+    "lonMin": -73.869766,
+    "lonMax": -73.8695
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 14,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "24-20 HUMPHREYS STREET",
+      "bbl": "4016430056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-26 HUMPHREYS STREET",
+      "bbl": "4016430061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-28 HUMPHREYS STREET",
+      "bbl": "4016430076",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-30 HUMPHREYS STREET",
+      "bbl": "4016430074",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-32 HUMPHREYS STREET",
+      "bbl": "4016430072",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 14,
+    "speciesBreakdown": {
+      "red maple": 4,
+      "London planetree": 3,
+      "Unknown": 2,
+      "bur oak": 2,
+      "pin oak": 2,
+      "Japanese maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "24-20 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "24-26 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "24-28 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "24-30 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "24-32 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

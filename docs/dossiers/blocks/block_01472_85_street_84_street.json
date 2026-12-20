@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.388126+00:00",
+  "queensTaxBlock": 1472,
+  "blockLabel": "Queens Block 1472 (85 STREET, 84 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "85 STREET",
+    "84 STREET",
+    "ROOSEVELT AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748117,
+    "latMax": 40.749761,
+    "lonMin": -73.882082,
+    "lonMax": -73.881518
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 12,
+    "streetTrees": 35,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 4,
+    "restaurantsAndBakeries": 6,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 59
+  },
+  "buildings": [
+    {
+      "address": "37-11 84 STREET",
+      "bbl": "4014720068",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-12 85 STREET",
+      "bbl": "4014720011",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-22 85 STREET",
+      "bbl": "4014720015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 24,
+      "units_total": 24,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-23 84 STREET",
+      "bbl": "4014720065",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 18,
+      "units_total": 18,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-33 84 STREET",
+      "bbl": "4014720060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 17,
+      "units_total": 17,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-34 85 STREET",
+      "bbl": "4014720020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 17,
+      "units_total": 17,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-45 84 STREET",
+      "bbl": "4014720051",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-46 85 STREET",
+      "bbl": "4014720028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 18,
+      "units_total": 18,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-55 84 STREET",
+      "bbl": "4014720047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-56 85 STREET",
+      "bbl": "4014720034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1921,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "84-01 ROOSEVELT AVENUE",
+      "bbl": "4014720036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1928,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "84-02 37 AVENUE",
+      "bbl": "4014720001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "PERCUSSIA",
+      "type": "MUSIC",
+      "address": "37-22 85 STREET"
+    },
+    {
+      "name": "ASIAN AMERICANS FOR EQUALITY INC",
+      "type": "SENIORS",
+      "address": "37-61 84 STREET"
+    },
+    {
+      "name": "ASIAN AMERICANS FOR EQUALITY INC",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "37-61 84 STREET"
+    },
+    {
+      "name": "ASIAN AMERICANS FOR EQUALITY INC",
+      "type": "IMMIGRANT SERVICES",
+      "address": "37-61 84 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "KAFRA'S BAKERY",
+      "address": "84-22 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "Z"
+    },
+    {
+      "name": "CHIVITO DE ORO",
+      "address": "84-02 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "T-SWIRL CREPE",
+      "address": "84-17 37 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "CORA",
+      "address": "84-10 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "PIZZA HUT",
+      "address": "84-23 37 AVENUE",
+      "cuisine": "Pizza",
+      "grade": null
+    },
+    {
+      "name": "OCEANIC BOIL",
+      "address": "84-20 37 AVENUE",
+      "cuisine": "Seafood",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "LA MARAVILLA ELECTRONICS & FURNITURE INC",
+      "category": "Electronics",
+      "address": "8401 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 35,
+    "speciesBreakdown": {
+      "littleleaf linden": 24,
+      "Norway maple": 3,
+      "Japanese zelkova": 2,
+      "northern red oak": 1,
+      "American linden": 1,
+      "silver linden": 1,
+      "cherry": 1,
+      "honeylocust": 1,
+      "maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 18,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 5,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 6AM-6PM EXCEPT SUNDAY --> (SUPERSEDES SP-579BA)": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 9AM-5PM --> (SUPERSEDES SP-562BA)": 1,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 1,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY --> (SUPERSEDES SP-146EBA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY -->": 1
+  },
+  "missingEvidence": [
+    "37-11 84 STREET: missing NYC Building Footprint roof height",
+    "37-12 85 STREET: missing NYC Building Footprint roof height",
+    "37-22 85 STREET: missing NYC Building Footprint roof height",
+    "37-23 84 STREET: missing NYC Building Footprint roof height",
+    "37-33 84 STREET: missing NYC Building Footprint roof height",
+    "37-34 85 STREET: missing NYC Building Footprint roof height",
+    "37-45 84 STREET: missing NYC Building Footprint roof height",
+    "37-46 85 STREET: missing NYC Building Footprint roof height",
+    "37-55 84 STREET: missing NYC Building Footprint roof height",
+    "37-56 85 STREET: missing NYC Building Footprint roof height",
+    "84-01 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "84-02 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

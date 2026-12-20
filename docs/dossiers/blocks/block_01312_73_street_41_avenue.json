@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.209736+00:00",
+  "queensTaxBlock": 1312,
+  "blockLabel": "Queens Block 1312 (73 STREET, 41 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "73 STREET",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744059,
+    "latMax": 40.74496,
+    "lonMin": -73.892687,
+    "lonMax": -73.892078
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 13,
+    "streetTrees": 10,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 12,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-02 73 STREET",
+      "bbl": "4013120025",
+      "bins": [
+        "4030659",
+        "4543597"
+      ],
+      "roof_height_ft": 31.77,
+      "roof_height_m": 9.68,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-04 73 STREET",
+      "bbl": "4013120027",
+      "bins": [
+        "4030660",
+        "4543604"
+      ],
+      "roof_height_ft": 30.92,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-08 73 STREET",
+      "bbl": "4013120028",
+      "bins": [
+        "4030661"
+      ],
+      "roof_height_ft": 32.55,
+      "roof_height_m": 9.92,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 73 STREET",
+      "bbl": "4013120030",
+      "bins": [
+        "4030662"
+      ],
+      "roof_height_ft": 32.3,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 73 STREET",
+      "bbl": "4013120031",
+      "bins": [
+        "4030663",
+        "4610932"
+      ],
+      "roof_height_ft": 32.84,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-16 73 STREET",
+      "bbl": "4013120032",
+      "bins": [
+        "4030664",
+        "4613630"
+      ],
+      "roof_height_ft": 31.12,
+      "roof_height_m": 9.49,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 73 STREET",
+      "bbl": "4013120034",
+      "bins": [
+        "4030665"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 2007,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 73 STREET",
+      "bbl": "4013120035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1925,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 59,
+      "units_total": 59,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 73 STREET",
+      "bbl": "4013120038",
+      "bins": [
+        "4030667",
+        "4543605"
+      ],
+      "roof_height_ft": 33.61,
+      "roof_height_m": 10.24,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 73 STREET",
+      "bbl": "4013120039",
+      "bins": [
+        "4030668",
+        "4610554"
+      ],
+      "roof_height_ft": 33.3,
+      "roof_height_m": 10.15,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 73 STREET",
+      "bbl": "4013120041",
+      "bins": [
+        "4030669",
+        "4609945"
+      ],
+      "roof_height_ft": 31.33,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 78.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-36 73 STREET",
+      "bbl": "4013120042",
+      "bins": [
+        "4030670"
+      ],
+      "roof_height_ft": 32.29,
+      "roof_height_m": 9.84,
+      "ground_elevation_ft": 77.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "72-10 41 AVENUE",
+      "bbl": "4013120010",
+      "bins": [
+        "4030658"
+      ],
+      "roof_height_ft": 63.85,
+      "roof_height_m": 19.46,
+      "ground_elevation_ft": 65.0,
+      "floors": 6.0,
+      "year_built": 1955,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 143,
+      "units_total": 143,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 10,
+    "speciesBreakdown": {
+      "honeylocust": 7,
+      "littleleaf linden": 2,
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-26 73 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

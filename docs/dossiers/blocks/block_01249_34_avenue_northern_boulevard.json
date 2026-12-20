@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.295594+00:00",
+  "queensTaxBlock": 1249,
+  "blockLabel": "Queens Block 1249 (34 AVENUE, NORTHERN BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "34 AVENUE",
+    "NORTHERN BOULEVARD",
+    "77 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.75347,
+    "latMax": 40.75468,
+    "lonMin": -73.890422,
+    "lonMax": -73.8902
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 15,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 45
+  },
+  "buildings": [
+    {
+      "address": "33-24 77 STREET",
+      "bbl": "4012490018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 216,
+      "units_total": 216,
+      "historic_district": null
+    },
+    {
+      "address": "76-02 NORTHERN BOULEVARD",
+      "bbl": "4012490001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1975,
+      "building_class": "K7",
+      "zoning": "C8-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "76-09 34 AVENUE",
+      "bbl": "4012490033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 83,
+      "units_total": 83,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MOBILE PANTRY @ TRAVERS PARK : MOBILE PANTRY @ TRAVERS PARK",
+      "type": "FOOD PANTRY",
+      "address": "76-09 34 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 15,
+    "speciesBreakdown": {
+      "Japanese zelkova": 3,
+      "London planetree": 3,
+      "American linden": 2,
+      "American elm": 2,
+      "pin oak": 2,
+      "honeylocust": 2,
+      "sugar maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 5,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-850CA)": 1
+  },
+  "missingEvidence": [
+    "33-24 77 STREET: missing NYC Building Footprint roof height",
+    "76-02 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "76-09 34 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

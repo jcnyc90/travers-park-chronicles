@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.058220+00:00",
+  "queensTaxBlock": 1191,
+  "blockLabel": "Queens Block 1191 (65 STREET, 35 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "65 STREET",
+    "35 AVENUE",
+    "64 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.750581,
+    "latMax": 40.751492,
+    "lonMin": -73.898492,
+    "lonMax": -73.897914
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 24,
+    "streetTrees": 12,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 13
+  },
+  "buildings": [
+    {
+      "address": "34-36 65 STREET",
+      "bbl": "4011910012",
+      "bins": [
+        "4311566"
+      ],
+      "roof_height_ft": 18.52,
+      "roof_height_m": 5.65,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1917,
+      "building_class": "E1",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-38 65 STREET",
+      "bbl": "4011910019",
+      "bins": [
+        "4027220"
+      ],
+      "roof_height_ft": 14.95,
+      "roof_height_m": 4.56,
+      "ground_elevation_ft": 32.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "E1",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-40 65 STREET",
+      "bbl": "4011910020",
+      "bins": [
+        "4027221",
+        "4544999"
+      ],
+      "roof_height_ft": 26.78,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-42 65 STREET",
+      "bbl": "4011910021",
+      "bins": [
+        "4027222"
+      ],
+      "roof_height_ft": 26.78,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-43 64 STREET",
+      "bbl": "4011910042",
+      "bins": [
+        "4519658"
+      ],
+      "roof_height_ft": 14.41,
+      "roof_height_m": 4.39,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-44 65 STREET",
+      "bbl": "4011910022",
+      "bins": [
+        "4027223",
+        "4519653"
+      ],
+      "roof_height_ft": 26.78,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-45 64 STREET",
+      "bbl": "4011910041",
+      "bins": [
+        "4519657"
+      ],
+      "roof_height_ft": 15.76,
+      "roof_height_m": 4.8,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-46 65 STREET",
+      "bbl": "4011910023",
+      "bins": [
+        "4027224",
+        "4545000"
+      ],
+      "roof_height_ft": 26.78,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-47 64 STREET",
+      "bbl": "4011910040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-48 65 STREET",
+      "bbl": "4011910024",
+      "bins": [
+        "4027225",
+        "4604830"
+      ],
+      "roof_height_ft": 25.78,
+      "roof_height_m": 7.86,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-49 64 STREET",
+      "bbl": "4011910039",
+      "bins": [
+        "4519656"
+      ],
+      "roof_height_ft": 12.85,
+      "roof_height_m": 3.92,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-50 65 STREET",
+      "bbl": "4011910025",
+      "bins": [
+        "4027226",
+        "4519654"
+      ],
+      "roof_height_ft": 25.78,
+      "roof_height_m": 7.86,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-51 64 STREET",
+      "bbl": "4011910038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-52 65 STREET",
+      "bbl": "4011910026",
+      "bins": [
+        "4027227",
+        "4519655"
+      ],
+      "roof_height_ft": 25.78,
+      "roof_height_m": 7.86,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-54 65 STREET",
+      "bbl": "4011910027",
+      "bins": [
+        "4027228"
+      ],
+      "roof_height_ft": 25.78,
+      "roof_height_m": 7.86,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "64-03 35 AVENUE",
+      "bbl": "4011910036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "64-05 35 AVENUE",
+      "bbl": "4011910035",
+      "bins": [
+        "4027236",
+        "4545005"
+      ],
+      "roof_height_ft": 24.59,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "64-07 35 AVENUE",
+      "bbl": "4011910034",
+      "bins": [
+        "4027235"
+      ],
+      "roof_height_ft": 24.59,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "64-09 35 AVENUE",
+      "bbl": "4011910033",
+      "bins": [
+        "4027234",
+        "4469571"
+      ],
+      "roof_height_ft": 23.59,
+      "roof_height_m": 7.19,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "64-11 35 AVENUE",
+      "bbl": "4011910032",
+      "bins": [
+        "4027233"
+      ],
+      "roof_height_ft": 23.59,
+      "roof_height_m": 7.19,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "64-13 35 AVENUE",
+      "bbl": "4011910031",
+      "bins": [
+        "4027232"
+      ],
+      "roof_height_ft": 25.59,
+      "roof_height_m": 7.8,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "64-15 35 AVENUE",
+      "bbl": "4011910030",
+      "bins": [
+        "4027231"
+      ],
+      "roof_height_ft": 26.59,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "64-17 35 AVENUE",
+      "bbl": "4011910029",
+      "bins": [
+        "4027230",
+        "4545004"
+      ],
+      "roof_height_ft": 37.83,
+      "roof_height_m": 11.53,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "64-19 35 AVENUE",
+      "bbl": "4011910028",
+      "bins": [
+        "4027229",
+        "4608303"
+      ],
+      "roof_height_ft": 27.59,
+      "roof_height_m": 8.41,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 12,
+    "speciesBreakdown": {
+      "pin oak": 6,
+      "black locust": 2,
+      "northern red oak": 1,
+      "Unknown": 1,
+      "London planetree": 1,
+      "sweetgum": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9AM-10:30AM <-> (SUPERSEDES SP-433C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM <-> (SUPERSEDES SP-437C)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9AM-10:30AM --> (SUPERSEDES SP-437CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9AM-10:30AM --> (SUPERSEDES SP-433CA)": 1
+  },
+  "missingEvidence": [
+    "34-47 64 STREET: missing NYC Building Footprint roof height",
+    "34-51 64 STREET: missing NYC Building Footprint roof height",
+    "64-03 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

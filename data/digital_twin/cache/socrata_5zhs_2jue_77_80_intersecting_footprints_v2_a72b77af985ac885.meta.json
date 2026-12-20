@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.8894+40.74855%2C-73.88595+40.74855%2C-73.88595+40.75015%2C-73.8894+40.75015%2C-73.8894+40.74855%29%29%27%29&%24limit=5000",
+  "retrieved_at_utc": "2026-12-12T05:13:13.583182+00:00",
+  "sha256": "372631b6a4fb4b0d5bd4ab8ea1ad25dd25bd51f74c916d2e33ed22f66a3615f0",
+  "status": "retrieved",
+  "observation_date": null
+}

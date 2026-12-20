@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.607920+00:00",
+  "queensTaxBlock": 1379,
+  "blockLabel": "Queens Block 1379 (31 AVENUE, 99 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "31 AVENUE",
+    "99 STREET",
+    "100 STREET",
+    "27 AVENUE",
+    "ASTORIA BOULEVARD",
+    "AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761142,
+    "latMax": 40.76247,
+    "lonMin": -73.87007,
+    "lonMax": -73.869352
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 25,
+    "streetTrees": 36,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "27 AVENUE",
+      "bbl": "4013790017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "27-21 99 STREET",
+      "bbl": "4013790046",
+      "bins": [
+        "4033033"
+      ],
+      "roof_height_ft": 28.2,
+      "roof_height_m": 8.59,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1939,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "27-23 99 STREET",
+      "bbl": "4013790047",
+      "bins": [
+        "4033034"
+      ],
+      "roof_height_ft": 27.75,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "27-25 99 STREET",
+      "bbl": "4013790048",
+      "bins": [
+        "4033035"
+      ],
+      "roof_height_ft": 26.9,
+      "roof_height_m": 8.2,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "27-27 99 STREET",
+      "bbl": "4013790049",
+      "bins": [
+        "4033036"
+      ],
+      "roof_height_ft": 26.48,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "28-12 100 STREET",
+      "bbl": "4013790066",
+      "bins": [
+        "4033052"
+      ],
+      "roof_height_ft": 25.12,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "28-14 100 STREET",
+      "bbl": "4013790065",
+      "bins": [
+        "4033051"
+      ],
+      "roof_height_ft": 26.23,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "28-16 100 STREET",
+      "bbl": "4013790064",
+      "bins": [
+        "4033050"
+      ],
+      "roof_height_ft": 25.26,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "28-18 100 STREET",
+      "bbl": "4013790063",
+      "bins": [
+        "4033049"
+      ],
+      "roof_height_ft": 26.28,
+      "roof_height_m": 8.01,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-01 31 AVENUE",
+      "bbl": "4013790050",
+      "bins": [
+        "4033037"
+      ],
+      "roof_height_ft": 26.42,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-03 31 AVENUE",
+      "bbl": "4013790051",
+      "bins": [
+        "4033038"
+      ],
+      "roof_height_ft": 26.47,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-05 31 AVENUE",
+      "bbl": "4013790052",
+      "bins": [
+        "4033039"
+      ],
+      "roof_height_ft": 26.92,
+      "roof_height_m": 8.21,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-07 31 AVENUE",
+      "bbl": "4013790053",
+      "bins": [
+        "4033040"
+      ],
+      "roof_height_ft": 25.37,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-07 ASTORIA BOULEVARD",
+      "bbl": "4013790023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Z9",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "99-09 31 AVENUE",
+      "bbl": "4013790054",
+      "bins": [
+        "4033041"
+      ],
+      "roof_height_ft": 24.55,
+      "roof_height_m": 7.48,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-10 ASTORIA BOULEVARD",
+      "bbl": "4013790045",
+      "bins": [
+        "4033032",
+        "4612352",
+        "4612609"
+      ],
+      "roof_height_ft": 34.06,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1957,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-11 31 AVENUE",
+      "bbl": "4013790055",
+      "bins": [
+        "4033042"
+      ],
+      "roof_height_ft": 24.59,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-13 31 AVENUE",
+      "bbl": "4013790056",
+      "bins": [
+        "4033043"
+      ],
+      "roof_height_ft": 24.61,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-15 31 AVENUE",
+      "bbl": "4013790057",
+      "bins": [
+        "4033044"
+      ],
+      "roof_height_ft": 25.2,
+      "roof_height_m": 7.68,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-17 31 AVENUE",
+      "bbl": "4013790059",
+      "bins": [
+        "4033045"
+      ],
+      "roof_height_ft": 25.1,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-18 27 AVENUE",
+      "bbl": "4013790015",
+      "bins": [
+        "4033031",
+        "4519846"
+      ],
+      "roof_height_ft": 34.88,
+      "roof_height_m": 10.63,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-19 31 AVENUE",
+      "bbl": "4013790060",
+      "bins": [
+        "4033046"
+      ],
+      "roof_height_ft": 24.85,
+      "roof_height_m": 7.57,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-20 27 AVENUE",
+      "bbl": "4013790014",
+      "bins": [
+        "4033030"
+      ],
+      "roof_height_ft": 34.99,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-21 31 AVENUE",
+      "bbl": "4013790061",
+      "bins": [
+        "4033047"
+      ],
+      "roof_height_ft": 24.69,
+      "roof_height_m": 7.53,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-23 31 AVENUE",
+      "bbl": "4013790062",
+      "bins": [
+        "4033048"
+      ],
+      "roof_height_ft": 23.75,
+      "roof_height_m": 7.24,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "NADINE FOOD CORP.",
+      "category": "Stoop Line Stand",
+      "address": "9910 ASTORIA BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 36,
+    "speciesBreakdown": {
+      "ash": 9,
+      "honeylocust": 6,
+      "littleleaf linden": 4,
+      "flowering dogwood": 3,
+      "pin oak": 3,
+      "Japanese zelkova": 3,
+      "northern red oak": 2,
+      "ginkgo": 1,
+      "sawtooth oak": 1,
+      "green ash": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "27 AVENUE: missing NYC Building Footprint roof height",
+    "27 AVENUE: missing PLUTO year built",
+    "99-07 ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "99-07 ASTORIA BOULEVARD: missing PLUTO year built",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.009428+00:00",
+  "queensTaxBlock": 1507,
+  "blockLabel": "Queens Block 1507 (KETCHAM STREET, JUDGE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "KETCHAM STREET",
+    "JUDGE STREET",
+    "PETTIT AVENUE",
+    "BRITTON AVENUE",
+    "BAXTER AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744244,
+    "latMax": 40.745588,
+    "lonMin": -73.883909,
+    "lonMax": -73.881702
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 47,
+    "streetTrees": 51,
+    "fireHydrants": 10,
+    "sewerCatchBasins": 25,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-12 JUDGE STREET",
+      "bbl": "4015070012",
+      "bins": [
+        "4037232",
+        "4520037"
+      ],
+      "roof_height_ft": 34.06,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 JUDGE STREET",
+      "bbl": "4015070014",
+      "bins": [
+        "4037233",
+        "4520038"
+      ],
+      "roof_height_ft": 34.42,
+      "roof_height_m": 10.49,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 JUDGE STREET",
+      "bbl": "4015070015",
+      "bins": [
+        "4037234",
+        "4471424"
+      ],
+      "roof_height_ft": 34.24,
+      "roof_height_m": 10.44,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 JUDGE STREET",
+      "bbl": "4015070017",
+      "bins": [
+        "4037235",
+        "4471425"
+      ],
+      "roof_height_ft": 30.49,
+      "roof_height_m": 9.29,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-24 JUDGE STREET",
+      "bbl": "4015070018",
+      "bins": [
+        "4037236"
+      ],
+      "roof_height_ft": 30.8,
+      "roof_height_m": 9.39,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 JUDGE STREET",
+      "bbl": "4015070019",
+      "bins": [
+        "4037237",
+        "4543946"
+      ],
+      "roof_height_ft": 29.51,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 JUDGE STREET",
+      "bbl": "4015070020",
+      "bins": [
+        "4037238",
+        "4543947"
+      ],
+      "roof_height_ft": 29.06,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 JUDGE STREET",
+      "bbl": "4015070021",
+      "bins": [
+        "4037239",
+        "4610015"
+      ],
+      "roof_height_ft": 31.19,
+      "roof_height_m": 9.51,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 JUDGE STREET",
+      "bbl": "4015070022",
+      "bins": [
+        "4037240",
+        "4471427"
+      ],
+      "roof_height_ft": 30.19,
+      "roof_height_m": 9.2,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-50 JUDGE STREET",
+      "bbl": "4015070049",
+      "bins": [
+        "4037252"
+      ],
+      "roof_height_ft": 31.82,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1977,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-54 JUDGE STREET",
+      "bbl": "4015070050",
+      "bins": [
+        "4037253"
+      ],
+      "roof_height_ft": 38.12,
+      "roof_height_m": 11.62,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-56 JUDGE STREET",
+      "bbl": "4015070051",
+      "bins": [
+        "4037254"
+      ],
+      "roof_height_ft": 35.16,
+      "roof_height_m": 10.72,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.75,
+      "year_built": 1924,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-58 JUDGE STREET",
+      "bbl": "4015077501",
+      "bins": [
+        "4037255"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 73.0,
+      "floors": 4.0,
+      "year_built": 1994,
+      "building_class": "RM",
+      "zoning": "R5",
+      "units_res": 9,
+      "units_total": 15,
+      "historic_district": null
+    },
+    {
+      "address": "41-72 JUDGE STREET",
+      "bbl": "4015070054",
+      "bins": [
+        "4037256"
+      ],
+      "roof_height_ft": 63.66,
+      "roof_height_m": 19.4,
+      "ground_elevation_ft": 71.0,
+      "floors": 6.0,
+      "year_built": 1941,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": null
+    },
+    {
+      "address": "42-09 KETCHAM STREET",
+      "bbl": "4015070036",
+      "bins": [
+        "4440722"
+      ],
+      "roof_height_ft": 35.25,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "42-11 KETCHAM STREET",
+      "bbl": "4015070034",
+      "bins": [
+        "4431445"
+      ],
+      "roof_height_ft": 35.12,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1989,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "42-15 KETCHAM STREET",
+      "bbl": "4015070032",
+      "bins": [
+        "4037248"
+      ],
+      "roof_height_ft": 33.23,
+      "roof_height_m": 10.13,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-17 KETCHAM STREET",
+      "bbl": "4015070030",
+      "bins": [
+        "4037247"
+      ],
+      "roof_height_ft": 33.72,
+      "roof_height_m": 10.28,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-19 KETCHAM STREET",
+      "bbl": "4015070029",
+      "bins": [
+        "4037246"
+      ],
+      "roof_height_ft": 34.45,
+      "roof_height_m": 10.5,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-21 KETCHAM STREET",
+      "bbl": "4015070028",
+      "bins": [
+        "4037245"
+      ],
+      "roof_height_ft": 35.87,
+      "roof_height_m": 10.93,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-41 KETCHAM STREET",
+      "bbl": "4015070078",
+      "bins": [
+        "4037271"
+      ],
+      "roof_height_ft": 30.98,
+      "roof_height_m": 9.44,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-43 KETCHAM STREET",
+      "bbl": "4015070077",
+      "bins": [
+        "4037270"
+      ],
+      "roof_height_ft": 28.97,
+      "roof_height_m": 8.83,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-45 KETCHAM STREET",
+      "bbl": "4015070076",
+      "bins": [
+        "4037269"
+      ],
+      "roof_height_ft": 27.24,
+      "roof_height_m": 8.3,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-47 KETCHAM STREET",
+      "bbl": "4015070075",
+      "bins": [
+        "4037268"
+      ],
+      "roof_height_ft": 27.75,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 74.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-51 KETCHAM STREET",
+      "bbl": "4015070074",
+      "bins": [
+        "4037267"
+      ],
+      "roof_height_ft": 35.53,
+      "roof_height_m": 10.83,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-53 KETCHAM STREET",
+      "bbl": "4015070073",
+      "bins": [
+        "4037266"
+      ],
+      "roof_height_ft": 38.02,
+      "roof_height_m": 11.59,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-57 KETCHAM STREET",
+      "bbl": "4015070072",
+      "bins": [
+        "4037265"
+      ],
+      "roof_height_ft": 26.31,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-59 KETCHAM STREET",
+      "bbl": "4015070071",
+      "bins": [
+        "4037264"
+      ],
+      "roof_height_ft": 27.35,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 1969,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-61 KETCHAM STREET",
+      "bbl": "4015070169",
+      "bins": [
+        "4533667"
+      ],
+      "roof_height_ft": 29.27,
+      "roof_height_m": 8.92,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-63 KETCHAM STREET",
+      "bbl": "4015070069",
+      "bins": [
+        "4037262"
+      ],
+      "roof_height_ft": 29.92,
+      "roof_height_m": 9.12,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-67 KETCHAM STREET",
+      "bbl": "4015070068",
+      "bins": [
+        "4618905"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 2019,
+      "building_class": "B9",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "81-06 BAXTER AVENUE",
+      "bbl": "4015077502",
+      "bins": [
+        "4540120"
+      ],
+      "roof_height_ft": 68.0,
+      "roof_height_m": 20.73,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 2009,
+      "building_class": "RM",
+      "zoning": "R7B",
+      "units_res": 21,
+      "units_total": 40,
+      "historic_district": null
+    },
+    {
+      "address": "81-14 BAXTER AVENUE",
+      "bbl": "4015070005",
+      "bins": [
+        "4037230"
+      ],
+      "roof_height_ft": 68.5,
+      "roof_height_m": 20.88,
+      "ground_elevation_ft": 67.0,
+      "floors": 6.0,
+      "year_built": 1963,
+      "building_class": "D4",
+      "zoning": "R7B",
+      "units_res": 51,
+      "units_total": 51,
+      "historic_district": null
+    },
+    {
+      "address": "81-20 BAXTER AVENUE",
+      "bbl": "4015070009",
+      "bins": [
+        "4037231"
+      ],
+      "roof_height_ft": 15.08,
+      "roof_height_m": 4.6,
+      "ground_elevation_ft": 68.0,
+      "floors": 1.0,
+      "year_built": 1920,
+      "building_class": "K1",
+      "zoning": "R7B",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "82-27 PETTIT AVENUE",
+      "bbl": "4015070027",
+      "bins": [
+        "4037244"
+      ],
+      "roof_height_ft": 32.16,
+      "roof_height_m": 9.8,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1994,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "82-29 PETTIT AVENUE",
+      "bbl": "4015070026",
+      "bins": [
+        "4037243"
+      ],
+      "roof_height_ft": 35.7,
+      "roof_height_m": 10.88,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "82-33 PETTIT AVENUE",
+      "bbl": "4015070025",
+      "bins": [
+        "4037242"
+      ],
+      "roof_height_ft": 36.06,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "82-35 PETTIT AVENUE",
+      "bbl": "4015070023",
+      "bins": [
+        "4037241"
+      ],
+      "roof_height_ft": 35.75,
+      "roof_height_m": 10.9,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 2016,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-36 PETTIT AVENUE",
+      "bbl": "4015070044",
+      "bins": [
+        "4037249"
+      ],
+      "roof_height_ft": 36.19,
+      "roof_height_m": 11.03,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "82-38 PETTIT AVENUE",
+      "bbl": "4015070045",
+      "bins": [
+        "4037250",
+        "4543948"
+      ],
+      "roof_height_ft": 33.34,
+      "roof_height_m": 10.16,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-42 PETTIT AVENUE",
+      "bbl": "4015070046",
+      "bins": [
+        "4037251"
+      ],
+      "roof_height_ft": 30.17,
+      "roof_height_m": 9.2,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1977,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "82-44 PETTIT AVENUE",
+      "bbl": "4015070147",
+      "bins": [
+        "4037272"
+      ],
+      "roof_height_ft": 31.73,
+      "roof_height_m": 9.67,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "82-46 PETTIT AVENUE",
+      "bbl": "4015070148",
+      "bins": [
+        "4037273"
+      ],
+      "roof_height_ft": 32.9,
+      "roof_height_m": 10.03,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "83-27 BRITTON AVENUE",
+      "bbl": "4015070067",
+      "bins": [
+        "4037260"
+      ],
+      "roof_height_ft": 30.68,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-29 BRITTON AVENUE",
+      "bbl": "4015070066",
+      "bins": [
+        "4037259"
+      ],
+      "roof_height_ft": 30.55,
+      "roof_height_m": 9.31,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-33 BRITTON AVENUE",
+      "bbl": "4015070065",
+      "bins": [
+        "4037258",
+        "4543950"
+      ],
+      "roof_height_ft": 28.28,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-35 BRITTON AVENUE",
+      "bbl": "4015070064",
+      "bins": [
+        "4037257",
+        "4471428"
+      ],
+      "roof_height_ft": 26.34,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "ILDA'S PLACE II",
+      "address": "81-22 BAXTER AVENUE",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "MG WELLNESS & NUTRITION (HERBALIFE)",
+      "address": "41-08 JUDGE STREET",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "METRO BUILDING COMPLIANCE INC.",
+      "category": "Home Improvement Contractor",
+      "address": "4243 KETCHAM ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 51,
+    "speciesBreakdown": {
+      "ginkgo": 9,
+      "Callery pear": 7,
+      "London planetree": 7,
+      "Unknown": 6,
+      "littleleaf linden": 3,
+      "Japanese zelkova": 2,
+      "cherry": 2,
+      "pin oak": 2,
+      "Sophora": 2,
+      "Norway maple": 2
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

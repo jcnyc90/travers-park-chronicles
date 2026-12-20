@@ -1,0 +1,48 @@
+# Queens Block 1500 (BROADWAY)
+
+- **Queens Tax Block:** `1500`
+- **Episode 1 Corridor:** No (Episode 2+ Expansion)
+- **Primary Streets:** BROADWAY
+- **Historic District (`63 RCNY Chapter 8`):** No
+- **Civic Districts:** City Council 25 | Community Board 404
+- **Streetscape Counts:** 1 street trees · 0 fire hydrants · 0 sewer catch basins · 0 matched parking signs
+
+## Buildings & Tax Lots
+
+| Address | BIN(s) | Roof Height | Floors | Year Built | Class / Zoning |
+| --- | --- | --- | --- | --- | --- |
+| 78-00 BROADWAY | — | Missing | 5.0 | 1994 | G1 / R7A |
+| 79-01 BROADWAY | 4437132, 4539651, 4539653, 4539654, 4540004, 4543850, 4543851, 4543852 | 154.09 ft (46.97 m) | 11.0 | 1949 | I1 / R7B |
+
+## Public & Cultural Facilities
+
+- **ELMHURST PARTIAL HOSPITALIZATION PROGRAM** (OUTPATIENT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CENTER - HBCI** (EMERGENCY/CRISIS MENTAL HEALTH) — 79-01 BROADWAY
+- **LIAISON & CONSULTATION UNIT** (SUPPORT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL MENTAL HEALTH CLINIC** (OUTPATIENT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CENTER INPATIENT SERVICES** (INPATIENT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL PRISON WARD (EHPW)** (CORRECTIONAL FACILITY) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CNTER/EMS 46** (EMERGENCY MEDICAL STATION) — 79-01 BROADWAY
+- **SHETU INC** (CITY COUNCIL AWARDS) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CENTER (HHC) OTP** (OPIOID OUTPATIENT TREATMENT) — 79-01 BROADWAY
+- **OUTDOOR PARKING** (OUTDOOR PARKING) — 78-00 BROADWAY
+- **ONTRACKNY AT ELMHURST** (SUPPORT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CENTER** (HOSPITAL) — 79-01 BROADWAY
+- **CHILD & ADOLESCENT PARTIAL HOSPITAL** (OUTPATIENT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CNTER/EMS 46** (AMBULANCE STATION) — 79-01 BROADWAY
+- **NYC H+H CORP (ELMHURST) C22791GG-1-2 SUICIDE PREVENTION PROG** (SUPPORT MENTAL HEALTH) — 79-01 BROADWAY
+- **CSS PSYCHOSOCIAL CLUB** (SUPPORT MENTAL HEALTH) — 79-01 BROADWAY
+- **ELMHURST HOSPITAL CENTER - CPEP** (EMERGENCY/CRISIS MENTAL HEALTH) — 79-01 BROADWAY
+- **BROADWAY DIALYSIS CENTER** (DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC) — 79-01 BROADWAY
+
+## Street Trees & Infrastructure
+
+- **Trees (1):** Callery pear (1)
+- **Fire Hydrants:** 0
+- **Sewer Catch Basins:** 0
+
+## Missing Evidence (Do Not Guess)
+
+- 78-00 BROADWAY: missing NYC Building Footprint roof height
+- No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.
+- No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos.

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.360454+00:00",
+  "queensTaxBlock": 1253,
+  "blockLabel": "Queens Block 1253 (NORTHERN BOULEVARD, 81 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "NORTHERN BOULEVARD",
+    "81 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754339,
+    "latMax": 40.755135,
+    "lonMin": -73.886714,
+    "lonMax": -73.886571
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 6,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "33-16 81 STREET",
+      "bbl": "4012530011",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1925,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 114,
+      "units_total": 114,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "80-04 NORTHERN BOULEVARD",
+      "bbl": "4012530001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 6,
+    "speciesBreakdown": {
+      "Callery pear": 5,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "33-16 81 STREET: missing NYC Building Footprint roof height",
+    "80-04 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

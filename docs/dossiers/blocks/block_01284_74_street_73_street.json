@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.858071+00:00",
+  "queensTaxBlock": 1284,
+  "blockLabel": "Queens Block 1284 (74 STREET, 73 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "74 STREET",
+    "73 STREET",
+    "37 AVENUE",
+    "ROOSEVELT AVENUE",
+    "37 ROAD",
+    "BROADWAY"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746988,
+    "latMax": 40.748759,
+    "lonMin": -73.89242,
+    "lonMax": -73.89168
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 22,
+    "streetTrees": 56,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 19,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 26,
+    "licensedBusinesses": 43,
+    "parkingSignRecords": 139
+  },
+  "buildings": [
+    {
+      "address": "37-06 74 STREET",
+      "bbl": "4012840041",
+      "bins": [
+        "4029798"
+      ],
+      "roof_height_ft": 16.86,
+      "roof_height_m": 5.14,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1940,
+      "building_class": "K1",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-10 74 STREET",
+      "bbl": "4012840043",
+      "bins": [
+        "4029799"
+      ],
+      "roof_height_ft": 30.17,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1988,
+      "building_class": "S2",
+      "zoning": "C4-3",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-11 73 STREET",
+      "bbl": "4012840029",
+      "bins": [
+        "4029795"
+      ],
+      "roof_height_ft": 56.33,
+      "roof_height_m": 17.17,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 2001,
+      "building_class": "C7",
+      "zoning": "C4-3",
+      "units_res": 7,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "37-12 74 STREET",
+      "bbl": "4012840044",
+      "bins": [
+        "4029800"
+      ],
+      "roof_height_ft": 31.54,
+      "roof_height_m": 9.61,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1988,
+      "building_class": "S3",
+      "zoning": "C4-3",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "37-14 74 STREET",
+      "bbl": "4012840045",
+      "bins": [
+        "4029801"
+      ],
+      "roof_height_ft": 25.31,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-15 73 STREET",
+      "bbl": "4012847502",
+      "bins": [
+        "4518723"
+      ],
+      "roof_height_ft": 56.0,
+      "roof_height_m": 17.07,
+      "ground_elevation_ft": 65.0,
+      "floors": 5.0,
+      "year_built": 2005,
+      "building_class": "RM",
+      "zoning": "C4-3",
+      "units_res": 9,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "37-18 74 STREET",
+      "bbl": "4012840047",
+      "bins": [
+        "4029802"
+      ],
+      "roof_height_ft": 31.07,
+      "roof_height_m": 9.47,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-19 73 STREET",
+      "bbl": "4012840025",
+      "bins": [
+        "4029793"
+      ],
+      "roof_height_ft": 29.16,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 2012,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-22 74 STREET",
+      "bbl": "4012840048",
+      "bins": [
+        "4029803"
+      ],
+      "roof_height_ft": 52.98,
+      "roof_height_m": 16.15,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "37-26 74 STREET",
+      "bbl": "4012840049",
+      "bins": [
+        "4545778"
+      ],
+      "roof_height_ft": 29.7,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1994,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "37-30 74 STREET",
+      "bbl": "4012840051",
+      "bins": [
+        "4029805"
+      ],
+      "roof_height_ft": 65.5,
+      "roof_height_m": 19.96,
+      "ground_elevation_ft": 62.0,
+      "floors": 6.0,
+      "year_built": 1929,
+      "building_class": "D7",
+      "zoning": "C4-3",
+      "units_res": 35,
+      "units_total": 38,
+      "historic_district": null
+    },
+    {
+      "address": "37-31 73 STREET",
+      "bbl": "4012840015",
+      "bins": [
+        "4029792"
+      ],
+      "roof_height_ft": 79.73,
+      "roof_height_m": 24.3,
+      "ground_elevation_ft": 63.0,
+      "floors": 9.0,
+      "year_built": 1962,
+      "building_class": "D4",
+      "zoning": "C4-3",
+      "units_res": 159,
+      "units_total": 159,
+      "historic_district": null
+    },
+    {
+      "address": "37-38 74 STREET",
+      "bbl": "4012840055",
+      "bins": [
+        "4029806"
+      ],
+      "roof_height_ft": 17.5,
+      "roof_height_m": 5.33,
+      "ground_elevation_ft": 62.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "K1",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "37-50 74 STREET",
+      "bbl": "4012840061",
+      "bins": [
+        "4029807"
+      ],
+      "roof_height_ft": 16.86,
+      "roof_height_m": 5.14,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1951,
+      "building_class": "K1",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "37-55 73 STREET",
+      "bbl": "4012840007",
+      "bins": [
+        "4029791"
+      ],
+      "roof_height_ft": 34.7,
+      "roof_height_m": 10.58,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1939,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 14,
+      "historic_district": null
+    },
+    {
+      "address": "37-66 74 STREET",
+      "bbl": "4012840069",
+      "bins": [
+        "4029809"
+      ],
+      "roof_height_ft": 24.29,
+      "roof_height_m": 7.4,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "37-68 74 STREET",
+      "bbl": "4012840070",
+      "bins": [
+        "4029810"
+      ],
+      "roof_height_ft": 24.42,
+      "roof_height_m": 7.44,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "73-12 37 AVENUE",
+      "bbl": "4012847501",
+      "bins": [
+        "4029796"
+      ],
+      "roof_height_ft": 16.0,
+      "roof_height_m": 4.88,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "RK",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "73-15 BROADWAY",
+      "bbl": "4012840004",
+      "bins": [
+        "4029790"
+      ],
+      "roof_height_ft": 24.44,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "73-19 37 ROAD",
+      "bbl": "4012840065",
+      "bins": [
+        "4029808",
+        "4447505"
+      ],
+      "roof_height_ft": 39.8,
+      "roof_height_m": 12.13,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 3,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "73-19 ROOSEVELT AVENUE",
+      "bbl": "4012840071",
+      "bins": [
+        "4029811"
+      ],
+      "roof_height_ft": 13.61,
+      "roof_height_m": 4.15,
+      "ground_elevation_ft": 67.0,
+      "floors": 1.0,
+      "year_built": 1938,
+      "building_class": "K1",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "73-20 37 AVENUE",
+      "bbl": "4012840038",
+      "bins": [
+        "4029797"
+      ],
+      "roof_height_ft": 18.22,
+      "roof_height_m": 5.55,
+      "ground_elevation_ft": 64.0,
+      "floors": 1.0,
+      "year_built": 1969,
+      "building_class": "K7",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "DIVERSITY PLAZA",
+      "type": "PEDESTRIAN PLAZA",
+      "address": ""
+    },
+    {
+      "name": "HUNGER FREE AMERICA INC",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "37-06 74 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "PREMIUM SWEETS OF NEW YORK, INC.",
+      "address": "37-14 73 STREET",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "KABAB KING",
+      "address": "73-01 37 ROAD",
+      "cuisine": "Pakistani",
+      "grade": null
+    },
+    {
+      "name": "ITTADI GARDEN & GRILL",
+      "address": "73-07 37 ROAD",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "ROMEO'S",
+      "address": "74-27 37 AVENUE",
+      "cuisine": "Italian",
+      "grade": "A"
+    },
+    {
+      "name": "PHAYUL 2",
+      "address": "37-59 74 STREET",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "B"
+    },
+    {
+      "name": "MERIT KABAB & SWEETS",
+      "address": "37-03 74 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "MAHARAJA QUALITY SWEETS",
+      "address": "73-10 37 AVENUE",
+      "cuisine": "Indian",
+      "grade": "B"
+    },
+    {
+      "name": "HIMALAYAN RESTAURANT & BAR",
+      "address": "74-14 37 AVENUE",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "SHANAI RESTAURANT & PARTY HALL",
+      "address": "37-43 74 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "PREMIUM SWEETS & RESTAURANT",
+      "address": "37-14 73 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "ABDULLAH SWEETS & RESTAURANT",
+      "address": "73-06 37 AVENUE",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "FRESH BAKERY & SWEETS",
+      "address": "37-15 73 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "RAINBOW BAKERY & ICE CREAM",
+      "address": "73-18 BROADWAY",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "ALADDIN RESTAURANT",
+      "address": "37-08 73 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": "P"
+    },
+    {
+      "name": "CHEF'S MAHAL",
+      "address": "37-19 73 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "NABANNO",
+      "address": "37-22 73 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "RAJDHANI RESTAURANT & SWEET",
+      "address": "74-16 37 AVENUE",
+      "cuisine": "Bangladeshi",
+      "grade": "A"
+    },
+    {
+      "name": "PHAYUL",
+      "address": "37-65 74 STREET",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": "N"
+    },
+    {
+      "name": "ADDA KITCHEN",
+      "address": "37-11 73 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": "N"
+    },
+    {
+      "name": "SAGAR CHINESE",
+      "address": "74-19 37 AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    },
+    {
+      "name": "MOONLITE GRILL & CHICKEN",
+      "address": "73-15 BROADWAY",
+      "cuisine": "Middle Eastern",
+      "grade": null
+    },
+    {
+      "name": "MERIT KABAB",
+      "address": "37-67 74 STREET",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "NAMASTE TASI DELEK",
+      "address": "37-66 74 STREET",
+      "cuisine": "Indian",
+      "grade": null
+    },
+    {
+      "name": "BABY CAFE",
+      "address": "74-23 37 AVENUE",
+      "cuisine": "Bangladeshi",
+      "grade": null
+    },
+    {
+      "name": "NAGATASTIC INC",
+      "address": "37-65 74 STREET",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "READY PENNY INN",
+      "address": "37-07 73 STREET",
+      "cuisine": "American",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "RATNA & SONS INC.",
+      "category": "Stoop Line Stand",
+      "address": "3766 74TH ST"
+    },
+    {
+      "name": "ITTADI BAZAAR LLC",
+      "category": "Stoop Line Stand",
+      "address": "7307 37 ROAD"
+    },
+    {
+      "name": "JIGME & PHUNTSOK OF NYC, INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "7305 37 ROAD"
+    },
+    {
+      "name": "JIGME & PHUNTSOK OF NYC, INC.",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7305 37 ROAD"
+    },
+    {
+      "name": "MASSIVE WIRELESS, INC.",
+      "category": "Electronics",
+      "address": "3751 73RD ST"
+    },
+    {
+      "name": "BANGLA MOBILE INC",
+      "category": "Electronics",
+      "address": "7305 37TH RD"
+    },
+    {
+      "name": "KHI USA CORP",
+      "category": "Secondhand Dealer - General",
+      "address": "7317 37TH RD"
+    },
+    {
+      "name": "MOBILE BUZZ WIRELESS LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "7321 37TH RD"
+    },
+    {
+      "name": "OMAR JEWELERS USA INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "7313 37TH RD"
+    },
+    {
+      "name": "DESI MOBILE",
+      "category": "Electronics",
+      "address": "3715 73 STREET"
+    },
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "3742 74TH ST"
+    },
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Electronics",
+      "address": "3742 74TH ST"
+    },
+    {
+      "name": "Namaste Wireless Inc.",
+      "category": "Electronics",
+      "address": "3768 74TH ST"
+    },
+    {
+      "name": "Namaste Wireless Inc.",
+      "category": "Secondhand Dealer - General",
+      "address": "3768 74TH ST"
+    },
+    {
+      "name": "GOLDEN BURMA MOBILE INC",
+      "category": "Secondhand Dealer - General",
+      "address": "73-17 BROADWAY"
+    },
+    {
+      "name": "KALAM JEWELERS INC",
+      "category": "Secondhand Dealer - General",
+      "address": "3750 74TH ST"
+    },
+    {
+      "name": "UNITED GROUP HOLDING CORP",
+      "category": "Secondhand Dealer - General",
+      "address": "3754 74TH ST"
+    },
+    {
+      "name": "MAHARAJA FOOD, INC.",
+      "category": "Stoop Line Stand",
+      "address": "7310 37TH AVE"
+    },
+    {
+      "name": "A&P LOTTERY STORE INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "7302 37TH AVE"
+    },
+    {
+      "name": "A&P LOTTERY STORE INC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7302 37TH AVE"
+    },
+    {
+      "name": "A&P LOTTERY STORE INC",
+      "category": "Stoop Line Stand",
+      "address": "7302 37TH AVE"
+    },
+    {
+      "name": "A&P LOTTERY STORE INC",
+      "category": "Stoop Line Stand",
+      "address": "7302 37TH AVE"
+    },
+    {
+      "name": "CASH FOR ELECTRONICS INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "7321 BROADWAY"
+    },
+    {
+      "name": "TIBET MOBILE, INC.",
+      "category": "Electronics",
+      "address": "7321 BROADWAY"
+    },
+    {
+      "name": "CASH FOR ELECTRONICS INC.",
+      "category": "Electronics",
+      "address": "7321 BROADWAY"
+    },
+    {
+      "name": "MD RAFIQUL ISLAM",
+      "category": "Newsstand",
+      "address": "73 STREET"
+    },
+    {
+      "name": "Premium Supermarket",
+      "category": "Stoop Line Stand",
+      "address": "7418 37TH AVE"
+    },
+    {
+      "name": "Z SKILL INTERCHANGE INC.",
+      "category": "Employment Agency",
+      "address": "3711 74TH ST"
+    },
+    {
+      "name": "JALARAM NEWSSTAND LLC",
+      "category": "Newsstand",
+      "address": "37 AVENUE"
+    },
+    {
+      "name": "JALARAM NEWSSTAND LLC",
+      "category": "Tobacco Retail Dealer",
+      "address": "37 AVENUE"
+    },
+    {
+      "name": "AMBA JEWELERS",
+      "category": "Secondhand Dealer - General",
+      "address": "3713 74 STREET"
+    },
+    {
+      "name": "PINEAPPLE WIRELESS INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "7316A ROOSEVELT AVE"
+    },
+    {
+      "name": "CONNECTIONS EVERYWHERE INC",
+      "category": "Secondhand Dealer - General",
+      "address": "3711 74 STREET"
+    },
+    {
+      "name": "JALARAM NEWSSTAND LLC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "37 AVENUE"
+    },
+    {
+      "name": "Kundan Jewelers",
+      "category": "Secondhand Dealer - General",
+      "address": "3725 74TH ST"
+    },
+    {
+      "name": "MONDOL, RASHIDA",
+      "category": "Newsstand",
+      "address": "37 ROAD"
+    },
+    {
+      "name": "NEW YORK GOLD CO.",
+      "category": "Secondhand Dealer - General",
+      "address": "3719 74 STREET"
+    },
+    {
+      "name": "MOLLIKA ELECTRONICS INC",
+      "category": "Secondhand Dealer - General",
+      "address": "3759 74TH ST"
+    },
+    {
+      "name": "Queens Diamond and Jewelry",
+      "category": "Secondhand Dealer - General",
+      "address": "3719 74TH ST"
+    },
+    {
+      "name": "KHAAMAR BAARI INC",
+      "category": "Stoop Line Stand",
+      "address": "3716 73RD ST"
+    },
+    {
+      "name": "PHONE REPAIR & ACCESSORIES LLC",
+      "category": "Electronics",
+      "address": "3769 74TH ST"
+    },
+    {
+      "name": "PHONE REPAIR & ACCESSORIES LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "3769 74TH ST"
+    },
+    {
+      "name": "BEDI JEWELERS, INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "3723 74TH ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 56,
+    "speciesBreakdown": {
+      "honeylocust": 33,
+      "Callery pear": 6,
+      "crimson king maple": 4,
+      "Unknown": 3,
+      "Norway maple": 2,
+      "Sophora": 2,
+      "European hornbeam": 2,
+      "Japanese zelkova": 1,
+      "bald cypress": 1,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 20,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 7,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <-> (SUPERSEDES SP-859C) (SUPERSEDED BY PS-121B)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM --> (SUPERSEDES SP-375CA)": 5,
+    "2 HMP 9AM-10PM EXCEPT SUNDAY <-> (SUPERSEDES R7-181RB & PS-31C)": 5,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 4,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 4,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 4
+  },
+  "missingEvidence": []
+}

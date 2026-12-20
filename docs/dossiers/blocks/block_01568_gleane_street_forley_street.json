@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.615522+00:00",
+  "queensTaxBlock": 1568,
+  "blockLabel": "Queens Block 1568 (GLEANE STREET, FORLEY STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "GLEANE STREET",
+    "FORLEY STREET",
+    "LAMONT AVENUE",
+    "WHITNEY AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744299,
+    "latMax": 40.745256,
+    "lonMin": -73.876042,
+    "lonMax": -73.874083
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 46,
+    "streetTrees": 48,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "42-01 GLEANE STREET",
+      "bbl": "4015680001",
+      "bins": [
+        "4039211"
+      ],
+      "roof_height_ft": 28.31,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 56.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-02 WHITNEY AVENUE",
+      "bbl": "4015680108",
+      "bins": [
+        "4039253"
+      ],
+      "roof_height_ft": 29.23,
+      "roof_height_m": 8.91,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-03 GLEANE STREET",
+      "bbl": "4015680075",
+      "bins": [
+        "4039252"
+      ],
+      "roof_height_ft": 30.15,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-04 FORLEY STREET",
+      "bbl": "4015680009",
+      "bins": [
+        "4039214"
+      ],
+      "roof_height_ft": 28.74,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-05 GLEANE STREET",
+      "bbl": "4015680074",
+      "bins": [
+        "4039251"
+      ],
+      "roof_height_ft": 30.43,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-06 FORLEY STREET",
+      "bbl": "4015680010",
+      "bins": [
+        "4039215"
+      ],
+      "roof_height_ft": 28.9,
+      "roof_height_m": 8.81,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-07 GLEANE STREET",
+      "bbl": "4015680073",
+      "bins": [
+        "4039250"
+      ],
+      "roof_height_ft": 28.0,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-08 FORLEY STREET",
+      "bbl": "4015680011",
+      "bins": [
+        "4039216"
+      ],
+      "roof_height_ft": 28.16,
+      "roof_height_m": 8.58,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-09 GLEANE STREET",
+      "bbl": "4015680172",
+      "bins": [
+        "4039254"
+      ],
+      "roof_height_ft": 29.15,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-11 GLEANE STREET",
+      "bbl": "4015680072",
+      "bins": [
+        "4039249"
+      ],
+      "roof_height_ft": 30.48,
+      "roof_height_m": 9.29,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1966,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-12 FORLEY STREET",
+      "bbl": "4015680012",
+      "bins": [
+        "4039217"
+      ],
+      "roof_height_ft": 29.69,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1974,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-14 FORLEY STREET",
+      "bbl": "4015680014",
+      "bins": [
+        "4039218"
+      ],
+      "roof_height_ft": 29.98,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-15 GLEANE STREET",
+      "bbl": "4015680070",
+      "bins": [
+        "4039248"
+      ],
+      "roof_height_ft": 29.64,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1966,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-17 GLEANE STREET",
+      "bbl": "4015680069",
+      "bins": [
+        "4039247"
+      ],
+      "roof_height_ft": 29.64,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-18 FORLEY STREET",
+      "bbl": "4015680015",
+      "bins": [
+        "4039219",
+        "4520089"
+      ],
+      "roof_height_ft": 30.47,
+      "roof_height_m": 9.29,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-19 GLEANE STREET",
+      "bbl": "4015680068",
+      "bins": [
+        "4039246"
+      ],
+      "roof_height_ft": 29.71,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1966,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "42-20 FORLEY STREET",
+      "bbl": "4015680017",
+      "bins": [
+        "4039220"
+      ],
+      "roof_height_ft": 30.33,
+      "roof_height_m": 9.24,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-21 GLEANE STREET",
+      "bbl": "4015680067",
+      "bins": [
+        "4039245",
+        "4471699"
+      ],
+      "roof_height_ft": 28.89,
+      "roof_height_m": 8.81,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-22 FORLEY STREET",
+      "bbl": "4015680018",
+      "bins": [
+        "4039221",
+        "4471694"
+      ],
+      "roof_height_ft": 35.11,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-23 GLEANE STREET",
+      "bbl": "4015680065",
+      "bins": [
+        "4039244",
+        "4555838"
+      ],
+      "roof_height_ft": 29.9,
+      "roof_height_m": 9.11,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-27 GLEANE STREET",
+      "bbl": "4015680064",
+      "bins": [
+        "4039243"
+      ],
+      "roof_height_ft": 29.16,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-28 FORLEY STREET",
+      "bbl": "4015680021",
+      "bins": [
+        "4039222",
+        "4471695"
+      ],
+      "roof_height_ft": 34.06,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-29 GLEANE STREET",
+      "bbl": "4015680063",
+      "bins": [
+        "4039242"
+      ],
+      "roof_height_ft": 28.99,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-30 FORLEY STREET",
+      "bbl": "4015680023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-31 GLEANE STREET",
+      "bbl": "4015680061",
+      "bins": [
+        "4039241"
+      ],
+      "roof_height_ft": 28.72,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-33 GLEANE STREET",
+      "bbl": "4015680060",
+      "bins": [
+        "4039240"
+      ],
+      "roof_height_ft": 29.12,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-34 FORLEY STREET",
+      "bbl": "4015680024",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2019,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-35 GLEANE STREET",
+      "bbl": "4015680058",
+      "bins": [
+        "4039239"
+      ],
+      "roof_height_ft": 28.74,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1969,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "42-36 FORLEY STREET",
+      "bbl": "4015680025",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2016,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-37 GLEANE STREET",
+      "bbl": "4015680057",
+      "bins": [
+        "4039238"
+      ],
+      "roof_height_ft": 29.87,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 56.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-38 FORLEY STREET",
+      "bbl": "4015680027",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2016,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-39 GLEANE STREET",
+      "bbl": "4015680056",
+      "bins": [
+        "4039237"
+      ],
+      "roof_height_ft": 28.74,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1968,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-40 FORLEY STREET",
+      "bbl": "4015680029",
+      "bins": [
+        "4535487",
+        "4555808"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-41 GLEANE STREET",
+      "bbl": "4015680055",
+      "bins": [
+        "4039236",
+        "4555830"
+      ],
+      "roof_height_ft": 24.96,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-42 FORLEY STREET",
+      "bbl": "4015680031",
+      "bins": [
+        "4535488"
+      ],
+      "roof_height_ft": 29.95,
+      "roof_height_m": 9.13,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-43 GLEANE STREET",
+      "bbl": "4015680053",
+      "bins": [
+        "4039235",
+        "4471698"
+      ],
+      "roof_height_ft": 28.65,
+      "roof_height_m": 8.73,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-44 FORLEY STREET",
+      "bbl": "4015680032",
+      "bins": [
+        "4535489"
+      ],
+      "roof_height_ft": 31.0,
+      "roof_height_m": 9.45,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 2002,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-47 GLEANE STREET",
+      "bbl": "4015680051",
+      "bins": [
+        "4039234"
+      ],
+      "roof_height_ft": 30.22,
+      "roof_height_m": 9.21,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-48 FORLEY STREET",
+      "bbl": "4015680033",
+      "bins": [
+        "4039228",
+        "4555812"
+      ],
+      "roof_height_ft": 31.96,
+      "roof_height_m": 9.74,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-49 GLEANE STREET",
+      "bbl": "4015680050",
+      "bins": [
+        "4039233"
+      ],
+      "roof_height_ft": 31.81,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-50 FORLEY STREET",
+      "bbl": "4015680035",
+      "bins": [
+        "4039229",
+        "4471697"
+      ],
+      "roof_height_ft": 30.51,
+      "roof_height_m": 9.3,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "89-36 WHITNEY AVENUE",
+      "bbl": "4015680005",
+      "bins": [
+        "4039212"
+      ],
+      "roof_height_ft": 27.93,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-38 WHITNEY AVENUE",
+      "bbl": "4015680007",
+      "bins": [
+        "4039213"
+      ],
+      "roof_height_ft": 26.91,
+      "roof_height_m": 8.2,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "91-31 LAMONT AVENUE",
+      "bbl": "4015680040",
+      "bins": [
+        "4039232"
+      ],
+      "roof_height_ft": 65.23,
+      "roof_height_m": 19.88,
+      "ground_elevation_ft": 56.0,
+      "floors": 6.0,
+      "year_built": 1961,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 83,
+      "units_total": 83,
+      "historic_district": null
+    },
+    {
+      "address": "91-41 LAMONT AVENUE",
+      "bbl": "4015680038",
+      "bins": [
+        "4039231",
+        "4555820"
+      ],
+      "roof_height_ft": 33.62,
+      "roof_height_m": 10.25,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R7B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "91-43 LAMONT AVENUE",
+      "bbl": "4015680037",
+      "bins": [
+        "4039230",
+        "4555816"
+      ],
+      "roof_height_ft": 34.45,
+      "roof_height_m": 10.5,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R7B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 48,
+    "speciesBreakdown": {
+      "ginkgo": 13,
+      "green ash": 12,
+      "honeylocust": 6,
+      "Callery pear": 5,
+      "red maple": 3,
+      "serviceberry": 3,
+      "crimson king maple": 2,
+      "Unknown": 2,
+      "maple": 1,
+      "Japanese zelkova": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "42-30 FORLEY STREET: missing NYC Building Footprint roof height",
+    "42-34 FORLEY STREET: missing NYC Building Footprint roof height",
+    "42-36 FORLEY STREET: missing NYC Building Footprint roof height",
+    "42-38 FORLEY STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

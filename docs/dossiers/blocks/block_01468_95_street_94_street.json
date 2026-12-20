@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.320069+00:00",
+  "queensTaxBlock": 1468,
+  "blockLabel": "Queens Block 1468 (95 STREET, 94 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "95 STREET",
+    "94 STREET",
+    "37 AVENUE",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751179,
+    "latMax": 40.752771,
+    "lonMin": -73.873162,
+    "lonMax": -73.872591
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 19,
+    "streetTrees": 39,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 5,
+    "licensedBusinesses": 7,
+    "parkingSignRecords": 60
+  },
+  "buildings": [
+    {
+      "address": "35-15 94 STREET",
+      "bbl": "4014680071",
+      "bins": [
+        "4036180"
+      ],
+      "roof_height_ft": 56.57,
+      "roof_height_m": 17.24,
+      "ground_elevation_ft": 73.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-18 95 STREET",
+      "bbl": "4014680014",
+      "bins": [
+        "4036163"
+      ],
+      "roof_height_ft": 54.91,
+      "roof_height_m": 16.74,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-21 94 STREET",
+      "bbl": "4014680068",
+      "bins": [
+        "4036179"
+      ],
+      "roof_height_ft": 58.22,
+      "roof_height_m": 17.75,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-24 95 STREET",
+      "bbl": "4014680017",
+      "bins": [
+        "4036164"
+      ],
+      "roof_height_ft": 54.89,
+      "roof_height_m": 16.73,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-25 94 STREET",
+      "bbl": "4014680065",
+      "bins": [
+        "4036178"
+      ],
+      "roof_height_ft": 57.67,
+      "roof_height_m": 17.58,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-28 95 STREET",
+      "bbl": "4014680020",
+      "bins": [
+        "4036165"
+      ],
+      "roof_height_ft": 54.85,
+      "roof_height_m": 16.72,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-31 94 STREET",
+      "bbl": "4014680063",
+      "bins": [
+        "4036177"
+      ],
+      "roof_height_ft": 57.08,
+      "roof_height_m": 17.4,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-34 95 STREET",
+      "bbl": "4014680023",
+      "bins": [
+        "4036166"
+      ],
+      "roof_height_ft": 55.28,
+      "roof_height_m": 16.85,
+      "ground_elevation_ft": 71.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-35 94 STREET",
+      "bbl": "4014680060",
+      "bins": [
+        "4036176"
+      ],
+      "roof_height_ft": 57.65,
+      "roof_height_m": 17.57,
+      "ground_elevation_ft": 72.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-38 95 STREET",
+      "bbl": "4014680025",
+      "bins": [
+        "4036167"
+      ],
+      "roof_height_ft": 54.4,
+      "roof_height_m": 16.58,
+      "ground_elevation_ft": 71.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-41 94 STREET",
+      "bbl": "4014680058",
+      "bins": [
+        "4036175"
+      ],
+      "roof_height_ft": 58.14,
+      "roof_height_m": 17.72,
+      "ground_elevation_ft": 71.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-44 95 STREET",
+      "bbl": "4014680028",
+      "bins": [
+        "4036168"
+      ],
+      "roof_height_ft": 53.79,
+      "roof_height_m": 16.4,
+      "ground_elevation_ft": 71.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-45 94 STREET",
+      "bbl": "4014680055",
+      "bins": [
+        "4036174"
+      ],
+      "roof_height_ft": 57.65,
+      "roof_height_m": 17.57,
+      "ground_elevation_ft": 71.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-48 95 STREET",
+      "bbl": "4014680030",
+      "bins": [
+        "4036169"
+      ],
+      "roof_height_ft": 54.42,
+      "roof_height_m": 16.59,
+      "ground_elevation_ft": 70.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "35-51 94 STREET",
+      "bbl": "4014680052",
+      "bins": [
+        "4036173"
+      ],
+      "roof_height_ft": 56.12,
+      "roof_height_m": 17.11,
+      "ground_elevation_ft": 73.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 35,
+      "units_total": 35,
+      "historic_district": null
+    },
+    {
+      "address": "35-54 95 STREET",
+      "bbl": "4014680033",
+      "bins": [
+        "4036170"
+      ],
+      "roof_height_ft": 54.4,
+      "roof_height_m": 16.58,
+      "ground_elevation_ft": 70.0,
+      "floors": 5.0,
+      "year_built": 1928,
+      "building_class": "C1",
+      "zoning": "R6A",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "94-01 37 AVENUE",
+      "bbl": "4014680049",
+      "bins": [
+        "4036172"
+      ],
+      "roof_height_ft": 14.46,
+      "roof_height_m": 4.41,
+      "ground_elevation_ft": 71.0,
+      "floors": 1.0,
+      "year_built": 1940,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "94-02 35 AVENUE",
+      "bbl": "4014680001",
+      "bins": [
+        "4036162",
+        "4449512"
+      ],
+      "roof_height_ft": 64.84,
+      "roof_height_m": 19.76,
+      "ground_elevation_ft": 75.0,
+      "floors": 6.0,
+      "year_built": 1934,
+      "building_class": "D1",
+      "zoning": "R6A",
+      "units_res": 144,
+      "units_total": 144,
+      "historic_district": null
+    },
+    {
+      "address": "94-11 37 AVENUE",
+      "bbl": "4014680036",
+      "bins": [
+        "4036171"
+      ],
+      "roof_height_ft": 14.92,
+      "roof_height_m": 4.55,
+      "ground_elevation_ft": 71.0,
+      "floors": 1.0,
+      "year_built": 1927,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 13,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "QMAD QUEENS MEDIA ARTS DEVELOPMENT",
+      "type": "MULTI-DISCIPLINE, NON-PERFORM",
+      "address": "35-05 94 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "ENCEBOLLADOS 7 POTENCIA",
+      "address": "94-23 37 AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "MI PEQUENO EL SALVADOR",
+      "address": "94-16 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TACOS MORELOS",
+      "address": "94-13 37 AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "EL PASO",
+      "address": "35-64 95 STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "PRINCESA AZTECA",
+      "address": "94-25 37 AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "SMART SOLUTION REPAIR NY LLC",
+      "category": "Electronics",
+      "address": "9401 37TH AVE"
+    },
+    {
+      "name": "QUISQUEYA GROCERY",
+      "category": "Stoop Line Stand",
+      "address": "9427 37TH AVE"
+    },
+    {
+      "name": "JASMIN FLOWERS",
+      "category": "Stoop Line Stand",
+      "address": "9415 37TH AVE"
+    },
+    {
+      "name": "9411 ZOCALO DE ATLIXCO DELI GROCERY INC.",
+      "category": "Stoop Line Stand",
+      "address": "9411 37TH AVE"
+    },
+    {
+      "name": "JUNCTION BEER & GROCERY INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9420 37TH AVE"
+    },
+    {
+      "name": "94 ST GROCERY CORP.",
+      "category": "Electronic Cigarette Dealer",
+      "address": "3562 94TH ST"
+    },
+    {
+      "name": "94 ST GROCERY CORP.",
+      "category": "Tobacco Retail Dealer",
+      "address": "3562 94TH ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 39,
+    "speciesBreakdown": {
+      "honeylocust": 11,
+      "Japanese zelkova": 6,
+      "katsura tree": 4,
+      "American hornbeam": 3,
+      "pin oak": 3,
+      "northern red oak": 3,
+      "paper birch": 2,
+      "ginkgo": 1,
+      "American elm": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 4,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY --> (SUPERSEDES SP-146EBA)": 3,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 3,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 7AM-7PM ALL DAYS <-> (SUPERSEDES SP-272B)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY -->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 3
+  },
+  "missingEvidence": []
+}

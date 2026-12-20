@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.553061+00:00",
+  "queensTaxBlock": 1265,
+  "blockLabel": "Queens Block 1265 (78 STREET, 79 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "78 STREET",
+    "79 STREET",
+    "35 AVENUE",
+    "34 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751678,
+    "latMax": 40.753127,
+    "lonMin": -73.888346,
+    "lonMax": -73.887878
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 54,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 139
+  },
+  "buildings": [
+    {
+      "address": "34-20 79 STREET",
+      "bbl": "4012650011",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-21 78 STREET",
+      "bbl": "4012650058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-40 79 STREET",
+      "bbl": "4012650030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "34-41 78 STREET",
+      "bbl": "4012650052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "78-10 34 AVENUE",
+      "bbl": "4012650001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "78-11 35 AVENUE",
+      "bbl": "4012650033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 59,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 54,
+    "speciesBreakdown": {
+      "Norway maple": 19,
+      "honeylocust": 7,
+      "Callery pear": 6,
+      "pin oak": 6,
+      "sugar maple": 3,
+      "horse chestnut": 3,
+      "American elm": 2,
+      "Sophora": 2,
+      "littleleaf linden": 1,
+      "black oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 21,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 17,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 15,
+    "TRUCK (SYMBOL) FARMERS MARKET ONLY SUNDAY 6AM-6PM <->": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 9,
+    "PAY-BY-CELL LOCATOR NUMBER": 7,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 7,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 5,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 5
+  },
+  "missingEvidence": [
+    "34-20 79 STREET: missing NYC Building Footprint roof height",
+    "34-21 78 STREET: missing NYC Building Footprint roof height",
+    "34-40 79 STREET: missing NYC Building Footprint roof height",
+    "34-41 78 STREET: missing NYC Building Footprint roof height",
+    "78-10 34 AVENUE: missing NYC Building Footprint roof height",
+    "78-11 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

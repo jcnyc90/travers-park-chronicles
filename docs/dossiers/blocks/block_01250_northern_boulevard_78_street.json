@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.311392+00:00",
+  "queensTaxBlock": 1250,
+  "blockLabel": "Queens Block 1250 (NORTHERN BOULEVARD, 78 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "NORTHERN BOULEVARD",
+    "78 STREET",
+    "77 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.753977,
+    "latMax": 40.754828,
+    "lonMin": -73.889736,
+    "lonMax": -73.889347
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 4,
+    "streetTrees": 7,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 40
+  },
+  "buildings": [
+    {
+      "address": "33-11 77 STREET",
+      "bbl": "4012500063",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "W8",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 78 STREET",
+      "bbl": "4012500014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "77-04 NORTHERN BOULEVARD",
+      "bbl": "4012500001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "G7",
+      "zoning": "C8-1",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "77-12 NORTHERN BOULEVARD",
+      "bbl": "4012500006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1924,
+      "building_class": "G8",
+      "zoning": "C8-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "TRAVERS PARK",
+      "type": "PLAYGROUND",
+      "address": "33-16 78 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "KOEPPEL MAZDA",
+      "category": "Secondhand Dealer - Auto",
+      "address": "7712 NORTHERN BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "Japanese zelkova": 4,
+      "London planetree": 1,
+      "honeylocust": 1,
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 3,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 2,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1,
+    "NLZ (SYMBOL) LOADING ONLY MONDAY-FRIDAY 7AM-7PM -->": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM --> (SUPERSEDES SP-394CA)": 1
+  },
+  "missingEvidence": [
+    "33-11 77 STREET: missing NYC Building Footprint roof height",
+    "33-16 78 STREET: missing NYC Building Footprint roof height",
+    "77-04 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "77-04 NORTHERN BOULEVARD: missing PLUTO year built",
+    "77-12 NORTHERN BOULEVARD: missing NYC Building Footprint roof height"
+  ]
+}

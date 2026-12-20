@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.163560+00:00",
+  "queensTaxBlock": 1309,
+  "blockLabel": "Queens Block 1309 (69 STREET, 41 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "69 STREET",
+    "41 AVENUE",
+    "70 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744008,
+    "latMax": 40.744414,
+    "lonMin": -73.895661,
+    "lonMax": -73.895311
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 10,
+    "streetTrees": 11,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 22
+  },
+  "buildings": [
+    {
+      "address": "41-01 69 STREET",
+      "bbl": "4013090030",
+      "bins": [
+        "4030544"
+      ],
+      "roof_height_ft": 44.03,
+      "roof_height_m": 13.42,
+      "ground_elevation_ft": 61.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R5D",
+      "units_res": 19,
+      "units_total": 19,
+      "historic_district": null
+    },
+    {
+      "address": "41-05 69 STREET",
+      "bbl": "4013090029",
+      "bins": [
+        "4030543"
+      ],
+      "roof_height_ft": 45.61,
+      "roof_height_m": 13.9,
+      "ground_elevation_ft": 61.0,
+      "floors": 4.0,
+      "year_built": 1915,
+      "building_class": "C7",
+      "zoning": "R5D",
+      "units_res": 7,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 69 STREET",
+      "bbl": "4013090028",
+      "bins": [
+        "4030542"
+      ],
+      "roof_height_ft": 22.77,
+      "roof_height_m": 6.94,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-09 69 STREET",
+      "bbl": "4013090027",
+      "bins": [
+        "4030541"
+      ],
+      "roof_height_ft": 33.35,
+      "roof_height_m": 10.17,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-10 70 STREET",
+      "bbl": "4013090045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R5D",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "41-11 69 STREET",
+      "bbl": "4013090026",
+      "bins": [
+        "4030540"
+      ],
+      "roof_height_ft": 32.35,
+      "roof_height_m": 9.86,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-13 69 STREET",
+      "bbl": "4013090025",
+      "bins": [
+        "4538469"
+      ],
+      "roof_height_ft": 40.6,
+      "roof_height_m": 12.37,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 2011,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 69 STREET",
+      "bbl": "4013090124",
+      "bins": [
+        "4030539"
+      ],
+      "roof_height_ft": 40.51,
+      "roof_height_m": 12.35,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 2011,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 69 STREET",
+      "bbl": "4013090023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "69-14 41 AVENUE",
+      "bbl": "4013097501",
+      "bins": [
+        "4030545"
+      ],
+      "roof_height_ft": 68.59,
+      "roof_height_m": 20.91,
+      "ground_elevation_ft": 54.0,
+      "floors": 6.0,
+      "year_built": 2010,
+      "building_class": "RM",
+      "zoning": "R5D",
+      "units_res": 27,
+      "units_total": 43,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 11,
+    "speciesBreakdown": {
+      "ginkgo": 7,
+      "honeylocust": 4
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9AM-10:30AM <-> (SUPERSEDES SP-439C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9AM-10:30AM <-> (SUPERSEDES SP-441C)": 9,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 1
+  },
+  "missingEvidence": [
+    "41-10 70 STREET: missing NYC Building Footprint roof height",
+    "41-10 70 STREET: missing PLUTO year built",
+    "41-17 69 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.126043+00:00",
+  "queensTaxBlock": 1088,
+  "blockLabel": "Queens Block 1088 (JACKSON MILL ROAD, 95 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "JACKSON MILL ROAD",
+    "95 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.766245,
+    "latMax": 40.766459,
+    "lonMin": -73.875403,
+    "lonMax": -73.875064
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 8,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "23-61 JACKSON MILL ROAD",
+      "bbl": "4010880147",
+      "bins": [
+        "4023728"
+      ],
+      "roof_height_ft": 25.06,
+      "roof_height_m": 7.64,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-62 95 STREET",
+      "bbl": "4010880039",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-63 JACKSON MILL ROAD",
+      "bbl": "4010880047",
+      "bins": [
+        "4023705"
+      ],
+      "roof_height_ft": 24.99,
+      "roof_height_m": 7.62,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-64 95 STREET",
+      "bbl": "4010880041",
+      "bins": [
+        "4023702"
+      ],
+      "roof_height_ft": 25.25,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-65 JACKSON MILL ROAD",
+      "bbl": "4010880045",
+      "bins": [
+        "4023704"
+      ],
+      "roof_height_ft": 23.15,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 55.0,
+      "floors": 1.5,
+      "year_built": 1945,
+      "building_class": "B2",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-66 95 STREET",
+      "bbl": "4010880043",
+      "bins": [
+        "4023703"
+      ],
+      "roof_height_ft": 17.2,
+      "roof_height_m": 5.24,
+      "ground_elevation_ft": 53.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 8,
+    "speciesBreakdown": {
+      "Norway maple": 4,
+      "Japanese zelkova": 2,
+      "arborvitae": 2
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "23-62 95 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

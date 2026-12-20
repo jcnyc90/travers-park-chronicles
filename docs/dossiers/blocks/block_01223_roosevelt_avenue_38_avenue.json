@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.167805+00:00",
+  "queensTaxBlock": 1223,
+  "blockLabel": "Queens Block 1223 (ROOSEVELT AVENUE, 38 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "38 AVENUE",
+    "ROOSEVELT AVE",
+    "65 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746352,
+    "latMax": 40.74676,
+    "lonMin": -73.898425,
+    "lonMax": -73.896942
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 26,
+    "streetTrees": 10,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 18
+  },
+  "buildings": [
+    {
+      "address": "38-05 65 STREET",
+      "bbl": "4012230038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1929,
+      "building_class": "C6",
+      "zoning": "R5D",
+      "units_res": 44,
+      "units_total": 44,
+      "historic_district": null
+    },
+    {
+      "address": "65-10 38 AVENUE",
+      "bbl": "4012230047",
+      "bins": [
+        "4028094",
+        "4545289"
+      ],
+      "roof_height_ft": 27.44,
+      "roof_height_m": 8.36,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "65-14 38 AVENUE",
+      "bbl": "4012230049",
+      "bins": [
+        "4028095"
+      ],
+      "roof_height_ft": 30.12,
+      "roof_height_m": 9.18,
+      "ground_elevation_ft": 47.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "65-16 38 AVENUE",
+      "bbl": "4012230050",
+      "bins": [
+        "4028096"
+      ],
+      "roof_height_ft": 31.14,
+      "roof_height_m": 9.49,
+      "ground_elevation_ft": 46.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "65-18 38 AVENUE",
+      "bbl": "4012230051",
+      "bins": [
+        "4028097"
+      ],
+      "roof_height_ft": 27.69,
+      "roof_height_m": 8.44,
+      "ground_elevation_ft": 49.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "65-21 ROOSEVELT AVENUE",
+      "bbl": "4012230026",
+      "bins": [
+        "4028089"
+      ],
+      "roof_height_ft": 26.81,
+      "roof_height_m": 8.17,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S9",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "65-22 38 AVENUE",
+      "bbl": "4012237501",
+      "bins": [
+        "4028098"
+      ],
+      "roof_height_ft": 41.0,
+      "roof_height_m": 12.5,
+      "ground_elevation_ft": 47.0,
+      "floors": 4.0,
+      "year_built": 1990,
+      "building_class": "R1",
+      "zoning": "R5D",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "65-23 ROOSEVELT AVENUE",
+      "bbl": "4012230025",
+      "bins": [
+        "4028088"
+      ],
+      "roof_height_ft": 26.31,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "65-24 38 AVENUE",
+      "bbl": "4012237502",
+      "bins": [
+        "4438545"
+      ],
+      "roof_height_ft": 40.0,
+      "roof_height_m": 12.19,
+      "ground_elevation_ft": 48.0,
+      "floors": 4.0,
+      "year_built": 1990,
+      "building_class": "R1",
+      "zoning": "R5D",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "65-25 ROOSEVELT AVE",
+      "bbl": "4012237503",
+      "bins": [
+        "4619922"
+      ],
+      "roof_height_ft": 70.0,
+      "roof_height_m": 21.34,
+      "ground_elevation_ft": 51.0,
+      "floors": 6.5,
+      "year_built": 2017,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 10,
+      "units_total": 13,
+      "historic_district": null
+    },
+    {
+      "address": "65-26 38 AVENUE",
+      "bbl": "4012230055",
+      "bins": [
+        "4028100"
+      ],
+      "roof_height_ft": 29.06,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "65-27 ROOSEVELT AVENUE",
+      "bbl": "4012237505",
+      "bins": [
+        "4623223"
+      ],
+      "roof_height_ft": 70.0,
+      "roof_height_m": 21.34,
+      "ground_elevation_ft": 50.0,
+      "floors": 6.0,
+      "year_built": 2017,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 9,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "65-28 38 AVENUE",
+      "bbl": "4012230056",
+      "bins": [
+        "4028101"
+      ],
+      "roof_height_ft": 27.56,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-01 ROOSEVELT AVENUE",
+      "bbl": "4012230022",
+      "bins": [
+        "4028085"
+      ],
+      "roof_height_ft": 0.0,
+      "roof_height_m": 0.0,
+      "ground_elevation_ft": 50.0,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "67-03 ROOSEVELT AVENUE",
+      "bbl": "4012230021",
+      "bins": [
+        "4028084"
+      ],
+      "roof_height_ft": 28.07,
+      "roof_height_m": 8.56,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "67-05 ROOSEVELT AVENUE",
+      "bbl": "4012230020",
+      "bins": [
+        "4028083"
+      ],
+      "roof_height_ft": 26.33,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "O5",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "67-07 ROOSEVELT AVENUE",
+      "bbl": "4012230019",
+      "bins": [
+        "4028082"
+      ],
+      "roof_height_ft": 28.75,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "67-09 ROOSEVELT AVENUE",
+      "bbl": "4012230018",
+      "bins": [
+        "4028081"
+      ],
+      "roof_height_ft": 24.97,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-11 ROOSEVELT AVENUE",
+      "bbl": "4012230017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "67-13 ROOSEVELT AVENUE",
+      "bbl": "4012230016",
+      "bins": [
+        "4028079"
+      ],
+      "roof_height_ft": 27.2,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-15 ROOSEVELT AVENUE",
+      "bbl": "4012230015",
+      "bins": [
+        "4028078"
+      ],
+      "roof_height_ft": 26.82,
+      "roof_height_m": 8.18,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S1",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-17 ROOSEVELT AVENUE",
+      "bbl": "4012230014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "DB",
+      "zoning": "R6",
+      "units_res": 10,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "67-19 ROOSEVELT AVENUE",
+      "bbl": "4012237504",
+      "bins": [
+        "4587334"
+      ],
+      "roof_height_ft": 0.0,
+      "roof_height_m": 0.0,
+      "ground_elevation_ft": 0.0,
+      "floors": 6.0,
+      "year_built": 2016,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 9,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "67-21 ROOSEVELT AVENUE",
+      "bbl": "4012230012",
+      "bins": [
+        "4028075"
+      ],
+      "roof_height_ft": 26.12,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "O2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-23 ROOSEVELT AVENUE",
+      "bbl": "4012230010",
+      "bins": [
+        "4028074",
+        "4545294"
+      ],
+      "roof_height_ft": 23.87,
+      "roof_height_m": 7.28,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-21 ROOSEVELT AVENUE",
+      "bbl": "4012230001",
+      "bins": [
+        "4028073",
+        "4458806"
+      ],
+      "roof_height_ft": 35.12,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1971,
+      "building_class": "M1",
+      "zoning": "R5D",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ABC KIDDIELAND INC.",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "65-21 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "ABC KIDDIELAND, INC",
+      "type": "DAY CARE",
+      "address": "65-21 ROOSEVELT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "TROPICAL RESTAURANT",
+      "address": "67-22 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TYANG GELAY'S GRILL",
+      "address": "68-28 ROOSEVELT AVENUE",
+      "cuisine": "Filipino",
+      "grade": "C"
+    },
+    {
+      "name": "EL GUACAMOLE TEX-MEX",
+      "address": "68-06 ROOSEVELT AVENUE",
+      "cuisine": "Tex-Mex",
+      "grade": "A"
+    },
+    {
+      "name": "LA DULCE BAKERY",
+      "address": "67-10 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "DELICIAS AMBATENAS",
+      "address": "68-24 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "C"
+    },
+    {
+      "name": "MAXIM CHINESE RESTAURANT",
+      "address": "68-12 ROOSEVELT AVENUE",
+      "cuisine": "Chinese",
+      "grade": "A"
+    },
+    {
+      "name": "DARO'S PIZZA & FRIED CHICKEN",
+      "address": "68-14 ROOSEVELT AVENUE",
+      "cuisine": "Chicken",
+      "grade": "A"
+    },
+    {
+      "name": "TOMONI",
+      "address": "65-25 ROOSEVELT AVENUE",
+      "cuisine": "Japanese",
+      "grade": "A"
+    },
+    {
+      "name": "EL MARIACHI",
+      "address": "67-12 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "SAANVI FOOD MART, INC.",
+      "category": "Stoop Line Stand",
+      "address": "6830 ROOSEVELT AVE"
+    },
+    {
+      "name": "SAANVI FOOD MART, INC.",
+      "category": "Electronic Cigarette Dealer",
+      "address": "6830 ROOSEVELT AVE"
+    },
+    {
+      "name": "SAANVI FOOD MART, INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "6830 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 10,
+    "speciesBreakdown": {
+      "littleleaf linden": 4,
+      "green ash": 2,
+      "ginkgo": 1,
+      "American linden": 1,
+      "'Schubert' chokecherry": 1,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 2,
+    "NO STANDING MONDAY-FRIDAY 7AM-9AM <-> (SUPERSEDES R7-30R)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY -->": 2,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 1
+  },
+  "missingEvidence": [
+    "38-05 65 STREET: missing NYC Building Footprint roof height",
+    "67-01 ROOSEVELT AVENUE: missing PLUTO year built",
+    "67-11 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "67-11 ROOSEVELT AVENUE: missing PLUTO year built",
+    "67-17 ROOSEVELT AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

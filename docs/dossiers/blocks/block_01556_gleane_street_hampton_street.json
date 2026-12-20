@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.311918+00:00",
+  "queensTaxBlock": 1556,
+  "blockLabel": "Queens Block 1556 (GLEANE STREET, HAMPTON STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "GLEANE STREET",
+    "HAMPTON STREET",
+    "ELMHURST AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744599,
+    "latMax": 40.745294,
+    "lonMin": -73.87794,
+    "lonMax": -73.876746
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 13,
+    "streetTrees": 28,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-68 GLEANE STREET",
+      "bbl": "4015560012",
+      "bins": [
+        "4038904",
+        "4520078"
+      ],
+      "roof_height_ft": 37.46,
+      "roof_height_m": 11.42,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.5,
+      "year_built": 1931,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-74 GLEANE STREET",
+      "bbl": "4015560015",
+      "bins": [
+        "4038905"
+      ],
+      "roof_height_ft": 30.14,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-76 GLEANE STREET",
+      "bbl": "4015560016",
+      "bins": [
+        "4038906"
+      ],
+      "roof_height_ft": 30.05,
+      "roof_height_m": 9.16,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-78 GLEANE STREET",
+      "bbl": "4015560018",
+      "bins": [
+        "4038908"
+      ],
+      "roof_height_ft": 29.51,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-82 GLEANE STREET",
+      "bbl": "4015560017",
+      "bins": [
+        "4038907"
+      ],
+      "roof_height_ft": 29.69,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-84 GLEANE STREET",
+      "bbl": "4015560021",
+      "bins": [
+        "4038909"
+      ],
+      "roof_height_ft": 32.36,
+      "roof_height_m": 9.86,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-86 GLEANE STREET",
+      "bbl": "4015560022",
+      "bins": [
+        "4038910"
+      ],
+      "roof_height_ft": 32.51,
+      "roof_height_m": 9.91,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-96 GLEANE STREET",
+      "bbl": "4015560024",
+      "bins": [
+        "4038911"
+      ],
+      "roof_height_ft": 65.99,
+      "roof_height_m": 20.11,
+      "ground_elevation_ft": 54.0,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": null
+    },
+    {
+      "address": "42-09 HAMPTON STREET",
+      "bbl": "4015567501",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 7.0,
+      "year_built": 2023,
+      "building_class": "R1",
+      "zoning": "R7B",
+      "units_res": 10,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "42-11 HAMPTON STREET",
+      "bbl": "4015560043",
+      "bins": [
+        "4038913"
+      ],
+      "roof_height_ft": 67.15,
+      "roof_height_m": 20.47,
+      "ground_elevation_ft": 54.0,
+      "floors": 6.0,
+      "year_built": 1961,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 77,
+      "units_total": 77,
+      "historic_district": null
+    },
+    {
+      "address": "42-37 HAMPTON STREET",
+      "bbl": "4015560033",
+      "bins": [
+        "4038912"
+      ],
+      "roof_height_ft": 64.08,
+      "roof_height_m": 19.53,
+      "ground_elevation_ft": 54.0,
+      "floors": 6.0,
+      "year_built": 1955,
+      "building_class": "D7",
+      "zoning": "R7B",
+      "units_res": 66,
+      "units_total": 68,
+      "historic_district": null
+    },
+    {
+      "address": "87-40 ELMHURST AVENUE",
+      "bbl": "4015560001",
+      "bins": [
+        "4038902"
+      ],
+      "roof_height_ft": 63.51,
+      "roof_height_m": 19.36,
+      "ground_elevation_ft": 54.0,
+      "floors": 6.0,
+      "year_built": 1931,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": null
+    },
+    {
+      "address": "87-42 ELMHURST AVENUE",
+      "bbl": "4015560006",
+      "bins": [
+        "4038903"
+      ],
+      "roof_height_ft": 64.41,
+      "roof_height_m": 19.63,
+      "ground_elevation_ft": 56.0,
+      "floors": 6.0,
+      "year_built": 1932,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 28,
+    "speciesBreakdown": {
+      "honeylocust": 14,
+      "ginkgo": 6,
+      "littleleaf linden": 4,
+      "Kentucky coffeetree": 1,
+      "maple": 1,
+      "Unknown": 1,
+      "hawthorn": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "42-09 HAMPTON STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

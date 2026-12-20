@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.145323+00:00",
+  "queensTaxBlock": 1458,
+  "blockLabel": "Queens Block 1458 (37 AVENUE, 85 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "37 AVENUE",
+    "85 STREET",
+    "84 STREET",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.750206,
+    "latMax": 40.751779,
+    "lonMin": -73.882315,
+    "lonMax": -73.881846
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 30,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 62
+  },
+  "buildings": [
+    {
+      "address": "35-16 85 STREET",
+      "bbl": "4014580012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 108,
+      "units_total": 108,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-43 84 STREET",
+      "bbl": "4014580046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 108,
+      "units_total": 108,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-50 85 STREET",
+      "bbl": "4014580020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 9.0,
+      "year_built": 1954,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 90,
+      "units_total": 90,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "84-01 37 AVENUE",
+      "bbl": "4014587501",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 2012,
+      "building_class": "RM",
+      "zoning": "R7-1",
+      "units_res": 45,
+      "units_total": 60,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "84-02 35 AVENUE",
+      "bbl": "4014580001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "84-11 37 AVENUE",
+      "bbl": "4014587502",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1946,
+      "building_class": "RM",
+      "zoning": "R7-1",
+      "units_res": 40,
+      "units_total": 47,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "T-SWIRL CREPE",
+      "address": "84-17 37 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "PIZZA HUT",
+      "address": "84-23 37 AVENUE",
+      "cuisine": "Pizza",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 30,
+    "speciesBreakdown": {
+      "pin oak": 7,
+      "honeylocust": 6,
+      "London planetree": 5,
+      "Unknown": 2,
+      "littleleaf linden": 2,
+      "American linden": 2,
+      "Norway maple": 2,
+      "katsura tree": 1,
+      "northern red oak": 1,
+      "white oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 5,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 6AM-6PM EXCEPT SUNDAY --> (SUPERSEDES SP-579BA)": 2
+  },
+  "missingEvidence": [
+    "35-16 85 STREET: missing NYC Building Footprint roof height",
+    "35-43 84 STREET: missing NYC Building Footprint roof height",
+    "35-50 85 STREET: missing NYC Building Footprint roof height",
+    "84-01 37 AVENUE: missing NYC Building Footprint roof height",
+    "84-02 35 AVENUE: missing NYC Building Footprint roof height",
+    "84-11 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

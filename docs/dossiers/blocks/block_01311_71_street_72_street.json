@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.194277+00:00",
+  "queensTaxBlock": 1311,
+  "blockLabel": "Queens Block 1311 (71 STREET, 72 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "71 STREET",
+    "72 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744014,
+    "latMax": 40.744769,
+    "lonMin": -73.893986,
+    "lonMax": -73.893723
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 14,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-01 71 STREET",
+      "bbl": "4013110039",
+      "bins": [
+        "4030637",
+        "4449499"
+      ],
+      "roof_height_ft": 33.39,
+      "roof_height_m": 10.18,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R5D",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-05 71 STREET",
+      "bbl": "4013110038",
+      "bins": [
+        "4030636"
+      ],
+      "roof_height_ft": 33.81,
+      "roof_height_m": 10.31,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 71 STREET",
+      "bbl": "4013110037",
+      "bins": [
+        "4030635"
+      ],
+      "roof_height_ft": 30.81,
+      "roof_height_m": 9.39,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-09 71 STREET",
+      "bbl": "4013110036",
+      "bins": [
+        "4030634"
+      ],
+      "roof_height_ft": 28.47,
+      "roof_height_m": 8.68,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-11 71 STREET",
+      "bbl": "4013110034",
+      "bins": [
+        "4030633"
+      ],
+      "roof_height_ft": 36.21,
+      "roof_height_m": 11.04,
+      "ground_elevation_ft": 69.0,
+      "floors": 4.0,
+      "year_built": 2007,
+      "building_class": "C3",
+      "zoning": "R5D",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 72 STREET",
+      "bbl": "4013110134",
+      "bins": [
+        "4538679"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 70.0,
+      "floors": 4.0,
+      "year_built": 2007,
+      "building_class": "S2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 71 STREET",
+      "bbl": "4013110033",
+      "bins": [
+        "4030632"
+      ],
+      "roof_height_ft": 26.0,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 71 STREET",
+      "bbl": "4013110032",
+      "bins": [
+        "4030631"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 71 STREET",
+      "bbl": "4013110030",
+      "bins": [
+        "4030630",
+        "4544812"
+      ],
+      "roof_height_ft": 29.03,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-25 71 STREET",
+      "bbl": "4013110029",
+      "bins": [
+        "4431343"
+      ],
+      "roof_height_ft": 32.22,
+      "roof_height_m": 9.82,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1985,
+      "building_class": "C1",
+      "zoning": "R5D",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "41-27 71 STREET",
+      "bbl": "4013110028",
+      "bins": [
+        "4030629"
+      ],
+      "roof_height_ft": 32.25,
+      "roof_height_m": 9.83,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1980,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-29 71 STREET",
+      "bbl": "4013110026",
+      "bins": [
+        "4030628"
+      ],
+      "roof_height_ft": 32.86,
+      "roof_height_m": 10.02,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1982,
+      "building_class": "C3",
+      "zoning": "R5D",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-31 71 STREET",
+      "bbl": "4013110025",
+      "bins": [
+        "4030627"
+      ],
+      "roof_height_ft": 30.89,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 1982,
+      "building_class": "C3",
+      "zoning": "R5D",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-33 71 STREET",
+      "bbl": "4013110023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1982,
+      "building_class": "C3",
+      "zoning": "R5D",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 14,
+    "speciesBreakdown": {
+      "littleleaf linden": 4,
+      "Norway maple": 3,
+      "Callery pear": 2,
+      "Amur maple": 1,
+      "London planetree": 1,
+      "silver maple": 1,
+      "hawthorn": 1,
+      "silver birch": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-33 71 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

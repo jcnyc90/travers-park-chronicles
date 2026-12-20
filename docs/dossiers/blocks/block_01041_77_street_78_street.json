@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.722810+00:00",
+  "queensTaxBlock": 1041,
+  "blockLabel": "Queens Block 1041 (77 STREET, 78 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "77 STREET",
+    "78 STREET",
+    "24 AVENUE",
+    "25 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.76272,
+    "latMax": 40.76423,
+    "lonMin": -73.891421,
+    "lonMax": -73.890773
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 49,
+    "streetTrees": 58,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 9,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 63
+  },
+  "buildings": [
+    {
+      "address": "24-11 77 STREET",
+      "bbl": "4010410064",
+      "bins": [
+        "4022800"
+      ],
+      "roof_height_ft": 19.2,
+      "roof_height_m": 5.85,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-14 78 STREET",
+      "bbl": "4010410016",
+      "bins": [
+        "4022760"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-15 77 STREET",
+      "bbl": "4010410063",
+      "bins": [
+        "4022799"
+      ],
+      "roof_height_ft": 21.49,
+      "roof_height_m": 6.55,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-16 78 STREET",
+      "bbl": "4010410017",
+      "bins": [
+        "4022761"
+      ],
+      "roof_height_ft": 24.13,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-17 77 STREET",
+      "bbl": "4010410062",
+      "bins": [
+        "4022798"
+      ],
+      "roof_height_ft": 19.76,
+      "roof_height_m": 6.02,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-18 78 STREET",
+      "bbl": "4010410018",
+      "bins": [
+        "4022762"
+      ],
+      "roof_height_ft": 25.13,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-20 78 STREET",
+      "bbl": "4010410019",
+      "bins": [
+        "4022763"
+      ],
+      "roof_height_ft": 26.18,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-21 77 STREET",
+      "bbl": "4010410061",
+      "bins": [
+        "4022797"
+      ],
+      "roof_height_ft": 19.49,
+      "roof_height_m": 5.94,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-22 78 STREET",
+      "bbl": "4010410020",
+      "bins": [
+        "4022764"
+      ],
+      "roof_height_ft": 26.18,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-24 78 STREET",
+      "bbl": "4010410021",
+      "bins": [
+        "4022765"
+      ],
+      "roof_height_ft": 26.23,
+      "roof_height_m": 7.99,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-25 77 STREET",
+      "bbl": "4010410060",
+      "bins": [
+        "4022796"
+      ],
+      "roof_height_ft": 20.4,
+      "roof_height_m": 6.22,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1947,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-26 78 STREET",
+      "bbl": "4010410022",
+      "bins": [
+        "4022766"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-27 77 STREET",
+      "bbl": "4010410059",
+      "bins": [
+        "4022795"
+      ],
+      "roof_height_ft": 20.3,
+      "roof_height_m": 6.19,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-28 78 STREET",
+      "bbl": "4010410023",
+      "bins": [
+        "4022767"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-29 77 STREET",
+      "bbl": "4010410057",
+      "bins": [
+        "4022794"
+      ],
+      "roof_height_ft": 22.7,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-31 77 STREET",
+      "bbl": "4010410056",
+      "bins": [
+        "4022793"
+      ],
+      "roof_height_ft": 22.63,
+      "roof_height_m": 6.9,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-32 78 STREET",
+      "bbl": "4010410024",
+      "bins": [
+        "4022768"
+      ],
+      "roof_height_ft": 18.72,
+      "roof_height_m": 5.71,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-33 77 STREET",
+      "bbl": "4010410055",
+      "bins": [
+        "4022792"
+      ],
+      "roof_height_ft": 22.62,
+      "roof_height_m": 6.89,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-34 78 STREET",
+      "bbl": "4010410025",
+      "bins": [
+        "4022769"
+      ],
+      "roof_height_ft": 18.72,
+      "roof_height_m": 5.71,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-35 77 STREET",
+      "bbl": "4010410053",
+      "bins": [
+        "4022791"
+      ],
+      "roof_height_ft": 22.57,
+      "roof_height_m": 6.88,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-36 78 STREET",
+      "bbl": "4010410026",
+      "bins": [
+        "4022770"
+      ],
+      "roof_height_ft": 19.68,
+      "roof_height_m": 6.0,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-37 77 STREET",
+      "bbl": "4010410052",
+      "bins": [
+        "4022790"
+      ],
+      "roof_height_ft": 20.3,
+      "roof_height_m": 6.19,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-38 78 STREET",
+      "bbl": "4010410027",
+      "bins": [
+        "4022771"
+      ],
+      "roof_height_ft": 18.61,
+      "roof_height_m": 5.67,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-39 77 STREET",
+      "bbl": "4010410051",
+      "bins": [
+        "4022789"
+      ],
+      "roof_height_ft": 19.95,
+      "roof_height_m": 6.08,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-40 78 STREET",
+      "bbl": "4010410028",
+      "bins": [
+        "4022772"
+      ],
+      "roof_height_ft": 19.61,
+      "roof_height_m": 5.98,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-41 77 STREET",
+      "bbl": "4010410050",
+      "bins": [
+        "4022788"
+      ],
+      "roof_height_ft": 19.93,
+      "roof_height_m": 6.07,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-42 78 STREET",
+      "bbl": "4010410029",
+      "bins": [
+        "4022773"
+      ],
+      "roof_height_ft": 19.56,
+      "roof_height_m": 5.96,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-43 77 STREET",
+      "bbl": "4010410048",
+      "bins": [
+        "4022787"
+      ],
+      "roof_height_ft": 19.7,
+      "roof_height_m": 6.0,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-44 78 STREET",
+      "bbl": "4010410030",
+      "bins": [
+        "4022774"
+      ],
+      "roof_height_ft": 19.75,
+      "roof_height_m": 6.02,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-45 77 STREET",
+      "bbl": "4010410047",
+      "bins": [
+        "4022786"
+      ],
+      "roof_height_ft": 19.7,
+      "roof_height_m": 6.0,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-46 78 STREET",
+      "bbl": "4010410031",
+      "bins": [
+        "4022775"
+      ],
+      "roof_height_ft": 19.97,
+      "roof_height_m": 6.09,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-47 77 STREET",
+      "bbl": "4010410046",
+      "bins": [
+        "4022785"
+      ],
+      "roof_height_ft": 19.66,
+      "roof_height_m": 5.99,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-48 78 STREET",
+      "bbl": "4010410032",
+      "bins": [
+        "4022776"
+      ],
+      "roof_height_ft": 19.02,
+      "roof_height_m": 5.8,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-49 77 STREET",
+      "bbl": "4010410045",
+      "bins": [
+        "4022784"
+      ],
+      "roof_height_ft": 19.41,
+      "roof_height_m": 5.92,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-50 78 STREET",
+      "bbl": "4010410033",
+      "bins": [
+        "4022777"
+      ],
+      "roof_height_ft": 19.98,
+      "roof_height_m": 6.09,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-51 77 STREET",
+      "bbl": "4010410044",
+      "bins": [
+        "4022783"
+      ],
+      "roof_height_ft": 18.87,
+      "roof_height_m": 5.75,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-53 77 STREET",
+      "bbl": "4010410042",
+      "bins": [
+        "4022782"
+      ],
+      "roof_height_ft": 17.86,
+      "roof_height_m": 5.44,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-55 77 STREET",
+      "bbl": "4010410041",
+      "bins": [
+        "4022781"
+      ],
+      "roof_height_ft": 18.89,
+      "roof_height_m": 5.76,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-57 77 STREET",
+      "bbl": "4010410040",
+      "bins": [
+        "4022780"
+      ],
+      "roof_height_ft": 18.91,
+      "roof_height_m": 5.76,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-59 77 STREET",
+      "bbl": "4010410039",
+      "bins": [
+        "4022779"
+      ],
+      "roof_height_ft": 18.87,
+      "roof_height_m": 5.75,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-04 24 AVENUE",
+      "bbl": "4010410003",
+      "bins": [
+        "4022752"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-06 24 AVENUE",
+      "bbl": "4010410004",
+      "bins": [
+        "4022753"
+      ],
+      "roof_height_ft": 27.35,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "77-08 24 AVENUE",
+      "bbl": "4010410005",
+      "bins": [
+        "4022754"
+      ],
+      "roof_height_ft": 29.39,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-10 24 AVENUE",
+      "bbl": "4010410006",
+      "bins": [
+        "4022755"
+      ],
+      "roof_height_ft": 29.37,
+      "roof_height_m": 8.95,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-11 25 AVENUE",
+      "bbl": "4010410034",
+      "bins": [
+        "4022778"
+      ],
+      "roof_height_ft": 13.73,
+      "roof_height_m": 4.18,
+      "ground_elevation_ft": 25.0,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "77-12 24 AVENUE",
+      "bbl": "4010410007",
+      "bins": [
+        "4022756"
+      ],
+      "roof_height_ft": 29.39,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-14 24 AVENUE",
+      "bbl": "4010410008",
+      "bins": [
+        "4022757"
+      ],
+      "roof_height_ft": 29.2,
+      "roof_height_m": 8.9,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-16 24 AVENUE",
+      "bbl": "4010410009",
+      "bins": [
+        "4022758"
+      ],
+      "roof_height_ft": 26.65,
+      "roof_height_m": 8.12,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "77-18 24 AVENUE",
+      "bbl": "4010410010",
+      "bins": [
+        "4022759"
+      ],
+      "roof_height_ft": 28.27,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "A&M ACCUSERVICE, INC",
+      "category": "Process Serving Agency",
+      "address": "2444 78 STREET"
+    }
+  ],
+  "streetTrees": {
+    "total": 58,
+    "speciesBreakdown": {
+      "London planetree": 25,
+      "Norway maple": 8,
+      "honeylocust": 5,
+      "Unknown": 3,
+      "cherry": 3,
+      "mulberry": 2,
+      "red maple": 2,
+      "black oak": 1,
+      "crimson king maple": 1,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-463CA)": 4,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 2,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "NO STANDING MONDAY-FRIDAY 6AM-7PM --> (SUPERSEDES SP-656BA)": 2
+  },
+  "missingEvidence": []
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.715155+00:00",
+  "queensTaxBlock": 1577,
+  "blockLabel": "Queens Block 1577 (FORLEY STREET, LAMONT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "FORLEY STREET",
+    "LAMONT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744005,
+    "latMax": 40.744153,
+    "lonMin": -73.873759,
+    "lonMax": -73.873081
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 11,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "43-14 FORLEY STREET",
+      "bbl": "4015770014",
+      "bins": [
+        "4039410",
+        "4471718"
+      ],
+      "roof_height_ft": 33.62,
+      "roof_height_m": 10.25,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "43-18 FORLEY STREET",
+      "bbl": "4015770017",
+      "bins": [
+        "4039411"
+      ],
+      "roof_height_ft": 28.67,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-20 FORLEY STREET",
+      "bbl": "4015770018",
+      "bins": [
+        "4039412",
+        "4610541"
+      ],
+      "roof_height_ft": 29.54,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-22 FORLEY STREET",
+      "bbl": "4015770019",
+      "bins": [
+        "4039413"
+      ],
+      "roof_height_ft": 30.12,
+      "roof_height_m": 9.18,
+      "ground_elevation_ft": 57.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "43-24 FORLEY STREET",
+      "bbl": "4015770020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "91-36 LAMONT AVENUE",
+      "bbl": "4015770001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "HAITIAN AMERICAN CULTURAL AND EDUCATIONAL FOUNDATION",
+      "type": "LITERATURE",
+      "address": "91-40 LAMONT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 11,
+    "speciesBreakdown": {
+      "green ash": 4,
+      "Callery pear": 3,
+      "Unknown": 2,
+      "pin oak": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "43-24 FORLEY STREET: missing NYC Building Footprint roof height",
+    "91-36 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

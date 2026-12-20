@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.745714+00:00",
+  "queensTaxBlock": 1277,
+  "blockLabel": "Queens Block 1277 (78 STREET, 77 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "78 STREET",
+    "77 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749543,
+    "latMax": 40.751091,
+    "lonMin": -73.888898,
+    "lonMax": -73.888419
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 48,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 171
+  },
+  "buildings": [
+    {
+      "address": "35-24 78 STREET",
+      "bbl": "4012770012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1938,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 108,
+      "units_total": 108,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-25 77 STREET",
+      "bbl": "4012770058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1936,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-50 78 STREET",
+      "bbl": "4012777501",
+      "bins": [
+        "4029591"
+      ],
+      "roof_height_ft": 65.0,
+      "roof_height_m": 19.81,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "R4",
+      "zoning": "R7-1",
+      "units_res": 57,
+      "units_total": 57,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-53 77 STREET",
+      "bbl": "4012770050",
+      "bins": [
+        "4029589"
+      ],
+      "roof_height_ft": 66.7,
+      "roof_height_m": 20.33,
+      "ground_elevation_ft": 66.0,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 53,
+      "units_total": 53,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "77-01 37 AVENUE",
+      "bbl": "4012770036",
+      "bins": [
+        "4029588"
+      ],
+      "roof_height_ft": 13.91,
+      "roof_height_m": 4.24,
+      "ground_elevation_ft": 66.0,
+      "floors": 1.0,
+      "year_built": 1937,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 19,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "77-02 35 AVENUE",
+      "bbl": "4012770001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "Jackson Height Garden Center",
+      "category": "Stoop Line Stand",
+      "address": "7715A 37TH AVE"
+    },
+    {
+      "name": "Lemon Farm",
+      "category": "Stoop Line Stand",
+      "address": "7719 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 48,
+    "speciesBreakdown": {
+      "honeylocust": 13,
+      "Callery pear": 6,
+      "Norway maple": 6,
+      "littleleaf linden": 6,
+      "northern red oak": 3,
+      "ginkgo": 2,
+      "Japanese zelkova": 2,
+      "silver linden": 1,
+      "American elm": 1,
+      "sweetgum": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 20,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 13,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 11,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 10,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM <-> (SUPERSEDES SP-375C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 6
+  },
+  "missingEvidence": [
+    "35-24 78 STREET: missing NYC Building Footprint roof height",
+    "35-25 77 STREET: missing NYC Building Footprint roof height",
+    "77-02 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

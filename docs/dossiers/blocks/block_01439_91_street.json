@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.803211+00:00",
+  "queensTaxBlock": 1439,
+  "blockLabel": "Queens Block 1439 (91 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "91 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.755561,
+    "latMax": 40.755561,
+    "lonMin": -73.876369,
+    "lonMax": -73.876369
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "33-49 91 STREET",
+      "bbl": "4014390001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1958,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 360,
+      "units_total": 360,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "33-49 91 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

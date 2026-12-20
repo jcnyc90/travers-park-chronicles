@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.576124+00:00",
+  "queensTaxBlock": 1377,
+  "blockLabel": "Queens Block 1377 (31 AVENUE, ASTORIA BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "31 AVENUE",
+    "ASTORIA BOULEVARD",
+    "98 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.760958,
+    "latMax": 40.761748,
+    "lonMin": -73.87198,
+    "lonMax": -73.871265
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 13,
+    "streetTrees": 23,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "26-26 98 STREET",
+      "bbl": "4013770037",
+      "bins": [
+        "4032978",
+        "4446262"
+      ],
+      "roof_height_ft": 35.25,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1957,
+      "building_class": "M3",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "97-01 31 AVENUE",
+      "bbl": "4013770053",
+      "bins": [
+        "4032988"
+      ],
+      "roof_height_ft": 23.03,
+      "roof_height_m": 7.02,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-03 31 AVENUE",
+      "bbl": "4013770052",
+      "bins": [
+        "4032987"
+      ],
+      "roof_height_ft": 21.03,
+      "roof_height_m": 6.41,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "97-05 31 AVENUE",
+      "bbl": "4013770051",
+      "bins": [
+        "4032986"
+      ],
+      "roof_height_ft": 21.47,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-07 31 AVENUE",
+      "bbl": "4013770050",
+      "bins": [
+        "4032985"
+      ],
+      "roof_height_ft": 21.33,
+      "roof_height_m": 6.5,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-08 ASTORIA BOULEVARD",
+      "bbl": "4013770016",
+      "bins": [
+        "4437123",
+        "4437124",
+        "4437125"
+      ],
+      "roof_height_ft": 56.0,
+      "roof_height_m": 17.07,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1940,
+      "building_class": "M1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "97-09 31 AVENUE",
+      "bbl": "4013770049",
+      "bins": [
+        "4032984"
+      ],
+      "roof_height_ft": 21.33,
+      "roof_height_m": 6.5,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "97-11 31 AVENUE",
+      "bbl": "4013770148",
+      "bins": [
+        "4032989"
+      ],
+      "roof_height_ft": 21.33,
+      "roof_height_m": 6.5,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "97-13 31 AVENUE",
+      "bbl": "4013770047",
+      "bins": [
+        "4032983"
+      ],
+      "roof_height_ft": 21.45,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "97-15 31 AVENUE",
+      "bbl": "4013770046",
+      "bins": [
+        "4032982"
+      ],
+      "roof_height_ft": 21.45,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-17 31 AVENUE",
+      "bbl": "4013770045",
+      "bins": [
+        "4032981"
+      ],
+      "roof_height_ft": 21.45,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-19 31 AVENUE",
+      "bbl": "4013770044",
+      "bins": [
+        "4032980"
+      ],
+      "roof_height_ft": 23.45,
+      "roof_height_m": 7.15,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97-21 31 AVENUE",
+      "bbl": "4013770043",
+      "bins": [
+        "4032979"
+      ],
+      "roof_height_ft": 21.45,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LION'S DEN GARDEN LEAF DROP-OFF SITE",
+      "type": "LEAF",
+      "address": "26-25 97 STREET"
+    },
+    {
+      "name": "EAST ELMHURST COMMUNITY SCHOOL",
+      "type": "ELEMENTARY SCHOOL - PUBLIC",
+      "address": "26-25 97 STREET"
+    },
+    {
+      "name": "EAST ELMHURST COMMUNITY SCHOOL FOOD DROP-OFF SITE",
+      "type": "COMPOST",
+      "address": "26-25 97 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 23,
+    "speciesBreakdown": {
+      "London planetree": 7,
+      "ash": 5,
+      "red maple": 3,
+      "green ash": 2,
+      "swamp white oak": 2,
+      "Norway maple": 1,
+      "Unknown": 1,
+      "cherry": 1,
+      "sugar maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

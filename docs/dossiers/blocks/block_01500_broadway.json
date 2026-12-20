@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.893001+00:00",
+  "queensTaxBlock": 1500,
+  "blockLabel": "Queens Block 1500 (BROADWAY)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BROADWAY"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745121,
+    "latMax": 40.745296,
+    "lonMin": -73.887391,
+    "lonMax": -73.885641
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 1,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 18,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "78-00 BROADWAY",
+      "bbl": "4015000100",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1994,
+      "building_class": "G1",
+      "zoning": "R7A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-01 BROADWAY",
+      "bbl": "4015000002",
+      "bins": [
+        "4437132",
+        "4539651",
+        "4539653",
+        "4539654",
+        "4540004",
+        "4543850",
+        "4543851",
+        "4543852"
+      ],
+      "roof_height_ft": 154.09,
+      "roof_height_m": 46.97,
+      "ground_elevation_ft": 71.0,
+      "floors": 11.0,
+      "year_built": 1949,
+      "building_class": "I1",
+      "zoning": "R7B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMHURST PARTIAL HOSPITALIZATION PROGRAM",
+      "type": "OUTPATIENT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CENTER - HBCI",
+      "type": "EMERGENCY/CRISIS MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "LIAISON & CONSULTATION UNIT",
+      "type": "SUPPORT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL MENTAL HEALTH CLINIC",
+      "type": "OUTPATIENT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CENTER INPATIENT SERVICES",
+      "type": "INPATIENT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL PRISON WARD (EHPW)",
+      "type": "CORRECTIONAL FACILITY",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CNTER/EMS 46",
+      "type": "EMERGENCY MEDICAL STATION",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "SHETU INC",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CENTER (HHC) OTP",
+      "type": "OPIOID OUTPATIENT TREATMENT",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "OUTDOOR PARKING",
+      "type": "OUTDOOR PARKING",
+      "address": "78-00 BROADWAY"
+    },
+    {
+      "name": "ONTRACKNY AT ELMHURST",
+      "type": "SUPPORT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CENTER",
+      "type": "HOSPITAL",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "CHILD & ADOLESCENT PARTIAL HOSPITAL",
+      "type": "OUTPATIENT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CNTER/EMS 46",
+      "type": "AMBULANCE STATION",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "NYC H+H CORP (ELMHURST) C22791GG-1-2 SUICIDE PREVENTION PROG",
+      "type": "SUPPORT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "CSS PSYCHOSOCIAL CLUB",
+      "type": "SUPPORT MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "ELMHURST HOSPITAL CENTER - CPEP",
+      "type": "EMERGENCY/CRISIS MENTAL HEALTH",
+      "address": "79-01 BROADWAY"
+    },
+    {
+      "name": "BROADWAY DIALYSIS CENTER",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC",
+      "address": "79-01 BROADWAY"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 1,
+    "speciesBreakdown": {
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "78-00 BROADWAY: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

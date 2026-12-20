@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.713623+00:00",
+  "queensTaxBlock": 1275,
+  "blockLabel": "Queens Block 1275 (75 STREET, 76 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "75 STREET",
+    "76 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749344,
+    "latMax": 40.750895,
+    "lonMin": -73.890793,
+    "lonMax": -73.890318
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 39,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 68
+  },
+  "buildings": [
+    {
+      "address": "35-15 75 STREET",
+      "bbl": "4012750061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 59,
+      "units_total": 59,
+      "historic_district": null
+    },
+    {
+      "address": "35-16 76 STREET",
+      "bbl": "4012750012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1954,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 59,
+      "units_total": 59,
+      "historic_district": null
+    },
+    {
+      "address": "35-35 75 STREET",
+      "bbl": "4012750045",
+      "bins": [
+        "4029568"
+      ],
+      "roof_height_ft": 66.34,
+      "roof_height_m": 20.22,
+      "ground_elevation_ft": 64.0,
+      "floors": 6.0,
+      "year_built": 1941,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 114,
+      "units_total": 114,
+      "historic_district": null
+    },
+    {
+      "address": "35-36 76 STREET",
+      "bbl": "4012750020",
+      "bins": [
+        "4029566"
+      ],
+      "roof_height_ft": 68.05,
+      "roof_height_m": 20.74,
+      "ground_elevation_ft": 65.0,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 114,
+      "units_total": 114,
+      "historic_district": null
+    },
+    {
+      "address": "75-01 37 AVENUE",
+      "bbl": "4012750035",
+      "bins": [
+        "4029567"
+      ],
+      "roof_height_ft": 18.25,
+      "roof_height_m": 5.56,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.0,
+      "year_built": 1937,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "75-08 35 AVENUE",
+      "bbl": "4012750001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL TOUM",
+      "address": "35-62 76 STREET",
+      "cuisine": "Middle Eastern",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "KRM GROCERY INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "7503 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 39,
+    "speciesBreakdown": {
+      "silver linden": 8,
+      "Japanese zelkova": 6,
+      "Callery pear": 4,
+      "Sophora": 3,
+      "honeylocust": 3,
+      "pin oak": 3,
+      "sugar maple": 2,
+      "Unknown": 2,
+      "black oak": 2,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5,
+    "30 MMP COMMERCIAL VEHICLES ONLY 9AM-10PM EXCEPT SUNDAY <->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 3,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 9AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES SP-1037B)": 2,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2
+  },
+  "missingEvidence": [
+    "35-15 75 STREET: missing NYC Building Footprint roof height",
+    "35-16 76 STREET: missing NYC Building Footprint roof height",
+    "75-08 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

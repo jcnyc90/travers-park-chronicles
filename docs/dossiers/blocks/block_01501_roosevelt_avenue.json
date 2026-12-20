@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.908743+00:00",
+  "queensTaxBlock": 1501,
+  "blockLabel": "Queens Block 1501 (ROOSEVELT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747941,
+    "latMax": 40.747941,
+    "lonMin": -73.879039,
+    "lonMax": -73.879039
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 1,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 6,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "86-18 ROOSEVELT AVENUE",
+      "bbl": "4015010054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1956,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 12,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "TAQUERIA CHILA",
+      "address": "86-28 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "PUNTO ECUATORIANO BAKERY",
+      "address": "86-30 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "VANILLA CAFE",
+      "address": "87-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "EL BUDARE CAFE",
+      "address": "87-21 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "LA CASA DEL POLLO",
+      "address": "87-07 ROOSEVELT AVENUE",
+      "cuisine": "Peruvian",
+      "grade": "A"
+    },
+    {
+      "name": "TAQUERIA CHILA",
+      "address": "86-28 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ONE STOP SHOP MARKET INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "8727 BRITTON AVE"
+    },
+    {
+      "name": "FYZ NY INC.",
+      "category": "Stoop Line Stand",
+      "address": "8624 ROOSEVELT AVE"
+    },
+    {
+      "name": "MARGARITAS MEXICAN DELI CORP.",
+      "category": "Stoop Line Stand",
+      "address": "8717 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 1,
+    "speciesBreakdown": {
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "86-18 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

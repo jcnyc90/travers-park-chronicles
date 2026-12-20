@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.151787+00:00",
+  "queensTaxBlock": 1222,
+  "blockLabel": "Queens Block 1222 (38 AVENUE, 37 ROAD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "38 AVENUE",
+    "37 ROAD",
+    "AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747066,
+    "latMax": 40.747413,
+    "lonMin": -73.897865,
+    "lonMax": -73.896613
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 16,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 4,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 99
+  },
+  "buildings": [
+    {
+      "address": "38 AVENUE",
+      "bbl": "4012220055",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R5D",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "65-15 38 AVENUE",
+      "bbl": "4012220009",
+      "bins": [
+        "4028068"
+      ],
+      "roof_height_ft": 64.61,
+      "roof_height_m": 19.69,
+      "ground_elevation_ft": 47.0,
+      "floors": 6.0,
+      "year_built": 1958,
+      "building_class": "D4",
+      "zoning": "R5D",
+      "units_res": 145,
+      "units_total": 145,
+      "historic_district": null
+    },
+    {
+      "address": "65-33 38 AVENUE",
+      "bbl": "4012227502",
+      "bins": [
+        "4596250"
+      ],
+      "roof_height_ft": 46.0,
+      "roof_height_m": 14.02,
+      "ground_elevation_ft": 54.0,
+      "floors": 4.0,
+      "year_built": 2012,
+      "building_class": "RM",
+      "zoning": "R5D",
+      "units_res": 5,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "68-01 38 AVENUE",
+      "bbl": "4012220007",
+      "bins": [
+        "4431293"
+      ],
+      "roof_height_ft": 18.06,
+      "roof_height_m": 5.51,
+      "ground_elevation_ft": 50.0,
+      "floors": 1.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-02 37 ROAD",
+      "bbl": "4012220045",
+      "bins": [
+        "4535446"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 48.0,
+      "floors": 3.0,
+      "year_built": 1996,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "68-04 37 ROAD",
+      "bbl": "4012220046",
+      "bins": [
+        "4535447"
+      ],
+      "roof_height_ft": 34.78,
+      "roof_height_m": 10.6,
+      "ground_elevation_ft": 49.0,
+      "floors": 3.0,
+      "year_built": 1997,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "68-05 38 AVENUE",
+      "bbl": "4012220006",
+      "bins": [
+        "4028066"
+      ],
+      "roof_height_ft": 33.81,
+      "roof_height_m": 10.31,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "68-06 37 ROAD",
+      "bbl": "4012220047",
+      "bins": [
+        "4028069"
+      ],
+      "roof_height_ft": 26.03,
+      "roof_height_m": 7.93,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-07 38 AVENUE",
+      "bbl": "4012220005",
+      "bins": [
+        "4028065"
+      ],
+      "roof_height_ft": 32.33,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "68-08 37 ROAD",
+      "bbl": "4012220048",
+      "bins": [
+        "4028070"
+      ],
+      "roof_height_ft": 24.93,
+      "roof_height_m": 7.6,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-12 37 ROAD",
+      "bbl": "4012227501",
+      "bins": [
+        "4540112"
+      ],
+      "roof_height_ft": 70.01,
+      "roof_height_m": 21.34,
+      "ground_elevation_ft": 50.0,
+      "floors": 7.0,
+      "year_built": 2008,
+      "building_class": "R4",
+      "zoning": "R5D",
+      "units_res": 25,
+      "units_total": 38,
+      "historic_district": null
+    },
+    {
+      "address": "68-15 38 AVENUE",
+      "bbl": "4012220002",
+      "bins": [
+        "4028062"
+      ],
+      "roof_height_ft": 25.42,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-16 38 AVENUE",
+      "bbl": "4012220051",
+      "bins": [
+        "4028072"
+      ],
+      "roof_height_ft": 30.27,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 52.0,
+      "floors": 3.0,
+      "year_built": 1964,
+      "building_class": "B9",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "68-17 38 AVENUE",
+      "bbl": "4012220001",
+      "bins": [
+        "4028061"
+      ],
+      "roof_height_ft": 21.23,
+      "roof_height_m": 6.47,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R5D",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "69 BAR",
+      "address": "38-21 69 STREET",
+      "cuisine": "Bottled Beverages",
+      "grade": null
+    },
+    {
+      "name": "THE CORNER BAR",
+      "address": "38-01 69 STREET",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "MOMO CRAVE",
+      "address": "38-07 69 STREET",
+      "cuisine": "Asian/Asian Fusion",
+      "grade": null
+    },
+    {
+      "name": "AL CHILE",
+      "address": "38-09 69 STREET",
+      "cuisine": "Mexican",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 16,
+    "speciesBreakdown": {
+      "littleleaf linden": 5,
+      "Norway maple": 3,
+      "London planetree": 2,
+      "green ash": 2,
+      "American elm": 1,
+      "ginkgo": 1,
+      "American linden": 1,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 13,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 11,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 9,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 7,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY -->": 5,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 4,
+    "NO STANDING MONDAY-FRIDAY 7AM-9AM <-> (SUPERSEDES R7-30R)": 4
+  },
+  "missingEvidence": [
+    "38 AVENUE: missing NYC Building Footprint roof height",
+    "38 AVENUE: missing PLUTO year built"
+  ]
+}

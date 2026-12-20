@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.422992+00:00",
+  "queensTaxBlock": 1257,
+  "blockLabel": "Queens Block 1257 (71 STREET, 34 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "71 STREET",
+    "34 AVENUE",
+    "35 AVENUE",
+    "70 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751026,
+    "latMax": 40.752357,
+    "lonMin": -73.895829,
+    "lonMax": -73.895271
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 26,
+    "streetTrees": 33,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 18
+  },
+  "buildings": [
+    {
+      "address": "34-06 71 STREET",
+      "bbl": "4012570010",
+      "bins": [
+        "4028801",
+        "4544951"
+      ],
+      "roof_height_ft": 31.3,
+      "roof_height_m": 9.54,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "34-14 71 STREET",
+      "bbl": "4012570012",
+      "bins": [
+        "4028802"
+      ],
+      "roof_height_ft": 30.6,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-16 71 STREET",
+      "bbl": "4012570013",
+      "bins": [
+        "4028803"
+      ],
+      "roof_height_ft": 24.6,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-18 71 STREET",
+      "bbl": "4012570014",
+      "bins": [
+        "4028804"
+      ],
+      "roof_height_ft": 24.71,
+      "roof_height_m": 7.53,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-20 71 STREET",
+      "bbl": "4012570015",
+      "bins": [
+        "4028805",
+        "4519695"
+      ],
+      "roof_height_ft": 24.83,
+      "roof_height_m": 7.57,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-22 71 STREET",
+      "bbl": "4012570016",
+      "bins": [
+        "4028806"
+      ],
+      "roof_height_ft": 26.51,
+      "roof_height_m": 8.08,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-24 71 STREET",
+      "bbl": "4012570017",
+      "bins": [
+        "4028807",
+        "4610127"
+      ],
+      "roof_height_ft": 24.47,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-26 71 STREET",
+      "bbl": "4012570018",
+      "bins": [
+        "4028808"
+      ],
+      "roof_height_ft": 23.72,
+      "roof_height_m": 7.23,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-28 71 STREET",
+      "bbl": "4012570019",
+      "bins": [
+        "4028809",
+        "4612912"
+      ],
+      "roof_height_ft": 23.81,
+      "roof_height_m": 7.26,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-30 71 STREET",
+      "bbl": "4012570020",
+      "bins": [
+        "4028810"
+      ],
+      "roof_height_ft": 24.92,
+      "roof_height_m": 7.6,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-32 71 STREET",
+      "bbl": "4012570021",
+      "bins": [
+        "4028811",
+        "4469767"
+      ],
+      "roof_height_ft": 23.69,
+      "roof_height_m": 7.22,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-34 71 STREET",
+      "bbl": "4012570022",
+      "bins": [
+        "4028812",
+        "4544952"
+      ],
+      "roof_height_ft": 36.34,
+      "roof_height_m": 11.08,
+      "ground_elevation_ft": 32.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-35 70 STREET",
+      "bbl": "4012570052",
+      "bins": [
+        "4028823"
+      ],
+      "roof_height_ft": 15.94,
+      "roof_height_m": 4.86,
+      "ground_elevation_ft": 31.0,
+      "floors": 1.0,
+      "year_built": 1939,
+      "building_class": "I5",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-36 71 STREET",
+      "bbl": "4012570024",
+      "bins": [
+        "4028813",
+        "4544953"
+      ],
+      "roof_height_ft": 34.95,
+      "roof_height_m": 10.65,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-38 71 STREET",
+      "bbl": "4012570025",
+      "bins": [
+        "4028814",
+        "4544954"
+      ],
+      "roof_height_ft": 35.63,
+      "roof_height_m": 10.86,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-40 71 STREET",
+      "bbl": "4012570026",
+      "bins": [
+        "4028815",
+        "4544955"
+      ],
+      "roof_height_ft": 32.62,
+      "roof_height_m": 9.94,
+      "ground_elevation_ft": 32.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-42 71 STREET",
+      "bbl": "4012570027",
+      "bins": [
+        "4028816",
+        "4469768"
+      ],
+      "roof_height_ft": 33.73,
+      "roof_height_m": 10.28,
+      "ground_elevation_ft": 33.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-44 71 STREET",
+      "bbl": "4012570028",
+      "bins": [
+        "4028817",
+        "4544956"
+      ],
+      "roof_height_ft": 33.7,
+      "roof_height_m": 10.27,
+      "ground_elevation_ft": 33.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-46 71 STREET",
+      "bbl": "4012570029",
+      "bins": [
+        "4028818",
+        "4544957"
+      ],
+      "roof_height_ft": 34.49,
+      "roof_height_m": 10.51,
+      "ground_elevation_ft": 33.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-48 71 STREET",
+      "bbl": "4012570030",
+      "bins": [
+        "4028819",
+        "4544958"
+      ],
+      "roof_height_ft": 34.67,
+      "roof_height_m": 10.57,
+      "ground_elevation_ft": 31.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-50 71 STREET",
+      "bbl": "4012570031",
+      "bins": [
+        "4028820",
+        "4544959"
+      ],
+      "roof_height_ft": 33.95,
+      "roof_height_m": 10.35,
+      "ground_elevation_ft": 32.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "70-02 34 AVENUE",
+      "bbl": "4012570001",
+      "bins": [
+        "4028797"
+      ],
+      "roof_height_ft": 14.48,
+      "roof_height_m": 4.41,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "P9",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "70-05 35 AVENUE",
+      "bbl": "4012570032",
+      "bins": [
+        "4028821"
+      ],
+      "roof_height_ft": 88.43,
+      "roof_height_m": 26.95,
+      "ground_elevation_ft": 34.0,
+      "floors": 8.0,
+      "year_built": 1998,
+      "building_class": "I6",
+      "zoning": "R7A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "70-12 34 AVENUE",
+      "bbl": "4012570006",
+      "bins": [
+        "4028798"
+      ],
+      "roof_height_ft": 32.89,
+      "roof_height_m": 10.02,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-16 34 AVENUE",
+      "bbl": "4012570008",
+      "bins": [
+        "4028799"
+      ],
+      "roof_height_ft": 32.64,
+      "roof_height_m": 9.95,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-18 34 AVENUE",
+      "bbl": "4012570009",
+      "bins": [
+        "4028800"
+      ],
+      "roof_height_ft": 32.78,
+      "roof_height_m": 9.99,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "FMS-QUEENS ARTIFICAL KIDNEY CENTER",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC",
+      "address": "34-35 70 STREET"
+    },
+    {
+      "name": "REGAL HEIGHTS REHABILITATION AND HEALTH CARE CENTER",
+      "type": "NURSING HOME",
+      "address": "70-05 35 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "BQE BILLIARDS & BAR",
+      "address": "70-02 34 AVENUE",
+      "cuisine": "American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 33,
+    "speciesBreakdown": {
+      "honeylocust": 8,
+      "Japanese zelkova": 5,
+      "littleleaf linden": 4,
+      "ginkgo": 3,
+      "London planetree": 3,
+      "Norway maple": 2,
+      "silver maple": 2,
+      "American linden": 1,
+      "American elm": 1,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM --> (SUPERSEDES SP-394CA)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 9:30-11AM THURS <----> (SUPERSEDED BY PS-35B)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 9:30-11AM THURS W/SINGLE ARROW (SUPERSEDED BY PS-35BA)": 1,
+    "CROSS (SYMBOL) AMBULETTE ONLY <->": 1,
+    "CROSS (SYMBOL) AMBULETTE ONLY -->": 1
+  },
+  "missingEvidence": []
+}

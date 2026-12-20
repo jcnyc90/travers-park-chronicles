@@ -1,0 +1,1149 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.723035+00:00",
+  "queensTaxBlock": 1386,
+  "blockLabel": "Queens Block 1386 (88 STREET, 89 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "88 STREET",
+    "89 STREET",
+    "31ST AVE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.759981,
+    "latMax": 40.761729,
+    "lonMin": -73.880509,
+    "lonMax": -73.879717
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 59,
+    "streetTrees": 12,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 3,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "30-01 88 STREET",
+      "bbl": "4013860005",
+      "bins": [
+        "4033404",
+        "4613018"
+      ],
+      "roof_height_ft": 27.54,
+      "roof_height_m": 8.39,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "S1",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-02 89 STREET",
+      "bbl": "4013860007",
+      "bins": [
+        "4033405",
+        "4612883"
+      ],
+      "roof_height_ft": 26.46,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-03 88 STREET",
+      "bbl": "4013860004",
+      "bins": [
+        "4033403",
+        "4470320"
+      ],
+      "roof_height_ft": 22.97,
+      "roof_height_m": 7.0,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-04 89 STREET",
+      "bbl": "4013860008",
+      "bins": [
+        "4033406",
+        "4470321"
+      ],
+      "roof_height_ft": 21.47,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-05 88 STREET",
+      "bbl": "4013860003",
+      "bins": [
+        "4033402",
+        "4610680"
+      ],
+      "roof_height_ft": 22.28,
+      "roof_height_m": 6.79,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-06 89 STREET",
+      "bbl": "4013860009",
+      "bins": [
+        "4033407",
+        "4615530"
+      ],
+      "roof_height_ft": 21.46,
+      "roof_height_m": 6.54,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-07 88 STREET",
+      "bbl": "4013860002",
+      "bins": [
+        "4033401",
+        "4470319"
+      ],
+      "roof_height_ft": 22.33,
+      "roof_height_m": 6.81,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-08 89 STREET",
+      "bbl": "4013860010",
+      "bins": [
+        "4033408",
+        "4470322"
+      ],
+      "roof_height_ft": 21.85,
+      "roof_height_m": 6.66,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-09 88 STREET",
+      "bbl": "4013860001",
+      "bins": [
+        "4033400",
+        "4615379"
+      ],
+      "roof_height_ft": 22.8,
+      "roof_height_m": 6.95,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-10 89 STREET",
+      "bbl": "4013860011",
+      "bins": [
+        "4033409",
+        "4615362"
+      ],
+      "roof_height_ft": 21.39,
+      "roof_height_m": 6.52,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-11 88 STREET",
+      "bbl": "4013860066",
+      "bins": [
+        "4033457",
+        "4470342"
+      ],
+      "roof_height_ft": 22.55,
+      "roof_height_m": 6.87,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1933,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-12 89 STREET",
+      "bbl": "4013860012",
+      "bins": [
+        "4033410",
+        "4470323"
+      ],
+      "roof_height_ft": 23.16,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-13 88 STREET",
+      "bbl": "4013860065",
+      "bins": [
+        "4033456",
+        "4615377"
+      ],
+      "roof_height_ft": 22.56,
+      "roof_height_m": 6.88,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-14 89 STREET",
+      "bbl": "4013860013",
+      "bins": [
+        "4033411",
+        "4615364"
+      ],
+      "roof_height_ft": 22.16,
+      "roof_height_m": 6.75,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-15 88 STREET",
+      "bbl": "4013860064",
+      "bins": [
+        "4033455",
+        "4470341"
+      ],
+      "roof_height_ft": 21.93,
+      "roof_height_m": 6.68,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-16 89 STREET",
+      "bbl": "4013860014",
+      "bins": [
+        "4033412",
+        "4470324"
+      ],
+      "roof_height_ft": 20.77,
+      "roof_height_m": 6.33,
+      "ground_elevation_ft": 34.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-17 88 STREET",
+      "bbl": "4013860063",
+      "bins": [
+        "4033454",
+        "4615376"
+      ],
+      "roof_height_ft": 22.61,
+      "roof_height_m": 6.89,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-18 89 STREET",
+      "bbl": "4013860015",
+      "bins": [
+        "4033413",
+        "4615365"
+      ],
+      "roof_height_ft": 22.43,
+      "roof_height_m": 6.84,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-19 88 STREET",
+      "bbl": "4013860062",
+      "bins": [
+        "4033453",
+        "4470340"
+      ],
+      "roof_height_ft": 22.64,
+      "roof_height_m": 6.9,
+      "ground_elevation_ft": 33.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-20 89 STREET",
+      "bbl": "4013860016",
+      "bins": [
+        "4033414",
+        "4470325"
+      ],
+      "roof_height_ft": 23.09,
+      "roof_height_m": 7.04,
+      "ground_elevation_ft": 33.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-21 88 STREET",
+      "bbl": "4013860061",
+      "bins": [
+        "4033452",
+        "4615375"
+      ],
+      "roof_height_ft": 22.34,
+      "roof_height_m": 6.81,
+      "ground_elevation_ft": 34.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-22 89 STREET",
+      "bbl": "4013860017",
+      "bins": [
+        "4033415",
+        "4442790"
+      ],
+      "roof_height_ft": 22.09,
+      "roof_height_m": 6.73,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-23 88 STREET",
+      "bbl": "4013860060",
+      "bins": [
+        "4033451",
+        "4470339"
+      ],
+      "roof_height_ft": 22.17,
+      "roof_height_m": 6.76,
+      "ground_elevation_ft": 35.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-24 89 STREET",
+      "bbl": "4013860018",
+      "bins": [
+        "4033416",
+        "4615341"
+      ],
+      "roof_height_ft": 22.96,
+      "roof_height_m": 7.0,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-25 88 STREET",
+      "bbl": "4013860059",
+      "bins": [
+        "4033450",
+        "4615374"
+      ],
+      "roof_height_ft": 21.87,
+      "roof_height_m": 6.67,
+      "ground_elevation_ft": 36.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-26 89 STREET",
+      "bbl": "4013860019",
+      "bins": [
+        "4033417",
+        "4615367"
+      ],
+      "roof_height_ft": 22.96,
+      "roof_height_m": 7.0,
+      "ground_elevation_ft": 35.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-27 88 STREET",
+      "bbl": "4013860058",
+      "bins": [
+        "4033449",
+        "4470338"
+      ],
+      "roof_height_ft": 23.16,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 36.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-28 89 STREET",
+      "bbl": "4013860020",
+      "bins": [
+        "4033418",
+        "4470326"
+      ],
+      "roof_height_ft": 23.36,
+      "roof_height_m": 7.12,
+      "ground_elevation_ft": 37.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-29 88 STREET",
+      "bbl": "4013860057",
+      "bins": [
+        "4033448",
+        "4615373"
+      ],
+      "roof_height_ft": 22.81,
+      "roof_height_m": 6.95,
+      "ground_elevation_ft": 37.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-30 89 STREET",
+      "bbl": "4013860021",
+      "bins": [
+        "4033419",
+        "4612903"
+      ],
+      "roof_height_ft": 22.36,
+      "roof_height_m": 6.82,
+      "ground_elevation_ft": 36.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-31 88 STREET",
+      "bbl": "4013860056",
+      "bins": [
+        "4033447",
+        "4470337"
+      ],
+      "roof_height_ft": 21.15,
+      "roof_height_m": 6.45,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-32 89 STREET",
+      "bbl": "4013860022",
+      "bins": [
+        "4033420",
+        "4470327"
+      ],
+      "roof_height_ft": 22.68,
+      "roof_height_m": 6.91,
+      "ground_elevation_ft": 39.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-33 88 STREET",
+      "bbl": "4013860055",
+      "bins": [
+        "4033446",
+        "4470336"
+      ],
+      "roof_height_ft": 21.97,
+      "roof_height_m": 6.7,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-34 89 STREET",
+      "bbl": "4013860023",
+      "bins": [
+        "4033421"
+      ],
+      "roof_height_ft": 21.68,
+      "roof_height_m": 6.61,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-35 88 STREET",
+      "bbl": "4013860054",
+      "bins": [
+        "4033445",
+        "4613044"
+      ],
+      "roof_height_ft": 23.4,
+      "roof_height_m": 7.13,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-36 89 STREET",
+      "bbl": "4013860024",
+      "bins": [
+        "4033422",
+        "4470328"
+      ],
+      "roof_height_ft": 22.97,
+      "roof_height_m": 7.0,
+      "ground_elevation_ft": 38.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-37 88 STREET",
+      "bbl": "4013860053",
+      "bins": [
+        "4033444",
+        "4613822"
+      ],
+      "roof_height_ft": 22.76,
+      "roof_height_m": 6.94,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-38 89 STREET",
+      "bbl": "4013860025",
+      "bins": [
+        "4033423",
+        "4615368"
+      ],
+      "roof_height_ft": 21.95,
+      "roof_height_m": 6.69,
+      "ground_elevation_ft": 41.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-39 88 STREET",
+      "bbl": "4013860052",
+      "bins": [
+        "4033443",
+        "4470335"
+      ],
+      "roof_height_ft": 22.98,
+      "roof_height_m": 7.0,
+      "ground_elevation_ft": 40.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-40 89 STREET",
+      "bbl": "4013860026",
+      "bins": [
+        "4033424",
+        "4470329"
+      ],
+      "roof_height_ft": 22.71,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 43.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-41 88 STREET",
+      "bbl": "4013860051",
+      "bins": [
+        "4033442",
+        "4615372"
+      ],
+      "roof_height_ft": 23.25,
+      "roof_height_m": 7.09,
+      "ground_elevation_ft": 42.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-42 89 STREET",
+      "bbl": "4013860027",
+      "bins": [
+        "4033425",
+        "4615369"
+      ],
+      "roof_height_ft": 22.71,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 43.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-43 88 STREET",
+      "bbl": "4013860050",
+      "bins": [
+        "4033441",
+        "4470334"
+      ],
+      "roof_height_ft": 25.33,
+      "roof_height_m": 7.72,
+      "ground_elevation_ft": 42.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-44 89 STREET",
+      "bbl": "4013860028",
+      "bins": [
+        "4033426",
+        "4470330"
+      ],
+      "roof_height_ft": 22.53,
+      "roof_height_m": 6.87,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-45 88 STREET",
+      "bbl": "4013860049",
+      "bins": [
+        "4033440",
+        "4613638"
+      ],
+      "roof_height_ft": 25.48,
+      "roof_height_m": 7.77,
+      "ground_elevation_ft": 44.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-46 89 STREET",
+      "bbl": "4013860029",
+      "bins": [
+        "4033427",
+        "4615370"
+      ],
+      "roof_height_ft": 21.53,
+      "roof_height_m": 6.56,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-47 88 STREET",
+      "bbl": "4013860048",
+      "bins": [
+        "4033439",
+        "4613825"
+      ],
+      "roof_height_ft": 24.78,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-48 89 STREET",
+      "bbl": "4013860030",
+      "bins": [
+        "4033428",
+        "4470331"
+      ],
+      "roof_height_ft": 22.18,
+      "roof_height_m": 6.76,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-49 88 STREET",
+      "bbl": "4013860047",
+      "bins": [
+        "4033438",
+        "4615371"
+      ],
+      "roof_height_ft": 24.33,
+      "roof_height_m": 7.42,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-50 89 STREET",
+      "bbl": "4013860031",
+      "bins": [
+        "4033429",
+        "4545886"
+      ],
+      "roof_height_ft": 22.2,
+      "roof_height_m": 6.77,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-53 88 STREET",
+      "bbl": "4013860045",
+      "bins": [
+        "4033437",
+        "4470333"
+      ],
+      "roof_height_ft": 23.42,
+      "roof_height_m": 7.14,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-54 89 STREET",
+      "bbl": "4013860032",
+      "bins": [
+        "4033430",
+        "4470332"
+      ],
+      "roof_height_ft": 29.64,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-57 88 STREET",
+      "bbl": "4013860043",
+      "bins": [
+        "4033436"
+      ],
+      "roof_height_ft": 25.86,
+      "roof_height_m": 7.88,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-59 88 STREET",
+      "bbl": "4013860042",
+      "bins": [
+        "4033435"
+      ],
+      "roof_height_ft": 25.81,
+      "roof_height_m": 7.87,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-61 88 STREET",
+      "bbl": "4013860041",
+      "bins": [
+        "4033434"
+      ],
+      "roof_height_ft": 25.28,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "30-63 88 STREET",
+      "bbl": "4013860040",
+      "bins": [
+        "4033433"
+      ],
+      "roof_height_ft": 25.31,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "30-65 88 STREET",
+      "bbl": "4013860039",
+      "bins": [
+        "4033432"
+      ],
+      "roof_height_ft": 24.66,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "88-11 31ST AVE",
+      "bbl": "4013860035",
+      "bins": [
+        "4624910"
+      ],
+      "roof_height_ft": 15.49,
+      "roof_height_m": 4.72,
+      "ground_elevation_ft": 51.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R4B",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "88-23 31ST AVE",
+      "bbl": "4013860034",
+      "bins": [
+        "4033431"
+      ],
+      "roof_height_ft": 15.49,
+      "roof_height_m": 4.72,
+      "ground_elevation_ft": 51.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R4B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "JACKSON DEVELOPMENTAL CNTR ANNEX",
+      "type": "SATELLITE SITE FOR STUDENTS WITH DISABILITIES",
+      "address": "88-23 31 AVENUE"
+    },
+    {
+      "name": "JACKSON CHILDREN'S SERVICES",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "88-23 31 AVENUE"
+    },
+    {
+      "name": "JACKSON CHILDREN'S SERVICES, INC.",
+      "type": "DAY CARE",
+      "address": "88-23 31 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "CIELO",
+      "address": "88-19 31 AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "CIELO NYC",
+      "address": "88-19 31 AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "MOON CHEESE",
+      "address": "88-11 31 AVENUE",
+      "cuisine": "Hamburgers",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 12,
+    "speciesBreakdown": {
+      "pin oak": 4,
+      "Amur maple": 4,
+      "Norway maple": 2,
+      "silver maple": 1,
+      "sycamore maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

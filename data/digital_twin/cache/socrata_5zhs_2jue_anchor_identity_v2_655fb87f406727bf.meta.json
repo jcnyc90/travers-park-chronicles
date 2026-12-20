@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=bin+in+%28%274029892%27%2C%274029915%27%2C%274029968%27%29&%24limit=100",
+  "retrieved_at_utc": "2026-12-12T05:13:13.782968+00:00",
+  "sha256": "180e7055345d9a844c90d7dea41c01c61256bbe21bf490aa2a5383c59573b660",
+  "status": "retrieved",
+  "observation_date": null
+}

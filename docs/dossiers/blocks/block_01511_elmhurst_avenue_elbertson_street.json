@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.074611+00:00",
+  "queensTaxBlock": 1511,
+  "blockLabel": "Queens Block 1511 (ELMHURST AVENUE, ELBERTSON STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ELMHURST AVENUE",
+    "ELBERTSON STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747276,
+    "latMax": 40.747622,
+    "lonMin": -73.877802,
+    "lonMax": -73.877514
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 9,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-45 ELBERTSON STREET",
+      "bbl": "4015110001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D3",
+      "zoning": "R7B",
+      "units_res": 235,
+      "units_total": 235,
+      "historic_district": null
+    },
+    {
+      "address": "89-05 ELMHURST AVENUE",
+      "bbl": "4015110032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1938,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 107,
+      "units_total": 107,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 9,
+    "speciesBreakdown": {
+      "London planetree": 3,
+      "littleleaf linden": 2,
+      "American elm": 2,
+      "Norway maple": 1,
+      "honeylocust": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "40-45 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "89-05 ELMHURST AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

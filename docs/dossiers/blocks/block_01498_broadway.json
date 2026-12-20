@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.860340+00:00",
+  "queensTaxBlock": 1498,
+  "blockLabel": "Queens Block 1498 (BROADWAY)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BROADWAY"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744205,
+    "latMax": 40.744205,
+    "lonMin": -73.886718,
+    "lonMax": -73.886718
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "78-08 BROADWAY",
+      "bbl": "4014980037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "FRANK D. O'CONNOR PLAYGROUND",
+      "type": "NEIGHBORHOOD PARK",
+      "address": "78-08 BROADWAY"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "78-08 BROADWAY: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

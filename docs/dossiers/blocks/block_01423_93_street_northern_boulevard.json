@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.501320+00:00",
+  "queensTaxBlock": 1423,
+  "blockLabel": "Queens Block 1423 (93 STREET, NORTHERN BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "93 STREET",
+    "NORTHERN BOULEVARD",
+    "JUNCTION BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.756929,
+    "latMax": 40.75789,
+    "lonMin": -73.875069,
+    "lonMax": -73.8746
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 8,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 5,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "32-02 JUNCTION BOULEVARD",
+      "bbl": "4014230001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1974,
+      "building_class": "W1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-15 93 STREET",
+      "bbl": "4014230071",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R4",
+      "units_res": 78,
+      "units_total": 78,
+      "historic_district": null
+    },
+    {
+      "address": "32-35 93 STREET",
+      "bbl": "4014230070",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-37 93 STREET",
+      "bbl": "4014230069",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-39 93 STREET",
+      "bbl": "4014230068",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-41 93 STREET",
+      "bbl": "4014230067",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-43 93 STREET",
+      "bbl": "4014230066",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-45 93 STREET",
+      "bbl": "4014230165",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-47 93 STREET",
+      "bbl": "4014230065",
+      "bins": [
+        "4034897"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-49 93 STREET",
+      "bbl": "4014230064",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-51 93 STREET",
+      "bbl": "4014230063",
+      "bins": [
+        "4034895"
+      ],
+      "roof_height_ft": 29.48,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-53 93 STREET",
+      "bbl": "4014230062",
+      "bins": [
+        "4034894"
+      ],
+      "roof_height_ft": 29.48,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-55 93 STREET",
+      "bbl": "4014230061",
+      "bins": [
+        "4034893"
+      ],
+      "roof_height_ft": 29.57,
+      "roof_height_m": 9.01,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "B1",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-01 NORTHERN BOULEVARD",
+      "bbl": "4014230057",
+      "bins": [
+        "4034892"
+      ],
+      "roof_height_ft": 56.05,
+      "roof_height_m": 17.08,
+      "ground_elevation_ft": 71.0,
+      "floors": 3.0,
+      "year_built": 2000,
+      "building_class": "W1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "P.S. 228 EARLY CHILDHOOD MAGNET SCHOOL OF THE ARTS",
+      "type": "DOE UNIVERSAL PRE-K",
+      "address": "32-63 93 STREET"
+    },
+    {
+      "name": "I.S. 227 LOUIS ARMSTRONG",
+      "type": "JUNIOR HIGH-INTERMEDIATE-MIDDLE SCHOOL - PUBLIC",
+      "address": "32-02 JUNCTION BOULEVARD"
+    },
+    {
+      "name": "COALITION FOR HISPANIC FAMILY SERVICES",
+      "type": "SCHOOL'S OUT NEW YORK CITY (SONYC)",
+      "address": "32-02 JUNCTION BOULEVARD"
+    },
+    {
+      "name": "I.S. 227 LOUIS ARMSTRONG",
+      "type": "COMPASS",
+      "address": "32-02 JUNCTION BOULEVARD"
+    },
+    {
+      "name": "YMCA OF GREATER NEW YORK",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "32-63 93 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 8,
+    "speciesBreakdown": {
+      "Callery pear": 3,
+      "American linden": 2,
+      "northern red oak": 1,
+      "Unknown": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "32-02 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "32-15 93 STREET: missing NYC Building Footprint roof height",
+    "32-35 93 STREET: missing NYC Building Footprint roof height",
+    "32-37 93 STREET: missing NYC Building Footprint roof height",
+    "32-39 93 STREET: missing NYC Building Footprint roof height",
+    "32-41 93 STREET: missing NYC Building Footprint roof height",
+    "32-43 93 STREET: missing NYC Building Footprint roof height",
+    "32-45 93 STREET: missing NYC Building Footprint roof height",
+    "32-49 93 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

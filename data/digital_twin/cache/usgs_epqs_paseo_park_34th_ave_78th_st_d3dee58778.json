@@ -1,0 +1,14 @@
+{
+  "location": {
+    "x": -73.88875,
+    "y": 40.75365,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "locationId": 0,
+  "value": 59.87533625656189,
+  "rasterId": 91358,
+  "resolution": 1
+}

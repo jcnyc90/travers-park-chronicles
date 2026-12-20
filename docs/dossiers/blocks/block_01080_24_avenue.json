@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.018431+00:00",
+  "queensTaxBlock": 1080,
+  "blockLabel": "Queens Block 1080 (24 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "24 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.766185,
+    "latMax": 40.766185,
+    "lonMin": -73.8835,
+    "lonMax": -73.8835
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "85-01 24 AVENUE",
+      "bbl": "4010800001",
+      "bins": [
+        "4439090",
+        "4439091"
+      ],
+      "roof_height_ft": 18.19,
+      "roof_height_m": 5.54,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1954,
+      "building_class": "G1",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MTA BUS DEPOT",
+      "type": "TRANSPORTATION FACILITY",
+      "address": "85-01 24 AVENUE"
+    },
+    {
+      "name": "LAGUARDIA DEPOT",
+      "type": "MTA BUS DEPOT",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

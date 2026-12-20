@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.793267+00:00",
+  "queensTaxBlock": 1280,
+  "blockLabel": "Queens Block 1280 (80 STREET, 81 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "80 STREET",
+    "81 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749853,
+    "latMax": 40.751385,
+    "lonMin": -73.886176,
+    "lonMax": -73.885647
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 11,
+    "streetTrees": 41,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 66
+  },
+  "buildings": [
+    {
+      "address": "35-15 80 STREET",
+      "bbl": "4012800066",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-21 80 STREET",
+      "bbl": "4012800063",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-27 80 STREET",
+      "bbl": "4012800060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-30 81 STREET",
+      "bbl": "4012800012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D7",
+      "zoning": "R7-1",
+      "units_res": 96,
+      "units_total": 97,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-33 80 STREET",
+      "bbl": "4012800057",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-41 80 STREET",
+      "bbl": "4012800054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-47 80 STREET",
+      "bbl": "4012800051",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-50 81 STREET",
+      "bbl": "4012800026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 82,
+      "units_total": 82,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-55 80 STREET",
+      "bbl": "4012800048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1918,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "80-01 37 AVENUE",
+      "bbl": "4012800038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1929,
+      "building_class": "D7",
+      "zoning": "R7-1",
+      "units_res": 87,
+      "units_total": 99,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "80-08 35 AVENUE",
+      "bbl": "4012800001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D3",
+      "zoning": "R7-1",
+      "units_res": 90,
+      "units_total": 90,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "JACKSON HEIGHTS HISTORIC DISTRICT",
+      "type": "STATE HISTORIC PLACE",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 41,
+    "speciesBreakdown": {
+      "honeylocust": 7,
+      "pin oak": 6,
+      "London planetree": 5,
+      "Norway maple": 5,
+      "green ash": 5,
+      "ginkgo": 4,
+      "silver maple": 2,
+      "Unknown": 1,
+      "Sophora": 1,
+      "silver linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 4,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 4,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 2,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 2,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2
+  },
+  "missingEvidence": [
+    "35-15 80 STREET: missing NYC Building Footprint roof height",
+    "35-21 80 STREET: missing NYC Building Footprint roof height",
+    "35-27 80 STREET: missing NYC Building Footprint roof height",
+    "35-30 81 STREET: missing NYC Building Footprint roof height",
+    "35-33 80 STREET: missing NYC Building Footprint roof height",
+    "35-41 80 STREET: missing NYC Building Footprint roof height",
+    "35-47 80 STREET: missing NYC Building Footprint roof height",
+    "35-50 81 STREET: missing NYC Building Footprint roof height",
+    "35-55 80 STREET: missing NYC Building Footprint roof height",
+    "80-01 37 AVENUE: missing NYC Building Footprint roof height",
+    "80-08 35 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

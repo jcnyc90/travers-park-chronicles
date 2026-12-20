@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.531336+00:00",
+  "queensTaxBlock": 1563,
+  "blockLabel": "Queens Block 1563 (BENHAM STREET, ASKE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BENHAM STREET",
+    "ASKE STREET",
+    "94 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747267,
+    "latMax": 40.74824,
+    "lonMin": -73.873701,
+    "lonMax": -73.872205
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 40,
+    "streetTrees": 62,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 9,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-18 ASKE STREET",
+      "bbl": "4015630025",
+      "bins": [
+        "4039062",
+        "4520082"
+      ],
+      "roof_height_ft": 20.02,
+      "roof_height_m": 6.1,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 ASKE STREET",
+      "bbl": "4015630026",
+      "bins": [
+        "4039063",
+        "4471672"
+      ],
+      "roof_height_ft": 19.86,
+      "roof_height_m": 6.05,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 ASKE STREET",
+      "bbl": "4015630027",
+      "bins": [
+        "4039064",
+        "4555531"
+      ],
+      "roof_height_ft": 22.45,
+      "roof_height_m": 6.84,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 ASKE STREET",
+      "bbl": "4015630028",
+      "bins": [
+        "4039065",
+        "4471673"
+      ],
+      "roof_height_ft": 22.4,
+      "roof_height_m": 6.83,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-28 ASKE STREET",
+      "bbl": "4015630033",
+      "bins": [
+        "4039066"
+      ],
+      "roof_height_ft": 30.67,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1946,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-30 ASKE STREET",
+      "bbl": "4015630034",
+      "bins": [
+        "4039067"
+      ],
+      "roof_height_ft": 31.25,
+      "roof_height_m": 9.53,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-32 ASKE STREET",
+      "bbl": "4015630035",
+      "bins": [
+        "4039068"
+      ],
+      "roof_height_ft": 31.21,
+      "roof_height_m": 9.51,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-34 ASKE STREET",
+      "bbl": "4015630036",
+      "bins": [
+        "4039069"
+      ],
+      "roof_height_ft": 31.55,
+      "roof_height_m": 9.62,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-36 ASKE STREET",
+      "bbl": "4015630037",
+      "bins": [
+        "4039070"
+      ],
+      "roof_height_ft": 30.63,
+      "roof_height_m": 9.34,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-38 ASKE STREET",
+      "bbl": "4015630038",
+      "bins": [
+        "4039071"
+      ],
+      "roof_height_ft": 28.54,
+      "roof_height_m": 8.7,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 ASKE STREET",
+      "bbl": "4015630039",
+      "bins": [
+        "4039072"
+      ],
+      "roof_height_ft": 28.45,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-42 94 STREET",
+      "bbl": "4015630048",
+      "bins": [
+        "4039081"
+      ],
+      "roof_height_ft": 40.59,
+      "roof_height_m": 12.37,
+      "ground_elevation_ft": 61.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-42 ASKE STREET",
+      "bbl": "4015630040",
+      "bins": [
+        "4039073"
+      ],
+      "roof_height_ft": 28.72,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-44 ASKE STREET",
+      "bbl": "4015630041",
+      "bins": [
+        "4039074"
+      ],
+      "roof_height_ft": 28.4,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-46 ASKE STREET",
+      "bbl": "4015630042",
+      "bins": [
+        "4039075"
+      ],
+      "roof_height_ft": 28.69,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-48 ASKE STREET",
+      "bbl": "4015630043",
+      "bins": [
+        "4039076"
+      ],
+      "roof_height_ft": 29.54,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-50 ASKE STREET",
+      "bbl": "4015630044",
+      "bins": [
+        "4039077"
+      ],
+      "roof_height_ft": 29.29,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-52 ASKE STREET",
+      "bbl": "4015630045",
+      "bins": [
+        "4039078"
+      ],
+      "roof_height_ft": 29.22,
+      "roof_height_m": 8.91,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-54 ASKE STREET",
+      "bbl": "4015630046",
+      "bins": [
+        "4039079"
+      ],
+      "roof_height_ft": 29.22,
+      "roof_height_m": 8.91,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-56 ASKE STREET",
+      "bbl": "4015630047",
+      "bins": [
+        "4039080"
+      ],
+      "roof_height_ft": 29.13,
+      "roof_height_m": 8.88,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-01 BENHAM STREET",
+      "bbl": "4015630024",
+      "bins": [
+        "4039061",
+        "4555528"
+      ],
+      "roof_height_ft": 19.89,
+      "roof_height_m": 6.06,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-03 BENHAM STREET",
+      "bbl": "4015630022",
+      "bins": [
+        "4039060",
+        "4555525"
+      ],
+      "roof_height_ft": 19.93,
+      "roof_height_m": 6.07,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-05 BENHAM STREET",
+      "bbl": "4015630021",
+      "bins": [
+        "4039059",
+        "4555520"
+      ],
+      "roof_height_ft": 20.4,
+      "roof_height_m": 6.22,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 BENHAM STREET",
+      "bbl": "4015630020",
+      "bins": [
+        "4039058",
+        "4471671"
+      ],
+      "roof_height_ft": 20.33,
+      "roof_height_m": 6.2,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-13 BENHAM STREET",
+      "bbl": "4015630019",
+      "bins": [
+        "4039057",
+        "4555515"
+      ],
+      "roof_height_ft": 28.95,
+      "roof_height_m": 8.82,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 BENHAM STREET",
+      "bbl": "4015630018",
+      "bins": [
+        "4039056",
+        "4555513"
+      ],
+      "roof_height_ft": 28.31,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 BENHAM STREET",
+      "bbl": "4015630017",
+      "bins": [
+        "4039055",
+        "4555512"
+      ],
+      "roof_height_ft": 27.19,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 BENHAM STREET",
+      "bbl": "4015630016",
+      "bins": [
+        "4039054",
+        "4555511"
+      ],
+      "roof_height_ft": 29.25,
+      "roof_height_m": 8.92,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 BENHAM STREET",
+      "bbl": "4015630015",
+      "bins": [
+        "4039053",
+        "4555503"
+      ],
+      "roof_height_ft": 30.4,
+      "roof_height_m": 9.27,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-23 BENHAM STREET",
+      "bbl": "4015630014",
+      "bins": [
+        "4039052",
+        "4471670"
+      ],
+      "roof_height_ft": 30.51,
+      "roof_height_m": 9.3,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-27 BENHAM STREET",
+      "bbl": "4015630013",
+      "bins": [
+        "4039051"
+      ],
+      "roof_height_ft": 29.88,
+      "roof_height_m": 9.11,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-29 BENHAM STREET",
+      "bbl": "4015630012",
+      "bins": [
+        "4039050"
+      ],
+      "roof_height_ft": 30.29,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-31 BENHAM STREET",
+      "bbl": "4015630011",
+      "bins": [
+        "4039049"
+      ],
+      "roof_height_ft": 30.76,
+      "roof_height_m": 9.38,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-33 BENHAM STREET",
+      "bbl": "4015630010",
+      "bins": [
+        "4039048"
+      ],
+      "roof_height_ft": 34.65,
+      "roof_height_m": 10.56,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-37 BENHAM STREET",
+      "bbl": "4015630009",
+      "bins": [
+        "4039047"
+      ],
+      "roof_height_ft": 29.18,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1987,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-39 BENHAM STREET",
+      "bbl": "4015630008",
+      "bins": [
+        "4039046",
+        "4471669"
+      ],
+      "roof_height_ft": 32.51,
+      "roof_height_m": 9.91,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-41 BENHAM STREET",
+      "bbl": "4015630007",
+      "bins": [
+        "4039045",
+        "4471668"
+      ],
+      "roof_height_ft": 30.04,
+      "roof_height_m": 9.16,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-43 BENHAM STREET",
+      "bbl": "4015630006",
+      "bins": [
+        "4039044"
+      ],
+      "roof_height_ft": 33.07,
+      "roof_height_m": 10.08,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-47 BENHAM STREET",
+      "bbl": "4015630004",
+      "bins": [
+        "4039043",
+        "4520081"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-49 BENHAM STREET",
+      "bbl": "4015630001",
+      "bins": [
+        "4039042"
+      ],
+      "roof_height_ft": 27.48,
+      "roof_height_m": 8.38,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "N9",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 62,
+    "speciesBreakdown": {
+      "honeylocust": 21,
+      "pin oak": 13,
+      "Norway maple": 9,
+      "silver maple": 3,
+      "Callery pear": 3,
+      "Japanese tree lilac": 3,
+      "red maple": 2,
+      "Unknown": 2,
+      "American linden": 2,
+      "green ash": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

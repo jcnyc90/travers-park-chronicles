@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.115178+00:00",
+  "queensTaxBlock": 1651,
+  "blockLabel": "Queens Block 1651 (MCINTOSH STREET, HUMPHREYS STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "MCINTOSH STREET",
+    "HUMPHREYS STREET",
+    "100 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.763635,
+    "latMax": 40.764745,
+    "lonMin": -73.869551,
+    "lonMax": -73.868501
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 42,
+    "streetTrees": 36,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "25-02 HUMPHREYS STREET",
+      "bbl": "4016510005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-03 100 STREET",
+      "bbl": "4016510001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-04 HUMPHREYS STREET",
+      "bbl": "4016510008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-05 MCINTOSH STREET",
+      "bbl": "4016510064",
+      "bins": [
+        "4041090"
+      ],
+      "roof_height_ft": 25.15,
+      "roof_height_m": 7.67,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-06 HUMPHREYS STREET",
+      "bbl": "4016510009",
+      "bins": [
+        "4611663"
+      ],
+      "roof_height_ft": 10.43,
+      "roof_height_m": 3.18,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-07 MCINTOSH STREET",
+      "bbl": "4016510063",
+      "bins": [
+        "4041089"
+      ],
+      "roof_height_ft": 26.34,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-08 HUMPHREYS STREET",
+      "bbl": "4016510010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-09 MCINTOSH STREET",
+      "bbl": "4016510062",
+      "bins": [
+        "4041088"
+      ],
+      "roof_height_ft": 26.32,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-12 HUMPHREYS STREET",
+      "bbl": "4016510012",
+      "bins": [
+        "4471891"
+      ],
+      "roof_height_ft": 12.55,
+      "roof_height_m": 3.83,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-13 MCINTOSH STREET",
+      "bbl": "4016510060",
+      "bins": [
+        "4041087",
+        "4520169"
+      ],
+      "roof_height_ft": 33.78,
+      "roof_height_m": 10.3,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-14 HUMPHREYS STREET",
+      "bbl": "4016510013",
+      "bins": [
+        "4041044",
+        "4547243"
+      ],
+      "roof_height_ft": 26.77,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-15 MCINTOSH STREET",
+      "bbl": "4016510059",
+      "bins": [
+        "4041086",
+        "4471901"
+      ],
+      "roof_height_ft": 21.99,
+      "roof_height_m": 6.7,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-16 HUMPHREYS STREET",
+      "bbl": "4016510014",
+      "bins": [
+        "4041045",
+        "4547249"
+      ],
+      "roof_height_ft": 26.17,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-17 MCINTOSH STREET",
+      "bbl": "4016510058",
+      "bins": [
+        "4041085",
+        "4612276"
+      ],
+      "roof_height_ft": 21.52,
+      "roof_height_m": 6.56,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-18 HUMPHREYS STREET",
+      "bbl": "4016510015",
+      "bins": [
+        "4041046",
+        "4471892"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-19 MCINTOSH STREET",
+      "bbl": "4016510057",
+      "bins": [
+        "4041084"
+      ],
+      "roof_height_ft": 21.69,
+      "roof_height_m": 6.61,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-20 HUMPHREYS STREET",
+      "bbl": "4016510016",
+      "bins": [
+        "4041047",
+        "4547251"
+      ],
+      "roof_height_ft": 25.72,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-21 MCINTOSH STREET",
+      "bbl": "4016510056",
+      "bins": [
+        "4041083"
+      ],
+      "roof_height_ft": 21.69,
+      "roof_height_m": 6.61,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-22 HUMPHREYS STREET",
+      "bbl": "4016510017",
+      "bins": [
+        "4041048"
+      ],
+      "roof_height_ft": 23.57,
+      "roof_height_m": 7.18,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-23 MCINTOSH STREET",
+      "bbl": "4016510055",
+      "bins": [
+        "4041082",
+        "4471900"
+      ],
+      "roof_height_ft": 21.69,
+      "roof_height_m": 6.61,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-24 HUMPHREYS STREET",
+      "bbl": "4016510018",
+      "bins": [
+        "4041049"
+      ],
+      "roof_height_ft": 23.3,
+      "roof_height_m": 7.1,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-25 MCINTOSH STREET",
+      "bbl": "4016510054",
+      "bins": [
+        "4041081",
+        "4471899"
+      ],
+      "roof_height_ft": 22.69,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-26 HUMPHREYS STREET",
+      "bbl": "4016510019",
+      "bins": [
+        "4041050",
+        "4520167"
+      ],
+      "roof_height_ft": 23.35,
+      "roof_height_m": 7.12,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-27 MCINTOSH STREET",
+      "bbl": "4016510053",
+      "bins": [
+        "4041080",
+        "4471898"
+      ],
+      "roof_height_ft": 21.23,
+      "roof_height_m": 6.47,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-28 HUMPHREYS STREET",
+      "bbl": "4016510020",
+      "bins": [
+        "4471893"
+      ],
+      "roof_height_ft": 10.27,
+      "roof_height_m": 3.13,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-29 MCINTOSH STREET",
+      "bbl": "4016510052",
+      "bins": [
+        "4041079"
+      ],
+      "roof_height_ft": 21.42,
+      "roof_height_m": 6.53,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-30 HUMPHREYS STREET",
+      "bbl": "4016510021",
+      "bins": [
+        "4547253"
+      ],
+      "roof_height_ft": 13.66,
+      "roof_height_m": 4.16,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-31 MCINTOSH STREET",
+      "bbl": "4016510051",
+      "bins": [
+        "4041078",
+        "4610039"
+      ],
+      "roof_height_ft": 22.48,
+      "roof_height_m": 6.85,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-32 HUMPHREYS STREET",
+      "bbl": "4016510022",
+      "bins": [
+        "4471894"
+      ],
+      "roof_height_ft": 8.65,
+      "roof_height_m": 2.64,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-33 MCINTOSH STREET",
+      "bbl": "4016510050",
+      "bins": [
+        "4041077"
+      ],
+      "roof_height_ft": 22.27,
+      "roof_height_m": 6.79,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-35 MCINTOSH STREET",
+      "bbl": "4016510049",
+      "bins": [
+        "4041076",
+        "4547275"
+      ],
+      "roof_height_ft": 21.37,
+      "roof_height_m": 6.51,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-37 MCINTOSH STREET",
+      "bbl": "4016510048",
+      "bins": [
+        "4041075",
+        "4471897"
+      ],
+      "roof_height_ft": 22.27,
+      "roof_height_m": 6.79,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-39 MCINTOSH STREET",
+      "bbl": "4016510047",
+      "bins": [
+        "4520168"
+      ],
+      "roof_height_ft": 20.95,
+      "roof_height_m": 6.39,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-41 MCINTOSH STREET",
+      "bbl": "4016510046",
+      "bins": [
+        "4041073"
+      ],
+      "roof_height_ft": 21.97,
+      "roof_height_m": 6.7,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-43 MCINTOSH STREET",
+      "bbl": "4016510045",
+      "bins": [
+        "4041072"
+      ],
+      "roof_height_ft": 21.82,
+      "roof_height_m": 6.65,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-45 MCINTOSH STREET",
+      "bbl": "4016510044",
+      "bins": [
+        "4041071"
+      ],
+      "roof_height_ft": 22.8,
+      "roof_height_m": 6.95,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-47 MCINTOSH STREET",
+      "bbl": "4016510043",
+      "bins": [
+        "4041070",
+        "4612909"
+      ],
+      "roof_height_ft": 21.63,
+      "roof_height_m": 6.59,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-49 MCINTOSH STREET",
+      "bbl": "4016510042",
+      "bins": [
+        "4041069",
+        "4471896"
+      ],
+      "roof_height_ft": 21.41,
+      "roof_height_m": 6.53,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-51 MCINTOSH STREET",
+      "bbl": "4016510041",
+      "bins": [
+        "4041068",
+        "4547272"
+      ],
+      "roof_height_ft": 21.39,
+      "roof_height_m": 6.52,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-53 MCINTOSH STREET",
+      "bbl": "4016510040",
+      "bins": [
+        "4041067"
+      ],
+      "roof_height_ft": 22.42,
+      "roof_height_m": 6.83,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-55 MCINTOSH STREET",
+      "bbl": "4016510039",
+      "bins": [
+        "4041066"
+      ],
+      "roof_height_ft": 22.27,
+      "roof_height_m": 6.79,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-57 MCINTOSH STREET",
+      "bbl": "4016510038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MCINTOSH NEIGHBORHOOD ASSOC. FOOD DROP-OFF SITE",
+      "type": "COMPOST",
+      "address": "25-16 MCINTOSH STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 36,
+    "speciesBreakdown": {
+      "ginkgo": 7,
+      "pin oak": 4,
+      "Japanese zelkova": 3,
+      "Japanese tree lilac": 3,
+      "Japanese maple": 2,
+      "American linden": 2,
+      "cherry": 2,
+      "purple-leaf plum": 2,
+      "black locust": 1,
+      "tulip-poplar": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "25-02 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "25-03 100 STREET: missing NYC Building Footprint roof height",
+    "25-04 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "25-08 HUMPHREYS STREET: missing NYC Building Footprint roof height",
+    "25-57 MCINTOSH STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.109335+00:00",
+  "queensTaxBlock": 1456,
+  "blockLabel": "Queens Block 1456 (82 STREET, 83 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "82 STREET",
+    "83 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.750011,
+    "latMax": 40.751647,
+    "lonMin": -73.884435,
+    "lonMax": -73.883706
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 9,
+    "streetTrees": 74,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 10,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 133
+  },
+  "buildings": [
+    {
+      "address": "35-35 82 STREET",
+      "bbl": "4014560056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1915,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-40 83 STREET",
+      "bbl": "4014560022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 53,
+      "units_total": 53,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-45 82 STREET",
+      "bbl": "4014560052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1915,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-53 82 STREET",
+      "bbl": "4014560046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 47,
+      "units_total": 47,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-54 83 STREET",
+      "bbl": "4014560029",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1937,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 48,
+      "units_total": 48,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82-00 35 AVENUE",
+      "bbl": "4014560004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1926,
+      "building_class": "M3",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82-01 37 AVENUE",
+      "bbl": "4014560041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 9.0,
+      "year_built": 1994,
+      "building_class": "O6",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 17,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82-02 35 AVENUE",
+      "bbl": "4014560001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1924,
+      "building_class": "M1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82-11 37 AVENUE",
+      "bbl": "4014560035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 9.0,
+      "year_built": 1994,
+      "building_class": "O6",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 36,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "OFFICES",
+      "type": "AGENCY OFFICE",
+      "address": "82-11 37 AVENUE"
+    },
+    {
+      "name": "BROOKLYN ARCHDIOCESE",
+      "type": "SCHOOL BASED CHILD CARE - PRESCHOOL",
+      "address": "35-27 82 STREET"
+    },
+    {
+      "name": "CATHOLIC CHARITIES NEIGHBORHOOD SERVICES INC",
+      "type": "SENIOR CENTER",
+      "address": "35-24 83 STREET"
+    },
+    {
+      "name": "PPS 37TH AVENUE LLC",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "8213 37TH AVE"
+    },
+    {
+      "name": "AZUL CAR PARK LLC",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "8211 37TH AVE"
+    },
+    {
+      "name": "CATHOLIC CHARITIES NEIGHBORHOOD SERVICES INC",
+      "type": "ADULT LITERACY - ENGLISH FOR SPEAKERS OF OTHER LANGUAGES",
+      "address": "35-24 83 STREET"
+    },
+    {
+      "name": "ST JOAN OF ARC SCHOOL",
+      "type": "ELEMENTARY SCHOOL - NON-PUBLIC",
+      "address": "35-27 82 STREET"
+    },
+    {
+      "name": "JACKSON DEVELOPMENTAL CENTER JACKSON",
+      "type": "SATELLITE SITE FOR STUDENTS WITH DISABILITIES",
+      "address": "35-29 82 STREET"
+    },
+    {
+      "name": "JACKSON HEIGHTS HEALTH CENTER",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC",
+      "address": "82-11 37 AVENUE"
+    },
+    {
+      "name": "JACKSON CHILD DEVELOPMENT CENTER, INC.",
+      "type": "DAY CARE",
+      "address": "35-29 82 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "AZUL CAR PARK LLC",
+      "category": "Garage & Parking Lot",
+      "address": "8211 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 74,
+    "speciesBreakdown": {
+      "Callery pear": 22,
+      "Sophora": 21,
+      "littleleaf linden": 11,
+      "silver linden": 5,
+      "Norway maple": 3,
+      "Japanese zelkova": 2,
+      "pin oak": 2,
+      "English oak": 1,
+      "golden raintree": 1,
+      "swamp white oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 16,
+    "NO PARKING 8AM-6PM EXCEPT SUNDAY <->": 10,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 6,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 6,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 5,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 5
+  },
+  "missingEvidence": [
+    "35-35 82 STREET: missing NYC Building Footprint roof height",
+    "35-40 83 STREET: missing NYC Building Footprint roof height",
+    "35-45 82 STREET: missing NYC Building Footprint roof height",
+    "35-53 82 STREET: missing NYC Building Footprint roof height",
+    "35-54 83 STREET: missing NYC Building Footprint roof height",
+    "82-00 35 AVENUE: missing NYC Building Footprint roof height",
+    "82-01 37 AVENUE: missing NYC Building Footprint roof height",
+    "82-02 35 AVENUE: missing NYC Building Footprint roof height",
+    "82-11 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.121894+00:00",
+  "queensTaxBlock": 1408,
+  "blockLabel": "Queens Block 1408 (96 STREET, 97 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "96 STREET",
+    "97 STREET",
+    "32 AVENUE",
+    "31 AVENUE",
+    "JACKSON MILL ROAD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.758965,
+    "latMax": 40.760494,
+    "lonMin": -73.872703,
+    "lonMax": -73.871922
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 39,
+    "streetTrees": 49,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 23,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "31-04 97 STREET",
+      "bbl": "4014080007",
+      "bins": [
+        "4462412"
+      ],
+      "roof_height_ft": 22.23,
+      "roof_height_m": 6.78,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-06 97 STREET",
+      "bbl": "4014080008",
+      "bins": [
+        "4462185"
+      ],
+      "roof_height_ft": 22.23,
+      "roof_height_m": 6.78,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "S1",
+      "zoning": "R4-1",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-11 96 STREET",
+      "bbl": "4014080062",
+      "bins": [
+        "4034333"
+      ],
+      "roof_height_ft": 25.85,
+      "roof_height_m": 7.88,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-12 97 STREET",
+      "bbl": "4014080011",
+      "bins": [
+        "4034306"
+      ],
+      "roof_height_ft": 16.02,
+      "roof_height_m": 4.88,
+      "ground_elevation_ft": 53.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "A2",
+      "zoning": "R4-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-15 96 STREET",
+      "bbl": "4014080061",
+      "bins": [
+        "4034332"
+      ],
+      "roof_height_ft": 27.4,
+      "roof_height_m": 8.35,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-17 96 STREET",
+      "bbl": "4014080060",
+      "bins": [
+        "4034331",
+        "4470655"
+      ],
+      "roof_height_ft": 27.38,
+      "roof_height_m": 8.35,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-19 96 STREET",
+      "bbl": "4014080059",
+      "bins": [
+        "4470654"
+      ],
+      "roof_height_ft": 13.62,
+      "roof_height_m": 4.15,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-21 96 STREET",
+      "bbl": "4014080058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-23 96 STREET",
+      "bbl": "4014080057",
+      "bins": [
+        "4519888"
+      ],
+      "roof_height_ft": 13.98,
+      "roof_height_m": 4.26,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-27 96 STREET",
+      "bbl": "4014080055",
+      "bins": [
+        "4034327"
+      ],
+      "roof_height_ft": 27.25,
+      "roof_height_m": 8.31,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-32 97 STREET",
+      "bbl": "4014080021",
+      "bins": [
+        "4535482",
+        "4612577"
+      ],
+      "roof_height_ft": 22.65,
+      "roof_height_m": 6.9,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1998,
+      "building_class": "B2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-34 97 STREET",
+      "bbl": "4014080022",
+      "bins": [
+        "4535483",
+        "4546103"
+      ],
+      "roof_height_ft": 22.0,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1998,
+      "building_class": "B2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-38 97 STREET",
+      "bbl": "4014080025",
+      "bins": [
+        "4034308"
+      ],
+      "roof_height_ft": 29.07,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-39 96 STREET",
+      "bbl": "4014080050",
+      "bins": [
+        "4034326",
+        "4613287"
+      ],
+      "roof_height_ft": 25.41,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-41 96 STREET",
+      "bbl": "4014080049",
+      "bins": [
+        "4034325",
+        "4546105"
+      ],
+      "roof_height_ft": 25.35,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-42 97 STREET",
+      "bbl": "4014080126",
+      "bins": [
+        "4034334"
+      ],
+      "roof_height_ft": 27.77,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-43 96 STREET",
+      "bbl": "4014080047",
+      "bins": [
+        "4034324"
+      ],
+      "roof_height_ft": 20.01,
+      "roof_height_m": 6.1,
+      "ground_elevation_ft": 55.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-44 97 STREET",
+      "bbl": "4014080028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-45 96 STREET",
+      "bbl": "4014080046",
+      "bins": [
+        "4034323"
+      ],
+      "roof_height_ft": 20.05,
+      "roof_height_m": 6.11,
+      "ground_elevation_ft": 55.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-47 96 STREET",
+      "bbl": "4014080045",
+      "bins": [
+        "4034322"
+      ],
+      "roof_height_ft": 20.05,
+      "roof_height_m": 6.11,
+      "ground_elevation_ft": 55.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-48 97 STREET",
+      "bbl": "4014080030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-49 96 STREET",
+      "bbl": "4014080044",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-52 97 STREET",
+      "bbl": "4014080033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-54 97 STREET",
+      "bbl": "4014080034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-58 97 STREET",
+      "bbl": "4014080035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-60 32 AVENUE",
+      "bbl": "4014080036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-01 32 AVENUE",
+      "bbl": "4014080042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-02 31 AVENUE",
+      "bbl": "4014080001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "S5",
+      "zoning": "R4-1",
+      "units_res": 5,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "96-03 32 AVENUE",
+      "bbl": "4014080041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-04 31 AVENUE",
+      "bbl": "4014080002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-05 32 AVENUE",
+      "bbl": "4014080040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-06 31 AVENUE",
+      "bbl": "4014080003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-07 32 AVENUE",
+      "bbl": "4014080039",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-08 31 AVENUE",
+      "bbl": "4014080004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-09 32 AVENUE",
+      "bbl": "4014080038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4-1",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-10 31 AVENUE",
+      "bbl": "4014080005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-11 32 AVENUE",
+      "bbl": "4014080037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4-1",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-12 31 AVENUE",
+      "bbl": "4014080006",
+      "bins": [
+        "4034305"
+      ],
+      "roof_height_ft": 21.58,
+      "roof_height_m": 6.58,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S2",
+      "zoning": "R4-1",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-15 JACKSON MILL ROAD",
+      "bbl": "4014080015",
+      "bins": [
+        "4034307"
+      ],
+      "roof_height_ft": 16.12,
+      "roof_height_m": 4.91,
+      "ground_elevation_ft": 53.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "A2",
+      "zoning": "R4-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "KING'S GARDEN CHINESE RESTAURANT",
+      "address": "96-06 31 AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 49,
+    "speciesBreakdown": {
+      "pin oak": 7,
+      "littleleaf linden": 6,
+      "American linden": 4,
+      "green ash": 3,
+      "Japanese zelkova": 3,
+      "red maple": 3,
+      "Unknown": 3,
+      "golden raintree": 2,
+      "cherry": 2,
+      "Norway maple": 2
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "31-21 96 STREET: missing NYC Building Footprint roof height",
+    "31-44 97 STREET: missing NYC Building Footprint roof height",
+    "31-48 97 STREET: missing NYC Building Footprint roof height",
+    "31-49 96 STREET: missing NYC Building Footprint roof height",
+    "31-52 97 STREET: missing NYC Building Footprint roof height",
+    "31-54 97 STREET: missing NYC Building Footprint roof height",
+    "31-58 97 STREET: missing NYC Building Footprint roof height",
+    "31-60 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-01 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-02 31 AVENUE: missing NYC Building Footprint roof height",
+    "96-03 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-04 31 AVENUE: missing NYC Building Footprint roof height",
+    "96-05 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-06 31 AVENUE: missing NYC Building Footprint roof height",
+    "96-07 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-08 31 AVENUE: missing NYC Building Footprint roof height",
+    "96-09 32 AVENUE: missing NYC Building Footprint roof height",
+    "96-10 31 AVENUE: missing NYC Building Footprint roof height",
+    "96-11 32 AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.063705+00:00",
+  "queensTaxBlock": 1454,
+  "blockLabel": "Queens Block 1454 (94 STREET, 93 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "94 STREET",
+    "93 STREET",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.753535,
+    "latMax": 40.754419,
+    "lonMin": -73.874308,
+    "lonMax": -73.874077
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 7,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 21
+  },
+  "buildings": [
+    {
+      "address": "34-10 94 STREET",
+      "bbl": "4014540001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1955,
+      "building_class": "D4",
+      "zoning": "R6A",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": null
+    },
+    {
+      "address": "34-43 93 STREET",
+      "bbl": "4014540055",
+      "bins": [
+        "4035800",
+        "4519941"
+      ],
+      "roof_height_ft": 26.85,
+      "roof_height_m": 8.18,
+      "ground_elevation_ft": 79.0,
+      "floors": 3.0,
+      "year_built": 1937,
+      "building_class": "M3",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "93-01 35 AVENUE",
+      "bbl": "4014540018",
+      "bins": [
+        "4035799",
+        "4541605",
+        "4541606",
+        "4617295",
+        "4795013"
+      ],
+      "roof_height_ft": 43.58,
+      "roof_height_m": 13.28,
+      "ground_elevation_ft": 78.0,
+      "floors": 2.0,
+      "year_built": 1939,
+      "building_class": "M1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "P.S. 280",
+      "type": "COMPASS ELEMENTARY",
+      "address": "34-20 94 STREET"
+    },
+    {
+      "name": "82ND STREET ACADEMICS",
+      "type": "COMPASS ELEMENTARY",
+      "address": "34-20 94 STREET"
+    },
+    {
+      "name": "PS280Q: HOME OF THE LIONHEARTS",
+      "type": "ELEMENTARY SCHOOL - PUBLIC",
+      "address": "34-20 94 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "silver linden": 4,
+      "London planetree": 2,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 6,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM--> (SUPERSEDES SP-381CA)": 1,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 1,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 1,
+    "PAY-BY-CELL LOCATOR NUMBER": 1,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 1,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 1
+  },
+  "missingEvidence": [
+    "34-10 94 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

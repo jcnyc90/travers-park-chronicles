@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.203351+00:00",
+  "queensTaxBlock": 1097,
+  "blockLabel": "Queens Block 1097 (86 STREET, 85 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "86 STREET",
+    "85 STREET",
+    "ASTORIA BOULEVARD",
+    "25 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.76352,
+    "latMax": 40.765115,
+    "lonMin": -73.883914,
+    "lonMax": -73.883292
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 32,
+    "streetTrees": 40,
+    "fireHydrants": 9,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "24-02 86 STREET",
+      "bbl": "4010970002",
+      "bins": [
+        "4024049",
+        "4543398"
+      ],
+      "roof_height_ft": 24.45,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-04 86 STREET",
+      "bbl": "4010970003",
+      "bins": [
+        "4024050"
+      ],
+      "roof_height_ft": 25.43,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-06 86 STREET",
+      "bbl": "4010970004",
+      "bins": [
+        "4024051"
+      ],
+      "roof_height_ft": 24.43,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-08 86 STREET",
+      "bbl": "4010970005",
+      "bins": [
+        "4024052"
+      ],
+      "roof_height_ft": 26.43,
+      "roof_height_m": 8.06,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-10 86 STREET",
+      "bbl": "4010970006",
+      "bins": [
+        "4024053"
+      ],
+      "roof_height_ft": 26.11,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-12 86 STREET",
+      "bbl": "4010970007",
+      "bins": [
+        "4024054"
+      ],
+      "roof_height_ft": 26.11,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-14 86 STREET",
+      "bbl": "4010970008",
+      "bins": [
+        "4024055"
+      ],
+      "roof_height_ft": 20.83,
+      "roof_height_m": 6.35,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-16 86 STREET",
+      "bbl": "4010970009",
+      "bins": [
+        "4024056"
+      ],
+      "roof_height_ft": 21.18,
+      "roof_height_m": 6.46,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-18 86 STREET",
+      "bbl": "4010970010",
+      "bins": [
+        "4024057"
+      ],
+      "roof_height_ft": 19.77,
+      "roof_height_m": 6.03,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-20 86 STREET",
+      "bbl": "4010970011",
+      "bins": [
+        "4024058",
+        "4543397"
+      ],
+      "roof_height_ft": 20.25,
+      "roof_height_m": 6.17,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-22 86 STREET",
+      "bbl": "4010970012",
+      "bins": [
+        "4024059"
+      ],
+      "roof_height_ft": 22.83,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-35 85 STREET",
+      "bbl": "4010970074",
+      "bins": [
+        "4431220"
+      ],
+      "roof_height_ft": 24.98,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-38 86 STREET",
+      "bbl": "4010970040",
+      "bins": [
+        "4431228"
+      ],
+      "roof_height_ft": 27.43,
+      "roof_height_m": 8.36,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-40 86 STREET",
+      "bbl": "4010970042",
+      "bins": [
+        "4431229"
+      ],
+      "roof_height_ft": 27.43,
+      "roof_height_m": 8.36,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-41 85 STREET",
+      "bbl": "4010970072",
+      "bins": [
+        "4431221"
+      ],
+      "roof_height_ft": 24.98,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-42 86 STREET",
+      "bbl": "4010970044",
+      "bins": [
+        "4431230"
+      ],
+      "roof_height_ft": 26.65,
+      "roof_height_m": 8.12,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-45 85 STREET",
+      "bbl": "4010970070",
+      "bins": [
+        "4431222"
+      ],
+      "roof_height_ft": 26.37,
+      "roof_height_m": 8.04,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-46 86 STREET",
+      "bbl": "4010970046",
+      "bins": [
+        "4431231"
+      ],
+      "roof_height_ft": 26.65,
+      "roof_height_m": 8.12,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-47 85 STREET",
+      "bbl": "4010970068",
+      "bins": [
+        "4431223"
+      ],
+      "roof_height_ft": 26.42,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-49 85 STREET",
+      "bbl": "4010970066",
+      "bins": [
+        "4431224"
+      ],
+      "roof_height_ft": 26.42,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-50 86 STREET",
+      "bbl": "4010970048",
+      "bins": [
+        "4431232"
+      ],
+      "roof_height_ft": 25.65,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-51 85 STREET",
+      "bbl": "4010970064",
+      "bins": [
+        "4431225"
+      ],
+      "roof_height_ft": 26.42,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-54 86 STREET",
+      "bbl": "4010970050",
+      "bins": [
+        "4431233"
+      ],
+      "roof_height_ft": 25.67,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-56 86 STREET",
+      "bbl": "4010970052",
+      "bins": [
+        "4431215"
+      ],
+      "roof_height_ft": 26.74,
+      "roof_height_m": 8.15,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-60 86 STREET",
+      "bbl": "4010970054",
+      "bins": [
+        "4433151"
+      ],
+      "roof_height_ft": 26.43,
+      "roof_height_m": 8.06,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-03 25 AVENUE",
+      "bbl": "4010970062",
+      "bins": [
+        "4431226"
+      ],
+      "roof_height_ft": 27.1,
+      "roof_height_m": 8.26,
+      "ground_elevation_ft": 22.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-05 ASTORIA BOULEVARD",
+      "bbl": "4010970001",
+      "bins": [
+        "4024048",
+        "4620594"
+      ],
+      "roof_height_ft": 19.14,
+      "roof_height_m": 5.83,
+      "ground_elevation_ft": 24.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "G5",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "85-08 25 AVENUE",
+      "bbl": "4010970031",
+      "bins": [
+        "4433150"
+      ],
+      "roof_height_ft": 25.91,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-09 25 AVENUE",
+      "bbl": "4010970060",
+      "bins": [
+        "4431227"
+      ],
+      "roof_height_ft": 25.1,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-10 ASTORIA BOULEVARD",
+      "bbl": "4010970034",
+      "bins": [
+        "4431217"
+      ],
+      "roof_height_ft": 26.91,
+      "roof_height_m": 8.2,
+      "ground_elevation_ft": 22.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-12 ASTORIA BOULEVARD",
+      "bbl": "4010970036",
+      "bins": [
+        "4431218"
+      ],
+      "roof_height_ft": 26.08,
+      "roof_height_m": 7.95,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-14 ASTORIA BOULEVARD",
+      "bbl": "4010970038",
+      "bins": [
+        "4431219"
+      ],
+      "roof_height_ft": 26.1,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B9",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 40,
+    "speciesBreakdown": {
+      "pin oak": 9,
+      "honeylocust": 8,
+      "littleleaf linden": 5,
+      "Callery pear": 5,
+      "cherry": 3,
+      "silver linden": 2,
+      "Japanese zelkova": 2,
+      "Unknown": 1,
+      "Norway maple": 1,
+      "river birch": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

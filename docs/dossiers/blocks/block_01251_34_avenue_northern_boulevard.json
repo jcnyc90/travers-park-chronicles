@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.330548+00:00",
+  "queensTaxBlock": 1251,
+  "blockLabel": "Queens Block 1251 (34 AVENUE, NORTHERN BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "34 AVENUE",
+    "NORTHERN BOULEVARD",
+    "79 STREET",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.753668,
+    "latMax": 40.754942,
+    "lonMin": -73.888573,
+    "lonMax": -73.888341
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 4,
+    "streetTrees": 10,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 7,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 846
+  },
+  "buildings": [
+    {
+      "address": "33-16 79 STREET",
+      "bbl": "4012510012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "W8",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "78-01 34 AVENUE",
+      "bbl": "4012510030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1950,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 96,
+      "units_total": 96,
+      "historic_district": null
+    },
+    {
+      "address": "78-02 NORTHERN BOULEVARD",
+      "bbl": "4012510001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1926,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79 STREET",
+      "bbl": "4012510020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q2",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "GARDEN SCHOOL - QBJQ",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "78-02 NORTHERN BOULEVARD"
+    },
+    {
+      "name": "GARDEN SCHOOL",
+      "type": "DAY CARE",
+      "address": "33-16 79 STREET"
+    },
+    {
+      "name": "RORY STAUNTON FIELD",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": "33-16 79 STREET"
+    },
+    {
+      "name": "GARDEN SCHOOL SUMMER PROGRAM",
+      "type": "CAMP - ALL AGE",
+      "address": "33-16 79 STREET"
+    },
+    {
+      "name": "GARDEN SCHOOL - QABL",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "33-16 79 STREET"
+    },
+    {
+      "name": "GARDEN SCHOOL",
+      "type": "ELEMENTARY SCHOOL - NON-PUBLIC",
+      "address": "33-16 79 STREET"
+    },
+    {
+      "name": "GARDEN SCHOOL",
+      "type": "DAY CARE",
+      "address": "78-02 NORTHERN BOULEVARD"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 10,
+    "speciesBreakdown": {
+      "green ash": 5,
+      "London planetree": 1,
+      "pin oak": 1,
+      "silver linden": 1,
+      "American elm": 1,
+      "northern red oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 53,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 51,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 46,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 45,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 41,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 36,
+    "PAY-BY-CELL LOCATOR NUMBER": 28,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 25,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 24,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9AM-10:30AM <-> (SUPERSEDES SP-433C)": 22
+  },
+  "missingEvidence": [
+    "33-16 79 STREET: missing NYC Building Footprint roof height",
+    "78-01 34 AVENUE: missing NYC Building Footprint roof height",
+    "78-02 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "79 STREET: missing NYC Building Footprint roof height",
+    "79 STREET: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

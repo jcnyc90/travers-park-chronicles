@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.058583+00:00",
+  "queensTaxBlock": 1510,
+  "blockLabel": "Queens Block 1510 (ROOSEVELT AVENUE, ELMHURST AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "ELMHURST AVENUE",
+    "BRITTON AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747868,
+    "latMax": 40.748192,
+    "lonMin": -73.878455,
+    "lonMax": -73.876653
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 32,
+    "streetTrees": 17,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 13,
+    "licensedBusinesses": 11,
+    "parkingSignRecords": 32
+  },
+  "buildings": [
+    {
+      "address": "87-38 BRITTON AVENUE",
+      "bbl": "4015100050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-40 BRITTON AVENUE",
+      "bbl": "4015100051",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-42 BRITTON AVENUE",
+      "bbl": "4015100052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "87-44 BRITTON AVENUE",
+      "bbl": "4015100053",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "87-46 BRITTON AVENUE",
+      "bbl": "4015100054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "88-04 ROOSEVELT AVENUE",
+      "bbl": "4015100055",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-06 ROOSEVELT AVENUE",
+      "bbl": "4015100056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-08 ROOSEVELT AVENUE",
+      "bbl": "4015100057",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-10 ROOSEVELT AVENUE",
+      "bbl": "4015100058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-12 ROOSEVELT AVENUE",
+      "bbl": "4015100059",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-14 ROOSEVELT AVENUE",
+      "bbl": "4015100060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-16 ROOSEVELT AVENUE",
+      "bbl": "4015100061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-18 ROOSEVELT AVENUE",
+      "bbl": "4015100062",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-20 ROOSEVELT AVENUE",
+      "bbl": "4015100063",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-22 ROOSEVELT AVENUE",
+      "bbl": "4015100064",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-24 ROOSEVELT AVENUE",
+      "bbl": "4015100065",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "88-28 ROOSEVELT AVENUE",
+      "bbl": "4015100001",
+      "bins": [
+        "4314474"
+      ],
+      "roof_height_ft": 22.02,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "89-02 ROOSEVELT AVENUE",
+      "bbl": "4015100002",
+      "bins": [
+        "4314455"
+      ],
+      "roof_height_ft": 22.47,
+      "roof_height_m": 6.85,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-04 ROOSEVELT AVENUE",
+      "bbl": "4015100003",
+      "bins": [
+        "4314456"
+      ],
+      "roof_height_ft": 22.51,
+      "roof_height_m": 6.86,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-06 ROOSEVELT AVENUE",
+      "bbl": "4015100004",
+      "bins": [
+        "4314457"
+      ],
+      "roof_height_ft": 22.22,
+      "roof_height_m": 6.77,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-08 ROOSEVELT AVENUE",
+      "bbl": "4015100005",
+      "bins": [
+        "4314458"
+      ],
+      "roof_height_ft": 21.06,
+      "roof_height_m": 6.42,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-10 ROOSEVELT AVENUE",
+      "bbl": "4015100006",
+      "bins": [
+        "4314459"
+      ],
+      "roof_height_ft": 20.91,
+      "roof_height_m": 6.37,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-12 ROOSEVELT AVENUE",
+      "bbl": "4015100007",
+      "bins": [
+        "4314460"
+      ],
+      "roof_height_ft": 21.42,
+      "roof_height_m": 6.53,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-14 ROOSEVELT AVENUE",
+      "bbl": "4015100008",
+      "bins": [
+        "4037319"
+      ],
+      "roof_height_ft": 21.4,
+      "roof_height_m": 6.52,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-18 ROOSEVELT AVENUE",
+      "bbl": "4015107502",
+      "bins": [
+        "4436543"
+      ],
+      "roof_height_ft": 22.0,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 62.0,
+      "floors": null,
+      "year_built": 1989,
+      "building_class": "RC",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "89-22 ROOSEVELT AVENUE",
+      "bbl": "4015100013",
+      "bins": [
+        "4037320",
+        "4311576"
+      ],
+      "roof_height_ft": 23.39,
+      "roof_height_m": 7.13,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "89-25 ELMHURST AVENUE",
+      "bbl": "4015100020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1952,
+      "building_class": "D3",
+      "zoning": "R7B",
+      "units_res": 90,
+      "units_total": 90,
+      "historic_district": null
+    },
+    {
+      "address": "89-26 ROOSEVELT AVENUE",
+      "bbl": "4015107501",
+      "bins": [
+        "4311944"
+      ],
+      "roof_height_ft": 24.0,
+      "roof_height_m": 7.32,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1988,
+      "building_class": "RK",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "89-39 ELMHURST AVENUE",
+      "bbl": "4015100019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-41 ELMHURST AVENUE",
+      "bbl": "4015100018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-43 ELMHURST AVENUE",
+      "bbl": "4015100017",
+      "bins": [
+        "4311578"
+      ],
+      "roof_height_ft": 23.55,
+      "roof_height_m": 7.18,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "89-45 ELMHURST AVENUE",
+      "bbl": "4015100016",
+      "bins": [
+        "4311577"
+      ],
+      "roof_height_ft": 22.83,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "TRIANGLE 90",
+      "type": "UNDEVELOPED",
+      "address": "ELMHURST AVE., ROOSEVELT AVE., 90 ST., CASE ST."
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "TIA JULIA RESTAURANT",
+      "address": "40-08 CASE STREET",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "BIENESTAR Y SALUD (HERBALIFE)",
+      "address": "40-06 CASE STREET",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": "A"
+    },
+    {
+      "name": "DUNKIN",
+      "address": "89-22 ROOSEVELT AVENUE",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "NIEVES TIA MIMI",
+      "address": "89-14 ROOSEVELT AVENUE",
+      "cuisine": "Frozen Desserts",
+      "grade": null
+    },
+    {
+      "name": "T-MEZCAL",
+      "address": "88-08 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "CIELITO LINDO",
+      "address": "88-11 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "MARISCOS EL SUBMARINO",
+      "address": "88-05 ROOSEVELT AVENUE",
+      "cuisine": "Seafood",
+      "grade": "B"
+    },
+    {
+      "name": "EL TORO BRAVO",
+      "address": "88-12 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "B"
+    },
+    {
+      "name": "MICHELADA HOUSE II",
+      "address": "88-19 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "B"
+    },
+    {
+      "name": "MI DELICIAS PUEBLA",
+      "address": "89-04 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "SAZON COLOMBIA",
+      "address": "89-26 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "CAPY",
+      "address": "88-17 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "LA TIA JULIA RESTAURANT CORP.",
+      "address": "40-08 CASE STREET",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "EL POPO MINI MARKET CORP",
+      "category": "Stoop Line Stand",
+      "address": "8828 ROOSEVELT AVE"
+    },
+    {
+      "name": "LUIGUI EMPLOYMENT AGENCY CORP.",
+      "category": "Employment Agency",
+      "address": "8912 ROOSEVELT AVE"
+    },
+    {
+      "name": "PALERMO II EMPLOYMENT AGENCY CORP",
+      "category": "Employment Agency",
+      "address": "8814 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "JEWELRY & SECOND HAND DEALER-GENERAL",
+      "category": "Secondhand Dealer - General",
+      "address": "8818 ROOSEVELT AVE"
+    },
+    {
+      "name": "ALEXY'S EMPLOYMENT AGENCY CORP",
+      "category": "Employment Agency",
+      "address": "8908 ROOSEVELT AVE"
+    },
+    {
+      "name": "Y J ELMHURST GROCERY, INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "8939 ELMHURST AVE"
+    },
+    {
+      "name": "JEWELRY-SECOND HAND DEALER-GENERAL",
+      "category": "Secondhand Dealer - General",
+      "address": "8904 ROOSEVELT AVE"
+    },
+    {
+      "name": "S & M GROCERY CORP",
+      "category": "Tobacco Retail Dealer",
+      "address": "8901 ROOSEVELT AVE"
+    },
+    {
+      "name": "S & M GROCERY CORP",
+      "category": "Electronic Cigarette Dealer",
+      "address": "8901 ROOSEVELT AVE"
+    },
+    {
+      "name": "QUEENS EMPLOYMENT AGENCY",
+      "category": "Employment Agency",
+      "address": "8924 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "S & M GROCERY CORP",
+      "category": "Stoop Line Stand",
+      "address": "8901 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 17,
+    "speciesBreakdown": {
+      "Japanese zelkova": 3,
+      "littleleaf linden": 3,
+      "honeylocust": 3,
+      "American elm": 3,
+      "Norway maple": 2,
+      "Unknown": 1,
+      "sawtooth oak": 1,
+      "ginkgo": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 7,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 5,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY -->": 3,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "NO PARKING ANYTIME <-> (SUPERSEDES SP-854C)": 2,
+    "NO PARKING ANYTIME --> (SUPERSEDES SP-854CA)": 1,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 1
+  },
+  "missingEvidence": [
+    "87-38 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "87-40 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "87-42 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "87-44 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "87-46 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "88-04 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-06 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-08 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-10 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-12 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-14 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-16 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-18 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-20 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-22 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "88-24 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "89-25 ELMHURST AVENUE: missing NYC Building Footprint roof height",
+    "89-39 ELMHURST AVENUE: missing NYC Building Footprint roof height",
+    "89-41 ELMHURST AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

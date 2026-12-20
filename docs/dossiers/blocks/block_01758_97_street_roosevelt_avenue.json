@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.497801+00:00",
+  "queensTaxBlock": 1758,
+  "blockLabel": "Queens Block 1758 (97 STREET, ROOSEVELT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "97 STREET",
+    "ROOSEVELT AVENUE",
+    "JUNCTION BOULEVARD",
+    "38 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749339,
+    "latMax": 40.749745,
+    "lonMin": -73.869302,
+    "lonMax": -73.868808
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 11,
+    "streetTrees": 14,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 6,
+    "licensedBusinesses": 6,
+    "parkingSignRecords": 38
+  },
+  "buildings": [
+    {
+      "address": "38-01 JUNCTION BOULEVARD",
+      "bbl": "4017580001",
+      "bins": [
+        "4437219",
+        "4437220",
+        "4437221",
+        "4437222"
+      ],
+      "roof_height_ft": 18.32,
+      "roof_height_m": 5.58,
+      "ground_elevation_ft": 67.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "38-04 97 STREET",
+      "bbl": "4017580008",
+      "bins": [
+        "4043829"
+      ],
+      "roof_height_ft": 27.2,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "38-06 97 STREET",
+      "bbl": "4017580009",
+      "bins": [
+        "4043830"
+      ],
+      "roof_height_ft": 27.44,
+      "roof_height_m": 8.36,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C3",
+      "zoning": "R6A",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "38-09 JUNCTION BOULEVARD",
+      "bbl": "4017580018",
+      "bins": [
+        "4520324"
+      ],
+      "roof_height_ft": 28.3,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1988,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "38-10 97 STREET",
+      "bbl": "4017580010",
+      "bins": [
+        "4043831"
+      ],
+      "roof_height_ft": 24.61,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "38-12 97 STREET",
+      "bbl": "4017580011",
+      "bins": [
+        "4043832"
+      ],
+      "roof_height_ft": 24.61,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-03 ROOSEVELT AVENUE",
+      "bbl": "4017580016",
+      "bins": [
+        "4043834"
+      ],
+      "roof_height_ft": 23.77,
+      "roof_height_m": 7.25,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "96-09 ROOSEVELT AVENUE",
+      "bbl": "4017580014",
+      "bins": [
+        "4043833"
+      ],
+      "roof_height_ft": 20.91,
+      "roof_height_m": 6.37,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-12 38 AVENUE",
+      "bbl": "4017580005",
+      "bins": [
+        "4596935"
+      ],
+      "roof_height_ft": 13.0,
+      "roof_height_m": 3.96,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.75,
+      "year_built": 2014,
+      "building_class": "C0",
+      "zoning": "R6A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-15 ROOSEVELT AVENUE",
+      "bbl": "4017580012",
+      "bins": [
+        "4430241"
+      ],
+      "roof_height_ft": 42.0,
+      "roof_height_m": 12.8,
+      "ground_elevation_ft": 65.0,
+      "floors": 3.0,
+      "year_built": 1990,
+      "building_class": "C7",
+      "zoning": "R6A",
+      "units_res": 8,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "96-16 38 AVENUE",
+      "bbl": "4017580007",
+      "bins": [
+        "4541341"
+      ],
+      "roof_height_ft": 13.0,
+      "roof_height_m": 3.96,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.75,
+      "year_built": 2013,
+      "building_class": "C0",
+      "zoning": "R6A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "THE ECUADORIAN CIVIC COMMITTEE OF NEW YORK INC",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "96-09 ROOSEVELT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL TENAMPA",
+      "address": "96-14 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "TACO VELOZ",
+      "address": "96-06 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "B"
+    },
+    {
+      "name": "JUAN BAR",
+      "address": "96-15D ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "ANTIOQUENA BAKERY",
+      "address": "96-08 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "PAPI PICA POLLO",
+      "address": "96-02 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "N"
+    },
+    {
+      "name": "MR. CEBAS",
+      "address": "96-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "DIAMOND WIRELESS AND REPAIR PERFUME ESSENCE AND VARIETY INC",
+      "category": "Electronics",
+      "address": "9615E ROOSEVELT AVENUE"
+    },
+    {
+      "name": "JOYERIA WILLIAM JEWELRY INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9615B ROOSEVELT AVE"
+    },
+    {
+      "name": "PINEAPPLE MOBILE INC.",
+      "category": "Electronics",
+      "address": "9605 ROOSEVELT AVE"
+    },
+    {
+      "name": "PINEAPPLE MOBILE INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9605 ROOSEVELT AVE"
+    },
+    {
+      "name": "HUESOCELL INC",
+      "category": "Secondhand Dealer - General",
+      "address": "9607 ROOSEVELT AVE"
+    },
+    {
+      "name": "9602 SNACKS INC",
+      "category": "Stoop Line Stand",
+      "address": "9604 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 14,
+    "speciesBreakdown": {
+      "honeylocust": 7,
+      "serviceberry": 3,
+      "American linden": 1,
+      "cherry": 1,
+      "Callery pear": 1,
+      "Japanese zelkova": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 7,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 2,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 2,
+    "TAXI HAILING (SYMBOL) TAXI STAND --> (SUPERSEDES SP-327BA, SP-433BA, SP555BA & SP-557BA)": 1,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1,
+    "TAXI HAIL (SYMBOL) TAXI STAND MONDAY-FRIDAY 8AM-6PM <->": 1
+  },
+  "missingEvidence": []
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.940556+00:00",
+  "queensTaxBlock": 1056,
+  "blockLabel": "Queens Block 1056 (80 STREET, AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "80 STREET",
+    "AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761217,
+    "latMax": 40.762578,
+    "lonMin": -73.889257,
+    "lonMax": -73.888765
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 34,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 5,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 181
+  },
+  "buildings": [
+    {
+      "address": "25 AVENUE",
+      "bbl": "4010560001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q0",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "25-02 80 STREET",
+      "bbl": "4010560010",
+      "bins": [
+        "4439086",
+        "4439087",
+        "4439088",
+        "4441817",
+        "4543102"
+      ],
+      "roof_height_ft": 48.37,
+      "roof_height_m": 14.74,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1964,
+      "building_class": "M1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-56 80 STREET",
+      "bbl": "4010560031",
+      "bins": [
+        "4023222"
+      ],
+      "roof_height_ft": 26.69,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1963,
+      "building_class": "M4",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "OUR LADY OF FATIMA CATHOLIC ACADEMY",
+      "type": "ELEMENTARY SCHOOL - NON-PUBLIC",
+      "address": "25-38 80 STREET"
+    },
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "UNDEVELOPED",
+      "address": ""
+    },
+    {
+      "name": "OUR LADY OF FATIMA CHURCH : OUR LADY OF FATIMA CHURCH",
+      "type": "FOOD PANTRY",
+      "address": "25-02 80 STREET"
+    },
+    {
+      "name": "OUR LADY OF FATIMA SCHOOL",
+      "type": "CAMP - SCHOOL AGE",
+      "address": "25-38 80 STREET"
+    },
+    {
+      "name": "OUR LADY OF FATIMA",
+      "type": "SCHOOL BASED CHILD CARE - PRESCHOOL",
+      "address": "25-38 80 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 34,
+    "speciesBreakdown": {
+      "green ash": 14,
+      "London planetree": 10,
+      "cherry": 3,
+      "black oak": 2,
+      "pin oak": 1,
+      "silver linden": 1,
+      "northern red oak": 1,
+      "Unknown": 1,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 29,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 15,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 10,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 9,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 8,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY -->": 5
+  },
+  "missingEvidence": [
+    "25 AVENUE: missing NYC Building Footprint roof height",
+    "25 AVENUE: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

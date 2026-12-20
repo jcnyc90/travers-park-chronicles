@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.560701+00:00",
+  "queensTaxBlock": 1376,
+  "blockLabel": "Queens Block 1376 (96 STREET, ASTORIA BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "96 STREET",
+    "ASTORIA BOULEVARD",
+    "STREET",
+    "97 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761115,
+    "latMax": 40.762295,
+    "lonMin": -73.873042,
+    "lonMax": -73.872432
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 21,
+    "streetTrees": 40,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 142
+  },
+  "buildings": [
+    {
+      "address": "26-11 96 STREET",
+      "bbl": "4013760053",
+      "bins": [
+        "4032977"
+      ],
+      "roof_height_ft": 23.73,
+      "roof_height_m": 7.23,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-15 96 STREET",
+      "bbl": "4013760051",
+      "bins": [
+        "4032976"
+      ],
+      "roof_height_ft": 22.73,
+      "roof_height_m": 6.93,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-17 96 STREET",
+      "bbl": "4013760050",
+      "bins": [
+        "4032975"
+      ],
+      "roof_height_ft": 22.7,
+      "roof_height_m": 6.92,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-21 96 STREET",
+      "bbl": "4013760049",
+      "bins": [
+        "4032974"
+      ],
+      "roof_height_ft": 23.45,
+      "roof_height_m": 7.15,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-22 97 STREET",
+      "bbl": "4013760016",
+      "bins": [
+        "4607935"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 2019,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "26-23 96 STREET",
+      "bbl": "4013760047",
+      "bins": [
+        "4032973"
+      ],
+      "roof_height_ft": 23.48,
+      "roof_height_m": 7.16,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-25 96 STREET",
+      "bbl": "4013760046",
+      "bins": [
+        "4032972"
+      ],
+      "roof_height_ft": 23.48,
+      "roof_height_m": 7.16,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-29 96 STREET",
+      "bbl": "4013760045",
+      "bins": [
+        "4032971",
+        "4613320"
+      ],
+      "roof_height_ft": 23.49,
+      "roof_height_m": 7.16,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-31 96 STREET",
+      "bbl": "4013760043",
+      "bins": [
+        "4032970",
+        "4519845"
+      ],
+      "roof_height_ft": 22.77,
+      "roof_height_m": 6.94,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-33 96 STREET",
+      "bbl": "4013760042",
+      "bins": [
+        "4032969"
+      ],
+      "roof_height_ft": 23.77,
+      "roof_height_m": 7.25,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-37 96 STREET",
+      "bbl": "4013760041",
+      "bins": [
+        "4032968"
+      ],
+      "roof_height_ft": 23.21,
+      "roof_height_m": 7.07,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-39 96 STREET",
+      "bbl": "4013760039",
+      "bins": [
+        "4032967",
+        "4519842"
+      ],
+      "roof_height_ft": 23.21,
+      "roof_height_m": 7.07,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C2",
+      "zoning": "R4",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "26-43 96 STREET",
+      "bbl": "4013760038",
+      "bins": [
+        "4032966",
+        "4519841"
+      ],
+      "roof_height_ft": 23.18,
+      "roof_height_m": 7.07,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "26-49 96 STREET",
+      "bbl": "4013760032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R4",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": null
+    },
+    {
+      "address": "96-02 ASTORIA BOULEVARD",
+      "bbl": "4013760001",
+      "bins": [
+        "4032961"
+      ],
+      "roof_height_ft": 20.92,
+      "roof_height_m": 6.38,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-04 ASTORIA BOULEVARD",
+      "bbl": "4013760002",
+      "bins": [
+        "4032962"
+      ],
+      "roof_height_ft": 19.02,
+      "roof_height_m": 5.8,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1970,
+      "building_class": "B1",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-06 ASTORIA BOULEVARD",
+      "bbl": "4013760003",
+      "bins": [
+        "4032963"
+      ],
+      "roof_height_ft": 18.44,
+      "roof_height_m": 5.62,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1970,
+      "building_class": "B1",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-08 ASTORIA BOULEVARD",
+      "bbl": "4013760004",
+      "bins": [
+        "4032964"
+      ],
+      "roof_height_ft": 17.48,
+      "roof_height_m": 5.33,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1970,
+      "building_class": "B1",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "97 STREET",
+      "bbl": "4013760018",
+      "bins": [
+        "4607934"
+      ],
+      "roof_height_ft": 28.83,
+      "roof_height_m": 8.79,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 2019,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "97 STREET",
+      "bbl": "4013760015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "ASTORIA BOULEVARD",
+      "bbl": "4013760008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "TROLLEY CAR TRIANGLE",
+      "type": "TRIANGLE/PLAZA",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "SANCHEZ, JOSE",
+      "category": "Car Wash",
+      "address": "2649 96TH ST  APT C35"
+    }
+  ],
+  "streetTrees": {
+    "total": 40,
+    "speciesBreakdown": {
+      "littleleaf linden": 18,
+      "silver linden": 6,
+      "red maple": 2,
+      "London planetree": 2,
+      "pin oak": 2,
+      "sugar maple": 2,
+      "green ash": 2,
+      "honeylocust": 1,
+      "Unknown": 1,
+      "eastern redbud": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 19,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 8,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "PAY-BY-CELL LOCATOR NUMBER": 4
+  },
+  "missingEvidence": [
+    "26-49 96 STREET: missing NYC Building Footprint roof height",
+    "97 STREET: missing NYC Building Footprint roof height",
+    "97 STREET: missing PLUTO year built",
+    "ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "ASTORIA BOULEVARD: missing PLUTO year built"
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.956514+00:00",
+  "queensTaxBlock": 1290,
+  "blockLabel": "Queens Block 1290 (ROOSEVELT AVENUE, 80 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "80 STREET",
+    "79 STREET",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747595,
+    "latMax": 40.749247,
+    "lonMin": -73.88671,
+    "lonMax": -73.885969
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 20,
+    "streetTrees": 34,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 11,
+    "licensedBusinesses": 4,
+    "parkingSignRecords": 1242
+  },
+  "buildings": [
+    {
+      "address": "37-06 80 STREET",
+      "bbl": "4012900001",
+      "bins": [
+        "4029968"
+      ],
+      "roof_height_ft": 65.28,
+      "roof_height_m": 19.9,
+      "ground_elevation_ft": 62.0,
+      "floors": 6.0,
+      "year_built": 1929,
+      "building_class": "D7",
+      "zoning": "R7-1",
+      "units_res": 89,
+      "units_total": 99,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-15 79 STREET",
+      "bbl": "4012900067",
+      "bins": [
+        "4029985",
+        "4449496"
+      ],
+      "roof_height_ft": 57.11,
+      "roof_height_m": 17.41,
+      "ground_elevation_ft": 63.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 23,
+      "units_total": 23,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-16 80 STREET",
+      "bbl": "4012900013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 21,
+      "units_total": 22,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-27 79 STREET",
+      "bbl": "4012900061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 23,
+      "units_total": 23,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-41 79 STREET",
+      "bbl": "4012900054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1926,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-42 80 STREET",
+      "bbl": "4012900025",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1926,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-51 79 STREET",
+      "bbl": "4012900049",
+      "bins": [
+        "4029982"
+      ],
+      "roof_height_ft": 60.08,
+      "roof_height_m": 18.31,
+      "ground_elevation_ft": 60.0,
+      "floors": 6.0,
+      "year_built": 1927,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-52 80 STREET",
+      "bbl": "4012900029",
+      "bins": [
+        "4029970"
+      ],
+      "roof_height_ft": 60.65,
+      "roof_height_m": 18.49,
+      "ground_elevation_ft": 62.0,
+      "floors": 6.0,
+      "year_built": 1926,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 58,
+      "units_total": 58,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-62 80 STREET",
+      "bbl": "4012900036",
+      "bins": [
+        "4029971"
+      ],
+      "roof_height_ft": 34.06,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-01 ROOSEVELT AVENUE",
+      "bbl": "4012900047",
+      "bins": [
+        "4029981"
+      ],
+      "roof_height_ft": 33.84,
+      "roof_height_m": 10.31,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "S9",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-03 ROOSEVELT AVENUE",
+      "bbl": "4012900046",
+      "bins": [
+        "4029980"
+      ],
+      "roof_height_ft": 24.02,
+      "roof_height_m": 7.32,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-05 ROOSEVELT AVENUE",
+      "bbl": "4012900045",
+      "bins": [
+        "4029979"
+      ],
+      "roof_height_ft": 24.02,
+      "roof_height_m": 7.32,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1934,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-07 ROOSEVELT AVENUE",
+      "bbl": "4012900044",
+      "bins": [
+        "4029978"
+      ],
+      "roof_height_ft": 23.99,
+      "roof_height_m": 7.31,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1934,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-09 ROOSEVELT AVENUE",
+      "bbl": "4012900043",
+      "bins": [
+        "4029977",
+        "4519733"
+      ],
+      "roof_height_ft": 24.52,
+      "roof_height_m": 7.47,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-11 ROOSEVELT AVENUE",
+      "bbl": "4012900042",
+      "bins": [
+        "4029976"
+      ],
+      "roof_height_ft": 23.55,
+      "roof_height_m": 7.18,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-13 ROOSEVELT AVENUE",
+      "bbl": "4012900041",
+      "bins": [
+        "4029975"
+      ],
+      "roof_height_ft": 24.42,
+      "roof_height_m": 7.44,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-15 ROOSEVELT AVENUE",
+      "bbl": "4012900040",
+      "bins": [
+        "4029974"
+      ],
+      "roof_height_ft": 24.39,
+      "roof_height_m": 7.43,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-17 ROOSEVELT AVENUE",
+      "bbl": "4012900039",
+      "bins": [
+        "4029973"
+      ],
+      "roof_height_ft": 24.39,
+      "roof_height_m": 7.43,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "79-19 ROOSEVELT AVENUE",
+      "bbl": "4012900037",
+      "bins": [
+        "4029972"
+      ],
+      "roof_height_ft": 33.34,
+      "roof_height_m": 10.16,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 3,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "80 STREET",
+      "bbl": "4012900125",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "EL ABUELO GOZON",
+      "address": "79-03 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "TRUE COLORS",
+      "address": "79-15 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "SEBA SEBA",
+      "address": "79-28 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "JUANCHO VALDEZ COFFEE",
+      "address": "79-06 37 AVENUE",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "EL ENCEBOLLADO DE VICTOR 5",
+      "address": "79-09 ROOSEVELT AVENUE",
+      "cuisine": "Spanish",
+      "grade": null
+    },
+    {
+      "name": "LOS CHUZOS",
+      "address": "79-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "COSITAS RICAS",
+      "address": "79-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "WOKS CHINESE CUISINE",
+      "address": "79-21 37 AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    },
+    {
+      "name": "COATZINGO",
+      "address": "79-11 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "EL TUCANAZO",
+      "address": "79-05 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "969 NYC COFFEE",
+      "address": "37-61 80 STREET",
+      "cuisine": "Japanese",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "MDB JEWELRY 925 SILVER & GOLD CORP",
+      "category": "Secondhand Dealer - General",
+      "address": "7905 ROOSEVELT AVE"
+    },
+    {
+      "name": "Avanti Employment Agency Corp",
+      "category": "Employment Agency",
+      "address": "7915 ROOSEVELT AVE"
+    },
+    {
+      "name": "SFEER DELI CORP",
+      "category": "Stoop Line Stand",
+      "address": "3771 79TH ST"
+    },
+    {
+      "name": "E SMOKE & CONVENIENCE",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7920 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 34,
+    "speciesBreakdown": {
+      "silver linden": 11,
+      "Callery pear": 4,
+      "littleleaf linden": 4,
+      "pin oak": 3,
+      "black locust": 3,
+      "Japanese zelkova": 2,
+      "Unknown": 2,
+      "American linden": 2,
+      "Sophora": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 168,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 76,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 70,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 69,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 64,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 50,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 49,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 31,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 29,
+    "NO PARKING ANYTIME <----> (SUPERSEDES R7-40 DON'T USE --R7-40)(SUPERSEDED BY SP-854C)": 28
+  },
+  "missingEvidence": [
+    "37-16 80 STREET: missing NYC Building Footprint roof height",
+    "37-27 79 STREET: missing NYC Building Footprint roof height",
+    "37-41 79 STREET: missing NYC Building Footprint roof height",
+    "37-42 80 STREET: missing NYC Building Footprint roof height",
+    "80 STREET: missing NYC Building Footprint roof height",
+    "80 STREET: missing PLUTO year built"
+  ]
+}

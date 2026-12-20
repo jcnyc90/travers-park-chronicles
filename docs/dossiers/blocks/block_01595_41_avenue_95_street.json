@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.886424+00:00",
+  "queensTaxBlock": 1595,
+  "blockLabel": "Queens Block 1595 (41 AVENUE, 95 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "41 AVENUE",
+    "95 STREET",
+    "WARREN STREET",
+    "40 ROAD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747224,
+    "latMax": 40.748212,
+    "lonMin": -73.870673,
+    "lonMax": -73.869588
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 31,
+    "streetTrees": 50,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 16,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-38 WARREN STREET",
+      "bbl": "4015950021",
+      "bins": [
+        "4039806"
+      ],
+      "roof_height_ft": 10.04,
+      "roof_height_m": 3.06,
+      "ground_elevation_ft": 64.0,
+      "floors": null,
+      "year_built": 1921,
+      "building_class": "G7",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 WARREN STREET",
+      "bbl": "4015950022",
+      "bins": [
+        "4039807"
+      ],
+      "roof_height_ft": 28.84,
+      "roof_height_m": 8.79,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-42 WARREN STREET",
+      "bbl": "4015950023",
+      "bins": [
+        "4039808"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-43 95 STREET",
+      "bbl": "4015950010",
+      "bins": [
+        "4039797"
+      ],
+      "roof_height_ft": 26.59,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 58.0,
+      "floors": 3.0,
+      "year_built": 1971,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-44 WARREN STREET",
+      "bbl": "4015950024",
+      "bins": [
+        "4039809"
+      ],
+      "roof_height_ft": 29.16,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 95 STREET",
+      "bbl": "4015950008",
+      "bins": [
+        "4039796"
+      ],
+      "roof_height_ft": 27.2,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 56.0,
+      "floors": 3.0,
+      "year_built": 1971,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-46 WARREN STREET",
+      "bbl": "4015950025",
+      "bins": [
+        "4039810"
+      ],
+      "roof_height_ft": 30.69,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-47 95 STREET",
+      "bbl": "4015950006",
+      "bins": [
+        "4039795"
+      ],
+      "roof_height_ft": 32.55,
+      "roof_height_m": 9.92,
+      "ground_elevation_ft": 56.0,
+      "floors": 3.0,
+      "year_built": 1971,
+      "building_class": "C7",
+      "zoning": "R5",
+      "units_res": 12,
+      "units_total": 13,
+      "historic_district": null
+    },
+    {
+      "address": "40-48 WARREN STREET",
+      "bbl": "4015950026",
+      "bins": [
+        "4039811",
+        "4613554"
+      ],
+      "roof_height_ft": 31.33,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-50 WARREN STREET",
+      "bbl": "4015950027",
+      "bins": [
+        "4039812",
+        "4471765"
+      ],
+      "roof_height_ft": 30.77,
+      "roof_height_m": 9.38,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-51 95 STREET",
+      "bbl": "4015950005",
+      "bins": [
+        "4039794"
+      ],
+      "roof_height_ft": 34.79,
+      "roof_height_m": 10.6,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.5,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-53 95 STREET",
+      "bbl": "4015950004",
+      "bins": [
+        "4039793",
+        "4471764"
+      ],
+      "roof_height_ft": 30.81,
+      "roof_height_m": 9.39,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-54 WARREN STREET",
+      "bbl": "4015950028",
+      "bins": [
+        "4039813",
+        "4471766"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-55 95 STREET",
+      "bbl": "4015950003",
+      "bins": [
+        "4039792",
+        "4471763"
+      ],
+      "roof_height_ft": 31.81,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-59 95 STREET",
+      "bbl": "4015950002",
+      "bins": [
+        "4039791",
+        "4471762"
+      ],
+      "roof_height_ft": 31.05,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-61 95 STREET",
+      "bbl": "4015950001",
+      "bins": [
+        "4039790",
+        "4471761"
+      ],
+      "roof_height_ft": 30.92,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-67 41 AVENUE",
+      "bbl": "4015950039",
+      "bins": [
+        "4039821"
+      ],
+      "roof_height_ft": 44.77,
+      "roof_height_m": 13.65,
+      "ground_elevation_ft": 54.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "95-05 41 AVENUE",
+      "bbl": "4015950038",
+      "bins": [
+        "4039820"
+      ],
+      "roof_height_ft": 45.65,
+      "roof_height_m": 13.91,
+      "ground_elevation_ft": 54.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "95-06 40 ROAD",
+      "bbl": "4015950012",
+      "bins": [
+        "4039799"
+      ],
+      "roof_height_ft": 28.46,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C7",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "95-08 40 ROAD",
+      "bbl": "4015950013",
+      "bins": [
+        "4039800"
+      ],
+      "roof_height_ft": 29.74,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-09 41 AVENUE",
+      "bbl": "4015950036",
+      "bins": [
+        "4039819"
+      ],
+      "roof_height_ft": 44.65,
+      "roof_height_m": 13.61,
+      "ground_elevation_ft": 55.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "95-10 40 ROAD",
+      "bbl": "4015950014",
+      "bins": [
+        "4039801"
+      ],
+      "roof_height_ft": 29.03,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-12 40 ROAD",
+      "bbl": "4015950015",
+      "bins": [
+        "4039802"
+      ],
+      "roof_height_ft": 29.06,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-13 41 AVENUE",
+      "bbl": "4015950035",
+      "bins": [
+        "4039818"
+      ],
+      "roof_height_ft": 30.39,
+      "roof_height_m": 9.26,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-14 40 ROAD",
+      "bbl": "4015950016",
+      "bins": [
+        "4039803"
+      ],
+      "roof_height_ft": 28.87,
+      "roof_height_m": 8.8,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-17 41 AVENUE",
+      "bbl": "4015950034",
+      "bins": [
+        "4039817"
+      ],
+      "roof_height_ft": 29.39,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-18 40 ROAD",
+      "bbl": "4015950017",
+      "bins": [
+        "4039804"
+      ],
+      "roof_height_ft": 29.84,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-19 41 AVENUE",
+      "bbl": "4015950033",
+      "bins": [
+        "4039816"
+      ],
+      "roof_height_ft": 30.39,
+      "roof_height_m": 9.26,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-20 40 ROAD",
+      "bbl": "4015950018",
+      "bins": [
+        "4039805"
+      ],
+      "roof_height_ft": 29.11,
+      "roof_height_m": 8.87,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-21 41 AVENUE",
+      "bbl": "4015950031",
+      "bins": [
+        "4039815"
+      ],
+      "roof_height_ft": 28.57,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-23 41 AVENUE",
+      "bbl": "4015950030",
+      "bins": [
+        "4471767"
+      ],
+      "roof_height_ft": 8.55,
+      "roof_height_m": 2.61,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 50,
+    "speciesBreakdown": {
+      "honeylocust": 13,
+      "crab apple": 10,
+      "pin oak": 6,
+      "green ash": 4,
+      "cherry": 4,
+      "Callery pear": 2,
+      "willow oak": 2,
+      "Norway maple": 1,
+      "littleleaf linden": 1,
+      "silver maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

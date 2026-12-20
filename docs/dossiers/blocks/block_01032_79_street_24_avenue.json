@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.676609+00:00",
+  "queensTaxBlock": 1032,
+  "blockLabel": "Queens Block 1032 (79 STREET, 24 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "79 STREET",
+    "24 AVENUE",
+    "ASTORIA BOULEVARD S",
+    "80 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.764816,
+    "latMax": 40.765228,
+    "lonMin": -73.889752,
+    "lonMax": -73.889113
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 15,
+    "streetTrees": 22,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 14
+  },
+  "buildings": [
+    {
+      "address": "23-49 79 STREET",
+      "bbl": "4010320056",
+      "bins": [
+        "4022718"
+      ],
+      "roof_height_ft": 29.89,
+      "roof_height_m": 9.11,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "23-55 79 STREET",
+      "bbl": "4010320055",
+      "bins": [
+        "4022717"
+      ],
+      "roof_height_ft": 30.22,
+      "roof_height_m": 9.21,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "23-57 79 STREET",
+      "bbl": "4010320054",
+      "bins": [
+        "4022716"
+      ],
+      "roof_height_ft": 29.66,
+      "roof_height_m": 9.04,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "23-59 79 STREET",
+      "bbl": "4010320074",
+      "bins": [
+        "4022726"
+      ],
+      "roof_height_ft": 27.6,
+      "roof_height_m": 8.41,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-60 80 STREET",
+      "bbl": "4010320063",
+      "bins": [
+        "4534210"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-63 79 STREET",
+      "bbl": "4010320073",
+      "bins": [
+        "4022725"
+      ],
+      "roof_height_ft": 11.89,
+      "roof_height_m": 3.62,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1901,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "23-66 80 STREET",
+      "bbl": "4010320065",
+      "bins": [
+        "4022721"
+      ],
+      "roof_height_ft": 19.98,
+      "roof_height_m": 6.09,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1960,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "2358 80 STREET",
+      "bbl": "4010320062",
+      "bins": [
+        "4534209"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-03 24 AVENUE",
+      "bbl": "4010320072",
+      "bins": [
+        "4431195",
+        "4431196"
+      ],
+      "roof_height_ft": 19.62,
+      "roof_height_m": 5.98,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-07 24 AVENUE",
+      "bbl": "4010320071",
+      "bins": [
+        "4022724"
+      ],
+      "roof_height_ft": 28.67,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-11 24 AVENUE",
+      "bbl": "4010320068",
+      "bins": [
+        "4022723"
+      ],
+      "roof_height_ft": 23.77,
+      "roof_height_m": 7.24,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1920,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-14 ASTORIA BOULEVARD S",
+      "bbl": "4010320059",
+      "bins": [
+        "4022719"
+      ],
+      "roof_height_ft": 20.0,
+      "roof_height_m": 6.1,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-16 ASTORIA BOULEVARD S",
+      "bbl": "4010320060",
+      "bins": [
+        "4441285"
+      ],
+      "roof_height_ft": 34.72,
+      "roof_height_m": 10.58,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1993,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "79-17 24 AVENUE",
+      "bbl": "4010320066",
+      "bins": [
+        "4022722"
+      ],
+      "roof_height_ft": 34.67,
+      "roof_height_m": 10.57,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 2002,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-20 ASTORIA BOULEVARD S",
+      "bbl": "4010320061",
+      "bins": [
+        "4022720"
+      ],
+      "roof_height_ft": 35.03,
+      "roof_height_m": 10.68,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1993,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 22,
+    "speciesBreakdown": {
+      "pin oak": 4,
+      "cherry": 3,
+      "black oak": 3,
+      "London planetree": 2,
+      "Japanese maple": 2,
+      "blackgum": 1,
+      "sugar maple": 1,
+      "hedge maple": 1,
+      "Norway spruce": 1,
+      "purple-leaf plum": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7
+  },
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

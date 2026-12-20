@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.495632+00:00",
+  "queensTaxBlock": 1372,
+  "blockLabel": "Queens Block 1372 (98 STREET, 99 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "98 STREET",
+    "99 STREET",
+    "ASTORIA BOULEVARD",
+    "25 AVENUE",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.762466,
+    "latMax": 40.764475,
+    "lonMin": -73.87158,
+    "lonMax": -73.870613
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 72,
+    "streetTrees": 91,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "25-11 98 STREET",
+      "bbl": "4013720084",
+      "bins": [
+        "4032801"
+      ],
+      "roof_height_ft": 25.25,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-12 99 STREET",
+      "bbl": "4013720011",
+      "bins": [
+        "4032742",
+        "4519834"
+      ],
+      "roof_height_ft": 23.11,
+      "roof_height_m": 7.04,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-14 99 STREET",
+      "bbl": "4013720012",
+      "bins": [
+        "4032743",
+        "4611595"
+      ],
+      "roof_height_ft": 23.11,
+      "roof_height_m": 7.04,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-15 98 STREET",
+      "bbl": "4013720083",
+      "bins": [
+        "4032800"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-17 98 STREET",
+      "bbl": "4013720082",
+      "bins": [
+        "4032799"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-18 99 STREET",
+      "bbl": "4013720013",
+      "bins": [
+        "4032744"
+      ],
+      "roof_height_ft": 23.89,
+      "roof_height_m": 7.28,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-19 98 STREET",
+      "bbl": "4013720081",
+      "bins": [
+        "4032798",
+        "4519837"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-20 99 STREET",
+      "bbl": "4013720014",
+      "bins": [
+        "4032745",
+        "4610917"
+      ],
+      "roof_height_ft": 24.89,
+      "roof_height_m": 7.59,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-21 98 STREET",
+      "bbl": "4013720080",
+      "bins": [
+        "4032797",
+        "4609226"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-22 99 STREET",
+      "bbl": "4013720015",
+      "bins": [
+        "4032746"
+      ],
+      "roof_height_ft": 22.88,
+      "roof_height_m": 6.97,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-23 98 STREET",
+      "bbl": "4013720079",
+      "bins": [
+        "4032796"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-25 98 STREET",
+      "bbl": "4013720078",
+      "bins": [
+        "4032795"
+      ],
+      "roof_height_ft": 26.19,
+      "roof_height_m": 7.98,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-26 99 STREET",
+      "bbl": "4013720016",
+      "bins": [
+        "4032747",
+        "4470179"
+      ],
+      "roof_height_ft": 22.88,
+      "roof_height_m": 6.97,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-27 98 STREET",
+      "bbl": "4013720077",
+      "bins": [
+        "4032794"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-28 99 STREET",
+      "bbl": "4013720017",
+      "bins": [
+        "4032748",
+        "4543513"
+      ],
+      "roof_height_ft": 24.16,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-29 98 STREET",
+      "bbl": "4013720076",
+      "bins": [
+        "4032793"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-30 99 STREET",
+      "bbl": "4013720018",
+      "bins": [
+        "4032749"
+      ],
+      "roof_height_ft": 24.16,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-31 98 STREET",
+      "bbl": "4013720075",
+      "bins": [
+        "4032792"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-32 99 STREET",
+      "bbl": "4013720019",
+      "bins": [
+        "4032750"
+      ],
+      "roof_height_ft": 24.16,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-33 98 STREET",
+      "bbl": "4013720074",
+      "bins": [
+        "4032791"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-34 99 STREET",
+      "bbl": "4013720020",
+      "bins": [
+        "4032751",
+        "4470180"
+      ],
+      "roof_height_ft": 24.16,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-35 98 STREET",
+      "bbl": "4013720073",
+      "bins": [
+        "4032790"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-36 99 STREET",
+      "bbl": "4013720021",
+      "bins": [
+        "4032752"
+      ],
+      "roof_height_ft": 24.39,
+      "roof_height_m": 7.43,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-37 98 STREET",
+      "bbl": "4013720072",
+      "bins": [
+        "4032789"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-38 99 STREET",
+      "bbl": "4013720022",
+      "bins": [
+        "4032753",
+        "4447446"
+      ],
+      "roof_height_ft": 24.28,
+      "roof_height_m": 7.4,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-39 98 STREET",
+      "bbl": "4013720071",
+      "bins": [
+        "4032788"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-41 98 STREET",
+      "bbl": "4013720070",
+      "bins": [
+        "4032787"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-42 99 STREET",
+      "bbl": "4013720023",
+      "bins": [
+        "4032754"
+      ],
+      "roof_height_ft": 26.28,
+      "roof_height_m": 8.01,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-43 98 STREET",
+      "bbl": "4013720069",
+      "bins": [
+        "4032786"
+      ],
+      "roof_height_ft": 27.7,
+      "roof_height_m": 8.44,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-44 99 STREET",
+      "bbl": "4013720024",
+      "bins": [
+        "4032755",
+        "4519835"
+      ],
+      "roof_height_ft": 24.28,
+      "roof_height_m": 7.4,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-45 98 STREET",
+      "bbl": "4013720068",
+      "bins": [
+        "4032785"
+      ],
+      "roof_height_ft": 27.7,
+      "roof_height_m": 8.44,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-46 99 STREET",
+      "bbl": "4013720025",
+      "bins": [
+        "4032756",
+        "4613738"
+      ],
+      "roof_height_ft": 25.65,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-49 98 STREET",
+      "bbl": "4013720066",
+      "bins": [
+        "4032784",
+        "4470185"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-50 99 STREET",
+      "bbl": "4013720029",
+      "bins": [
+        "4032757"
+      ],
+      "roof_height_ft": 28.05,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-51 98 STREET",
+      "bbl": "4013720065",
+      "bins": [
+        "4032783",
+        "4611690"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-52 99 STREET",
+      "bbl": "4013720030",
+      "bins": [
+        "4032758"
+      ],
+      "roof_height_ft": 27.68,
+      "roof_height_m": 8.44,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-53 98 STREET",
+      "bbl": "4013720064",
+      "bins": [
+        "4032782",
+        "4470184"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-55 98 STREET",
+      "bbl": "4013720063",
+      "bins": [
+        "4032781",
+        "4615328"
+      ],
+      "roof_height_ft": 27.37,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-56 99 STREET",
+      "bbl": "4013720031",
+      "bins": [
+        "4032759"
+      ],
+      "roof_height_ft": 27.74,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-57 98 STREET",
+      "bbl": "4013720062",
+      "bins": [
+        "4032780",
+        "4470183"
+      ],
+      "roof_height_ft": 27.37,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-58 99 STREET",
+      "bbl": "4013720032",
+      "bins": [
+        "4032760"
+      ],
+      "roof_height_ft": 27.15,
+      "roof_height_m": 8.28,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-59 98 STREET",
+      "bbl": "4013720061",
+      "bins": [
+        "4032779",
+        "4615327"
+      ],
+      "roof_height_ft": 26.71,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-60 99 STREET",
+      "bbl": "4013720033",
+      "bins": [
+        "4032761"
+      ],
+      "roof_height_ft": 25.04,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-61 98 STREET",
+      "bbl": "4013720060",
+      "bins": [
+        "4032778"
+      ],
+      "roof_height_ft": 26.71,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-62 99 STREET",
+      "bbl": "4013720035",
+      "bins": [
+        "4032762"
+      ],
+      "roof_height_ft": 25.57,
+      "roof_height_m": 7.79,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-63 98 STREET",
+      "bbl": "4013720059",
+      "bins": [
+        "4032777"
+      ],
+      "roof_height_ft": 26.71,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-65 98 STREET",
+      "bbl": "4013720058",
+      "bins": [
+        "4032776",
+        "4470181"
+      ],
+      "roof_height_ft": 26.71,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-66 99 STREET",
+      "bbl": "4013720036",
+      "bins": [
+        "4032763"
+      ],
+      "roof_height_ft": 25.15,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-67 98 STREET",
+      "bbl": "4013720057",
+      "bins": [
+        "4032775",
+        "4615323"
+      ],
+      "roof_height_ft": 26.71,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-68 99 STREET",
+      "bbl": "4013720037",
+      "bins": [
+        "4032764"
+      ],
+      "roof_height_ft": 28.59,
+      "roof_height_m": 8.72,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-69 98 STREET",
+      "bbl": "4013720056",
+      "bins": [
+        "4032774",
+        "4519836"
+      ],
+      "roof_height_ft": 24.67,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A5",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-70 99 STREET",
+      "bbl": "4013720038",
+      "bins": [
+        "4032765"
+      ],
+      "roof_height_ft": 28.86,
+      "roof_height_m": 8.8,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-72 99 STREET",
+      "bbl": "4013720039",
+      "bins": [
+        "4032766"
+      ],
+      "roof_height_ft": 28.5,
+      "roof_height_m": 8.69,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "25-76 99 STREET",
+      "bbl": "4013720040",
+      "bins": [
+        "4032767"
+      ],
+      "roof_height_ft": 28.28,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98 STREET",
+      "bbl": "4013720042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "98-01 ASTORIA BOULEVARD",
+      "bbl": "4013720054",
+      "bins": [
+        "4032773"
+      ],
+      "roof_height_ft": 15.71,
+      "roof_height_m": 4.79,
+      "ground_elevation_ft": 59.0,
+      "floors": 1.0,
+      "year_built": 1928,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-02 25 AVENUE",
+      "bbl": "4013720001",
+      "bins": [
+        "4032734"
+      ],
+      "roof_height_ft": 27.21,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-04 25 AVENUE",
+      "bbl": "4013720002",
+      "bins": [
+        "4032735"
+      ],
+      "roof_height_ft": 27.32,
+      "roof_height_m": 8.33,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-05 ASTORIA BOULEVARD",
+      "bbl": "4013720053",
+      "bins": [
+        "4032772"
+      ],
+      "roof_height_ft": 18.24,
+      "roof_height_m": 5.56,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-06 25 AVENUE",
+      "bbl": "4013720004",
+      "bins": [
+        "4032736",
+        "4543509"
+      ],
+      "roof_height_ft": 25.93,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-07 ASTORIA BOULEVARD",
+      "bbl": "4013720052",
+      "bins": [
+        "4032771"
+      ],
+      "roof_height_ft": 19.21,
+      "roof_height_m": 5.86,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-09 ASTORIA BOULEVARD",
+      "bbl": "4013720051",
+      "bins": [
+        "4032770"
+      ],
+      "roof_height_ft": 19.17,
+      "roof_height_m": 5.84,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-10 25 AVENUE",
+      "bbl": "4013720005",
+      "bins": [
+        "4032737"
+      ],
+      "roof_height_ft": 26.04,
+      "roof_height_m": 7.94,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-11 ASTORIA BOULEVARD",
+      "bbl": "4013720050",
+      "bins": [
+        "4543517"
+      ],
+      "roof_height_ft": 19.17,
+      "roof_height_m": 5.84,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-12 25 AVENUE",
+      "bbl": "4013720006",
+      "bins": [
+        "4032738"
+      ],
+      "roof_height_ft": 25.76,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-13 ASTORIA BOULEVARD",
+      "bbl": "4013720049",
+      "bins": [
+        "4543516"
+      ],
+      "roof_height_ft": 19.9,
+      "roof_height_m": 6.07,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-14 25 AVENUE",
+      "bbl": "4013720008",
+      "bins": [
+        "4032739",
+        "4470178"
+      ],
+      "roof_height_ft": 25.98,
+      "roof_height_m": 7.92,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-15 ASTORIA BOULEVARD",
+      "bbl": "4013720048",
+      "bins": [
+        "4543515"
+      ],
+      "roof_height_ft": 20.9,
+      "roof_height_m": 6.37,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-17 ASTORIA BOULEVARD",
+      "bbl": "4013720047",
+      "bins": [
+        "4032769"
+      ],
+      "roof_height_ft": 24.1,
+      "roof_height_m": 7.35,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1938,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-18 25 AVENUE",
+      "bbl": "4013720009",
+      "bins": [
+        "4032740"
+      ],
+      "roof_height_ft": 28.71,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-19 ASTORIA BOULEVARD",
+      "bbl": "4013720045",
+      "bins": [
+        "4032768"
+      ],
+      "roof_height_ft": 14.79,
+      "roof_height_m": 4.51,
+      "ground_elevation_ft": 57.0,
+      "floors": 1.0,
+      "year_built": 1938,
+      "building_class": "P5",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "98-20 25 AVENUE",
+      "bbl": "4013720010",
+      "bins": [
+        "4032741"
+      ],
+      "roof_height_ft": 28.77,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1958,
+      "building_class": "A5",
+      "zoning": "R3-1",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMCOR YOUTH & ADULT ACTIVITIES INC",
+      "type": "SENIOR CENTER",
+      "address": "98-19 ASTORIA BOULEVARD"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "CAFE Y ALGO MAS",
+      "address": "98-13 ASTORIA BOULEVARD",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "CALI AJI CON SABOR RESTAURANT",
+      "address": "98-15 ASTORIA BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 91,
+    "speciesBreakdown": {
+      "London planetree": 15,
+      "Norway maple": 7,
+      "pin oak": 6,
+      "Japanese zelkova": 6,
+      "American linden": 5,
+      "'Schubert' chokecherry": 5,
+      "Callery pear": 5,
+      "eastern redbud": 3,
+      "silver maple": 3,
+      "Sophora": 3
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "98 STREET: missing NYC Building Footprint roof height",
+    "98 STREET: missing PLUTO year built",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

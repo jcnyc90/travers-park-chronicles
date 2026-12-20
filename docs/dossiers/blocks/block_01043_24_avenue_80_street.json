@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.754292+00:00",
+  "queensTaxBlock": 1043,
+  "blockLabel": "Queens Block 1043 (24 AVENUE, 80 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "24 AVENUE",
+    "80 STREET",
+    "79 STREET",
+    "25 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.763424,
+    "latMax": 40.764428,
+    "lonMin": -73.889608,
+    "lonMax": -73.889074
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 13,
+    "streetTrees": 22,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 24
+  },
+  "buildings": [
+    {
+      "address": "24-11 79 STREET",
+      "bbl": "4010430066",
+      "bins": [
+        "4022865",
+        "4610052"
+      ],
+      "roof_height_ft": 29.25,
+      "roof_height_m": 8.92,
+      "ground_elevation_ft": 29.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-12 80 STREET",
+      "bbl": "4010430011",
+      "bins": [
+        "4022859"
+      ],
+      "roof_height_ft": 31.62,
+      "roof_height_m": 9.64,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "24-14 80 STREET",
+      "bbl": "4010430013",
+      "bins": [
+        "4022860"
+      ],
+      "roof_height_ft": 29.5,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 32.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "24-15 79 STREET",
+      "bbl": "4010430065",
+      "bins": [
+        "4022864",
+        "4519580"
+      ],
+      "roof_height_ft": 29.38,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24-18 80 STREET",
+      "bbl": "4010430015",
+      "bins": [
+        "4022861",
+        "4469200"
+      ],
+      "roof_height_ft": 26.15,
+      "roof_height_m": 7.97,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-22 80 STREET",
+      "bbl": "4010430016",
+      "bins": [
+        "4022862",
+        "4543135"
+      ],
+      "roof_height_ft": 18.92,
+      "roof_height_m": 5.77,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-24 80 STREET",
+      "bbl": "4010430017",
+      "bins": [
+        "4022863",
+        "4613015"
+      ],
+      "roof_height_ft": 18.92,
+      "roof_height_m": 5.77,
+      "ground_elevation_ft": 29.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-01 25 AVENUE",
+      "bbl": "4010430018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "T1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "79-02 24 AVENUE",
+      "bbl": "4010430001",
+      "bins": [
+        "4022854"
+      ],
+      "roof_height_ft": 33.17,
+      "roof_height_m": 10.11,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "79-08 24 AVENUE",
+      "bbl": "4010430003",
+      "bins": [
+        "4469198",
+        "4543134"
+      ],
+      "roof_height_ft": 27.0,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "79-12 24 AVENUE",
+      "bbl": "4010430006",
+      "bins": [
+        "4022856"
+      ],
+      "roof_height_ft": 22.85,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-14 24 AVENUE",
+      "bbl": "4010430008",
+      "bins": [
+        "4022857"
+      ],
+      "roof_height_ft": 22.09,
+      "roof_height_m": 6.73,
+      "ground_elevation_ft": 32.0,
+      "floors": 1.5,
+      "year_built": 1940,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "79-18 24 AVENUE",
+      "bbl": "4010430009",
+      "bins": [
+        "4022858",
+        "4469199"
+      ],
+      "roof_height_ft": 31.05,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": "79-01 25 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 22,
+    "speciesBreakdown": {
+      "green ash": 9,
+      "red maple": 2,
+      "London planetree": 2,
+      "European hornbeam": 2,
+      "blackgum": 1,
+      "Unknown": 1,
+      "sassafras": 1,
+      "Sophora": 1,
+      "sycamore maple": 1,
+      "pin oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 5
+  },
+  "missingEvidence": [
+    "79-01 25 AVENUE: missing NYC Building Footprint roof height",
+    "79-01 25 AVENUE: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

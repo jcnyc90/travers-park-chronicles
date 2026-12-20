@@ -1,0 +1,1857 @@
+{
+  "id": "t4f2-8md7",
+  "name": "Bus Stop Shelters",
+  "assetType": "dataset",
+  "attribution": "NYC Department of Transportation",
+  "averageRating": 0,
+  "category": "Transportation",
+  "createdAt": 1502470704,
+  "description": "This dataset contains the location of Bus Stop Shelters.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 8724,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 42622599,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1790865180,
+  "publicationGroup": 14392504,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1790865158,
+  "rowsUpdatedBy": "8xiq-st2k",
+  "tableId": 20645519,
+  "totalTimesRated": 0,
+  "viewCount": 3152,
+  "viewLastModified": 1790865462,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1502476266,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 7771018,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1502476266,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "5fuc-pqz2",
+        "displayName": "NYC OpenData"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 647753993,
+      "name": "BoroCode",
+      "dataTypeName": "text",
+      "description": "The numerical borough code for the bus stop shelter. ",
+      "fieldName": "boro_code",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 139206421,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "5",
+        "null": "0",
+        "top": [
+          {
+            "item": "3",
+            "count": "923"
+          },
+          {
+            "item": "4",
+            "count": "804"
+          },
+          {
+            "item": "1",
+            "count": "772"
+          },
+          {
+            "item": "2",
+            "count": "595"
+          },
+          {
+            "item": "5",
+            "count": "218"
+          }
+        ],
+        "smallest": "1",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753994,
+      "name": "BoroName",
+      "dataTypeName": "text",
+      "description": "The full borough name the bus stop shelter is located in. ",
+      "fieldName": "boro_name",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 139206419,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "STATEN ISLAND",
+        "null": "0",
+        "top": [
+          {
+            "item": "BROOKLYN",
+            "count": "923"
+          },
+          {
+            "item": "QUEENS",
+            "count": "804"
+          },
+          {
+            "item": "MANHATTAN",
+            "count": "772"
+          },
+          {
+            "item": "BRONX",
+            "count": "595"
+          },
+          {
+            "item": "STATEN ISLAND",
+            "count": "218"
+          }
+        ],
+        "smallest": "BRONX",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753995,
+      "name": "BoroCD",
+      "dataTypeName": "text",
+      "description": "The borough code and the Community District of the bus stop shelter. ",
+      "fieldName": "boro_cd",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 139206423,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "595",
+        "null": "0",
+        "top": [
+          {
+            "item": "107",
+            "count": "102"
+          },
+          {
+            "item": "408",
+            "count": "98"
+          },
+          {
+            "item": "501",
+            "count": "96"
+          },
+          {
+            "item": "412",
+            "count": "94"
+          },
+          {
+            "item": "407",
+            "count": "90"
+          },
+          {
+            "item": "303",
+            "count": "89"
+          },
+          {
+            "item": "315",
+            "count": "88"
+          },
+          {
+            "item": "401",
+            "count": "82"
+          },
+          {
+            "item": "110",
+            "count": "81"
+          },
+          {
+            "item": "112",
+            "count": "78"
+          },
+          {
+            "item": "106",
+            "count": "77"
+          },
+          {
+            "item": "105",
+            "count": "77"
+          },
+          {
+            "item": "318",
+            "count": "75"
+          },
+          {
+            "item": "108",
+            "count": "72"
+          },
+          {
+            "item": "502",
+            "count": "70"
+          },
+          {
+            "item": "209",
+            "count": "70"
+          },
+          {
+            "item": "111",
+            "count": "69"
+          },
+          {
+            "item": "211",
+            "count": "67"
+          },
+          {
+            "item": "103",
+            "count": "66"
+          },
+          {
+            "item": "302",
+            "count": "66"
+          }
+        ],
+        "smallest": "101",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753996,
+      "name": "CounDist",
+      "dataTypeName": "text",
+      "description": "The Council District of the bus stop shelter. ",
+      "fieldName": "coun_dist",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 139206424,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "9",
+        "null": "0",
+        "top": [
+          {
+            "item": "4",
+            "count": "130"
+          },
+          {
+            "item": "9",
+            "count": "101"
+          },
+          {
+            "item": "7",
+            "count": "100"
+          },
+          {
+            "item": "49",
+            "count": "91"
+          },
+          {
+            "item": "50",
+            "count": "89"
+          },
+          {
+            "item": "48",
+            "count": "88"
+          },
+          {
+            "item": "13",
+            "count": "88"
+          },
+          {
+            "item": "24",
+            "count": "86"
+          },
+          {
+            "item": "36",
+            "count": "84"
+          },
+          {
+            "item": "8",
+            "count": "80"
+          },
+          {
+            "item": "6",
+            "count": "79"
+          },
+          {
+            "item": "15",
+            "count": "78"
+          },
+          {
+            "item": "12",
+            "count": "78"
+          },
+          {
+            "item": "11",
+            "count": "76"
+          },
+          {
+            "item": "10",
+            "count": "76"
+          },
+          {
+            "item": "27",
+            "count": "75"
+          },
+          {
+            "item": "23",
+            "count": "75"
+          },
+          {
+            "item": "42",
+            "count": "73"
+          },
+          {
+            "item": "32",
+            "count": "72"
+          },
+          {
+            "item": "35",
+            "count": "70"
+          }
+        ],
+        "smallest": "1",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753997,
+      "name": "AssemDist",
+      "dataTypeName": "text",
+      "description": "The Assembly District of the bus stop shelter. ",
+      "fieldName": "assem_dist",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 139206425,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "87",
+        "null": "0",
+        "top": [
+          {
+            "item": "70",
+            "count": "87"
+          },
+          {
+            "item": "75",
+            "count": "85"
+          },
+          {
+            "item": "69",
+            "count": "75"
+          },
+          {
+            "item": "63",
+            "count": "75"
+          },
+          {
+            "item": "64",
+            "count": "73"
+          },
+          {
+            "item": "71",
+            "count": "72"
+          },
+          {
+            "item": "78",
+            "count": "71"
+          },
+          {
+            "item": "56",
+            "count": "71"
+          },
+          {
+            "item": "25",
+            "count": "70"
+          },
+          {
+            "item": "68",
+            "count": "69"
+          },
+          {
+            "item": "82",
+            "count": "69"
+          },
+          {
+            "item": "73",
+            "count": "68"
+          },
+          {
+            "item": "74",
+            "count": "68"
+          },
+          {
+            "item": "41",
+            "count": "67"
+          },
+          {
+            "item": "46",
+            "count": "66"
+          },
+          {
+            "item": "36",
+            "count": "65"
+          },
+          {
+            "item": "24",
+            "count": "65"
+          },
+          {
+            "item": "45",
+            "count": "63"
+          },
+          {
+            "item": "43",
+            "count": "63"
+          },
+          {
+            "item": "80",
+            "count": "63"
+          }
+        ],
+        "smallest": "23",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753998,
+      "name": "StSenDist",
+      "dataTypeName": "text",
+      "description": "The State Senate District of the bus stop shelter. ",
+      "fieldName": "st_sen_dist",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 139206426,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "59",
+        "null": "0",
+        "top": [
+          {
+            "item": "30",
+            "count": "191"
+          },
+          {
+            "item": "23",
+            "count": "174"
+          },
+          {
+            "item": "28",
+            "count": "168"
+          },
+          {
+            "item": "25",
+            "count": "157"
+          },
+          {
+            "item": "31",
+            "count": "150"
+          },
+          {
+            "item": "33",
+            "count": "135"
+          },
+          {
+            "item": "16",
+            "count": "130"
+          },
+          {
+            "item": "20",
+            "count": "127"
+          },
+          {
+            "item": "11",
+            "count": "125"
+          },
+          {
+            "item": "47",
+            "count": "125"
+          },
+          {
+            "item": "24",
+            "count": "123"
+          },
+          {
+            "item": "14",
+            "count": "122"
+          },
+          {
+            "item": "29",
+            "count": "117"
+          },
+          {
+            "item": "26",
+            "count": "116"
+          },
+          {
+            "item": "34",
+            "count": "115"
+          },
+          {
+            "item": "12",
+            "count": "114"
+          },
+          {
+            "item": "22",
+            "count": "112"
+          },
+          {
+            "item": "59",
+            "count": "111"
+          },
+          {
+            "item": "15",
+            "count": "109"
+          },
+          {
+            "item": "19",
+            "count": "109"
+          }
+        ],
+        "smallest": "10",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647753999,
+      "name": "CongDist",
+      "dataTypeName": "text",
+      "description": "The Congressional District of the bus stop shelter. ",
+      "fieldName": "cong_dist",
+      "position": 7,
+      "renderTypeName": "text",
+      "tableColumnId": 139206427,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "9",
+        "null": "0",
+        "top": [
+          {
+            "item": "13",
+            "count": "398"
+          },
+          {
+            "item": "8",
+            "count": "355"
+          },
+          {
+            "item": "12",
+            "count": "355"
+          },
+          {
+            "item": "11",
+            "count": "302"
+          },
+          {
+            "item": "15",
+            "count": "289"
+          },
+          {
+            "item": "14",
+            "count": "267"
+          },
+          {
+            "item": "5",
+            "count": "265"
+          },
+          {
+            "item": "6",
+            "count": "263"
+          },
+          {
+            "item": "9",
+            "count": "250"
+          },
+          {
+            "item": "10",
+            "count": "236"
+          },
+          {
+            "item": "7",
+            "count": "224"
+          },
+          {
+            "item": "3",
+            "count": "64"
+          },
+          {
+            "item": "16",
+            "count": "44"
+          }
+        ],
+        "smallest": "10",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754000,
+      "name": "Shelter_ID",
+      "dataTypeName": "text",
+      "description": "The unique identifier for a bus stop shelter.",
+      "fieldName": "shelter_id",
+      "position": 8,
+      "renderTypeName": "text",
+      "tableColumnId": 145343486,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "SI05239",
+        "null": "0",
+        "top": [
+          {
+            "item": "QN04523",
+            "count": "1"
+          },
+          {
+            "item": "BR02709",
+            "count": "1"
+          },
+          {
+            "item": "QN0605",
+            "count": "1"
+          },
+          {
+            "item": "QN04450",
+            "count": "1"
+          },
+          {
+            "item": "QN04725",
+            "count": "1"
+          },
+          {
+            "item": "MN01259",
+            "count": "1"
+          },
+          {
+            "item": "BX03481",
+            "count": "1"
+          },
+          {
+            "item": "MN01849",
+            "count": "1"
+          },
+          {
+            "item": "BR02055",
+            "count": "1"
+          },
+          {
+            "item": "BR03112",
+            "count": "1"
+          },
+          {
+            "item": "BR02580",
+            "count": "1"
+          },
+          {
+            "item": "QN04655",
+            "count": "1"
+          },
+          {
+            "item": "QN04479",
+            "count": "1"
+          },
+          {
+            "item": "MN01310",
+            "count": "1"
+          },
+          {
+            "item": "BR03110",
+            "count": "1"
+          },
+          {
+            "item": "BR02732",
+            "count": "1"
+          },
+          {
+            "item": "SI05216",
+            "count": "1"
+          },
+          {
+            "item": "BR02444",
+            "count": "1"
+          },
+          {
+            "item": "MN01098",
+            "count": "1"
+          },
+          {
+            "item": "MN01880",
+            "count": "1"
+          }
+        ],
+        "smallest": "BR0003",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754015,
+      "name": "BusStopID",
+      "dataTypeName": "text",
+      "description": "The unique identifier for the NYCT bus stop.\n",
+      "fieldName": "busstopid",
+      "position": 9,
+      "renderTypeName": "text",
+      "tableColumnId": 172518390,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "999999",
+        "null": "0",
+        "top": [
+          {
+            "item": "405322",
+            "count": "4"
+          },
+          {
+            "item": "104223",
+            "count": "4"
+          },
+          {
+            "item": "553352",
+            "count": "3"
+          },
+          {
+            "item": "300136",
+            "count": "3"
+          },
+          {
+            "item": "308720",
+            "count": "2"
+          },
+          {
+            "item": "500018",
+            "count": "2"
+          },
+          {
+            "item": "303469",
+            "count": "2"
+          },
+          {
+            "item": "302948",
+            "count": "2"
+          },
+          {
+            "item": "250054",
+            "count": "2"
+          },
+          {
+            "item": "504007",
+            "count": "2"
+          },
+          {
+            "item": "302431",
+            "count": "2"
+          },
+          {
+            "item": "401768",
+            "count": "2"
+          },
+          {
+            "item": "104226",
+            "count": "2"
+          },
+          {
+            "item": "801063",
+            "count": "2"
+          },
+          {
+            "item": "405348",
+            "count": "2"
+          },
+          {
+            "item": "103321",
+            "count": "2"
+          },
+          {
+            "item": "502374",
+            "count": "2"
+          },
+          {
+            "item": "401761",
+            "count": "2"
+          },
+          {
+            "item": "302947",
+            "count": "2"
+          },
+          {
+            "item": "300969",
+            "count": "2"
+          }
+        ],
+        "smallest": "100017",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754001,
+      "name": "Corner",
+      "dataTypeName": "text",
+      "description": "Two of the cardinal directions the bus stop is located.",
+      "fieldName": "corner",
+      "position": 10,
+      "renderTypeName": "text",
+      "tableColumnId": 145343487,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "SW",
+        "null": "0",
+        "top": [
+          {
+            "item": "SW",
+            "count": "871"
+          },
+          {
+            "item": "NE",
+            "count": "858"
+          },
+          {
+            "item": "SE",
+            "count": "805"
+          },
+          {
+            "item": "NW",
+            "count": "774"
+          },
+          {
+            "item": "ES",
+            "count": "2"
+          },
+          {
+            "item": "SS",
+            "count": "1"
+          },
+          {
+            "item": "NS",
+            "count": "1"
+          }
+        ],
+        "smallest": "ES",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754002,
+      "name": "On_Street",
+      "dataTypeName": "text",
+      "description": "The full name of the street the bus stop shelter is located on. ",
+      "fieldName": "on_street",
+      "position": 11,
+      "renderTypeName": "text",
+      "tableColumnId": 145343504,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "ZEREGA AV",
+        "null": "0",
+        "top": [
+          {
+            "item": "BROADWAY",
+            "count": "107"
+          },
+          {
+            "item": "AMSTERDAM AV",
+            "count": "49"
+          },
+          {
+            "item": "3 AV",
+            "count": "42"
+          },
+          {
+            "item": "HYLAN BLVD",
+            "count": "41"
+          },
+          {
+            "item": "QUEENS BLVD",
+            "count": "37"
+          },
+          {
+            "item": "Grand Concourse",
+            "count": "34"
+          },
+          {
+            "item": "1 AV",
+            "count": "34"
+          },
+          {
+            "item": "5 AV",
+            "count": "33"
+          },
+          {
+            "item": "UNION TURNPIKE",
+            "count": "32"
+          },
+          {
+            "item": "NOSTRAND AV",
+            "count": "32"
+          },
+          {
+            "item": "FLATBUSH AV",
+            "count": "31"
+          },
+          {
+            "item": "FULTON ST",
+            "count": "28"
+          },
+          {
+            "item": "NORTHERN BLVD",
+            "count": "28"
+          },
+          {
+            "item": "MYRTLE AV",
+            "count": "26"
+          },
+          {
+            "item": "JAMAICA AV",
+            "count": "26"
+          },
+          {
+            "item": "MADISON AV",
+            "count": "26"
+          },
+          {
+            "item": "2 AV",
+            "count": "25"
+          },
+          {
+            "item": "FOREST AV",
+            "count": "25"
+          },
+          {
+            "item": "AV U",
+            "count": "24"
+          },
+          {
+            "item": "KINGS HWY",
+            "count": "23"
+          }
+        ],
+        "smallest": "101 AV",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754003,
+      "name": "Cross_Stre",
+      "dataTypeName": "text",
+      "description": "The closest intersecting street to the bus stop shelter.",
+      "fieldName": "cross_stre",
+      "position": 12,
+      "renderTypeName": "text",
+      "tableColumnId": 145343505,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "YUKON AV",
+        "null": "0",
+        "top": [
+          {
+            "item": "BROADWAY",
+            "count": "27"
+          },
+          {
+            "item": "3 AV",
+            "count": "22"
+          },
+          {
+            "item": "NOSTRAND AV",
+            "count": "21"
+          },
+          {
+            "item": "1 AV",
+            "count": "19"
+          },
+          {
+            "item": "2 AV",
+            "count": "19"
+          },
+          {
+            "item": "WHITE PLAINS RD",
+            "count": "16"
+          },
+          {
+            "item": "OCEAN AV",
+            "count": "15"
+          },
+          {
+            "item": "5 AV",
+            "count": "14"
+          },
+          {
+            "item": "WESTCHESTER AV",
+            "count": "14"
+          },
+          {
+            "item": "FULTON ST",
+            "count": "13"
+          },
+          {
+            "item": "UNION TURNPIKE",
+            "count": "13"
+          },
+          {
+            "item": "MYRTLE AV",
+            "count": "13"
+          },
+          {
+            "item": "CHURCH AV",
+            "count": "12"
+          },
+          {
+            "item": "AMSTERDAM AV",
+            "count": "12"
+          },
+          {
+            "item": "FRANCIS LEWIS BLVD",
+            "count": "12"
+          },
+          {
+            "item": "MALCOLM X BLVD",
+            "count": "12"
+          },
+          {
+            "item": "10 AV",
+            "count": "11"
+          },
+          {
+            "item": "ATLANTIC AV",
+            "count": "11"
+          },
+          {
+            "item": "MCDONALD AV",
+            "count": "11"
+          },
+          {
+            "item": "CONEY ISLAND AV",
+            "count": "10"
+          }
+        ],
+        "smallest": "101 Av",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754004,
+      "name": "Longitude",
+      "dataTypeName": "text",
+      "description": "Geographic coordinate in decimal degrees.",
+      "fieldName": "longitude",
+      "position": 13,
+      "renderTypeName": "text",
+      "tableColumnId": 172517036,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "-74.239175",
+        "null": "0",
+        "top": [
+          {
+            "item": "-73.8626",
+            "count": "5"
+          },
+          {
+            "item": "-73.8447",
+            "count": "4"
+          },
+          {
+            "item": "-73.9428",
+            "count": "4"
+          },
+          {
+            "item": "-73.9462",
+            "count": "4"
+          },
+          {
+            "item": "-73.9142",
+            "count": "4"
+          },
+          {
+            "item": "-73.8967",
+            "count": "4"
+          },
+          {
+            "item": "-73.948",
+            "count": "4"
+          },
+          {
+            "item": "-73.8983",
+            "count": "3"
+          },
+          {
+            "item": "-73.9581",
+            "count": "3"
+          },
+          {
+            "item": "-73.9904",
+            "count": "3"
+          },
+          {
+            "item": "-73.9115",
+            "count": "3"
+          },
+          {
+            "item": "-73.9696",
+            "count": "3"
+          },
+          {
+            "item": "-73.9359",
+            "count": "3"
+          },
+          {
+            "item": "-73.9036",
+            "count": "3"
+          },
+          {
+            "item": "-73.861",
+            "count": "3"
+          },
+          {
+            "item": "-73.9162",
+            "count": "3"
+          },
+          {
+            "item": "-73.849",
+            "count": "3"
+          },
+          {
+            "item": "-73.9295",
+            "count": "3"
+          },
+          {
+            "item": "-73.9022",
+            "count": "3"
+          },
+          {
+            "item": "-73.8814",
+            "count": "3"
+          }
+        ],
+        "smallest": "-73.712444",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754005,
+      "name": "Latitude",
+      "dataTypeName": "text",
+      "description": "Geographic coordinate in decimal degrees.",
+      "fieldName": "latitude",
+      "position": 14,
+      "renderTypeName": "text",
+      "tableColumnId": 172517035,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "40.912778",
+        "null": "0",
+        "top": [
+          {
+            "item": "40.8355",
+            "count": "4"
+          },
+          {
+            "item": "40.8465",
+            "count": "4"
+          },
+          {
+            "item": "40.6699",
+            "count": "4"
+          },
+          {
+            "item": "40.6716",
+            "count": "4"
+          },
+          {
+            "item": "40.6454",
+            "count": "3"
+          },
+          {
+            "item": "40.8527",
+            "count": "3"
+          },
+          {
+            "item": "40.7604",
+            "count": "3"
+          },
+          {
+            "item": "40.6339",
+            "count": "3"
+          },
+          {
+            "item": "40.7227",
+            "count": "3"
+          },
+          {
+            "item": "40.6795",
+            "count": "3"
+          },
+          {
+            "item": "40.614",
+            "count": "3"
+          },
+          {
+            "item": "40.7358",
+            "count": "3"
+          },
+          {
+            "item": "40.5983",
+            "count": "3"
+          },
+          {
+            "item": "40.6694",
+            "count": "3"
+          },
+          {
+            "item": "40.8264",
+            "count": "3"
+          },
+          {
+            "item": "40.6899",
+            "count": "3"
+          },
+          {
+            "item": "40.6203",
+            "count": "3"
+          },
+          {
+            "item": "40.6963",
+            "count": "3"
+          },
+          {
+            "item": "40.6669",
+            "count": "3"
+          },
+          {
+            "item": "40.8569",
+            "count": "3"
+          }
+        ],
+        "smallest": "40.506052",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754006,
+      "name": "NTAName",
+      "dataTypeName": "text",
+      "description": "The name of the NYC neighborhood that the bus stop shelter is located in. ",
+      "fieldName": "ntaname",
+      "position": 15,
+      "renderTypeName": "text",
+      "tableColumnId": 143553409,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "Yankee Stadium-Macombs Dam Park",
+        "null": "0",
+        "top": [
+          {
+            "item": "Midtown-Times Square",
+            "count": "56"
+          },
+          {
+            "item": "Bedford-Stuyvesant (East)",
+            "count": "53"
+          },
+          {
+            "item": "Upper West Side (Central)",
+            "count": "45"
+          },
+          {
+            "item": "Harlem (North)",
+            "count": "44"
+          },
+          {
+            "item": "Crown Heights (North)",
+            "count": "39"
+          },
+          {
+            "item": "Sheepshead Bay-Manhattan Beach-Gerritsen Beach",
+            "count": "38"
+          },
+          {
+            "item": "Harlem (South)",
+            "count": "37"
+          },
+          {
+            "item": "Bedford-Stuyvesant (West)",
+            "count": "36"
+          },
+          {
+            "item": "Brownsville",
+            "count": "35"
+          },
+          {
+            "item": "East Harlem (North)",
+            "count": "34"
+          },
+          {
+            "item": "Upper West Side-Lincoln Square",
+            "count": "33"
+          },
+          {
+            "item": "Washington Heights (South)",
+            "count": "33"
+          },
+          {
+            "item": "Eastchester-Edenwald-Baychester",
+            "count": "32"
+          },
+          {
+            "item": "East Harlem (South)",
+            "count": "32"
+          },
+          {
+            "item": "Downtown Brooklyn-DUMBO-Boerum Hill",
+            "count": "31"
+          },
+          {
+            "item": "East Williamsburg",
+            "count": "31"
+          },
+          {
+            "item": "Jamaica",
+            "count": "30"
+          },
+          {
+            "item": "Pomonok-Electchester-Hillcrest",
+            "count": "29"
+          },
+          {
+            "item": "University Heights (North)-Fordham",
+            "count": "29"
+          },
+          {
+            "item": "Coney Island-Sea Gate",
+            "count": "29"
+          }
+        ],
+        "smallest": "Allerton",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754007,
+      "name": "FEMAFldz",
+      "dataTypeName": "text",
+      "description": "FEMZ flood zone code for the bus stop shelter.",
+      "fieldName": "femafldz",
+      "position": 16,
+      "renderTypeName": "text",
+      "tableColumnId": 139206433,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "X",
+        "null": "0",
+        "top": [
+          {
+            "item": "X",
+            "count": "3177"
+          },
+          {
+            "item": "AE",
+            "count": "133"
+          },
+          {
+            "item": "A",
+            "count": "1"
+          },
+          {
+            "item": "VE",
+            "count": "1"
+          }
+        ],
+        "smallest": "A",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754008,
+      "name": "FEMAFldT",
+      "dataTypeName": "text",
+      "description": "FEMZ flood zone description for the bus stop shelter.",
+      "fieldName": "femafld_t",
+      "position": 17,
+      "renderTypeName": "text",
+      "tableColumnId": 139206434,
+      "cachedContents": {
+        "non_null": "3177",
+        "largest": "AREA OF MINIMAL FLOOD HAZARD",
+        "null": "135",
+        "top": [
+          {
+            "item": "AREA OF MINIMAL FLOOD HAZARD",
+            "count": "3043"
+          },
+          {
+            "item": "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+            "count": "134"
+          }
+        ],
+        "smallest": "0.2 PCT ANNUAL CHANCE FLOOD HAZARD",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754009,
+      "name": "HrcEvac",
+      "dataTypeName": "text",
+      "description": "The hurricane evacuation zone of the bus stop shelter.",
+      "fieldName": "hrc_evac",
+      "position": 18,
+      "renderTypeName": "text",
+      "tableColumnId": 139206435,
+      "cachedContents": {
+        "non_null": "3312",
+        "largest": "X",
+        "null": "0",
+        "top": [
+          {
+            "item": "X",
+            "count": "3177"
+          },
+          {
+            "item": "AE",
+            "count": "133"
+          },
+          {
+            "item": "A",
+            "count": "1"
+          },
+          {
+            "item": "VE",
+            "count": "1"
+          }
+        ],
+        "smallest": "A",
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754010,
+      "name": "geometry",
+      "dataTypeName": "point",
+      "description": "The mapping point of the bus stop shelter.",
+      "fieldName": "location1",
+      "position": 19,
+      "renderTypeName": "point",
+      "tableColumnId": 172517037,
+      "cachedContents": {
+        "non_null": "3312",
+        "null": "0",
+        "top": [
+          {
+            "item": {
+              "coordinates": [
+                -73.9501,
+                40.6548
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.97786,
+                40.68448
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.9938,
+                40.5931
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.203241,
+                40.557086
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.9794,
+                40.6934
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.94,
+                40.7657
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.981453,
+                40.714495
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.822924,
+                40.820956
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.914253,
+                40.812171
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.949527,
+                40.793399
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.827795,
+                40.765187
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.0196,
+                40.6462
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.8932,
+                40.637
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.94648,
+                40.820098
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.7684,
+                40.6639
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.9298,
+                40.6885
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.071838,
+                40.598682
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.759892,
+                40.72096
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.85029,
+                40.689955
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -73.941706,
+                40.600533
+              ],
+              "type": "Point"
+            },
+            "count": "1"
+          }
+        ],
+        "count": "3312",
+        "cardinality": "3312"
+      },
+      "format": {}
+    },
+    {
+      "id": 647754012,
+      "name": "Borough Boundaries",
+      "dataTypeName": "number",
+      "description": "This column was automatically created in order to record in what polygon from the dataset 'Borough Boundaries' (yeji-bk3q) the point in column 'location1' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+      "fieldName": ":@computed_region_yeji_bk3q",
+      "position": 20,
+      "renderTypeName": "number",
+      "tableColumnId": 172517039,
+      "computationStrategy": {
+        "source_columns": [
+          "location1"
+        ],
+        "type": "georegion_match_on_point",
+        "parameters": {
+          "region": "_yeji-bk3q",
+          "primary_key": "_feature_id"
+        }
+      },
+      "format": {}
+    },
+    {
+      "id": 647754013,
+      "name": "Police Precincts",
+      "dataTypeName": "number",
+      "description": "This column was automatically created in order to record in what polygon from the dataset 'Police Precincts' (sbqj-enih) the point in column 'location1' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+      "fieldName": ":@computed_region_sbqj_enih",
+      "position": 21,
+      "renderTypeName": "number",
+      "tableColumnId": 172517040,
+      "computationStrategy": {
+        "source_columns": [
+          "location1"
+        ],
+        "type": "georegion_match_on_point",
+        "parameters": {
+          "region": "_sbqj-enih",
+          "primary_key": "_feature_id"
+        }
+      },
+      "format": {}
+    },
+    {
+      "id": 647754014,
+      "name": "City Council Districts",
+      "dataTypeName": "number",
+      "description": "This column was automatically created in order to record in what polygon from the dataset 'City Council Districts' (92fq-4b7q) the point in column 'location1' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+      "fieldName": ":@computed_region_92fq_4b7q",
+      "position": 22,
+      "renderTypeName": "number",
+      "tableColumnId": 172517041,
+      "computationStrategy": {
+        "source_columns": [
+          "location1"
+        ],
+        "type": "georegion_match_on_point",
+        "parameters": {
+          "region": "_92fq-4b7q",
+          "primary_key": "_feature_id"
+        }
+      },
+      "format": {}
+    },
+    {
+      "id": 647754011,
+      "name": "Community Districts",
+      "dataTypeName": "number",
+      "description": "This column was automatically created in order to record in what polygon from the dataset 'Community Districts' (f5dn-yrer) the point in column 'location1' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+      "fieldName": ":@computed_region_f5dn_yrer",
+      "position": 23,
+      "renderTypeName": "number",
+      "tableColumnId": 172517038,
+      "computationStrategy": {
+        "source_columns": [
+          "location1"
+        ],
+        "type": "georegion_match_on_point",
+        "parameters": {
+          "region": "_f5dn-yrer",
+          "primary_key": "_feature_id"
+        }
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "attachments": [
+      {
+        "filename": "Bus Stop Shelters_Data Dictionary.xlsx",
+        "assetId": "2dc513a0-0bff-45e3-98a0-d84fe9f402fd",
+        "name": "Bus Stop Shelters_Data Dictionary.xlsx"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "No",
+        "Date Made Public": "8/11/2017",
+        "Update Frequency": "Annually"
+      },
+      "Dataset Information": {
+        "Agency": "Department of Transportation (DOT)"
+      }
+    },
+    "rowLabel": "bus stop shelter.",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "bus",
+    "bus stop",
+    "shelter"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

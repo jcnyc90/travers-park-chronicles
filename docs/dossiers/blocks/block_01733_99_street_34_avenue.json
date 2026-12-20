@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.407443+00:00",
+  "queensTaxBlock": 1733,
+  "blockLabel": "Queens Block 1733 (99 STREET, 34 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "99 STREET",
+    "34 AVENUE",
+    "35 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754163,
+    "latMax": 40.755259,
+    "lonMin": -73.868919,
+    "lonMax": -73.868501
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 18,
+    "streetTrees": 20,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 24
+  },
+  "buildings": [
+    {
+      "address": "34-03 99 STREET",
+      "bbl": "4017330001",
+      "bins": [
+        "4042988"
+      ],
+      "roof_height_ft": 34.0,
+      "roof_height_m": 10.36,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-05 99 STREET",
+      "bbl": "4017330050",
+      "bins": [
+        "4534204"
+      ],
+      "roof_height_ft": 33.0,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 2005,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-07 99 STREET",
+      "bbl": "4017330049",
+      "bins": [
+        "4534205"
+      ],
+      "roof_height_ft": 33.0,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-09 99 STREET",
+      "bbl": "4017330048",
+      "bins": [
+        "4534206"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-11 99 STREET",
+      "bbl": "4017330047",
+      "bins": [
+        "4043014"
+      ],
+      "roof_height_ft": 27.71,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-13 99 STREET",
+      "bbl": "4017330046",
+      "bins": [
+        "4043013"
+      ],
+      "roof_height_ft": 30.71,
+      "roof_height_m": 9.36,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-17 99 STREET",
+      "bbl": "4017330045",
+      "bins": [
+        "4533544"
+      ],
+      "roof_height_ft": 31.96,
+      "roof_height_m": 9.74,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 2005,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-19 99 STREET",
+      "bbl": "4017330143",
+      "bins": [
+        "4043011"
+      ],
+      "roof_height_ft": 34.15,
+      "roof_height_m": 10.41,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "34-21 99 STREET",
+      "bbl": "4017330043",
+      "bins": [
+        "4043010"
+      ],
+      "roof_height_ft": 26.44,
+      "roof_height_m": 8.06,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-25 99 STREET",
+      "bbl": "4017330042",
+      "bins": [
+        "4043009"
+      ],
+      "roof_height_ft": 32.83,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "A1",
+      "zoning": "R5A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "34-29 99 STREET",
+      "bbl": "4017330039",
+      "bins": [
+        "4458692",
+        "4548881"
+      ],
+      "roof_height_ft": 25.47,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1997,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-31 99 STREET",
+      "bbl": "4017330038",
+      "bins": [
+        "4449651",
+        "4548876"
+      ],
+      "roof_height_ft": 25.19,
+      "roof_height_m": 7.68,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1997,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "34-35 99 STREET",
+      "bbl": "4017330036",
+      "bins": [
+        "4043007"
+      ],
+      "roof_height_ft": 30.42,
+      "roof_height_m": 9.27,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "B9",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-01 35 AVENUE",
+      "bbl": "4017330033",
+      "bins": [
+        "4043006"
+      ],
+      "roof_height_ft": 36.06,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-07 35 AVENUE",
+      "bbl": "4017330029",
+      "bins": [
+        "4043005"
+      ],
+      "roof_height_ft": 25.18,
+      "roof_height_m": 7.67,
+      "ground_elevation_ft": 70.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "99-10 34 AVENUE",
+      "bbl": "4017330004",
+      "bins": [
+        "4042989",
+        "4615292"
+      ],
+      "roof_height_ft": 25.39,
+      "roof_height_m": 7.74,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-12 34 AVENUE",
+      "bbl": "4017330005",
+      "bins": [
+        "4042990",
+        "4472200"
+      ],
+      "roof_height_ft": 25.88,
+      "roof_height_m": 7.89,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "99-24 34 AVENUE",
+      "bbl": "4017330007",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "ESQUINA 100 & 34 GROCERY, INC.",
+      "category": "Stoop Line Stand",
+      "address": "9920 34 AVENUE"
+    },
+    {
+      "name": "ESQUINA 100 & 34 GROCERY, INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9920 34 AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 20,
+    "speciesBreakdown": {
+      "London planetree": 5,
+      "Japanese tree lilac": 5,
+      "pin oak": 4,
+      "silver linden": 1,
+      "honeylocust": 1,
+      "littleleaf linden": 1,
+      "Japanese zelkova": 1,
+      "American linden": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 8,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM--> (SUPERSEDES SP-382CA)": 1
+  },
+  "missingEvidence": [
+    "99-24 34 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 4927685754,
+      "lat": 40.7494902,
+      "lon": -73.8875222,
+      "tags": {
+        "emergency": "fire_hydrant",
+        "fire_hydrant:position": "sidewalk",
+        "fire_hydrant:type": "pillar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685755,
+      "lat": 40.7493784,
+      "lon": -73.8872057,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685756,
+      "lat": 40.7494069,
+      "lon": -73.8869992,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685757,
+      "lat": 40.7496263,
+      "lon": -73.8862669,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685758,
+      "lat": 40.7496436,
+      "lon": -73.8860899,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685759,
+      "lat": 40.7494739,
+      "lon": -73.8862455,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4927685760,
+      "lat": 40.7494882,
+      "lon": -73.8860685,
+      "tags": {
+        "amenity": "waste_basket"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7917127170,
+      "lat": 40.7485105,
+      "lon": -73.8880003,
+      "tags": {
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "7",
+        "covered": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12993193836,
+      "lat": 40.7495962,
+      "lon": -73.8867401,
+      "tags": {
+        "natural": "tree"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12993201768,
+      "lat": 40.7492092,
+      "lon": -73.887141,
+      "tags": {
+        "natural": "tree"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12993206177,
+      "lat": 40.7497008,
+      "lon": -73.8863258,
+      "tags": {
+        "natural": "tree"
+      }
+    }
+  ]
+}

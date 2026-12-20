@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.548402+00:00",
+  "queensTaxBlock": 1564,
+  "blockLabel": "Queens Block 1564 (BENHAM STREET, CASE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "BENHAM STREET",
+    "CASE STREET",
+    "WHITNEY AVENUE",
+    "LAMONT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746576,
+    "latMax": 40.747508,
+    "lonMin": -73.874186,
+    "lonMax": -73.872361
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 27,
+    "streetTrees": 61,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-03 CASE STREET",
+      "bbl": "4015640001",
+      "bins": [
+        "4039082",
+        "4555532"
+      ],
+      "roof_height_ft": 34.02,
+      "roof_height_m": 10.37,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 CASE STREET",
+      "bbl": "4015640073",
+      "bins": [
+        "4039108"
+      ],
+      "roof_height_ft": 33.91,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 BENHAM STREET",
+      "bbl": "4015640011",
+      "bins": [
+        "4039084",
+        "4555533"
+      ],
+      "roof_height_ft": 31.55,
+      "roof_height_m": 9.62,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 BENHAM STREET",
+      "bbl": "4015640012",
+      "bins": [
+        "4039085",
+        "4555536"
+      ],
+      "roof_height_ft": 27.57,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 BENHAM STREET",
+      "bbl": "4015640014",
+      "bins": [
+        "4039086",
+        "4555537"
+      ],
+      "roof_height_ft": 28.09,
+      "roof_height_m": 8.56,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-20 BENHAM STREET",
+      "bbl": "4015640015",
+      "bins": [
+        "4039087"
+      ],
+      "roof_height_ft": 26.76,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 BENHAM STREET",
+      "bbl": "4015640017",
+      "bins": [
+        "4039088"
+      ],
+      "roof_height_ft": 26.87,
+      "roof_height_m": 8.19,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-25 CASE STREET",
+      "bbl": "4015640058",
+      "bins": [
+        "4039107"
+      ],
+      "roof_height_ft": 64.43,
+      "roof_height_m": 19.64,
+      "ground_elevation_ft": 61.0,
+      "floors": 6.0,
+      "year_built": 1961,
+      "building_class": "D1",
+      "zoning": "R5",
+      "units_res": 109,
+      "units_total": 109,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 BENHAM STREET",
+      "bbl": "4015640021",
+      "bins": [
+        "4039089"
+      ],
+      "roof_height_ft": 32.1,
+      "roof_height_m": 9.78,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-28 BENHAM STREET",
+      "bbl": "4015640022",
+      "bins": [
+        "4039090"
+      ],
+      "roof_height_ft": 32.93,
+      "roof_height_m": 10.04,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 BENHAM STREET",
+      "bbl": "4015640023",
+      "bins": [
+        "4039091"
+      ],
+      "roof_height_ft": 30.46,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 BENHAM STREET",
+      "bbl": "4015640024",
+      "bins": [
+        "4039092"
+      ],
+      "roof_height_ft": 32.84,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 BENHAM STREET",
+      "bbl": "4015640025",
+      "bins": [
+        "4039093"
+      ],
+      "roof_height_ft": 32.66,
+      "roof_height_m": 9.95,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-37 CASE STREET",
+      "bbl": "4015640053",
+      "bins": [
+        "4039106",
+        "4471674"
+      ],
+      "roof_height_ft": 37.3,
+      "roof_height_m": 11.37,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-38 BENHAM STREET",
+      "bbl": "4015640026",
+      "bins": [
+        "4039094"
+      ],
+      "roof_height_ft": 34.1,
+      "roof_height_m": 10.39,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-40 BENHAM STREET",
+      "bbl": "4015640027",
+      "bins": [
+        "4039095"
+      ],
+      "roof_height_ft": 32.1,
+      "roof_height_m": 9.78,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1910,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-41 CASE STREET",
+      "bbl": "4015640052",
+      "bins": [
+        "4039105"
+      ],
+      "roof_height_ft": 28.58,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-42 BENHAM STREET",
+      "bbl": "4015640028",
+      "bins": [
+        "4039096"
+      ],
+      "roof_height_ft": 33.16,
+      "roof_height_m": 10.11,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-43 CASE STREET",
+      "bbl": "4015640050",
+      "bins": [
+        "4039104"
+      ],
+      "roof_height_ft": 30.14,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-44 BENHAM STREET",
+      "bbl": "4015640029",
+      "bins": [
+        "4039097"
+      ],
+      "roof_height_ft": 33.39,
+      "roof_height_m": 10.18,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-47 CASE STREET",
+      "bbl": "4015640048",
+      "bins": [
+        "4039103"
+      ],
+      "roof_height_ft": 28.29,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-48 BENHAM STREET",
+      "bbl": "4015640030",
+      "bins": [
+        "4039098"
+      ],
+      "roof_height_ft": 32.71,
+      "roof_height_m": 9.97,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-49 CASE STREET",
+      "bbl": "4015640047",
+      "bins": [
+        "4039102"
+      ],
+      "roof_height_ft": 28.47,
+      "roof_height_m": 8.68,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-50 BENHAM STREET",
+      "bbl": "4015640031",
+      "bins": [
+        "4039099"
+      ],
+      "roof_height_ft": 38.49,
+      "roof_height_m": 11.73,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-55 CASE STREET",
+      "bbl": "4015640043",
+      "bins": [
+        "4039101"
+      ],
+      "roof_height_ft": 44.94,
+      "roof_height_m": 13.7,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.0,
+      "year_built": 1936,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "92-16 WHITNEY AVENUE",
+      "bbl": "4015640004",
+      "bins": [
+        "4039083"
+      ],
+      "roof_height_ft": 66.2,
+      "roof_height_m": 20.18,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 1941,
+      "building_class": "D4",
+      "zoning": "R7B",
+      "units_res": 66,
+      "units_total": 66,
+      "historic_district": null
+    },
+    {
+      "address": "93-35 LAMONT AVENUE",
+      "bbl": "4015640034",
+      "bins": [
+        "4039100"
+      ],
+      "roof_height_ft": 66.18,
+      "roof_height_m": 20.17,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 1961,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 90,
+      "units_total": 90,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "CHILDREN'S BIG APPLE EARLY CHILDHOOD CENTER, INC.",
+      "type": "DAY CARE",
+      "address": "41-26 CASE STREET"
+    },
+    {
+      "name": "CHILDREN'S BIG APPLE",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "41-26 CASE STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 61,
+    "speciesBreakdown": {
+      "honeylocust": 41,
+      "Norway maple": 7,
+      "pin oak": 4,
+      "Callery pear": 3,
+      "Unknown": 2,
+      "green ash": 1,
+      "littleleaf linden": 1,
+      "Oklahoma redbud": 1,
+      "serviceberry": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

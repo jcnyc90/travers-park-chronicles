@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.099150+00:00",
+  "queensTaxBlock": 1650,
+  "blockLabel": "Queens Block 1650 (MCINTOSH STREET, 100 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "MCINTOSH STREET",
+    "100 STREET",
+    "27 AVENUE",
+    "STREET",
+    "MACKINTOSH STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.763087,
+    "latMax": 40.764081,
+    "lonMin": -73.869527,
+    "lonMax": -73.868806
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 28,
+    "streetTrees": 36,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 40
+  },
+  "buildings": [
+    {
+      "address": "100 STREET",
+      "bbl": "4016500026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "100-01 27 AVENUE",
+      "bbl": "4016500024",
+      "bins": [
+        "4041031",
+        "4547242"
+      ],
+      "roof_height_ft": 24.02,
+      "roof_height_m": 7.32,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "100-03 27 AVENUE",
+      "bbl": "4016500023",
+      "bins": [
+        "4041030"
+      ],
+      "roof_height_ft": 24.2,
+      "roof_height_m": 7.38,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "100-07 27 AVENUE",
+      "bbl": "4016500022",
+      "bins": [
+        "4041029",
+        "4471890"
+      ],
+      "roof_height_ft": 24.04,
+      "roof_height_m": 7.33,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "100-09 27 AVENUE",
+      "bbl": "4016500021",
+      "bins": [
+        "4041028",
+        "4547241"
+      ],
+      "roof_height_ft": 24.13,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "100-11 27 AVENUE",
+      "bbl": "4016500020",
+      "bins": [
+        "4041027",
+        "4471889"
+      ],
+      "roof_height_ft": 31.28,
+      "roof_height_m": 9.54,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-15 27 AVENUE",
+      "bbl": "4016500018",
+      "bins": [
+        "4041026",
+        "4547240"
+      ],
+      "roof_height_ft": 27.32,
+      "roof_height_m": 8.33,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-19 27 AVENUE",
+      "bbl": "4016500016",
+      "bins": [
+        "4041025"
+      ],
+      "roof_height_ft": 25.74,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A1",
+      "zoning": "R3-2",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-28 MCINTOSH STREET",
+      "bbl": "4016500004",
+      "bins": [
+        "4041013"
+      ],
+      "roof_height_ft": 24.72,
+      "roof_height_m": 7.53,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-30 MCINTOSH STREET",
+      "bbl": "4016500005",
+      "bins": [
+        "4041014"
+      ],
+      "roof_height_ft": 27.72,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-32 MCINTOSH STREET",
+      "bbl": "4016500006",
+      "bins": [
+        "4041015"
+      ],
+      "roof_height_ft": 27.72,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-34 MCINTOSH STREET",
+      "bbl": "4016500007",
+      "bins": [
+        "4041016"
+      ],
+      "roof_height_ft": 28.78,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-36 MCINTOSH STREET",
+      "bbl": "4016500008",
+      "bins": [
+        "4041017"
+      ],
+      "roof_height_ft": 28.76,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-37 100 STREET",
+      "bbl": "4016500033",
+      "bins": [
+        "4462417"
+      ],
+      "roof_height_ft": 26.84,
+      "roof_height_m": 8.18,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1999,
+      "building_class": "B2",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-38 MCINTOSH STREET",
+      "bbl": "4016500009",
+      "bins": [
+        "4041018"
+      ],
+      "roof_height_ft": 28.53,
+      "roof_height_m": 8.7,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-40 MCINTOSH STREET",
+      "bbl": "4016500010",
+      "bins": [
+        "4041019"
+      ],
+      "roof_height_ft": 28.46,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-41 100 STREET",
+      "bbl": "4016500032",
+      "bins": [
+        "4041037"
+      ],
+      "roof_height_ft": 25.08,
+      "roof_height_m": 7.64,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-42 MCINTOSH STREET",
+      "bbl": "4016500011",
+      "bins": [
+        "4041020"
+      ],
+      "roof_height_ft": 28.7,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-43 100 STREET",
+      "bbl": "4016500031",
+      "bins": [
+        "4041036"
+      ],
+      "roof_height_ft": 26.57,
+      "roof_height_m": 8.1,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-44 MCINTOSH STREET",
+      "bbl": "4016500012",
+      "bins": [
+        "4041021"
+      ],
+      "roof_height_ft": 28.12,
+      "roof_height_m": 8.57,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-45 100 STREET",
+      "bbl": "4016500030",
+      "bins": [
+        "4041035"
+      ],
+      "roof_height_ft": 26.7,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-46 MCINTOSH STREET",
+      "bbl": "4016500013",
+      "bins": [
+        "4041022"
+      ],
+      "roof_height_ft": 27.83,
+      "roof_height_m": 8.48,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-47 100 STREET",
+      "bbl": "4016500029",
+      "bins": [
+        "4041034"
+      ],
+      "roof_height_ft": 28.27,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-48 MCINTOSH STREET",
+      "bbl": "4016500014",
+      "bins": [
+        "4041023"
+      ],
+      "roof_height_ft": 26.83,
+      "roof_height_m": 8.18,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-49 100 STREET",
+      "bbl": "4016500028",
+      "bins": [
+        "4041033"
+      ],
+      "roof_height_ft": 28.43,
+      "roof_height_m": 8.67,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-50 MCINTOSH STREET",
+      "bbl": "4016500015",
+      "bins": [
+        "4041024"
+      ],
+      "roof_height_ft": 25.87,
+      "roof_height_m": 7.89,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "25-51 100 STREET",
+      "bbl": "4016500027",
+      "bins": [
+        "4041032"
+      ],
+      "roof_height_ft": 27.87,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R3-2",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "MACKINTOSH STREET",
+      "bbl": "4016500002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "QG",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MCINTOSH NEIGHBORHOOD ASSOC. FOOD DROP-OFF SITE",
+      "type": "COMPOST",
+      "address": "25-16 MCINTOSH STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 36,
+    "speciesBreakdown": {
+      "ginkgo": 8,
+      "Japanese tree lilac": 5,
+      "American linden": 5,
+      "cherry": 5,
+      "Japanese zelkova": 4,
+      "purple-leaf plum": 2,
+      "black cherry": 1,
+      "'Schubert' chokecherry": 1,
+      "scarlet oak": 1,
+      "northern red oak": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 5,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 4,
+    "NO STOPPING ANYTIME <-> (SUPERSEDES SP-14A)": 3,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 9AM-6PM --> (SUPERSEDES SP-510BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM --> (SUPERSEDES SP-464CA)": 2,
+    "PAY-BY-CELL LOCATOR NUMBER": 2
+  },
+  "missingEvidence": [
+    "100 STREET: missing NYC Building Footprint roof height",
+    "100 STREET: missing PLUTO year built",
+    "MACKINTOSH STREET: missing NYC Building Footprint roof height",
+    "MACKINTOSH STREET: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

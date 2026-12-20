@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.903749+00:00",
+  "queensTaxBlock": 1596,
+  "blockLabel": "Queens Block 1596 (JUNCTION BOULEVARD, WARREN STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "JUNCTION BOULEVARD",
+    "WARREN STREET",
+    "JUNCTION BLVD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747508,
+    "latMax": 40.748559,
+    "lonMin": -73.869698,
+    "lonMax": -73.868819
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 31,
+    "streetTrees": 30,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 12,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 5,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "40-18 JUNCTION BOULEVARD",
+      "bbl": "4015960020",
+      "bins": [
+        "4039836"
+      ],
+      "roof_height_ft": 25.37,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 JUNCTION BOULEVARD",
+      "bbl": "4015960021",
+      "bins": [
+        "4039837"
+      ],
+      "roof_height_ft": 24.04,
+      "roof_height_m": 7.33,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "S3",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 JUNCTION BOULEVARD",
+      "bbl": "4015960022",
+      "bins": [
+        "4039838"
+      ],
+      "roof_height_ft": 27.3,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-24 JUNCTION BOULEVARD",
+      "bbl": "4015960023",
+      "bins": [
+        "4039839"
+      ],
+      "roof_height_ft": 29.04,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 WARREN STREET",
+      "bbl": "4015960017",
+      "bins": [
+        "4039835"
+      ],
+      "roof_height_ft": 26.54,
+      "roof_height_m": 8.09,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-27 WARREN STREET",
+      "bbl": "4015960016",
+      "bins": [
+        "4039834"
+      ],
+      "roof_height_ft": 26.1,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-28 JUNCTION BOULEVARD",
+      "bbl": "4015960024",
+      "bins": [
+        "4039840"
+      ],
+      "roof_height_ft": 34.45,
+      "roof_height_m": 10.5,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "S0",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-31 WARREN STREET",
+      "bbl": "4015960015",
+      "bins": [
+        "4039833"
+      ],
+      "roof_height_ft": 29.4,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-32 JUNCTION BOULEVARD",
+      "bbl": "4015960025",
+      "bins": [
+        "4039841"
+      ],
+      "roof_height_ft": 29.3,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1976,
+      "building_class": "S3",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 WARREN STREET",
+      "bbl": "4015960014",
+      "bins": [
+        "4039832"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-34 JUNCTION BOULEVARD",
+      "bbl": "4015960125",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1968,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 WARREN STREET",
+      "bbl": "4015960013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-36 JUNCTION BOULEVARD",
+      "bbl": "4015960126",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "O8",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-38 JUNCTION BOULEVARD",
+      "bbl": "4015960027",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "S3",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-39 WARREN STREET",
+      "bbl": "4015960012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-40 JUNCTION BOULEVARD",
+      "bbl": "4015960127",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-41 WARREN STREET",
+      "bbl": "4015960010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1901,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-42 JUNCTION BOULEVARD",
+      "bbl": "4015960029",
+      "bins": [
+        "4039843"
+      ],
+      "roof_height_ft": 25.72,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S4",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 WARREN STREET",
+      "bbl": "4015960008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.67,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-46 JUNCTION BOULEVARD",
+      "bbl": "4015960030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1927,
+      "building_class": "E9",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-48 JUNCTION BOULEVARD",
+      "bbl": "4015960031",
+      "bins": [
+        "4039845"
+      ],
+      "roof_height_ft": 26.41,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1927,
+      "building_class": "O5",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-49 WARREN STREET",
+      "bbl": "4015960007",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.67,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-50 JUNCTION BOULEVARD",
+      "bbl": "4015960032",
+      "bins": [
+        "4311952"
+      ],
+      "roof_height_ft": 35.13,
+      "roof_height_m": 10.71,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1987,
+      "building_class": "S9",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "40-52 JUNCTION BOULEVARD",
+      "bbl": "4015960033",
+      "bins": [
+        "4311593"
+      ],
+      "roof_height_ft": 35.23,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1988,
+      "building_class": "S9",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "40-53 WARREN STREET",
+      "bbl": "4015960005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-54 JUNCTION BLVD",
+      "bbl": "4015960034",
+      "bins": [
+        "4625397"
+      ],
+      "roof_height_ft": 46.0,
+      "roof_height_m": 14.02,
+      "ground_elevation_ft": 59.0,
+      "floors": 5.0,
+      "year_built": 2023,
+      "building_class": "D7",
+      "zoning": "R6B",
+      "units_res": 8,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "40-56 JUNCTION BLVD",
+      "bbl": "4015960035",
+      "bins": [
+        "4039847"
+      ],
+      "roof_height_ft": 24.91,
+      "roof_height_m": 7.59,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S9",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "40-57 WARREN STREET",
+      "bbl": "4015960004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-59 WARREN STREET",
+      "bbl": "4015960003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-61 WARREN STREET",
+      "bbl": "4015960002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-63 WARREN STREET",
+      "bbl": "4015960001",
+      "bins": [
+        "4612359"
+      ],
+      "roof_height_ft": 10.55,
+      "roof_height_m": 3.21,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "JUNCTION BOGATI LLC",
+      "address": "40-18 JUNCTION BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "BESOS TAPAS CAFE",
+      "address": "40-13 JUNCTION BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "CAFE VALDEZ",
+      "address": "40-15 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "NUEVO DON FRANCISCO",
+      "address": "40-56 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "CHARO BROS RESTAURANT",
+      "address": "40-42 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "SABOR LATINO",
+      "address": "95-35 40 ROAD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "EL QUETZALITO PANADERIA",
+      "address": "40-17 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "BOGATI",
+      "address": "40-18 JUNCTION BOULEVARD",
+      "cuisine": "Frozen Desserts",
+      "grade": null
+    },
+    {
+      "name": "YO BOBA",
+      "address": "95-48 40 ROAD",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "JUNCTION SMOKE INC",
+      "category": "Stoop Line Stand",
+      "address": "4022 JUNCTION BLVD"
+    },
+    {
+      "name": "JUNCTION SMOKE INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "4022 JUNCTION BLVD"
+    },
+    {
+      "name": "CELL PHONES FOR LESS INCORPORATED",
+      "category": "Electronics",
+      "address": "4018 JUNCTION BLVD"
+    },
+    {
+      "name": "Dulce Bloom LLC",
+      "category": "Stoop Line Stand",
+      "address": "95-48 40TH RD"
+    },
+    {
+      "name": "GOLD TOWER USA, INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "4013A JUNCTION BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 30,
+    "speciesBreakdown": {
+      "crab apple": 6,
+      "honeylocust": 6,
+      "ginkgo": 3,
+      "London planetree": 2,
+      "Unknown": 2,
+      "Norway maple": 2,
+      "cherry": 2,
+      "pin oak": 1,
+      "silver maple": 1,
+      "Chinese elm": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "40-34 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-35 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-36 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-38 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-39 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-40 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-41 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-45 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-46 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "40-49 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-53 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-57 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-59 WARREN STREET: missing NYC Building Footprint roof height",
+    "40-61 WARREN STREET: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

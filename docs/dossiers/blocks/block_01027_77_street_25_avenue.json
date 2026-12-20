@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.647079+00:00",
+  "queensTaxBlock": 1027,
+  "blockLabel": "Queens Block 1027 (77 STREET, 25 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "77 STREET",
+    "25 AVENUE",
+    "ASTORIA BOULEVARD S"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.762447,
+    "latMax": 40.764136,
+    "lonMin": -73.895557,
+    "lonMax": -73.891676
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 22,
+    "streetTrees": 55,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 3,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 30
+  },
+  "buildings": [
+    {
+      "address": "24-26 77 STREET",
+      "bbl": "4010270120",
+      "bins": [
+        "4022647"
+      ],
+      "roof_height_ft": 20.52,
+      "roof_height_m": 6.25,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-28 77 STREET",
+      "bbl": "4010270121",
+      "bins": [
+        "4022648"
+      ],
+      "roof_height_ft": 20.2,
+      "roof_height_m": 6.16,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-30 77 STREET",
+      "bbl": "4010270122",
+      "bins": [
+        "4022649"
+      ],
+      "roof_height_ft": 20.09,
+      "roof_height_m": 6.12,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-32 77 STREET",
+      "bbl": "4010270123",
+      "bins": [
+        "4022650"
+      ],
+      "roof_height_ft": 20.29,
+      "roof_height_m": 6.18,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-34 77 STREET",
+      "bbl": "4010270124",
+      "bins": [
+        "4022651"
+      ],
+      "roof_height_ft": 20.24,
+      "roof_height_m": 6.17,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-36 77 STREET",
+      "bbl": "4010270126",
+      "bins": [
+        "4022652"
+      ],
+      "roof_height_ft": 19.45,
+      "roof_height_m": 5.93,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-38 77 STREET",
+      "bbl": "4010270127",
+      "bins": [
+        "4022653"
+      ],
+      "roof_height_ft": 19.23,
+      "roof_height_m": 5.86,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-40 77 STREET",
+      "bbl": "4010270128",
+      "bins": [
+        "4022654"
+      ],
+      "roof_height_ft": 19.06,
+      "roof_height_m": 5.81,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-42 77 STREET",
+      "bbl": "4010270129",
+      "bins": [
+        "4022655"
+      ],
+      "roof_height_ft": 19.11,
+      "roof_height_m": 5.82,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-44 77 STREET",
+      "bbl": "4010270130",
+      "bins": [
+        "4022656"
+      ],
+      "roof_height_ft": 18.48,
+      "roof_height_m": 5.63,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-46 77 STREET",
+      "bbl": "4010270132",
+      "bins": [
+        "4022657"
+      ],
+      "roof_height_ft": 19.01,
+      "roof_height_m": 5.79,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-48 77 STREET",
+      "bbl": "4010270133",
+      "bins": [
+        "4022658"
+      ],
+      "roof_height_ft": 18.98,
+      "roof_height_m": 5.79,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-50 77 STREET",
+      "bbl": "4010270134",
+      "bins": [
+        "4022659"
+      ],
+      "roof_height_ft": 18.91,
+      "roof_height_m": 5.76,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-52 77 STREET",
+      "bbl": "4010270135",
+      "bins": [
+        "4022660"
+      ],
+      "roof_height_ft": 18.89,
+      "roof_height_m": 5.76,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-54 77 STREET",
+      "bbl": "4010270136",
+      "bins": [
+        "4022661"
+      ],
+      "roof_height_ft": 18.78,
+      "roof_height_m": 5.72,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-56 77 STREET",
+      "bbl": "4010270138",
+      "bins": [
+        "4022662"
+      ],
+      "roof_height_ft": 18.58,
+      "roof_height_m": 5.66,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-58 77 STREET",
+      "bbl": "4010270139",
+      "bins": [
+        "4022663"
+      ],
+      "roof_height_ft": 18.54,
+      "roof_height_m": 5.65,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "24-60 77 STREET",
+      "bbl": "4010270140",
+      "bins": [
+        "4022664"
+      ],
+      "roof_height_ft": 18.49,
+      "roof_height_m": 5.64,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "71-01 25 AVENUE",
+      "bbl": "4010270025",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K8",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "71-01 25 AVENUE",
+      "bbl": "4010270004",
+      "bins": [
+        "4307280",
+        "4530769"
+      ],
+      "roof_height_ft": 27.0,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 2001,
+      "building_class": "K8",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "75-20 ASTORIA BOULEVARD S",
+      "bbl": "4010270050",
+      "bins": [
+        "4022646"
+      ],
+      "roof_height_ft": 59.04,
+      "roof_height_m": 18.0,
+      "ground_elevation_ft": 36.0,
+      "floors": 3.0,
+      "year_built": 1947,
+      "building_class": "O5",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 17,
+      "historic_district": null
+    },
+    {
+      "address": "76-01 25 AVENUE",
+      "bbl": "4010270150",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LOUIS C. MOSER PLAYGROUND",
+      "type": "PLAYGROUND",
+      "address": "76-01 25 AVENUE"
+    },
+    {
+      "name": "CORRECTION HEADQUARTERS",
+      "type": "AGENCY EXECUTIVE OFFICE",
+      "address": "7520 ASTORIA BLVD SOUTH"
+    },
+    {
+      "name": "CORRECTION HEADQUARTERS",
+      "type": "OFFICE",
+      "address": "7520 ASTORIA BLVD SOUTH"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 55,
+    "speciesBreakdown": {
+      "honeylocust": 20,
+      "London planetree": 11,
+      "Norway maple": 5,
+      "Unknown": 3,
+      "pin oak": 3,
+      "sycamore maple": 2,
+      "silver maple": 2,
+      "Callery pear": 1,
+      "mulberry": 1,
+      "cherry": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 5,
+    "NO STANDING MONDAY-FRIDAY 6AM-7PM --> (SUPERSEDES SP-656BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM --> (SUPERSEDES SP-466CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-463CA)": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1,
+    "NO STANDING MONDAY-FRIDAY 7AM-7PM --> (SUPERSEDES SP-1122BA)": 1,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 1
+  },
+  "missingEvidence": [
+    "71-01 25 AVENUE: missing NYC Building Footprint roof height",
+    "76-01 25 AVENUE: missing NYC Building Footprint roof height",
+    "76-01 25 AVENUE: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

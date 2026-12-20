@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.766895+00:00",
+  "queensTaxBlock": 1589,
+  "blockLabel": "Queens Block 1589 (40 ROAD, ROOSEVELT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "40 ROAD",
+    "ROOSEVELT AVENUE",
+    "94 STREET",
+    "95 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748381,
+    "latMax": 40.748776,
+    "lonMin": -73.872123,
+    "lonMax": -73.87129
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 17,
+    "streetTrees": 22,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 8,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 46
+  },
+  "buildings": [
+    {
+      "address": "40-05 94 STREET",
+      "bbl": "4015890091",
+      "bins": [
+        "4039650",
+        "4610477"
+      ],
+      "roof_height_ft": 34.98,
+      "roof_height_m": 10.66,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-06 95 STREET",
+      "bbl": "4015890098",
+      "bins": [
+        "4039651"
+      ],
+      "roof_height_ft": 30.62,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 1975,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-07 94 STREET",
+      "bbl": "4015890090",
+      "bins": [
+        "4039649"
+      ],
+      "roof_height_ft": 35.36,
+      "roof_height_m": 10.78,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-08 95 STREET",
+      "bbl": "4015890099",
+      "bins": [
+        "4039652"
+      ],
+      "roof_height_ft": 36.73,
+      "roof_height_m": 11.2,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-01 40 ROAD",
+      "bbl": "4015890089",
+      "bins": [
+        "4039648",
+        "4556179"
+      ],
+      "roof_height_ft": 35.85,
+      "roof_height_m": 10.93,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-03 40 ROAD",
+      "bbl": "4015890088",
+      "bins": [
+        "4039647",
+        "4471740"
+      ],
+      "roof_height_ft": 35.85,
+      "roof_height_m": 10.93,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-06 ROOSEVELT AVENUE",
+      "bbl": "4015890092",
+      "bins": [
+        "4307493"
+      ],
+      "roof_height_ft": 30.84,
+      "roof_height_m": 9.4,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1986,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "94-07 40 ROAD",
+      "bbl": "4015890087",
+      "bins": [
+        "4039646",
+        "4471739"
+      ],
+      "roof_height_ft": 36.6,
+      "roof_height_m": 11.16,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-09 40 ROAD",
+      "bbl": "4015890086",
+      "bins": [
+        "4039645",
+        "4556168"
+      ],
+      "roof_height_ft": 35.98,
+      "roof_height_m": 10.97,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-13 40 ROAD",
+      "bbl": "4015890085",
+      "bins": [
+        "4039644",
+        "4471742"
+      ],
+      "roof_height_ft": 35.6,
+      "roof_height_m": 10.85,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-15 40 ROAD",
+      "bbl": "4015890106",
+      "bins": [
+        "4039657"
+      ],
+      "roof_height_ft": 36.72,
+      "roof_height_m": 11.19,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-16 ROOSEVELT AVENUE",
+      "bbl": "4015890094",
+      "bins": [
+        "4311591"
+      ],
+      "roof_height_ft": 27.74,
+      "roof_height_m": 8.46,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1986,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "94-17 40 ROAD",
+      "bbl": "4015890105",
+      "bins": [
+        "4039656"
+      ],
+      "roof_height_ft": 35.94,
+      "roof_height_m": 10.95,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-19 40 ROAD",
+      "bbl": "4015890104",
+      "bins": [
+        "4039655",
+        "4471741"
+      ],
+      "roof_height_ft": 35.94,
+      "roof_height_m": 10.95,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-20 ROOSEVELT AVENUE",
+      "bbl": "4015890096",
+      "bins": [
+        "4311592"
+      ],
+      "roof_height_ft": 27.06,
+      "roof_height_m": 8.25,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "94-21 40 ROAD",
+      "bbl": "4015890103",
+      "bins": [
+        "4039654"
+      ],
+      "roof_height_ft": 36.52,
+      "roof_height_m": 11.13,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "94-23 40 ROAD",
+      "bbl": "4015890101",
+      "bins": [
+        "4039653",
+        "4520113"
+      ],
+      "roof_height_ft": 36.05,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LAS AMERICAS JEWELRY SCHOOL",
+      "type": "LICENSED PRIVATE SCHOOLS",
+      "address": "94-14 ROOSEVELT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "NEW SPRING GARDEN",
+      "address": "94-26 ROOSEVELT AVENUE",
+      "cuisine": "Chinese",
+      "grade": null
+    },
+    {
+      "name": "MARTINIELLO'S",
+      "address": "95-06 ROOSEVELT AVENUE",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "SABOR PERUANO II",
+      "address": "95-13 ROOSEVELT AVENUE",
+      "cuisine": "Peruvian",
+      "grade": null
+    },
+    {
+      "name": "LA SAZON DEL MONO",
+      "address": "95-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "JACKSON NUTRITION (HERBALIFE)",
+      "address": "94-16 ROOSEVELT AVENUE",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": null
+    },
+    {
+      "name": "CHIFLEZ",
+      "address": "95-02 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "EL BUDARE CAFE",
+      "address": "94-06 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "LA AUTENTICA AMBATENITA BAKERY",
+      "address": "94-19 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "QUEENS PAWN & JEWELRY INC.",
+      "category": "Pawnbroker",
+      "address": "9412 ROOSEVELT AVE"
+    },
+    {
+      "name": "QUEENS PAWN & JEWELRY INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9412 ROOSEVELT AVE"
+    },
+    {
+      "name": "NETI SYSTEMS, LLC",
+      "category": "Electronics",
+      "address": "9414 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 22,
+    "speciesBreakdown": {
+      "pin oak": 13,
+      "Callery pear": 2,
+      "green ash": 2,
+      "Japanese tree lilac": 2,
+      "English oak": 1,
+      "'Schubert' chokecherry": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 9,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 8
+  },
+  "missingEvidence": []
+}

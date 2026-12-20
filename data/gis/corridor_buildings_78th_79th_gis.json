@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "scope": "Slice 1 reference subset (77th-79th St corridor anchors; 78-02 US Post Office anchored)",
+  "canon_warning": "Q66/78th St operates strictly on Northern Blvd. Do NOT assume Lety Bakery or K & L Deli sit on the 78-02 37th Ave south blockfront; verify neighboring facades from dated street photos.",
+  "source_commit": "7e9bcc46e4dc496e87451ff7d04f1f51c59ffe90",
+  "source_sha256": "e48ad747bed878f14c5d412a40df0ef9cf5982d814baef4ce1de9c199e27e5d8",
+  "building_count": 23,
+  "buildings": [
+    {
+      "id": "lakeside_77_05a",
+      "label": "Lakeside NYC",
+      "addr": "77-05A 37 Ave",
+      "tx": 122,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749276,
+        "lon": -73.88881,
+        "world_x": -541.0,
+        "world_z": -2.5,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Lakeside NYC"
+      }
+    },
+    {
+      "id": "lety_bakery_77_07",
+      "label": "Lety Bakery",
+      "addr": "77-07 37 Ave",
+      "tx": 129,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749278,
+        "lon": -73.888795,
+        "world_x": -539.7,
+        "world_z": -2.6,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Lety Bakery"
+      }
+    },
+    {
+      "id": "sister_pizza_77_09",
+      "label": "The Sister Pizza",
+      "addr": "77-09 37 Ave",
+      "tx": 138,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749278,
+        "lon": -73.888781,
+        "world_x": -538.5,
+        "world_z": -2.4,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "The Sister Pizza"
+      }
+    },
+    {
+      "id": "new_peking_77_15",
+      "label": "New Peking Kitchen",
+      "addr": "77-15 37 Ave",
+      "tx": 146,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749284,
+        "lon": -73.888741,
+        "world_x": -535.1,
+        "world_z": -2.5,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "New Peking Kitchen"
+      }
+    },
+    {
+      "id": "arepa_lady_77_17",
+      "label": "Arepa Lady",
+      "addr": "77-17 37 Ave",
+      "tx": 154,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749284,
+        "lon": -73.888727,
+        "world_x": -533.9,
+        "world_z": -2.4,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Arepa Lady"
+      }
+    },
+    {
+      "id": "lemon_farm_77_19",
+      "label": "Lemon Farm",
+      "addr": "77-19 37 Ave",
+      "tx": 162,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749293,
+        "lon": -73.888713,
+        "world_x": -532.6,
+        "world_z": -3.3,
+        "gis_source": "NYC DCWP (w7w3-xahh)",
+        "catalog_match_count": 1,
+        "matched_name": "Lemon Farm"
+      }
+    },
+    {
+      "id": "ps69_school_77_02",
+      "label": "P.S. 69 Jackson Heights",
+      "addr": "77-02 37 Ave",
+      "tx": 122,
+      "ty": 20,
+      "gis": {
+        "lat": 40.748842,
+        "lon": -73.888592,
+        "world_x": -529.5,
+        "world_z": 47.5,
+        "gis_source": "NYC FacDB (ji82-xba5)",
+        "catalog_match_count": 4,
+        "matched_name": "PS. 069 Jackson Heights"
+      }
+    },
+    {
+      "id": "american_chicken_78_07",
+      "label": "The Original American Chicken",
+      "addr": "78-07 37 Ave",
+      "tx": 178,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749376,
+        "lon": -73.887849,
+        "world_x": -459.3,
+        "world_z": -2.2,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "The Original American Chicken"
+      }
+    },
+    {
+      "id": "namaste_78_09",
+      "label": "Namaste Food Bazaar",
+      "addr": "78-09 37 Ave",
+      "tx": 188,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749383,
+        "lon": -73.887836,
+        "world_x": -458.0,
+        "world_z": -2.8,
+        "gis_source": "NYC DCWP (w7w3-xahh)",
+        "catalog_match_count": 1,
+        "matched_name": "Namaste Food Bazaar, Inc."
+      }
+    },
+    {
+      "id": "baht_thai_78_23",
+      "label": "Baht",
+      "addr": "78-23 37 Ave",
+      "tx": 198,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749387,
+        "lon": -73.887741,
+        "world_x": -450.1,
+        "world_z": -2.1,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Baht"
+      }
+    },
+    {
+      "id": "starbucks_jhbg_78_25",
+      "label": "Starbucks",
+      "addr": "78-25 37 Ave",
+      "tx": 206,
+      "ty": 2,
+      "gis": {
+        "lat": 40.74939,
+        "lon": -73.88773,
+        "world_x": -449.1,
+        "world_z": -2.3,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Starbucks"
+      }
+    },
+    {
+      "id": "post_office_78_02",
+      "label": "United States Post Office",
+      "addr": "78-02 37 Ave",
+      "tx": 180,
+      "ty": 20,
+      "gis": {
+        "lat": 40.749144,
+        "lon": -73.887455,
+        "world_x": -429.91,
+        "world_z": 27.89,
+        "gis_source": "OSM way/280533570",
+        "catalog_match_count": 0,
+        "matched_name": "United States Post Office"
+      }
+    },
+    {
+      "id": "lucky_lotto_79_01",
+      "label": "Lucky Lotto Mart",
+      "addr": "79-01 37 Ave",
+      "tx": 224,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749475,
+        "lon": -73.886962,
+        "world_x": -383.6,
+        "world_z": -2.6,
+        "gis_source": "NYC DCWP (w7w3-xahh)",
+        "catalog_match_count": 1,
+        "matched_name": "Lucky Lotto Mart"
+      }
+    },
+    {
+      "id": "woks_79_21",
+      "label": "Woks Chinese Cuisine",
+      "addr": "79-21 37 Ave",
+      "tx": 231,
+      "ty": 2,
+      "gis": {
+        "lat": 40.749482,
+        "lon": -73.886828,
+        "world_x": -372.3,
+        "world_z": -1.8,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Woks Chinese Cuisine"
+      }
+    },
+    {
+      "id": "juancho_79_06",
+      "label": "Juancho Valdez Coffee",
+      "addr": "79-06 37 Ave",
+      "tx": 224,
+      "ty": 20,
+      "gis": {
+        "lat": 40.749458,
+        "lon": -73.886918,
+        "world_x": -380.2,
+        "world_z": -0.1,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Juancho Valdez Coffee"
+      }
+    },
+    {
+      "id": "seba_seba_79_28",
+      "label": "Seba Seba",
+      "addr": "79-28 37 Ave",
+      "tx": 231,
+      "ty": 20,
+      "gis": {
+        "lat": 40.749474,
+        "lon": -73.88677,
+        "world_x": -367.6,
+        "world_z": -0.2,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Seba Seba"
+      }
+    },
+    {
+      "id": "roos_market_77_19",
+      "label": "77th-78th Roosevelt Shops",
+      "addr": "77-19 Roosevelt Ave",
+      "tx": 146,
+      "ty": 43,
+      "gis": {
+        "lat": 40.747742,
+        "lon": -73.887766,
+        "world_x": -477.49,
+        "world_z": 177.67,
+        "gis_source": "Interpolated 37th-Roosevelt GIS grid",
+        "catalog_match_count": 0,
+        "matched_name": "77th-78th Roosevelt Shops"
+      }
+    },
+    {
+      "id": "roos_78_shops",
+      "label": "78th St Roosevelt Plaza",
+      "addr": "78-09 Roosevelt Ave",
+      "tx": 178,
+      "ty": 43,
+      "gis": {
+        "lat": 40.74782,
+        "lon": -73.887041,
+        "world_x": -415.72,
+        "world_z": 177.67,
+        "gis_source": "Interpolated 37th-Roosevelt GIS grid",
+        "catalog_match_count": 0,
+        "matched_name": "78th St Roosevelt Plaza"
+      }
+    },
+    {
+      "id": "roos_79_shops",
+      "label": "79th & Roosevelt Corner",
+      "addr": "79-01 Roosevelt Ave",
+      "tx": 224,
+      "ty": 43,
+      "gis": {
+        "lat": 40.747357,
+        "lon": -73.886579,
+        "world_x": -384.3,
+        "world_z": 233.7,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Los Chuzos"
+      }
+    },
+    {
+      "id": "lunas_kitchen_77_02",
+      "label": "Luna's Kitchen & Bar",
+      "addr": "77-02 Roosevelt Avenue",
+      "tx": 122,
+      "ty": 63,
+      "gis": {
+        "lat": 40.747134,
+        "lon": -73.888528,
+        "world_x": -550.5,
+        "world_z": 235.2,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Luna'S Kitchen & Bar"
+      }
+    },
+    {
+      "id": "gorkhali_77_04",
+      "label": "Gorkhali",
+      "addr": "77-04 Roosevelt Avenue",
+      "tx": 146,
+      "ty": 63,
+      "gis": {
+        "lat": 40.747134,
+        "lon": -73.888514,
+        "world_x": -549.3,
+        "world_z": 235.4,
+        "gis_source": "NYC DOHMH (43nn-pn8j)",
+        "catalog_match_count": 1,
+        "matched_name": "Gorkhali"
+      }
+    },
+    {
+      "id": "roos_78_south",
+      "label": "78th St Roosevelt South",
+      "addr": "78-02 Roosevelt Ave",
+      "tx": 178,
+      "ty": 63,
+      "gis": {
+        "lat": 40.74682,
+        "lon": -73.886856,
+        "world_x": -415.72,
+        "world_z": 289.33,
+        "gis_source": "Interpolated 37th-Roosevelt GIS grid",
+        "catalog_match_count": 0,
+        "matched_name": "78th St Roosevelt South"
+      }
+    },
+    {
+      "id": "roos_79_south",
+      "label": "79th St Roosevelt South",
+      "addr": "79-02 Roosevelt Ave",
+      "tx": 224,
+      "ty": 63,
+      "gis": {
+        "lat": 40.746888,
+        "lon": -73.886224,
+        "world_x": -361.88,
+        "world_z": 289.33,
+        "gis_source": "Interpolated 37th-Roosevelt GIS grid",
+        "catalog_match_count": 0,
+        "matched_name": "79th St Roosevelt South"
+      }
+    }
+  ]
+}

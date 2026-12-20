@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.988355+00:00",
+  "queensTaxBlock": 1292,
+  "blockLabel": "Queens Block 1292 (82 STREET, 81 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "82 STREET",
+    "81 STREET",
+    "ROOSEVELT AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747749,
+    "latMax": 40.749479,
+    "lonMin": -73.885053,
+    "lonMax": -73.88424
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 25,
+    "streetTrees": 58,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 20,
+    "licensedBusinesses": 13,
+    "parkingSignRecords": 159
+  },
+  "buildings": [
+    {
+      "address": "37-02 82 STREET",
+      "bbl": "4012920006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1929,
+      "building_class": "O5",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-12 82 STREET",
+      "bbl": "4012920012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-15 81 STREET",
+      "bbl": "4012920069",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1925,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 59,
+      "units_total": 59,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-25 81 STREET",
+      "bbl": "4012920063",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1925,
+      "building_class": "D7",
+      "zoning": "R7-1",
+      "units_res": 58,
+      "units_total": 59,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-36 82 STREET",
+      "bbl": "4012920024",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1929,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-41 81 STREET",
+      "bbl": "4012920056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1926,
+      "building_class": "D1",
+      "zoning": "R7-1",
+      "units_res": 59,
+      "units_total": 59,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-44 82 STREET",
+      "bbl": "4012920026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1929,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-49 81 STREET",
+      "bbl": "4012927501",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 7.0,
+      "year_built": 2014,
+      "building_class": "RM",
+      "zoning": "R7-1",
+      "units_res": 29,
+      "units_total": 32,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-50 82 STREET",
+      "bbl": "4012920031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1986,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-52 82 STREET",
+      "bbl": "4012920032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-59 81 STREET",
+      "bbl": "4012920050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 7.0,
+      "year_built": 2009,
+      "building_class": "H3",
+      "zoning": "C4-3",
+      "units_res": 35,
+      "units_total": 37,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-60 82 STREET",
+      "bbl": "4012920036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "K7",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-62 82 STREET",
+      "bbl": "4012920040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1928,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-63 81 STREET",
+      "bbl": "4012920149",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 7.0,
+      "year_built": 2010,
+      "building_class": "D7",
+      "zoning": "C4-3",
+      "units_res": 8,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-01 ROOSEVELT AVENUE",
+      "bbl": "4012920049",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-02 37 AVENUE",
+      "bbl": "4012920001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1923,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 2,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-03 ROOSEVELT AVENUE",
+      "bbl": "4012920048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-04 37 AVENUE",
+      "bbl": "4012920002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1923,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 2,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-05 ROOSEVELT AVENUE",
+      "bbl": "4012920047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-06 37 AVENUE",
+      "bbl": "4012920004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1923,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 4,
+      "units_total": 9,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-07 ROOSEVELT AVENUE",
+      "bbl": "4012920046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-08 37 AVENUE",
+      "bbl": "4012920104",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1923,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 1,
+      "units_total": 4,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-09 ROOSEVELT AVENUE",
+      "bbl": "4012920045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-10 37 AVENUE",
+      "bbl": "4012920005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1923,
+      "building_class": "K4",
+      "zoning": "C4-3",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-11 ROOSEVELT AVENUE",
+      "bbl": "4012920042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1924,
+      "building_class": "O5",
+      "zoning": "C4-3",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MOUNT SINAI HOSPITAL - MOUNT SINAI HOSPITAL QUEENS",
+      "type": "HOSPITAL EXTENSION CLINIC",
+      "address": "37-12 82 STREET"
+    },
+    {
+      "name": "NY LANG CTR INC",
+      "type": "REGISTERED ESL SCHOOLS",
+      "address": "37-66 82 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "SAL Y PIMIENTA",
+      "address": "81-10 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "JAHN'S",
+      "address": "81-04 37 AVENUE",
+      "cuisine": "American",
+      "grade": "A"
+    },
+    {
+      "name": "LA ABUNDANCIA RESTAURANT & BAKERY",
+      "address": "81-16 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "GATA GOLOSA / YOGURBERRY",
+      "address": "81-20 ROOSEVELT AVE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "HAIRO'S",
+      "address": "81-09 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "POLLOS A LA BRASA MARIO",
+      "address": "81-01 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "COCO FRESH TEA & JUICE",
+      "address": "37-01 82 STREET",
+      "cuisine": "Coffee/Tea",
+      "grade": "A"
+    },
+    {
+      "name": "LA CASA DEL POLLO PERUANO II",
+      "address": "81-12 ROOSEVELT AVENUE",
+      "cuisine": "Peruvian",
+      "grade": null
+    },
+    {
+      "name": "RAISING CANE'S #0928",
+      "address": "81-11 ROOSEVELT AVENUE",
+      "cuisine": "Chicken",
+      "grade": null
+    },
+    {
+      "name": "DELICIAS COLOMBIANAS",
+      "address": "37-03 82 STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "JOSE SEAFOOD",
+      "address": "81-04 ROOSEVELT AVENUE",
+      "cuisine": "Seafood",
+      "grade": "A"
+    },
+    {
+      "name": "SANTUARIO CAFE",
+      "address": "81-17 37 AVENUE",
+      "cuisine": "Coffee/Tea",
+      "grade": "N"
+    },
+    {
+      "name": "SEQUL REST",
+      "address": "81-16 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "JULIETA TABERNA",
+      "address": "37-63 81 STREET",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "CHAMPION PIZZA",
+      "address": "37-61 82 STREET",
+      "cuisine": "Pizza",
+      "grade": "N"
+    },
+    {
+      "name": "MCDONALD'S",
+      "address": "37-59 82 STREET",
+      "cuisine": "Hamburgers",
+      "grade": "A"
+    },
+    {
+      "name": "MIXUE",
+      "address": "81-18 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "SWEET ICE CREAM SHOP",
+      "address": "81-07 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "DUNKIN'",
+      "address": "37-65 82 STREET",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "COCO TEA",
+      "address": "37-01 82 STREET",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "3744 82 STREET"
+    },
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Electronics",
+      "address": "3744 82 STREET"
+    },
+    {
+      "name": "37 MANGO RICO CORP",
+      "category": "Stoop Line Stand",
+      "address": "8106 37 AVENUE"
+    },
+    {
+      "name": "37 MANGO RICO CORP",
+      "category": "Stoop Line Stand",
+      "address": "8106 37 AVENUE"
+    },
+    {
+      "name": "AT&T MOBILITY",
+      "category": "Secondhand Dealer - General",
+      "address": "3736 82ND ST"
+    },
+    {
+      "name": "81st Hotel Management LLC",
+      "category": "Hotel",
+      "address": "37-59 81ST ST"
+    },
+    {
+      "name": "PHONE REPAIR CORPORATION",
+      "category": "Secondhand Dealer - General",
+      "address": "8107 ROOSEVELT AVE"
+    },
+    {
+      "name": "PLUG MOBILE LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "8101 37TH AVE"
+    },
+    {
+      "name": "DEVISONS II INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "3763 82ND ST"
+    },
+    {
+      "name": "TOM N TOMS COFFEE CORP",
+      "category": "Stoop Line Stand",
+      "address": "8120 ROOSEVELT AVE"
+    },
+    {
+      "name": "SPECTRUM",
+      "category": "Electronics",
+      "address": "3735 82ND ST"
+    },
+    {
+      "name": "SPECTRUM",
+      "category": "Secondhand Dealer - General",
+      "address": "3735 82ND ST"
+    },
+    {
+      "name": "82ND ELECTRONICS INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "3769 82ND ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 58,
+    "speciesBreakdown": {
+      "pin oak": 21,
+      "Callery pear": 14,
+      "Japanese zelkova": 11,
+      "littleleaf linden": 3,
+      "ginkgo": 2,
+      "English oak": 2,
+      "Norway maple": 2,
+      "green ash": 2,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 29,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 13,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 8,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 7,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 8:30AM-10AM <-> (SUPERSEDES SP-461C)": 6,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 5,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 5,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 5
+  },
+  "missingEvidence": [
+    "37-02 82 STREET: missing NYC Building Footprint roof height",
+    "37-12 82 STREET: missing NYC Building Footprint roof height",
+    "37-15 81 STREET: missing NYC Building Footprint roof height",
+    "37-25 81 STREET: missing NYC Building Footprint roof height",
+    "37-36 82 STREET: missing NYC Building Footprint roof height",
+    "37-41 81 STREET: missing NYC Building Footprint roof height",
+    "37-44 82 STREET: missing NYC Building Footprint roof height",
+    "37-49 81 STREET: missing NYC Building Footprint roof height",
+    "37-50 82 STREET: missing NYC Building Footprint roof height",
+    "37-52 82 STREET: missing NYC Building Footprint roof height",
+    "37-59 81 STREET: missing NYC Building Footprint roof height",
+    "37-60 82 STREET: missing NYC Building Footprint roof height",
+    "37-62 82 STREET: missing NYC Building Footprint roof height",
+    "37-63 81 STREET: missing NYC Building Footprint roof height",
+    "81-01 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "81-02 37 AVENUE: missing NYC Building Footprint roof height",
+    "81-03 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "81-04 37 AVENUE: missing NYC Building Footprint roof height",
+    "81-05 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "81-06 37 AVENUE: missing NYC Building Footprint roof height",
+    "81-07 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "81-08 37 AVENUE: missing NYC Building Footprint roof height",
+    "81-09 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "81-10 37 AVENUE: missing NYC Building Footprint roof height",
+    "81-11 ROOSEVELT AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

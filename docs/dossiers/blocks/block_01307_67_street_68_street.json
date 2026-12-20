@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.132821+00:00",
+  "queensTaxBlock": 1307,
+  "blockLabel": "Queens Block 1307 (67 STREET, 68 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "67 STREET",
+    "68 STREET",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744006,
+    "latMax": 40.744325,
+    "lonMin": -73.897563,
+    "lonMax": -73.897065
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 6,
+    "streetTrees": 9,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-01 67 STREET",
+      "bbl": "4013070018",
+      "bins": [
+        "4030484"
+      ],
+      "roof_height_ft": 48.74,
+      "roof_height_m": 14.86,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R5D",
+      "units_res": 21,
+      "units_total": 21,
+      "historic_district": null
+    },
+    {
+      "address": "41-11 67 STREET",
+      "bbl": "4013070013",
+      "bins": [
+        "4030483"
+      ],
+      "roof_height_ft": 34.47,
+      "roof_height_m": 10.51,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1967,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 68 STREET",
+      "bbl": "4013077501",
+      "bins": [
+        "4030486"
+      ],
+      "roof_height_ft": 54.0,
+      "roof_height_m": 16.46,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 1989,
+      "building_class": "R2",
+      "zoning": "R5D",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 67 STREET",
+      "bbl": "4013070011",
+      "bins": [
+        "4030482"
+      ],
+      "roof_height_ft": 30.67,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1966,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 68 STREET",
+      "bbl": "4013070031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "67-14 41 AVENUE",
+      "bbl": "4013070023",
+      "bins": [
+        "4030485"
+      ],
+      "roof_height_ft": 66.41,
+      "roof_height_m": 20.24,
+      "ground_elevation_ft": 63.0,
+      "floors": 6.0,
+      "year_built": 1964,
+      "building_class": "D7",
+      "zoning": "R5D",
+      "units_res": 89,
+      "units_total": 90,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 9,
+    "speciesBreakdown": {
+      "American linden": 3,
+      "Kentucky coffeetree": 2,
+      "silver linden": 2,
+      "Japanese zelkova": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-18 68 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

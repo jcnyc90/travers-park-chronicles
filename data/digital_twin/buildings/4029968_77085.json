@@ -1,0 +1,440 @@
+{
+  "schema_version": 2,
+  "id": "4029968_77085",
+  "display_name": "Robert Morris Apartments",
+  "frontage_streets": [
+    "37 AVE",
+    "80 ST"
+  ],
+  "frontage_street_evidence": {
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/1831.pdf",
+    "date": "1993 designation; frontage identity only, current bays unverified"
+  },
+  "address": "37-06 80 STREET",
+  "bin": "4029968",
+  "bbl": "4012900001",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.886601792507,
+            40.749316244403
+          ],
+          [
+            -73.886678022425,
+            40.749308400366
+          ],
+          [
+            -73.886671656043,
+            40.749272612457
+          ],
+          [
+            -73.886661955437,
+            40.74927361148
+          ],
+          [
+            -73.886633852174,
+            40.749115654707
+          ],
+          [
+            -73.886759274019,
+            40.749102748643
+          ],
+          [
+            -73.886757934592,
+            40.749095216386
+          ],
+          [
+            -73.886919078313,
+            40.749078634273
+          ],
+          [
+            -73.886941286046,
+            40.749203450135
+          ],
+          [
+            -73.886888857136,
+            40.749208844929
+          ],
+          [
+            -73.886887169331,
+            40.749199360933
+          ],
+          [
+            -73.886806576605,
+            40.749207653776
+          ],
+          [
+            -73.886816465262,
+            40.749263231078
+          ],
+          [
+            -73.88682197083,
+            40.749294171604
+          ],
+          [
+            -73.886909951323,
+            40.749285118772
+          ],
+          [
+            -73.886908648229,
+            40.74927779457
+          ],
+          [
+            -73.886953048821,
+            40.749273225758
+          ],
+          [
+            -73.886970640106,
+            40.749372094374
+          ],
+          [
+            -73.886727897249,
+            40.749397073718
+          ],
+          [
+            -73.886618182255,
+            40.74940836349
+          ],
+          [
+            -73.886601792507,
+            40.749316244403
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          203.92588030506184,
+          22.156737237956257
+        ],
+        [
+          197.42936788736978,
+          22.144280623199435
+        ],
+        [
+          197.42161039250223,
+          26.154691458376213
+        ],
+        [
+          198.24833391948405,
+          26.156184932344388
+        ],
+        [
+          198.2144310726503,
+          43.856945435206796
+        ],
+        [
+          187.52565145223255,
+          43.83647152499968
+        ],
+        [
+          187.52397681028634,
+          44.680534225331805
+        ],
+        [
+          173.7908815564096,
+          44.65425365020446
+        ],
+        [
+          173.817602999644,
+          30.667280392183983
+        ],
+        [
+          178.2857295394974,
+          30.675861583421423
+        ],
+        [
+          178.28373050143784,
+          31.738650668274722
+        ],
+        [
+          185.15205089656283,
+          31.75183403319688
+        ],
+        [
+          185.16393897042948,
+          25.523792173723088
+        ],
+        [
+          185.1705205165312,
+          22.05656429489246
+        ],
+        [
+          177.67259852389677,
+          22.04215058771139
+        ],
+        [
+          177.67102573498966,
+          22.86290633242737
+        ],
+        [
+          173.88709143432268,
+          22.85565129953595
+        ],
+        [
+          173.90824210824394,
+          11.776346661360174
+        ],
+        [
+          194.59543915498,
+          11.81588388686014
+        ],
+        [
+          203.9456390417025,
+          11.833797928149641
+        ],
+        [
+          203.92588030506184,
+          22.156737237956257
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.74925005571453,
+    "centroid_lon": -73.88678084282117,
+    "ground_elevation_ft": 62.0,
+    "ground_elevation_m": 18.8976,
+    "roof_height_ft": 65.28,
+    "roof_height_m": 19.897344,
+    "floor_count": 6.0,
+    "year_built": 1929.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 62.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 65.28,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 1929.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012900001",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012900001",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029968",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.886601792507,
+                40.749316244403
+              ],
+              [
+                -73.886678022425,
+                40.749308400366
+              ],
+              [
+                -73.886671656043,
+                40.749272612457
+              ],
+              [
+                -73.886661955437,
+                40.74927361148
+              ],
+              [
+                -73.886633852174,
+                40.749115654707
+              ],
+              [
+                -73.886759274019,
+                40.749102748643
+              ],
+              [
+                -73.886757934592,
+                40.749095216386
+              ],
+              [
+                -73.886919078313,
+                40.749078634273
+              ],
+              [
+                -73.886941286046,
+                40.749203450135
+              ],
+              [
+                -73.886888857136,
+                40.749208844929
+              ],
+              [
+                -73.886887169331,
+                40.749199360933
+              ],
+              [
+                -73.886806576605,
+                40.749207653776
+              ],
+              [
+                -73.886816465262,
+                40.749263231078
+              ],
+              [
+                -73.88682197083,
+                40.749294171604
+              ],
+              [
+                -73.886909951323,
+                40.749285118772
+              ],
+              [
+                -73.886908648229,
+                40.74927779457
+              ],
+              [
+                -73.886953048821,
+                40.749273225758
+              ],
+              [
+                -73.886970640106,
+                40.749372094374
+              ],
+              [
+                -73.886727897249,
+                40.749397073718
+              ],
+              [
+                -73.886618182255,
+                40.74940836349
+              ],
+              [
+                -73.886601792507,
+                40.749316244403
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2022-05-26T17:18:59.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "37-06 80 STREET",
+      "source": "verified anchor identity",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 6.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 24000.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 746.5275099827693,
+    "along_avenue_extent_m": 30.15475748529289,
+    "cross_street_extent_m": 32.90418756397163,
+    "roof_height_m": 19.897344,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012900001",
+    "mappluto_bbl": "4012900001",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": false
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [
+    {
+      "id": "43nn-pn8j_70",
+      "name": "JUANCHO VALDEZ COFFEE",
+      "category": "American",
+      "address": "79-06 37 AVENUE",
+      "bin": "4029968",
+      "bbl": "4012900001",
+      "lat": 40.749457575625,
+      "lon": -73.886918181972,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2026-04-08T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 8.812838498553592,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    }
+  ],
+  "civic_program_records": []
+}

@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:19.366898+00:00",
+  "queensTaxBlock": 1364,
+  "blockLabel": "Queens Block 1364 (91 STREET, 90 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "91 STREET",
+    "90 STREET",
+    "ASTORIA BOULEVARD",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.761985,
+    "latMax": 40.763775,
+    "lonMin": -73.879011,
+    "lonMax": -73.878241
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 35,
+    "streetTrees": 43,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 18,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 142
+  },
+  "buildings": [
+    {
+      "address": "Lot 45",
+      "bbl": "4013640045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": null,
+      "zoning": "R2A",
+      "units_res": null,
+      "units_total": null,
+      "historic_district": null
+    },
+    {
+      "address": "25-25 90 STREET",
+      "bbl": "4013640064",
+      "bins": [
+        "4032450",
+        "4470099"
+      ],
+      "roof_height_ft": 21.74,
+      "roof_height_m": 6.63,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.5,
+      "year_built": 1930,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-29 90 STREET",
+      "bbl": "4013640062",
+      "bins": [
+        "4032449",
+        "4470098"
+      ],
+      "roof_height_ft": 22.0,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-33 90 STREET",
+      "bbl": "4013640060",
+      "bins": [
+        "4470097"
+      ],
+      "roof_height_ft": 11.99,
+      "roof_height_m": 3.65,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-37 90 STREET",
+      "bbl": "4013640058",
+      "bins": [
+        "4032447"
+      ],
+      "roof_height_ft": 22.77,
+      "roof_height_m": 6.94,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-41 90 STREET",
+      "bbl": "4013640056",
+      "bins": [
+        "4470095"
+      ],
+      "roof_height_ft": 11.35,
+      "roof_height_m": 3.46,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-45 90 STREET",
+      "bbl": "4013640054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-49 90 STREET",
+      "bbl": "4013640052",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-53 90 STREET",
+      "bbl": "4013640050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-57 90 STREET",
+      "bbl": "4013640048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "25-61 90 STREET",
+      "bbl": "4013640046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.5,
+      "year_built": 1934,
+      "building_class": "A2",
+      "zoning": "R2A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-12 91 STREET",
+      "bbl": "4013640024",
+      "bins": [
+        "4032421",
+        "4615271"
+      ],
+      "roof_height_ft": 23.63,
+      "roof_height_m": 7.2,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-14 91 STREET",
+      "bbl": "4013640025",
+      "bins": [
+        "4032422"
+      ],
+      "roof_height_ft": 23.49,
+      "roof_height_m": 7.16,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-16 91 STREET",
+      "bbl": "4013640026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-18 91 STREET",
+      "bbl": "4013640027",
+      "bins": [
+        "4470083"
+      ],
+      "roof_height_ft": 7.64,
+      "roof_height_m": 2.33,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-20 91 STREET",
+      "bbl": "4013640028",
+      "bins": [
+        "4610045"
+      ],
+      "roof_height_ft": 10.64,
+      "roof_height_m": 3.24,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-22 91 STREET",
+      "bbl": "4013640029",
+      "bins": [
+        "4470084"
+      ],
+      "roof_height_ft": 7.73,
+      "roof_height_m": 2.36,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-24 91 STREET",
+      "bbl": "4013640030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-26 91 STREET",
+      "bbl": "4013640031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-28 91 STREET",
+      "bbl": "4013640032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-30 91 STREET",
+      "bbl": "4013640033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-32 91 STREET",
+      "bbl": "4013640034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-34 91 STREET",
+      "bbl": "4013640035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-36 91 STREET",
+      "bbl": "4013640036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-38 91 STREET",
+      "bbl": "4013640037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "26-40 91 STREET",
+      "bbl": "4013640038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-42 91 STREET",
+      "bbl": "4013640039",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "26-44 91 STREET",
+      "bbl": "4013640040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-46 91 STREET",
+      "bbl": "4013640041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "26-48 91 STREET",
+      "bbl": "4013640042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "26-50 91 STREET",
+      "bbl": "4013640043",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4B",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "90-04 ASTORIA BOULEVARD",
+      "bbl": "4013640014",
+      "bins": [
+        "4032419"
+      ],
+      "roof_height_ft": 14.65,
+      "roof_height_m": 4.47,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1937,
+      "building_class": "M1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "90-08 ASTORIA BOULEVARD",
+      "bbl": "4013640016",
+      "bins": [
+        "4032420"
+      ],
+      "roof_height_ft": 29.74,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1937,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "90-13 ASTORIA BOULEVARD",
+      "bbl": "4013640006",
+      "bins": [
+        "4032418"
+      ],
+      "roof_height_ft": 15.88,
+      "roof_height_m": 4.84,
+      "ground_elevation_ft": 31.0,
+      "floors": 1.0,
+      "year_built": 1936,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "91 STREET",
+      "bbl": "4013640023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4B",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "AIRWAYS PIZZA & GYRO RESTAURANT",
+      "address": "90-13 ASTORIA BOULEVARD",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "BURGER KING",
+      "address": "91-18 ASTORIA BOULEVARD",
+      "cuisine": "Hamburgers",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "DEMO CUSTOM CABINETS INC.",
+      "category": "Home Improvement Contractor",
+      "address": "9108 25TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 43,
+    "speciesBreakdown": {
+      "American elm": 8,
+      "London planetree": 8,
+      "Norway maple": 4,
+      "honeylocust": 4,
+      "Unknown": 3,
+      "Japanese zelkova": 3,
+      "Callery pear": 3,
+      "littleleaf linden": 2,
+      "pin oak": 2,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 19,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 8,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "PAY-BY-CELL LOCATOR NUMBER": 4
+  },
+  "missingEvidence": [
+    "Lot 45: missing NYC Building Footprint roof height",
+    "Lot 45: missing PLUTO year built",
+    "25-45 90 STREET: missing NYC Building Footprint roof height",
+    "25-49 90 STREET: missing NYC Building Footprint roof height",
+    "25-53 90 STREET: missing NYC Building Footprint roof height",
+    "25-57 90 STREET: missing NYC Building Footprint roof height",
+    "25-61 90 STREET: missing NYC Building Footprint roof height",
+    "26-16 91 STREET: missing NYC Building Footprint roof height",
+    "26-24 91 STREET: missing NYC Building Footprint roof height",
+    "26-26 91 STREET: missing NYC Building Footprint roof height",
+    "26-28 91 STREET: missing NYC Building Footprint roof height",
+    "26-30 91 STREET: missing NYC Building Footprint roof height",
+    "26-32 91 STREET: missing NYC Building Footprint roof height",
+    "26-34 91 STREET: missing NYC Building Footprint roof height",
+    "26-36 91 STREET: missing NYC Building Footprint roof height",
+    "26-38 91 STREET: missing NYC Building Footprint roof height",
+    "26-40 91 STREET: missing NYC Building Footprint roof height",
+    "26-42 91 STREET: missing NYC Building Footprint roof height",
+    "26-44 91 STREET: missing NYC Building Footprint roof height",
+    "26-46 91 STREET: missing NYC Building Footprint roof height",
+    "26-48 91 STREET: missing NYC Building Footprint roof height",
+    "26-50 91 STREET: missing NYC Building Footprint roof height",
+    "91 STREET: missing NYC Building Footprint roof height",
+    "91 STREET: missing PLUTO year built"
+  ]
+}

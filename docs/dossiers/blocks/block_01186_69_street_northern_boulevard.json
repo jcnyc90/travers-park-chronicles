@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.042964+00:00",
+  "queensTaxBlock": 1186,
+  "blockLabel": "Queens Block 1186 (69 STREET, NORTHERN BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "69 STREET",
+    "NORTHERN BOULEVARD",
+    "BKLYN QUEENS EXPWY"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.75321,
+    "latMax": 40.753976,
+    "lonMin": -73.897891,
+    "lonMax": -73.897513
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 14,
+    "streetTrees": 12,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 23
+  },
+  "buildings": [
+    {
+      "address": "33-12 69 STREET",
+      "bbl": "4011860025",
+      "bins": [
+        "4027114"
+      ],
+      "roof_height_ft": 25.95,
+      "roof_height_m": 7.91,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C5",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "33-14 69 STREET",
+      "bbl": "4011860026",
+      "bins": [
+        "4027115"
+      ],
+      "roof_height_ft": 26.33,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 69 STREET",
+      "bbl": "4011860027",
+      "bins": [
+        "4027116"
+      ],
+      "roof_height_ft": 27.3,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-18 69 STREET",
+      "bbl": "4011860028",
+      "bins": [
+        "4027117"
+      ],
+      "roof_height_ft": 26.98,
+      "roof_height_m": 8.22,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-20 69 STREET",
+      "bbl": "4011860029",
+      "bins": [
+        "4027118"
+      ],
+      "roof_height_ft": 26.76,
+      "roof_height_m": 8.16,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-22 69 STREET",
+      "bbl": "4011860030",
+      "bins": [
+        "4027119"
+      ],
+      "roof_height_ft": 25.92,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-24 69 STREET",
+      "bbl": "4011860031",
+      "bins": [
+        "4027120"
+      ],
+      "roof_height_ft": 27.08,
+      "roof_height_m": 8.25,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-26 69 STREET",
+      "bbl": "4011860032",
+      "bins": [
+        "4027121"
+      ],
+      "roof_height_ft": 25.27,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-28 69 STREET",
+      "bbl": "4011860034",
+      "bins": [
+        "4027122"
+      ],
+      "roof_height_ft": 24.87,
+      "roof_height_m": 7.58,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-30 69 STREET",
+      "bbl": "4011860035",
+      "bins": [
+        "4027123"
+      ],
+      "roof_height_ft": 21.71,
+      "roof_height_m": 6.62,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-32 69 STREET",
+      "bbl": "4011860036",
+      "bins": [
+        "4027124"
+      ],
+      "roof_height_ft": 21.78,
+      "roof_height_m": 6.64,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-34 69 STREET",
+      "bbl": "4011860037",
+      "bins": [
+        "4027125"
+      ],
+      "roof_height_ft": 20.84,
+      "roof_height_m": 6.35,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "68-22 NORTHERN BOULEVARD",
+      "bbl": "4011860019",
+      "bins": [
+        "4027113"
+      ],
+      "roof_height_ft": 0.0,
+      "roof_height_m": 0.0,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1985,
+      "building_class": "G5",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "BKLYN QUEENS EXPWY",
+      "bbl": "4011860125",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 12,
+    "speciesBreakdown": {
+      "London planetree": 2,
+      "English oak": 2,
+      "Norway maple": 2,
+      "green ash": 2,
+      "ginkgo": 1,
+      "red maple": 1,
+      "American linden": 1,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM <-> (SUPERSEDES SP-379C & SP-454C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 3,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1
+  },
+  "missingEvidence": [
+    "BKLYN QUEENS EXPWY: missing NYC Building Footprint roof height",
+    "BKLYN QUEENS EXPWY: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

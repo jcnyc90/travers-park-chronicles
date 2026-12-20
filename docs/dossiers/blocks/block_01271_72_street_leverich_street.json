@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.649803+00:00",
+  "queensTaxBlock": 1271,
+  "blockLabel": "Queens Block 1271 (72 STREET, LEVERICH STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "72 STREET",
+    "LEVERICH STREET",
+    "71 STREET",
+    "35 AVENUE",
+    "37 AVENUE",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748933,
+    "latMax": 40.750545,
+    "lonMin": -73.895179,
+    "lonMax": -73.893932
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 42,
+    "streetTrees": 40,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 4,
+    "parkingSignRecords": 30
+  },
+  "buildings": [
+    {
+      "address": "35-06 72 STREET",
+      "bbl": "4012710006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1928,
+      "building_class": "C7",
+      "zoning": "R5",
+      "units_res": 32,
+      "units_total": 39,
+      "historic_district": null
+    },
+    {
+      "address": "35-12 72 STREET",
+      "bbl": "4012710011",
+      "bins": [
+        "4029493"
+      ],
+      "roof_height_ft": 50.9,
+      "roof_height_m": 15.51,
+      "ground_elevation_ft": 43.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 21,
+      "units_total": 21,
+      "historic_district": null
+    },
+    {
+      "address": "35-15 LEVERICH STREET",
+      "bbl": "4012710071",
+      "bins": [
+        "4029522"
+      ],
+      "roof_height_ft": 63.65,
+      "roof_height_m": 19.4,
+      "ground_elevation_ft": 34.0,
+      "floors": 6.0,
+      "year_built": 1956,
+      "building_class": "D1",
+      "zoning": "R7A",
+      "units_res": 78,
+      "units_total": 78,
+      "historic_district": null
+    },
+    {
+      "address": "35-20 72 STREET",
+      "bbl": "4012710014",
+      "bins": [
+        "4029494"
+      ],
+      "roof_height_ft": 66.58,
+      "roof_height_m": 20.29,
+      "ground_elevation_ft": 49.0,
+      "floors": 6.0,
+      "year_built": 1936,
+      "building_class": "D4",
+      "zoning": "R5",
+      "units_res": 54,
+      "units_total": 54,
+      "historic_district": null
+    },
+    {
+      "address": "35-27 LEVERICH STREET",
+      "bbl": "4012710070",
+      "bins": [
+        "4029521"
+      ],
+      "roof_height_ft": 29.77,
+      "roof_height_m": 9.07,
+      "ground_elevation_ft": 37.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-31 LEVERICH STREET",
+      "bbl": "4012710068",
+      "bins": [
+        "4029520",
+        "4469808"
+      ],
+      "roof_height_ft": 26.06,
+      "roof_height_m": 7.94,
+      "ground_elevation_ft": 37.0,
+      "floors": 2.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-34 72 STREET",
+      "bbl": "4012710022",
+      "bins": [
+        "4029495",
+        "4614085"
+      ],
+      "roof_height_ft": 33.79,
+      "roof_height_m": 10.3,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-35 71 STREET",
+      "bbl": "4012710158",
+      "bins": [
+        "4029527"
+      ],
+      "roof_height_ft": 27.13,
+      "roof_height_m": 8.27,
+      "ground_elevation_ft": 52.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-35 LEVERICH STREET",
+      "bbl": "4012710066",
+      "bins": [
+        "4029518"
+      ],
+      "roof_height_ft": 16.6,
+      "roof_height_m": 5.06,
+      "ground_elevation_ft": 40.0,
+      "floors": 1.0,
+      "year_built": 1920,
+      "building_class": "A2",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-36 72 STREET",
+      "bbl": "4012710023",
+      "bins": [
+        "4029496",
+        "4469801"
+      ],
+      "roof_height_ft": 34.07,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-37 71 STREET",
+      "bbl": "4012710157",
+      "bins": [
+        "4029526"
+      ],
+      "roof_height_ft": 26.7,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 53.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-37 LEVERICH STREET",
+      "bbl": "4012710362",
+      "bins": [
+        "4029517"
+      ],
+      "roof_height_ft": 16.02,
+      "roof_height_m": 4.88,
+      "ground_elevation_ft": 41.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-38 72 STREET",
+      "bbl": "4012710024",
+      "bins": [
+        "4029497",
+        "4544892"
+      ],
+      "roof_height_ft": 33.02,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-39 71 STREET",
+      "bbl": "4012710156",
+      "bins": [
+        "4029525"
+      ],
+      "roof_height_ft": 28.72,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 52.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-39 LEVERICH STREET",
+      "bbl": "4012710262",
+      "bins": [
+        "4533631"
+      ],
+      "roof_height_ft": 39.63,
+      "roof_height_m": 12.08,
+      "ground_elevation_ft": 44.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-41 71 STREET",
+      "bbl": "4012710055",
+      "bins": [
+        "4029512",
+        "4469807"
+      ],
+      "roof_height_ft": 34.47,
+      "roof_height_m": 10.51,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-41 LEVERICH STREET",
+      "bbl": "4012710162",
+      "bins": [
+        "4533632"
+      ],
+      "roof_height_ft": 40.3,
+      "roof_height_m": 12.28,
+      "ground_elevation_ft": 44.0,
+      "floors": 3.0,
+      "year_built": 2006,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-42 72 STREET",
+      "bbl": "4012710025",
+      "bins": [
+        "4029498",
+        "4469802"
+      ],
+      "roof_height_ft": 32.34,
+      "roof_height_m": 9.86,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-43 LEVERICH STREET",
+      "bbl": "4012710062",
+      "bins": [
+        "4029514"
+      ],
+      "roof_height_ft": 25.25,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 2006,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-44 72 STREET",
+      "bbl": "4012710027",
+      "bins": [
+        "4029499",
+        "4544893"
+      ],
+      "roof_height_ft": 32.19,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-45 71 STREET",
+      "bbl": "4012710054",
+      "bins": [
+        "4029511",
+        "4544914"
+      ],
+      "roof_height_ft": 34.77,
+      "roof_height_m": 10.6,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-45 LEVERICH STREET",
+      "bbl": "4012710061",
+      "bins": [
+        "4029513"
+      ],
+      "roof_height_ft": 24.23,
+      "roof_height_m": 7.38,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-47 71 STREET",
+      "bbl": "4012710053",
+      "bins": [
+        "4029510",
+        "4544910"
+      ],
+      "roof_height_ft": 32.25,
+      "roof_height_m": 9.83,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-48 72 STREET",
+      "bbl": "4012710028",
+      "bins": [
+        "4029500",
+        "4519704"
+      ],
+      "roof_height_ft": 31.86,
+      "roof_height_m": 9.71,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-50 72 STREET",
+      "bbl": "4012710030",
+      "bins": [
+        "4029501"
+      ],
+      "roof_height_ft": 32.19,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-51 71 STREET",
+      "bbl": "4012710052",
+      "bins": [
+        "4029509",
+        "4469806"
+      ],
+      "roof_height_ft": 32.07,
+      "roof_height_m": 9.78,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-53 71 STREET",
+      "bbl": "4012710050",
+      "bins": [
+        "4029508",
+        "4544901"
+      ],
+      "roof_height_ft": 32.77,
+      "roof_height_m": 9.99,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-54 72 STREET",
+      "bbl": "4012710031",
+      "bins": [
+        "4029502",
+        "4469803"
+      ],
+      "roof_height_ft": 33.7,
+      "roof_height_m": 10.27,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-56 72 STREET",
+      "bbl": "4012710033",
+      "bins": [
+        "4029503",
+        "4469804"
+      ],
+      "roof_height_ft": 29.71,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-57 71 STREET",
+      "bbl": "4012710048",
+      "bins": [
+        "4029507",
+        "4469805"
+      ],
+      "roof_height_ft": 30.1,
+      "roof_height_m": 9.17,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-58 72 STREET",
+      "bbl": "4012710034",
+      "bins": [
+        "4029504",
+        "4544895"
+      ],
+      "roof_height_ft": 30.54,
+      "roof_height_m": 9.31,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "70-18 35 AVENUE",
+      "bbl": "4012710085",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1932,
+      "building_class": "K1",
+      "zoning": "R7A",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71 STREET",
+      "bbl": "4012710060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "71-02 35 AVENUE",
+      "bbl": "4012710001",
+      "bins": [
+        "4611882"
+      ],
+      "roof_height_ft": 10.57,
+      "roof_height_m": 3.22,
+      "ground_elevation_ft": 36.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-04 35 AVENUE",
+      "bbl": "4012710101",
+      "bins": [
+        "4519705"
+      ],
+      "roof_height_ft": 8.54,
+      "roof_height_m": 2.6,
+      "ground_elevation_ft": 37.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-05 37 AVENUE",
+      "bbl": "4012710041",
+      "bins": [
+        "4029506"
+      ],
+      "roof_height_ft": 65.02,
+      "roof_height_m": 19.82,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 1920,
+      "building_class": "D1",
+      "zoning": "R5",
+      "units_res": 53,
+      "units_total": 53,
+      "historic_district": null
+    },
+    {
+      "address": "71-06 35 AVENUE",
+      "bbl": "4012710002",
+      "bins": [
+        "4519702"
+      ],
+      "roof_height_ft": 9.68,
+      "roof_height_m": 2.95,
+      "ground_elevation_ft": 38.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-08 35 AVENUE",
+      "bbl": "4012710003",
+      "bins": [
+        "4519703"
+      ],
+      "roof_height_ft": 9.64,
+      "roof_height_m": 2.94,
+      "ground_elevation_ft": 41.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-10 35 AVENUE",
+      "bbl": "4012710004",
+      "bins": [
+        "4544887"
+      ],
+      "roof_height_ft": 10.22,
+      "roof_height_m": 3.12,
+      "ground_elevation_ft": 42.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "71-11 37 AVENUE",
+      "bbl": "4012710036",
+      "bins": [
+        "4029505"
+      ],
+      "roof_height_ft": 64.51,
+      "roof_height_m": 19.66,
+      "ground_elevation_ft": 59.0,
+      "floors": 6.0,
+      "year_built": 1920,
+      "building_class": "D1",
+      "zoning": "R5",
+      "units_res": 53,
+      "units_total": 53,
+      "historic_district": null
+    },
+    {
+      "address": "71-12 35 AVENUE",
+      "bbl": "4012710005",
+      "bins": [
+        "4544889",
+        "4544891"
+      ],
+      "roof_height_ft": 10.32,
+      "roof_height_m": 3.15,
+      "ground_elevation_ft": 45.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "LEVERICH STREET",
+      "bbl": "4012710067",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Z8",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "MANNAN BAKERY",
+      "address": "71-14 35 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "LEGENDS TAVERN",
+      "address": "71-04 35 AVENUE",
+      "cuisine": "American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "MACH BAZAR LLC",
+      "category": "Stoop Line Stand",
+      "address": "7108 35TH AVE"
+    },
+    {
+      "name": "MACH BAZAR LLC",
+      "category": "Stoop Line Stand",
+      "address": "7106 35TH AVE"
+    },
+    {
+      "name": "APAN BAZAAR INC",
+      "category": "Stoop Line Stand",
+      "address": "7110 35TH AVE"
+    },
+    {
+      "name": "AR RAZZAQ SUPERMART INC",
+      "category": "Stoop Line Stand",
+      "address": "7112 35TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 40,
+    "speciesBreakdown": {
+      "London planetree": 5,
+      "Unknown": 5,
+      "Callery pear": 5,
+      "honeylocust": 4,
+      "Norway maple": 4,
+      "cherry": 3,
+      "silver linden": 2,
+      "American linden": 2,
+      "willow oak": 2,
+      "pin oak": 2
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 3,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY TUESDAY THURSDAY FRIDAY 8:30AM-9AM <-> (SUPERSEDES SP-861C)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM --> (SUPERSEDES SP-394CA)": 3,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY TUESDAY THURSDAY FRIDAY 8:30AM-9AM --> (SUPERSEDES SP-861CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM--> (SUPERSEDES SP-381CA)": 2,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 2
+  },
+  "missingEvidence": [
+    "35-06 72 STREET: missing NYC Building Footprint roof height",
+    "70-18 35 AVENUE: missing NYC Building Footprint roof height",
+    "71 STREET: missing NYC Building Footprint roof height",
+    "71 STREET: missing PLUTO year built",
+    "LEVERICH STREET: missing NYC Building Footprint roof height",
+    "LEVERICH STREET: missing PLUTO year built"
+  ]
+}

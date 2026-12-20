@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.512735+00:00",
+  "queensTaxBlock": 1562,
+  "blockLabel": "Queens Block 1562 (ROOSEVELT AVENUE, ASKE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "ASKE STREET",
+    "94 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748113,
+    "latMax": 40.748587,
+    "lonMin": -73.873256,
+    "lonMax": -73.872366
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 19,
+    "streetTrees": 27,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 37
+  },
+  "buildings": [
+    {
+      "address": "40-12 94 STREET",
+      "bbl": "4015620026",
+      "bins": [
+        "4039041"
+      ],
+      "roof_height_ft": 31.79,
+      "roof_height_m": 9.69,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1964,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 9,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 ASKE STREET",
+      "bbl": "4015620011",
+      "bins": [
+        "4039038",
+        "4555494"
+      ],
+      "roof_height_ft": 28.74,
+      "roof_height_m": 8.76,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-31 ASKE STREET",
+      "bbl": "4015620010",
+      "bins": [
+        "4039037"
+      ],
+      "roof_height_ft": 30.43,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 ASKE STREET",
+      "bbl": "4015620009",
+      "bins": [
+        "4039036"
+      ],
+      "roof_height_ft": 29.48,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 ASKE STREET",
+      "bbl": "4015620008",
+      "bins": [
+        "4039035"
+      ],
+      "roof_height_ft": 29.68,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-37 ASKE STREET",
+      "bbl": "4015620007",
+      "bins": [
+        "4039034"
+      ],
+      "roof_height_ft": 29.91,
+      "roof_height_m": 9.12,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-39 ASKE STREET",
+      "bbl": "4015620006",
+      "bins": [
+        "4039033"
+      ],
+      "roof_height_ft": 30.04,
+      "roof_height_m": 9.16,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-41 ASKE STREET",
+      "bbl": "4015620005",
+      "bins": [
+        "4039032"
+      ],
+      "roof_height_ft": 29.88,
+      "roof_height_m": 9.11,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-43 ASKE STREET",
+      "bbl": "4015620004",
+      "bins": [
+        "4039031"
+      ],
+      "roof_height_ft": 30.32,
+      "roof_height_m": 9.24,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-47 ASKE STREET",
+      "bbl": "4015620001",
+      "bins": [
+        "4039030"
+      ],
+      "roof_height_ft": 29.49,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-14 ROOSEVELT AVENUE",
+      "bbl": "4015620014",
+      "bins": [
+        "4460132"
+      ],
+      "roof_height_ft": 31.21,
+      "roof_height_m": 9.51,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 2002,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-16 ROOSEVELT AVENUE",
+      "bbl": "4015620015",
+      "bins": [
+        "4530108"
+      ],
+      "roof_height_ft": 29.99,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-18 ROOSEVELT AVENUE",
+      "bbl": "4015620016",
+      "bins": [
+        "4530109"
+      ],
+      "roof_height_ft": 29.65,
+      "roof_height_m": 9.04,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-20 ROOSEVELT AVENUE",
+      "bbl": "4015620017",
+      "bins": [
+        "4530110"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-22 ROOSEVELT AVENUE",
+      "bbl": "4015620018",
+      "bins": [
+        "4620825"
+      ],
+      "roof_height_ft": 31.1,
+      "roof_height_m": 9.48,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-24 ROOSEVELT AVENUE",
+      "bbl": "4015620019",
+      "bins": [
+        "4530111"
+      ],
+      "roof_height_ft": 30.17,
+      "roof_height_m": 9.2,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-26 ROOSEVELT AVENUE",
+      "bbl": "4015620020",
+      "bins": [
+        "4530112"
+      ],
+      "roof_height_ft": 30.62,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-28 ROOSEVELT AVENUE",
+      "bbl": "4015620021",
+      "bins": [
+        "4530113"
+      ],
+      "roof_height_ft": 30.1,
+      "roof_height_m": 9.17,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-30 ROOSEVELT AVENUE",
+      "bbl": "4015620022",
+      "bins": [
+        "4530114"
+      ],
+      "roof_height_ft": 30.17,
+      "roof_height_m": 9.2,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 2003,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "STAPLES ELECTRONICS DROP-OFF SITE",
+      "type": "ELECTRONICS",
+      "address": "93-18 ROOSEVELT AVE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "NUEVA NITIN BAKERY",
+      "address": "93-28 WHITNEY AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "PATAGONIA FARM CORP",
+      "category": "Stoop Line Stand",
+      "address": "9310 ROOSEVELT AVE"
+    },
+    {
+      "name": "FLOR'S DELI GROCERY, INC.",
+      "category": "Stoop Line Stand",
+      "address": "9401 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 27,
+    "speciesBreakdown": {
+      "pin oak": 7,
+      "Norway maple": 7,
+      "silver maple": 3,
+      "red maple": 2,
+      "Callery pear": 2,
+      "honeylocust": 1,
+      "American linden": 1,
+      "white oak": 1,
+      "'Schubert' chokecherry": 1,
+      "Unknown": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 10,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 8,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": []
+}

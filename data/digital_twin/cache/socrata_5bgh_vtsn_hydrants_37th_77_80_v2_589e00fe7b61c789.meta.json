@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5bgh-vtsn.json?%24where=within_box%28the_geom%2C+40.75015%2C+-73.8894%2C+40.74855%2C+-73.88595%29&%24limit=200",
+  "retrieved_at_utc": "2026-12-12T05:13:27.035396+00:00",
+  "sha256": "0f8a0c157fb1f73842450d854e7f75d35a2df2f7c7d987dd144029636385cf54",
+  "status": "retrieved",
+  "observation_date": null
+}

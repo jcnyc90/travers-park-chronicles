@@ -1,0 +1,438 @@
+{
+  "schema_version": 2,
+  "id": "4029654_797772",
+  "display_name": "78-19 37 AVENUE",
+  "frontage_streets": [
+    "37 AVE"
+  ],
+  "frontage_street_evidence": null,
+  "address": "78-19 37 AVENUE",
+  "bin": "4029654",
+  "bbl": "4012780038",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -73.887581771991,
+            40.749516486792
+          ],
+          [
+            -73.887596119879,
+            40.749600595535
+          ],
+          [
+            -73.887627710704,
+            40.749785772383
+          ],
+          [
+            -73.887497784747,
+            40.749798592147
+          ],
+          [
+            -73.887484100569,
+            40.749718375132
+          ],
+          [
+            -73.887440757613,
+            40.749722651617
+          ],
+          [
+            -73.88745444174,
+            40.749802868637
+          ],
+          [
+            -73.887277008687,
+            40.749820374788
+          ],
+          [
+            -73.887275537233,
+            40.749811749193
+          ],
+          [
+            -73.887269308997,
+            40.749812363547
+          ],
+          [
+            -73.887258741511,
+            40.74975041814
+          ],
+          [
+            -73.887264638137,
+            40.74974983678
+          ],
+          [
+            -73.887259128707,
+            40.749717535608
+          ],
+          [
+            -73.887243390667,
+            40.749625279476
+          ],
+          [
+            -73.887234894519,
+            40.749626117636
+          ],
+          [
+            -73.887223606036,
+            40.749559941836
+          ],
+          [
+            -73.887295343578,
+            40.749552863826
+          ],
+          [
+            -73.887293981161,
+            40.7495448813
+          ],
+          [
+            -73.887581771991,
+            40.749516486792
+          ]
+        ]
+      ]
+    ]
+  },
+  "metric_geometry": [
+    [
+      [
+        [
+          124.95604041923777,
+          -11.127704361123175
+        ],
+        [
+          125.02567672278374,
+          -20.54591613951633
+        ],
+        [
+          125.17882350069084,
+          -41.28141445831747
+        ],
+        [
+          136.2431533186415,
+          -41.19971998510019
+        ],
+        [
+          136.17675328860742,
+          -32.217288761472574
+        ],
+        [
+          139.86778215239184,
+          -32.190018714264156
+        ],
+        [
+          139.93418652519264,
+          -41.172449901717115
+        ],
+        [
+          155.04414340433584,
+          -41.06076004796441
+        ],
+        [
+          155.0370050589008,
+          -40.09489475444482
+        ],
+        [
+          155.56739095393573,
+          -40.090958272935424
+        ],
+        [
+          155.5161364145388,
+          -33.15451729448071
+        ],
+        [
+          155.01399414580717,
+          -33.15827542452652
+        ],
+        [
+          154.9871889375752,
+          -29.541308252297174
+        ],
+        [
+          154.91083312678836,
+          -19.210775921463075
+        ],
+        [
+          155.6343520118637,
+          -19.20541691036837
+        ],
+        [
+          155.57954022934348,
+          -11.795278388317563
+        ],
+        [
+          149.47046686024586,
+          -11.840420148136701
+        ],
+        [
+          149.46391635851504,
+          -10.946555932579038
+        ],
+        [
+          124.95604041923777,
+          -11.127704361123175
+        ]
+      ]
+    ]
+  ],
+  "geoposition": {
+    "centroid_lat": 40.749665565439,
+    "centroid_lon": -73.88742677362725,
+    "ground_elevation_ft": 63.0,
+    "ground_elevation_m": 19.2024,
+    "roof_height_ft": 27.51,
+    "roof_height_m": 8.385048000000001,
+    "floor_count": 2.0,
+    "year_built": 1947.0,
+    "vertical_datum": "NAVD88 typical for modern source methods; record-specific datum unconfirmed"
+  },
+  "field_evidence": {
+    "ground_elevation": {
+      "value": 63.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "ground_elevation"
+    },
+    "height_roof": {
+      "value": 27.51,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "units": "ft",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "height_roof"
+    },
+    "construction_year": {
+      "value": 1947.0,
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "units": "year",
+      "date_kind": "record_last_edited; measurement_date_unknown",
+      "source_field": "construction_year"
+    },
+    "base_bbl": {
+      "value": "4012780038",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "source_field": "base_bbl"
+    },
+    "mappluto_bbl": {
+      "value": "4012780038",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "source_field": "mappluto_bbl"
+    },
+    "bin": {
+      "value": "4029654",
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "source_field": "bin"
+    },
+    "geometry": {
+      "value": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -73.887581771991,
+                40.749516486792
+              ],
+              [
+                -73.887596119879,
+                40.749600595535
+              ],
+              [
+                -73.887627710704,
+                40.749785772383
+              ],
+              [
+                -73.887497784747,
+                40.749798592147
+              ],
+              [
+                -73.887484100569,
+                40.749718375132
+              ],
+              [
+                -73.887440757613,
+                40.749722651617
+              ],
+              [
+                -73.88745444174,
+                40.749802868637
+              ],
+              [
+                -73.887277008687,
+                40.749820374788
+              ],
+              [
+                -73.887275537233,
+                40.749811749193
+              ],
+              [
+                -73.887269308997,
+                40.749812363547
+              ],
+              [
+                -73.887258741511,
+                40.74975041814
+              ],
+              [
+                -73.887264638137,
+                40.74974983678
+              ],
+              [
+                -73.887259128707,
+                40.749717535608
+              ],
+              [
+                -73.887243390667,
+                40.749625279476
+              ],
+              [
+                -73.887234894519,
+                40.749626117636
+              ],
+              [
+                -73.887223606036,
+                40.749559941836
+              ],
+              [
+                -73.887295343578,
+                40.749552863826
+              ],
+              [
+                -73.887293981161,
+                40.7495448813
+              ],
+              [
+                -73.887581771991,
+                40.749516486792
+              ]
+            ]
+          ]
+        ]
+      },
+      "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+      "date": "2020-01-28T17:19:01.000Z",
+      "confidence": "source_reported",
+      "source_geometry_method": "Photogrammetric"
+    },
+    "address": {
+      "value": "78-19 37 AVENUE",
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    },
+    "floor_count": {
+      "value": 2.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported",
+      "scope": "tax_lot; individual building unconfirmed"
+    },
+    "lot_area_sqft": {
+      "value": 11500.0,
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "source_reported"
+    }
+  },
+  "feature_status": {
+    "feature_code": "2100",
+    "geometry_method": "Photogrammetric",
+    "last_status_type": "Constructed",
+    "limitations": "Placeholder and manual geometries, if present, require research; source polygons are not survey evidence."
+  },
+  "physical_geometry": {
+    "footprint_area_m2": 872.2971005053091,
+    "along_avenue_extent_m": 30.678311592625946,
+    "cross_street_extent_m": 30.334858525738433,
+    "roof_height_m": 8.385048000000001,
+    "door_dimensions_m": null,
+    "facade_bays": null,
+    "camera_scale": null
+  },
+  "identity_notes": {
+    "base_bbl": "4012780038",
+    "mappluto_bbl": "4012780038",
+    "lot_join": "exact_BBL",
+    "lot_source": {
+      "source": "/Users/computer/Desktop/Paseo_Archive_Staging/Game inspiration/Jackson_Heights_3D_Studio/building_photo_collector/cache/mappluto_wider.json",
+      "date": null,
+      "confidence": "cached_source_reported",
+      "sha256": "f60d26f7e8a93978b89cbee24439df87f359ad7f21c12ec97bdd8d9a640778dd",
+      "date_note": "Original retrieval/observation date unknown; filesystem mtime is not evidence of observation."
+    },
+    "address_is_lot_primary": true
+  },
+  "rendering": {
+    "status": "pending_scope_2",
+    "compression": null,
+    "style_anchor_use": "pixel craft and lighting only; not architectural geometry"
+  },
+  "retail_records": [
+    {
+      "id": "43nn-pn8j_75",
+      "name": "STARBUCKS",
+      "category": "Coffee/Tea",
+      "address": "78-25 37 AVENUE",
+      "bin": "4029654",
+      "bbl": "4012780038",
+      "lat": 40.749389754098,
+      "lon": -73.887730355409,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2025-08-13T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 18.855390254846238,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    },
+    {
+      "id": "43nn-pn8j_79",
+      "name": "BAHT",
+      "category": "Thai",
+      "address": "78-23 37 AVENUE",
+      "bin": "4029654",
+      "bbl": "4012780038",
+      "lat": 40.749387019933,
+      "lon": -73.887741187473,
+      "record_kind": "retail_candidate",
+      "source": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "date": null,
+      "confidence": "source_reported",
+      "source_record_date": "2025-04-03T00:00:00.000",
+      "tenant_date_status": "not_verified_for_reference_date",
+      "match": {
+        "method": "BIN+normalized_street",
+        "edge_distance_m": 19.696688005134007,
+        "confidence": "source_identity_matched",
+        "point_tolerance_m": null,
+        "source_point_status": "outside_footprint_tolerance",
+        "location_note": "A BIN match establishes a source identity candidate; it does not validate a facade bay or resolve a conflicting geocode."
+      },
+      "facade_bay": null,
+      "tenant_valid_on_reference_date": null
+    }
+  ],
+  "civic_program_records": []
+}

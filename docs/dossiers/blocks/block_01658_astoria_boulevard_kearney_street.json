@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.149760+00:00",
+  "queensTaxBlock": 1658,
+  "blockLabel": "Queens Block 1658 (ASTORIA BOULEVARD, KEARNEY STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ASTORIA BOULEVARD",
+    "KEARNEY STREET",
+    "27 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.76214,
+    "latMax": 40.762582,
+    "lonMin": -73.869266,
+    "lonMax": -73.868747
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 12,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "100-11 ASTORIA BOULEVARD",
+      "bbl": "4016580009",
+      "bins": [
+        "4041277"
+      ],
+      "roof_height_ft": 15.87,
+      "roof_height_m": 4.84,
+      "ground_elevation_ft": 61.0,
+      "floors": 1.0,
+      "year_built": 1938,
+      "building_class": "K1",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "100-15 ASTORIA BOULEVARD",
+      "bbl": "4016580014",
+      "bins": [
+        "4041278"
+      ],
+      "roof_height_ft": 28.57,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 60.0,
+      "floors": 1.0,
+      "year_built": 1938,
+      "building_class": "K1",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "27-12 KEARNEY STREET",
+      "bbl": "4016580005",
+      "bins": [
+        "4041276"
+      ],
+      "roof_height_ft": 30.15,
+      "roof_height_m": 9.19,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "Y1",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "99-34 27 AVENUE",
+      "bbl": "4016580001",
+      "bins": [
+        "4041275",
+        "4520179"
+      ],
+      "roof_height_ft": 24.58,
+      "roof_height_m": 7.49,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B1",
+      "zoning": "R3-2",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "KEARNEY STREET",
+      "bbl": "4016580032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R3-2",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ENGINE 316",
+      "type": "FIREHOUSE",
+      "address": "27-12 KEARNEY STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "DUNKIN',' BASKIN ROBBINS",
+      "address": "100-09 ASTORIA BOULEVARD",
+      "cuisine": "Donuts",
+      "grade": "A"
+    },
+    {
+      "name": "LA HUECA EPA",
+      "address": "100-15 ASTORIA BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 12,
+    "speciesBreakdown": {
+      "Japanese zelkova": 4,
+      "Japanese hornbeam": 2,
+      "Unknown": 2,
+      "common hackberry": 1,
+      "pin oak": 1,
+      "honeylocust": 1,
+      "shingle oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "KEARNEY STREET: missing NYC Building Footprint roof height",
+    "KEARNEY STREET: missing PLUTO year built",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

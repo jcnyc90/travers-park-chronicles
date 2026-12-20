@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.371295+00:00",
+  "queensTaxBlock": 1471,
+  "blockLabel": "Queens Block 1471 (ROOSEVELT AVENUE, 37 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "37 AVENUE",
+    "84 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747995,
+    "latMax": 40.749677,
+    "lonMin": -73.883053,
+    "lonMax": -73.882471
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 46,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 6,
+    "parkingSignRecords": 39
+  },
+  "buildings": [
+    {
+      "address": "37-16 84 STREET",
+      "bbl": "4014710012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1926,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 204,
+      "units_total": 204,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-01 ROOSEVELT AVENUE",
+      "bbl": "4014717501",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2009,
+      "building_class": "RM",
+      "zoning": "R6",
+      "units_res": 10,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-02 37 AVENUE",
+      "bbl": "4014710001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1924,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-09 ROOSEVELT AVENUE",
+      "bbl": "4014710037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1924,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "83-14 37 AVENUE",
+      "bbl": "4014710006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1941,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "COLECTIVO INTERCULTURAL TRANSGRADIENDO TEXTILE DROP-OFF SITE",
+      "type": "TEXTILES",
+      "address": "3763 83RD ST, JACKSON HEIGHTS, NY 11372, EE. UU."
+    },
+    {
+      "name": "COLECTIVO INTERCULTURAL TRANSGREDIENDO TEXTILE DROP-OFF SITE",
+      "type": "TEXTILES",
+      "address": "3763 83RD ST, JACKSON HEIGHTS, NY, USA"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "CAFE DE COLOMBIA BAKERY",
+      "address": "83-03 37 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "ARTISAN TEA & COFFEE",
+      "address": "83-12 37 AVENUE",
+      "cuisine": "Coffee/Tea",
+      "grade": "A"
+    },
+    {
+      "name": "LA PEQUENA COLOMBIA",
+      "address": "83-27 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "NEW YORK AL TOQUE",
+      "address": "83-08 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "TACO BELL",
+      "address": "83-01 37 AVENUE",
+      "cuisine": "Tex-Mex",
+      "grade": null
+    },
+    {
+      "name": "POLLOS A LA BRASA MARIO",
+      "address": "83-02 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "LAS MARGARITAS RESTAURANT & SPORTS BAR",
+      "address": "83-22 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "OVER THE MOON",
+      "address": "83-15 37 AVENUE",
+      "cuisine": "Coffee/Tea",
+      "grade": null
+    },
+    {
+      "name": "CHICK ROCKS",
+      "address": "83-12 37 AVENUE",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "PAWNPAL INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "8325 ROOSEVELT AVE"
+    },
+    {
+      "name": "PAWNPAL INC.",
+      "category": "Pawnbroker",
+      "address": "8325 ROOSEVELT AVE"
+    },
+    {
+      "name": "NETRA INC.",
+      "category": "Stoop Line Stand",
+      "address": "8310 37TH AVE"
+    },
+    {
+      "name": "CELL PHONES FOR LESS INCORPORATED",
+      "category": "Electronics",
+      "address": "8305 ROOSEVELT AVE"
+    },
+    {
+      "name": "MEHBOOB GROCERY INC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "8309 37TH AVE"
+    },
+    {
+      "name": "MARIA C ZAPATA",
+      "category": "Secondhand Dealer - General",
+      "address": "8305 37 AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 46,
+    "speciesBreakdown": {
+      "littleleaf linden": 20,
+      "Sophora": 9,
+      "Norway maple": 4,
+      "green ash": 3,
+      "American linden": 2,
+      "ginkgo": 2,
+      "horse chestnut": 1,
+      "honeylocust": 1,
+      "pin oak": 1,
+      "Unknown": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 4,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 3,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 9AM-5PM --> (SUPERSEDES SP-562BA)": 1,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 1,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY --> (SUPERSEDES SP-146EBA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY -->": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "37-16 84 STREET: missing NYC Building Footprint roof height",
+    "83-01 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "83-02 37 AVENUE: missing NYC Building Footprint roof height",
+    "83-09 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "83-14 37 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

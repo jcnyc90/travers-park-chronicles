@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.988380+00:00",
+  "queensTaxBlock": 1077,
+  "blockLabel": "Queens Block 1077 (ASTORIA BOULEVARD, 83 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ASTORIA BOULEVARD",
+    "83 STREET",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765172,
+    "latMax": 40.766029,
+    "lonMin": -73.887244,
+    "lonMax": -73.886322
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 7,
+    "streetTrees": 24,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 142
+  },
+  "buildings": [
+    {
+      "address": "23-58 83 STREET",
+      "bbl": "4010770034",
+      "bins": [
+        "4023523",
+        "4469231"
+      ],
+      "roof_height_ft": 25.48,
+      "roof_height_m": 7.77,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "23-60 83 STREET",
+      "bbl": "4010770035",
+      "bins": [
+        "4023524",
+        "4529553"
+      ],
+      "roof_height_ft": 24.68,
+      "roof_height_m": 7.52,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-17 ASTORIA BOULEVARD",
+      "bbl": "4010770039",
+      "bins": [
+        "4543181"
+      ],
+      "roof_height_ft": 28.0,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 2010,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "82-19 ASTORIA BOULEVARD",
+      "bbl": "4010770041",
+      "bins": [
+        "4023525",
+        "4519592"
+      ],
+      "roof_height_ft": 23.0,
+      "roof_height_m": 7.01,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.0,
+      "year_built": 1945,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83 STREET",
+      "bbl": "4010770033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "ASTORIA BOULEVARD",
+      "bbl": "4010770001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q0",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "ASTORIA BOULEVARD",
+      "bbl": "4010770075",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "LAGUARDIA LANDING LIGHTS",
+      "type": "RECREATIONAL FIELD/COURTS",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "LAGUARDIA HOSPITALITY LLC",
+      "category": "Hotel",
+      "address": "2345 83RD ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 24,
+    "speciesBreakdown": {
+      "Callery pear": 10,
+      "Unknown": 4,
+      "mulberry": 4,
+      "maple": 3,
+      "red maple": 2,
+      "hawthorn": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 19,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 8:30AM-10AM <-> (SUPERSEDES SP-387C)": 18,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 11:30AM-1PM <-> (SUPERSEDES SP-466C)": 13,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 8,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "PAY-BY-CELL LOCATOR NUMBER": 4
+  },
+  "missingEvidence": [
+    "83 STREET: missing NYC Building Footprint roof height",
+    "83 STREET: missing PLUTO year built",
+    "ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "ASTORIA BOULEVARD: missing PLUTO year built",
+    "ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "ASTORIA BOULEVARD: missing PLUTO year built"
+  ]
+}

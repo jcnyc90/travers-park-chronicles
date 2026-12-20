@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.939863+00:00",
+  "queensTaxBlock": 1598,
+  "blockLabel": "Queens Block 1598 (JUNCTION BOULEVARD, 41 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "JUNCTION BOULEVARD",
+    "41 AVENUE",
+    "WARREN STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746395,
+    "latMax": 40.747334,
+    "lonMin": -73.869087,
+    "lonMax": -73.868544
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 18,
+    "streetTrees": 19,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-06 JUNCTION BOULEVARD",
+      "bbl": "4015980008",
+      "bins": [
+        "4039895"
+      ],
+      "roof_height_ft": 12.05,
+      "roof_height_m": 3.67,
+      "ground_elevation_ft": 59.0,
+      "floors": 1.0,
+      "year_built": 1964,
+      "building_class": "K1",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 JUNCTION BOULEVARD",
+      "bbl": "4015980009",
+      "bins": [
+        "4039896"
+      ],
+      "roof_height_ft": 25.92,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 JUNCTION BOULEVARD",
+      "bbl": "4015980010",
+      "bins": [
+        "4039897"
+      ],
+      "roof_height_ft": 23.33,
+      "roof_height_m": 7.11,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 WARREN STREET",
+      "bbl": "4015980030",
+      "bins": [
+        "4039907"
+      ],
+      "roof_height_ft": 43.38,
+      "roof_height_m": 13.22,
+      "ground_elevation_ft": 55.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R6B",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "41-16 JUNCTION BOULEVARD",
+      "bbl": "4015980011",
+      "bins": [
+        "4039898"
+      ],
+      "roof_height_ft": 21.28,
+      "roof_height_m": 6.49,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 JUNCTION BOULEVARD",
+      "bbl": "4015980012",
+      "bins": [
+        "4039899"
+      ],
+      "roof_height_ft": 22.63,
+      "roof_height_m": 6.9,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-20 JUNCTION BOULEVARD",
+      "bbl": "4015980013",
+      "bins": [
+        "4039900"
+      ],
+      "roof_height_ft": 23.67,
+      "roof_height_m": 7.21,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 JUNCTION BOULEVARD",
+      "bbl": "4015980014",
+      "bins": [
+        "4039901"
+      ],
+      "roof_height_ft": 23.84,
+      "roof_height_m": 7.27,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S1",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-28 JUNCTION BOULEVARD",
+      "bbl": "4015980015",
+      "bins": [
+        "4039902"
+      ],
+      "roof_height_ft": 37.89,
+      "roof_height_m": 11.55,
+      "ground_elevation_ft": 52.0,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "C1",
+      "zoning": "R6B",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 JUNCTION BOULEVARD",
+      "bbl": "4015980017",
+      "bins": [
+        "4039903",
+        "4520124"
+      ],
+      "roof_height_ft": 26.7,
+      "roof_height_m": 8.14,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 JUNCTION BOULEVARD",
+      "bbl": "4015980018",
+      "bins": [
+        "4520125"
+      ],
+      "roof_height_ft": 10.19,
+      "roof_height_m": 3.11,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-36 JUNCTION BOULEVARD",
+      "bbl": "4015980019",
+      "bins": [
+        "4520126"
+      ],
+      "roof_height_ft": 12.7,
+      "roof_height_m": 3.87,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K4",
+      "zoning": "R6B",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-40 JUNCTION BOULEVARD",
+      "bbl": "4015987501",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2007,
+      "building_class": "RM",
+      "zoning": "R6B",
+      "units_res": 6,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "95-32 41 AVENUE",
+      "bbl": "4015980001",
+      "bins": [
+        "4471781"
+      ],
+      "roof_height_ft": 13.13,
+      "roof_height_m": 4.0,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-34 41 AVENUE",
+      "bbl": "4015980002",
+      "bins": [
+        "4039891"
+      ],
+      "roof_height_ft": 29.43,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 57.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-38 41 AVENUE",
+      "bbl": "4015980005",
+      "bins": [
+        "4039892",
+        "4556397"
+      ],
+      "roof_height_ft": 27.41,
+      "roof_height_m": 8.35,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-40 41 AVENUE",
+      "bbl": "4015980006",
+      "bins": [
+        "4039893",
+        "4556400"
+      ],
+      "roof_height_ft": 26.73,
+      "roof_height_m": 8.15,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-42 41 AVENUE",
+      "bbl": "4015980007",
+      "bins": [
+        "4039894"
+      ],
+      "roof_height_ft": 28.56,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "BRASAS",
+      "address": "41-06 JUNCTION BOULEVARD",
+      "cuisine": "Peruvian",
+      "grade": null
+    },
+    {
+      "name": "ESCUELITA VIP BAR",
+      "address": "41-06 JUNCTION BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 19,
+    "speciesBreakdown": {
+      "Callery pear": 3,
+      "sweetgum": 3,
+      "London planetree": 2,
+      "honeylocust": 2,
+      "maple": 2,
+      "littleleaf linden": 2,
+      "silver maple": 2,
+      "Norway maple": 1,
+      "cherry": 1,
+      "sawtooth oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-40 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

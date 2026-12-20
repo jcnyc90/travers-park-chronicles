@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.426428+00:00",
+  "queensTaxBlock": 1737,
+  "blockLabel": "Queens Block 1737 (97 STREET, JUNCTION BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "97 STREET",
+    "JUNCTION BOULEVARD",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.751813,
+    "latMax": 40.75332,
+    "lonMin": -73.871392,
+    "lonMax": -73.870222
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 38,
+    "streetTrees": 53,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 7,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 52
+  },
+  "buildings": [
+    {
+      "address": "35-01 JUNCTION BOULEVARD",
+      "bbl": "4017370060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1958,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-06 97 STREET",
+      "bbl": "4017370005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "C2",
+      "zoning": "R5A",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "35-09 JUNCTION BOULEVARD",
+      "bbl": "4017370058",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-11 JUNCTION BOULEVARD",
+      "bbl": "4017370056",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 2024,
+      "building_class": "DB",
+      "zoning": "R6A",
+      "units_res": 10,
+      "units_total": 11,
+      "historic_district": null
+    },
+    {
+      "address": "35-14 97 STREET",
+      "bbl": "4017370007",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-15 JUNCTION BOULEVARD",
+      "bbl": "4017370055",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1988,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-16 97 STREET",
+      "bbl": "4017370008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-18 97 STREET",
+      "bbl": "4017370009",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1926,
+      "building_class": "C3",
+      "zoning": "R5A",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-20 97 STREET",
+      "bbl": "4017370010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1926,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 21,
+      "units_total": 21,
+      "historic_district": null
+    },
+    {
+      "address": "35-21 JUNCTION BOULEVARD",
+      "bbl": "4017370052",
+      "bins": [
+        "4043107"
+      ],
+      "roof_height_ft": 19.04,
+      "roof_height_m": 5.8,
+      "ground_elevation_ft": 70.0,
+      "floors": 1.0,
+      "year_built": 2015,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-24 97 STREET",
+      "bbl": "4017370012",
+      "bins": [
+        "4043089"
+      ],
+      "roof_height_ft": 26.95,
+      "roof_height_m": 8.21,
+      "ground_elevation_ft": 70.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "B9",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-26 97 STREET",
+      "bbl": "4017370013",
+      "bins": [
+        "4043090"
+      ],
+      "roof_height_ft": 27.95,
+      "roof_height_m": 8.52,
+      "ground_elevation_ft": 69.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-27 JUNCTION BOULEVARD",
+      "bbl": "4017370049",
+      "bins": [
+        "4596210"
+      ],
+      "roof_height_ft": 19.0,
+      "roof_height_m": 5.79,
+      "ground_elevation_ft": 70.0,
+      "floors": 1.0,
+      "year_built": 2015,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-28 97 STREET",
+      "bbl": "4017370014",
+      "bins": [
+        "4043091"
+      ],
+      "roof_height_ft": 40.61,
+      "roof_height_m": 12.38,
+      "ground_elevation_ft": 68.0,
+      "floors": 4.0,
+      "year_built": 2009,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "35-31 JUNCTION BOULEVARD",
+      "bbl": "4017370146",
+      "bins": [
+        "4043106"
+      ],
+      "roof_height_ft": 14.89,
+      "roof_height_m": 4.54,
+      "ground_elevation_ft": 70.0,
+      "floors": 1.0,
+      "year_built": 1997,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-35 JUNCTION BOULEVARD",
+      "bbl": "4017370145",
+      "bins": [
+        "4463410"
+      ],
+      "roof_height_ft": 15.92,
+      "roof_height_m": 4.85,
+      "ground_elevation_ft": 69.0,
+      "floors": 1.0,
+      "year_built": 1997,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-36 97 STREET",
+      "bbl": "4017370015",
+      "bins": [
+        "4043092",
+        "4472211"
+      ],
+      "roof_height_ft": 28.66,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-37 JUNCTION BOULEVARD",
+      "bbl": "4017370144",
+      "bins": [
+        "4463411"
+      ],
+      "roof_height_ft": 16.0,
+      "roof_height_m": 4.88,
+      "ground_elevation_ft": 69.0,
+      "floors": 1.0,
+      "year_built": 1997,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-38 97 STREET",
+      "bbl": "4017370017",
+      "bins": [
+        "4043093",
+        "4472212",
+        "4548920"
+      ],
+      "roof_height_ft": 29.72,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-39 JUNCTION BOULEVARD",
+      "bbl": "4017370044",
+      "bins": [
+        "4463412"
+      ],
+      "roof_height_ft": 16.0,
+      "roof_height_m": 4.88,
+      "ground_elevation_ft": 69.0,
+      "floors": 1.0,
+      "year_built": 1997,
+      "building_class": "K1",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-40 97 STREET",
+      "bbl": "4017370019",
+      "bins": [
+        "4043094"
+      ],
+      "roof_height_ft": 29.69,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-44 97 STREET",
+      "bbl": "4017370021",
+      "bins": [
+        "4043095"
+      ],
+      "roof_height_ft": 30.6,
+      "roof_height_m": 9.33,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-45 JUNCTION BOULEVARD",
+      "bbl": "4017370042",
+      "bins": [
+        "4307617"
+      ],
+      "roof_height_ft": 23.45,
+      "roof_height_m": 7.15,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-46 97 STREET",
+      "bbl": "4017370022",
+      "bins": [
+        "4043096"
+      ],
+      "roof_height_ft": 27.44,
+      "roof_height_m": 8.36,
+      "ground_elevation_ft": 68.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "M1",
+      "zoning": "R5A",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "35-47 JUNCTION BOULEVARD",
+      "bbl": "4017370040",
+      "bins": [
+        "4043105"
+      ],
+      "roof_height_ft": 23.16,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-48 97 STREET",
+      "bbl": "4017370025",
+      "bins": [
+        "4043097"
+      ],
+      "roof_height_ft": 27.38,
+      "roof_height_m": 8.35,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-50 97 STREET",
+      "bbl": "4017370026",
+      "bins": [
+        "4043098"
+      ],
+      "roof_height_ft": 28.72,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-51 JUNCTION BOULEVARD",
+      "bbl": "4017370039",
+      "bins": [
+        "4043104"
+      ],
+      "roof_height_ft": 27.23,
+      "roof_height_m": 8.3,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K4",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-53 JUNCTION BOULEVARD",
+      "bbl": "4017370038",
+      "bins": [
+        "4043103"
+      ],
+      "roof_height_ft": 23.8,
+      "roof_height_m": 7.25,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 2012,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-58 97 STREET",
+      "bbl": "4017370028",
+      "bins": [
+        "4043099"
+      ],
+      "roof_height_ft": 43.72,
+      "roof_height_m": 13.33,
+      "ground_elevation_ft": 67.0,
+      "floors": 4.0,
+      "year_built": 1926,
+      "building_class": "C7",
+      "zoning": "R6A",
+      "units_res": 18,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "96-01 37 AVENUE",
+      "bbl": "4017370034",
+      "bins": [
+        "4439100",
+        "4439101",
+        "4441119"
+      ],
+      "roof_height_ft": 24.86,
+      "roof_height_m": 7.58,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "K2",
+      "zoning": "R6A",
+      "units_res": 0,
+      "units_total": 12,
+      "historic_district": null
+    },
+    {
+      "address": "96-05 37 AVENUE",
+      "bbl": "4017370033",
+      "bins": [
+        "4043102",
+        "4520274"
+      ],
+      "roof_height_ft": 33.18,
+      "roof_height_m": 10.11,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-07 37 AVENUE",
+      "bbl": "4017370032",
+      "bins": [
+        "4043101"
+      ],
+      "roof_height_ft": 33.15,
+      "roof_height_m": 10.1,
+      "ground_elevation_ft": 68.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6A",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "96-11 37 AVENUE",
+      "bbl": "4017370030",
+      "bins": [
+        "4625412"
+      ],
+      "roof_height_ft": 60.0,
+      "roof_height_m": 18.29,
+      "ground_elevation_ft": 68.0,
+      "floors": 6.0,
+      "year_built": 2023,
+      "building_class": "D6",
+      "zoning": "R6A",
+      "units_res": 17,
+      "units_total": 18,
+      "historic_district": null
+    },
+    {
+      "address": "96-14 35 AVENUE",
+      "bbl": "4017370001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-16 35 AVENUE",
+      "bbl": "4017370002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-20 35 AVENUE",
+      "bbl": "4017370003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "96-22 35 AVENUE",
+      "bbl": "4017370004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LOS CHILES BAR & RESTAURANT",
+      "address": "96-07 37 AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "TBAAR",
+      "address": "96-03 37 AVENUE",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": null
+    },
+    {
+      "name": "KENNEDY FRIED CHICKEN",
+      "address": "35-61 JUNCTION BOULEVARD",
+      "cuisine": "American",
+      "grade": null
+    },
+    {
+      "name": "K'CHE SPORTS BAR",
+      "address": "35-21 JUNCTION BOULEVARD",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "SWEET OCCASIONS EXPRESS",
+      "address": "35-58 97 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "SINGAS FAMOUS PIZZA",
+      "address": "96-10 37 AVENUE",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "TEX'S CHICKEN & BURGERS",
+      "address": "35-21 JUNCTION BOULEVARD",
+      "cuisine": "Chicken",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ecoATM",
+      "category": "Secondhand Dealer - General",
+      "address": "3505 JUNCTION BLVD"
+    },
+    {
+      "name": "FOOD BAZAAR",
+      "category": "Stoop Line Stand",
+      "address": "3560 JUNCTION BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 53,
+    "speciesBreakdown": {
+      "honeylocust": 27,
+      "cherry": 5,
+      "silver linden": 4,
+      "littleleaf linden": 4,
+      "Japanese tree lilac": 3,
+      "Callery pear": 2,
+      "Japanese zelkova": 2,
+      "serviceberry": 2,
+      "Unknown": 1,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 7:30AM-8AM <-> (SUPERSEDES SP-507C)": 4,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 4,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 7AM-7PM ALL DAYS <-> (SUPERSEDES SP-272B)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 2,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY --> (SUPERSEDES SP-146EBA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7:30AM-8AM <-> (SUPERSEDES SP-848C)": 2
+  },
+  "missingEvidence": [
+    "35-01 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "35-06 97 STREET: missing NYC Building Footprint roof height",
+    "35-09 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "35-11 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "35-14 97 STREET: missing NYC Building Footprint roof height",
+    "35-15 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "35-16 97 STREET: missing NYC Building Footprint roof height",
+    "35-18 97 STREET: missing NYC Building Footprint roof height",
+    "35-20 97 STREET: missing NYC Building Footprint roof height",
+    "96-14 35 AVENUE: missing NYC Building Footprint roof height",
+    "96-16 35 AVENUE: missing NYC Building Footprint roof height",
+    "96-20 35 AVENUE: missing NYC Building Footprint roof height",
+    "96-22 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

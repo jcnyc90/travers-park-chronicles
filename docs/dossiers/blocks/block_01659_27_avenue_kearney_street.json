@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.166293+00:00",
+  "queensTaxBlock": 1659,
+  "blockLabel": "Queens Block 1659 (27 AVENUE, KEARNEY STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "27 AVENUE",
+    "KEARNEY STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.762485,
+    "latMax": 40.762916,
+    "lonMin": -73.868955,
+    "lonMax": -73.868548
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 7,
+    "streetTrees": 6,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "100-10 27 AVENUE",
+      "bbl": "4016590001",
+      "bins": [
+        "4041279",
+        "4471932"
+      ],
+      "roof_height_ft": 36.6,
+      "roof_height_m": 11.16,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-12 27 AVENUE",
+      "bbl": "4016590003",
+      "bins": [
+        "4041280",
+        "4471933"
+      ],
+      "roof_height_ft": 36.87,
+      "roof_height_m": 11.24,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-16 27 AVENUE",
+      "bbl": "4016590004",
+      "bins": [
+        "4041281",
+        "4471934"
+      ],
+      "roof_height_ft": 35.01,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-18 27 AVENUE",
+      "bbl": "4016590006",
+      "bins": [
+        "4041282"
+      ],
+      "roof_height_ft": 22.09,
+      "roof_height_m": 6.73,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "27-11 KEARNEY STREET",
+      "bbl": "4016590069",
+      "bins": [
+        "4041302"
+      ],
+      "roof_height_ft": 27.8,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "27-15 KEARNEY STREET",
+      "bbl": "4016590067",
+      "bins": [
+        "4041301"
+      ],
+      "roof_height_ft": 33.35,
+      "roof_height_m": 10.17,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1926,
+      "building_class": "C2",
+      "zoning": "R3X",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "27-19 KEARNEY STREET",
+      "bbl": "4016590066",
+      "bins": [
+        "4041300"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ENGINE 316",
+      "type": "FIREHOUSE",
+      "address": "27-12 KEARNEY STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 6,
+    "speciesBreakdown": {
+      "cherry": 2,
+      "'Schubert' chokecherry": 1,
+      "Japanese zelkova": 1,
+      "scarlet oak": 1,
+      "Japanese hornbeam": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

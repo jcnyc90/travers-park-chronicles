@@ -1,0 +1,882 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.462710+00:00",
+  "queensTaxBlock": 1739,
+  "blockLabel": "Queens Block 1739 (98 STREET, 99 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "98 STREET",
+    "99 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.752185,
+    "latMax": 40.753796,
+    "lonMin": -73.869619,
+    "lonMax": -73.868521
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 47,
+    "streetTrees": 45,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 14,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 2,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 35
+  },
+  "buildings": [
+    {
+      "address": "35-02 99 STREET",
+      "bbl": "4017390008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-06 99 STREET",
+      "bbl": "4017390108",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C3",
+      "zoning": "R5A",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-08 99 STREET",
+      "bbl": "4017390010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C3",
+      "zoning": "R5A",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "35-10 99 STREET",
+      "bbl": "4017390110",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1999,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-11 98 STREET",
+      "bbl": "4017390053",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-12 99 STREET",
+      "bbl": "4017390011",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1929,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "35-15 98 STREET",
+      "bbl": "4017390051",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-16 99 STREET",
+      "bbl": "4017390013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-18 99 STREET",
+      "bbl": "4017390014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1996,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-19 98 STREET",
+      "bbl": "4017390050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-20 99 STREET",
+      "bbl": "4017390114",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1996,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-21 98 STREET",
+      "bbl": "4017390049",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-22 99 STREET",
+      "bbl": "4017390115",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1988,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-23 98 STREET",
+      "bbl": "4017390048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-24 99 STREET",
+      "bbl": "4017390116",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1988,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-25 98 STREET",
+      "bbl": "4017390047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-28 99 STREET",
+      "bbl": "4017390017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1932,
+      "building_class": "D1",
+      "zoning": "R5A",
+      "units_res": 48,
+      "units_total": 48,
+      "historic_district": null
+    },
+    {
+      "address": "35-29 98 STREET",
+      "bbl": "4017390046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-30 99 STREET",
+      "bbl": "4017390020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "35-31 98 STREET",
+      "bbl": "4017390045",
+      "bins": [
+        "4043179"
+      ],
+      "roof_height_ft": 30.85,
+      "roof_height_m": 9.4,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5A",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "35-32 99 STREET",
+      "bbl": "4017390021",
+      "bins": [
+        "4043160"
+      ],
+      "roof_height_ft": 40.79,
+      "roof_height_m": 12.43,
+      "ground_elevation_ft": 66.0,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "35-33 98 STREET",
+      "bbl": "4017390044",
+      "bins": [
+        "4043178"
+      ],
+      "roof_height_ft": 32.11,
+      "roof_height_m": 9.79,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-36 99 STREET",
+      "bbl": "4017390022",
+      "bins": [
+        "4532012"
+      ],
+      "roof_height_ft": 39.79,
+      "roof_height_m": 12.13,
+      "ground_elevation_ft": 67.0,
+      "floors": 4.0,
+      "year_built": 2004,
+      "building_class": "C1",
+      "zoning": "R5A",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "35-37 98 STREET",
+      "bbl": "4017390043",
+      "bins": [
+        "4043177"
+      ],
+      "roof_height_ft": 29.4,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-39 98 STREET",
+      "bbl": "4017390042",
+      "bins": [
+        "4043176"
+      ],
+      "roof_height_ft": 25.77,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-40 99 STREET",
+      "bbl": "4017390023",
+      "bins": [
+        "4043161",
+        "4520279"
+      ],
+      "roof_height_ft": 29.98,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-41 98 STREET",
+      "bbl": "4017390041",
+      "bins": [
+        "4043175"
+      ],
+      "roof_height_ft": 25.91,
+      "roof_height_m": 7.9,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-43 98 STREET",
+      "bbl": "4017390040",
+      "bins": [
+        "4043174"
+      ],
+      "roof_height_ft": 26.88,
+      "roof_height_m": 8.19,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-44 99 STREET",
+      "bbl": "4017390024",
+      "bins": [
+        "4043162",
+        "4533233"
+      ],
+      "roof_height_ft": 29.84,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B2",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-46 99 STREET",
+      "bbl": "4017390025",
+      "bins": [
+        "4043163"
+      ],
+      "roof_height_ft": 32.33,
+      "roof_height_m": 9.85,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-47 98 STREET",
+      "bbl": "4017390039",
+      "bins": [
+        "4043173"
+      ],
+      "roof_height_ft": 26.34,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-48 99 STREET",
+      "bbl": "4017390026",
+      "bins": [
+        "4520280"
+      ],
+      "roof_height_ft": 12.3,
+      "roof_height_m": 3.75,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-49 98 STREET",
+      "bbl": "4017390038",
+      "bins": [
+        "4043172",
+        "4613566"
+      ],
+      "roof_height_ft": 25.42,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "35-53 98 STREET",
+      "bbl": "4017390135",
+      "bins": [
+        "4607864"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 2018,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-55 98 STREET",
+      "bbl": "4017390035",
+      "bins": [
+        "4607863"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 2018,
+      "building_class": "C0",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "35-57 98 STREET",
+      "bbl": "4017390134",
+      "bins": [
+        "4607865"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 2018,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-02 35 AVENUE",
+      "bbl": "4017390001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-03 37 AVENUE",
+      "bbl": "4017390034",
+      "bins": [
+        "4617728"
+      ],
+      "roof_height_ft": 30.0,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 2018,
+      "building_class": "S2",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-04 35 AVENUE",
+      "bbl": "4017390002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-06 35 AVENUE",
+      "bbl": "4017390003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-07 37 AVENUE",
+      "bbl": "4017390033",
+      "bins": [
+        "4043169",
+        "4520282"
+      ],
+      "roof_height_ft": 32.57,
+      "roof_height_m": 9.93,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S4",
+      "zoning": "R6B",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "98-08 35 AVENUE",
+      "bbl": "4017390004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-09 37 AVENUE",
+      "bbl": "4017390032",
+      "bins": [
+        "4043168",
+        "4520281"
+      ],
+      "roof_height_ft": 32.46,
+      "roof_height_m": 9.89,
+      "ground_elevation_ft": 66.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S3",
+      "zoning": "R6B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "98-10 35 AVENUE",
+      "bbl": "4017390005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5A",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "98-12 35 AVENUE",
+      "bbl": "4017390006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5A",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-15 37 AVENUE",
+      "bbl": "4017390030",
+      "bins": [
+        "4043167"
+      ],
+      "roof_height_ft": 30.79,
+      "roof_height_m": 9.38,
+      "ground_elevation_ft": 67.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "E9",
+      "zoning": "R6B",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "98-17 37 AVENUE",
+      "bbl": "4017390029",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6B",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LA CALETA DEL ENCEBOLLADO",
+      "address": "98-09 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "N"
+    },
+    {
+      "name": "EL ENCEBOLLADO DE VICTOR 4",
+      "address": "98-09 37 AVENUE",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "INTERMEX PRODUCE INC.",
+      "category": "Stoop Line Stand",
+      "address": "9818 37TH AVE"
+    },
+    {
+      "name": "BICICLETAS EL MILAGRO CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "9819 37TH AVE"
+    },
+    {
+      "name": "INTERMEX CARNICERIA INC.",
+      "category": "Stoop Line Stand",
+      "address": "9820 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 45,
+    "speciesBreakdown": {
+      "Japanese zelkova": 7,
+      "cherry": 6,
+      "silver linden": 5,
+      "littleleaf linden": 5,
+      "Callery pear": 3,
+      "Unknown": 3,
+      "American linden": 3,
+      "London planetree": 2,
+      "Sophora": 2,
+      "American elm": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 7:30AM-8AM <-> (SUPERSEDES SP-507C)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7:30AM-8AM <-> (SUPERSEDES SP-848C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 7:30AM-8AM --> (SUPERSEDES SP-848CA)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY FRIDAY 7:30AM-8AM --> (SUPERSEDES SP-507CA)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM --> (SUPERSEDES SP-453CA)": 2,
+    "NO PARKING 7AM-7PM ALL DAYS --> (SUPERSEDES SP-130CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM--> (SUPERSEDES SP-382CA)": 1
+  },
+  "missingEvidence": [
+    "35-02 99 STREET: missing NYC Building Footprint roof height",
+    "35-06 99 STREET: missing NYC Building Footprint roof height",
+    "35-08 99 STREET: missing NYC Building Footprint roof height",
+    "35-10 99 STREET: missing NYC Building Footprint roof height",
+    "35-11 98 STREET: missing NYC Building Footprint roof height",
+    "35-12 99 STREET: missing NYC Building Footprint roof height",
+    "35-15 98 STREET: missing NYC Building Footprint roof height",
+    "35-16 99 STREET: missing NYC Building Footprint roof height",
+    "35-18 99 STREET: missing NYC Building Footprint roof height",
+    "35-19 98 STREET: missing NYC Building Footprint roof height",
+    "35-20 99 STREET: missing NYC Building Footprint roof height",
+    "35-21 98 STREET: missing NYC Building Footprint roof height",
+    "35-22 99 STREET: missing NYC Building Footprint roof height",
+    "35-23 98 STREET: missing NYC Building Footprint roof height",
+    "35-24 99 STREET: missing NYC Building Footprint roof height",
+    "35-25 98 STREET: missing NYC Building Footprint roof height",
+    "35-28 99 STREET: missing NYC Building Footprint roof height",
+    "35-29 98 STREET: missing NYC Building Footprint roof height",
+    "35-30 99 STREET: missing NYC Building Footprint roof height",
+    "98-02 35 AVENUE: missing NYC Building Footprint roof height",
+    "98-04 35 AVENUE: missing NYC Building Footprint roof height",
+    "98-06 35 AVENUE: missing NYC Building Footprint roof height",
+    "98-08 35 AVENUE: missing NYC Building Footprint roof height",
+    "98-10 35 AVENUE: missing NYC Building Footprint roof height",
+    "98-12 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.647908+00:00",
+  "queensTaxBlock": 1573,
+  "blockLabel": "Queens Block 1573 (94 STREET, LAMONT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "94 STREET",
+    "LAMONT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746317,
+    "latMax": 40.746523,
+    "lonMin": -73.87207,
+    "lonMax": -73.872033
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 3,
+    "streetTrees": 15,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-06 94 STREET",
+      "bbl": "4015730003",
+      "bins": [
+        "4039319"
+      ],
+      "roof_height_ft": 30.46,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-28 94 STREET",
+      "bbl": "4015730001",
+      "bins": [
+        "4039317"
+      ],
+      "roof_height_ft": 33.33,
+      "roof_height_m": 10.16,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "93-30 LAMONT AVENUE",
+      "bbl": "4015730002",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 15,
+    "speciesBreakdown": {
+      "honeylocust": 6,
+      "Norway maple": 4,
+      "Unknown": 2,
+      "Callery pear": 1,
+      "green ash": 1,
+      "pin oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "93-30 LAMONT AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

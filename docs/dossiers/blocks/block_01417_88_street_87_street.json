@@ -1,0 +1,1188 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.307607+00:00",
+  "queensTaxBlock": 1417,
+  "blockLabel": "Queens Block 1417 (88 STREET, 87 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "88 STREET",
+    "87 STREET",
+    "NORTHERN BOULEVARD",
+    "32 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.756331,
+    "latMax": 40.758104,
+    "lonMin": -73.880804,
+    "lonMax": -73.880164
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 66,
+    "streetTrees": 40,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 8,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "32-01 87 STREET",
+      "bbl": "4014170001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-02 88 STREET",
+      "bbl": "4014170006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-03 87 STREET",
+      "bbl": "4014170075",
+      "bins": [
+        "4034839"
+      ],
+      "roof_height_ft": 25.11,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-04 88 STREET",
+      "bbl": "4014170007",
+      "bins": [
+        "4034778"
+      ],
+      "roof_height_ft": 27.14,
+      "roof_height_m": 8.27,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-05 87 STREET",
+      "bbl": "4014170074",
+      "bins": [
+        "4034838"
+      ],
+      "roof_height_ft": 25.74,
+      "roof_height_m": 7.85,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-06 88 STREET",
+      "bbl": "4014170008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-07 87 STREET",
+      "bbl": "4014170073",
+      "bins": [
+        "4034837"
+      ],
+      "roof_height_ft": 24.76,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1938,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-08 88 STREET",
+      "bbl": "4014170009",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-09 87 STREET",
+      "bbl": "4014170072",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-10 88 STREET",
+      "bbl": "4014170109",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-11 87 STREET",
+      "bbl": "4014170071",
+      "bins": [
+        "4034835"
+      ],
+      "roof_height_ft": 25.11,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-12 88 STREET",
+      "bbl": "4014170010",
+      "bins": [
+        "4034781"
+      ],
+      "roof_height_ft": 27.71,
+      "roof_height_m": 8.45,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-13 87 STREET",
+      "bbl": "4014170070",
+      "bins": [
+        "4034834"
+      ],
+      "roof_height_ft": 26.26,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-14 88 STREET",
+      "bbl": "4014170011",
+      "bins": [
+        "4034782"
+      ],
+      "roof_height_ft": 29.38,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-15 87 STREET",
+      "bbl": "4014170069",
+      "bins": [
+        "4034833"
+      ],
+      "roof_height_ft": 25.61,
+      "roof_height_m": 7.81,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-16 88 STREET",
+      "bbl": "4014170012",
+      "bins": [
+        "4034783"
+      ],
+      "roof_height_ft": 28.93,
+      "roof_height_m": 8.82,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-17 87 STREET",
+      "bbl": "4014170068",
+      "bins": [
+        "4034832"
+      ],
+      "roof_height_ft": 25.94,
+      "roof_height_m": 7.91,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-18 88 STREET",
+      "bbl": "4014170013",
+      "bins": [
+        "4034784"
+      ],
+      "roof_height_ft": 27.99,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 73.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-19 87 STREET",
+      "bbl": "4014170067",
+      "bins": [
+        "4034831"
+      ],
+      "roof_height_ft": 24.74,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-20 88 STREET",
+      "bbl": "4014170014",
+      "bins": [
+        "4034785"
+      ],
+      "roof_height_ft": 27.86,
+      "roof_height_m": 8.49,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-21 87 STREET",
+      "bbl": "4014170066",
+      "bins": [
+        "4034830"
+      ],
+      "roof_height_ft": 24.8,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-22 88 STREET",
+      "bbl": "4014170015",
+      "bins": [
+        "4034786"
+      ],
+      "roof_height_ft": 29.4,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-23 87 STREET",
+      "bbl": "4014170065",
+      "bins": [
+        "4034829"
+      ],
+      "roof_height_ft": 25.72,
+      "roof_height_m": 7.84,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-24 88 STREET",
+      "bbl": "4014170016",
+      "bins": [
+        "4034787"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-25 87 STREET",
+      "bbl": "4014170064",
+      "bins": [
+        "4034828"
+      ],
+      "roof_height_ft": 24.98,
+      "roof_height_m": 7.61,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.5,
+      "year_built": 1965,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-26 88 STREET",
+      "bbl": "4014170017",
+      "bins": [
+        "4034788"
+      ],
+      "roof_height_ft": 28.16,
+      "roof_height_m": 8.58,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-27 87 STREET",
+      "bbl": "4014170063",
+      "bins": [
+        "4034827"
+      ],
+      "roof_height_ft": 25.09,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-28 88 STREET",
+      "bbl": "4014170018",
+      "bins": [
+        "4034789"
+      ],
+      "roof_height_ft": 29.08,
+      "roof_height_m": 8.86,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-29 87 STREET",
+      "bbl": "4014170062",
+      "bins": [
+        "4034826"
+      ],
+      "roof_height_ft": 25.44,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-30 88 STREET",
+      "bbl": "4014170019",
+      "bins": [
+        "4034790"
+      ],
+      "roof_height_ft": 28.21,
+      "roof_height_m": 8.6,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-31 87 STREET",
+      "bbl": "4014170061",
+      "bins": [
+        "4034825"
+      ],
+      "roof_height_ft": 25.63,
+      "roof_height_m": 7.81,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-32 88 STREET",
+      "bbl": "4014170020",
+      "bins": [
+        "4034791"
+      ],
+      "roof_height_ft": 28.12,
+      "roof_height_m": 8.57,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-33 87 STREET",
+      "bbl": "4014170060",
+      "bins": [
+        "4034824"
+      ],
+      "roof_height_ft": 25.66,
+      "roof_height_m": 7.82,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-34 88 STREET",
+      "bbl": "4014170021",
+      "bins": [
+        "4034792"
+      ],
+      "roof_height_ft": 27.99,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-35 87 STREET",
+      "bbl": "4014170059",
+      "bins": [
+        "4034823"
+      ],
+      "roof_height_ft": 25.85,
+      "roof_height_m": 7.88,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-36 88 STREET",
+      "bbl": "4014170022",
+      "bins": [
+        "4034793"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-37 87 STREET",
+      "bbl": "4014170058",
+      "bins": [
+        "4034822"
+      ],
+      "roof_height_ft": 25.09,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-38 88 STREET",
+      "bbl": "4014170023",
+      "bins": [
+        "4034794"
+      ],
+      "roof_height_ft": 28.4,
+      "roof_height_m": 8.66,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-39 87 STREET",
+      "bbl": "4014170057",
+      "bins": [
+        "4034821"
+      ],
+      "roof_height_ft": 25.4,
+      "roof_height_m": 7.74,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-40 88 STREET",
+      "bbl": "4014170024",
+      "bins": [
+        "4034795"
+      ],
+      "roof_height_ft": 28.16,
+      "roof_height_m": 8.58,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-41 87 STREET",
+      "bbl": "4014170056",
+      "bins": [
+        "4034820"
+      ],
+      "roof_height_ft": 26.35,
+      "roof_height_m": 8.03,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-42 88 STREET",
+      "bbl": "4014170025",
+      "bins": [
+        "4034796"
+      ],
+      "roof_height_ft": 28.29,
+      "roof_height_m": 8.62,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-43 87 STREET",
+      "bbl": "4014170055",
+      "bins": [
+        "4034819"
+      ],
+      "roof_height_ft": 25.24,
+      "roof_height_m": 7.69,
+      "ground_elevation_ft": 76.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-44 88 STREET",
+      "bbl": "4014170026",
+      "bins": [
+        "4034797"
+      ],
+      "roof_height_ft": 28.34,
+      "roof_height_m": 8.64,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-45 87 STREET",
+      "bbl": "4014170054",
+      "bins": [
+        "4034818"
+      ],
+      "roof_height_ft": 26.3,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-46 88 STREET",
+      "bbl": "4014170027",
+      "bins": [
+        "4034798"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-47 87 STREET",
+      "bbl": "4014170053",
+      "bins": [
+        "4034817"
+      ],
+      "roof_height_ft": 26.37,
+      "roof_height_m": 8.04,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-48 88 STREET",
+      "bbl": "4014170028",
+      "bins": [
+        "4034799"
+      ],
+      "roof_height_ft": 27.99,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-49 87 STREET",
+      "bbl": "4014170052",
+      "bins": [
+        "4034816"
+      ],
+      "roof_height_ft": 26.37,
+      "roof_height_m": 8.04,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-50 88 STREET",
+      "bbl": "4014170029",
+      "bins": [
+        "4034800"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-51 87 STREET",
+      "bbl": "4014170051",
+      "bins": [
+        "4034815"
+      ],
+      "roof_height_ft": 27.37,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-52 88 STREET",
+      "bbl": "4014170030",
+      "bins": [
+        "4034801"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-53 87 STREET",
+      "bbl": "4014170050",
+      "bins": [
+        "4034814"
+      ],
+      "roof_height_ft": 27.37,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-54 88 STREET",
+      "bbl": "4014170031",
+      "bins": [
+        "4034802"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-55 87 STREET",
+      "bbl": "4014170049",
+      "bins": [
+        "4034813"
+      ],
+      "roof_height_ft": 27.31,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-56 88 STREET",
+      "bbl": "4014170032",
+      "bins": [
+        "4034803"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-57 87 STREET",
+      "bbl": "4014170048",
+      "bins": [
+        "4034812"
+      ],
+      "roof_height_ft": 27.31,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 74.0,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-58 88 STREET",
+      "bbl": "4014170033",
+      "bins": [
+        "4034804"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-60 88 STREET",
+      "bbl": "4014170034",
+      "bins": [
+        "4034805"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "87-01 NORTHERN BOULEVARD",
+      "bbl": "4014170047",
+      "bins": [
+        "4034811"
+      ],
+      "roof_height_ft": 32.02,
+      "roof_height_m": 9.76,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "S9",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "87-03 NORTHERN BOULEVARD",
+      "bbl": "4014170046",
+      "bins": [
+        "4034810"
+      ],
+      "roof_height_ft": 32.02,
+      "roof_height_m": 9.76,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "S4",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "87-05 NORTHERN BOULEVARD",
+      "bbl": "4014170045",
+      "bins": [
+        "4034809"
+      ],
+      "roof_height_ft": 32.02,
+      "roof_height_m": 9.76,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "S4",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "87-07 NORTHERN BOULEVARD",
+      "bbl": "4014170044",
+      "bins": [
+        "4034808"
+      ],
+      "roof_height_ft": 32.02,
+      "roof_height_m": 9.76,
+      "ground_elevation_ft": 75.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-09 NORTHERN BOULEVARD",
+      "bbl": "4014170043",
+      "bins": [
+        "4034807"
+      ],
+      "roof_height_ft": 31.02,
+      "roof_height_m": 9.45,
+      "ground_elevation_ft": 76.0,
+      "floors": 3.0,
+      "year_built": 1945,
+      "building_class": "S4",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "87-12 32 AVENUE",
+      "bbl": "4014170004",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "87-15 NORTHERN BOULEVARD",
+      "bbl": "4014170036",
+      "bins": [
+        "4034806"
+      ],
+      "roof_height_ft": 15.64,
+      "roof_height_m": 4.77,
+      "ground_elevation_ft": 75.0,
+      "floors": 1.0,
+      "year_built": 2001,
+      "building_class": "K5",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "ADDICTIVE WINE BAR & TAPAS",
+      "address": "32-64 87 STREET",
+      "cuisine": "",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 40,
+    "speciesBreakdown": {
+      "Norway maple": 10,
+      "pin oak": 8,
+      "Unknown": 4,
+      "London planetree": 4,
+      "Callery pear": 2,
+      "Japanese zelkova": 2,
+      "ginkgo": 2,
+      "American linden": 1,
+      "honeylocust": 1,
+      "cherry": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "32-01 87 STREET: missing NYC Building Footprint roof height",
+    "32-02 88 STREET: missing NYC Building Footprint roof height",
+    "32-06 88 STREET: missing NYC Building Footprint roof height",
+    "32-08 88 STREET: missing NYC Building Footprint roof height",
+    "32-09 87 STREET: missing NYC Building Footprint roof height",
+    "32-10 88 STREET: missing NYC Building Footprint roof height",
+    "87-12 32 AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

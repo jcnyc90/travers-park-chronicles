@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.921662+00:00",
+  "queensTaxBlock": 1597,
+  "blockLabel": "Queens Block 1597 (95 STREET, WARREN STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "95 STREET",
+    "WARREN STREET",
+    "42 AVENUE",
+    "41 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.74601,
+    "latMax": 40.747072,
+    "lonMin": -73.870036,
+    "lonMax": -73.868919
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 39,
+    "streetTrees": 44,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-05 95 STREET",
+      "bbl": "4015970048",
+      "bins": [
+        "4039888"
+      ],
+      "roof_height_ft": 45.18,
+      "roof_height_m": 13.77,
+      "ground_elevation_ft": 51.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 95 STREET",
+      "bbl": "4015970046",
+      "bins": [
+        "4039887"
+      ],
+      "roof_height_ft": 45.18,
+      "roof_height_m": 13.77,
+      "ground_elevation_ft": 51.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "41-11 95 STREET",
+      "bbl": "4015970045",
+      "bins": [
+        "4039886",
+        "4471780"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-12 WARREN STREET",
+      "bbl": "4015970012",
+      "bins": [
+        "4039858"
+      ],
+      "roof_height_ft": 28.56,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 WARREN STREET",
+      "bbl": "4015970013",
+      "bins": [
+        "4039859"
+      ],
+      "roof_height_ft": 11.22,
+      "roof_height_m": 3.42,
+      "ground_elevation_ft": 55.0,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "G0",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 95 STREET",
+      "bbl": "4015970044",
+      "bins": [
+        "4039885",
+        "4520122"
+      ],
+      "roof_height_ft": 28.06,
+      "roof_height_m": 8.55,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 95 STREET",
+      "bbl": "4015970043",
+      "bins": [
+        "4039884"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 WARREN STREET",
+      "bbl": "4015970015",
+      "bins": [
+        "4039860",
+        "4520121"
+      ],
+      "roof_height_ft": 30.91,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 95 STREET",
+      "bbl": "4015970041",
+      "bins": [
+        "4039883",
+        "4471779"
+      ],
+      "roof_height_ft": 28.03,
+      "roof_height_m": 8.54,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-20 WARREN STREET",
+      "bbl": "4015970016",
+      "bins": [
+        "4039861",
+        "4471770"
+      ],
+      "roof_height_ft": 33.13,
+      "roof_height_m": 10.1,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 95 STREET",
+      "bbl": "4015970040",
+      "bins": [
+        "4039882",
+        "4471778"
+      ],
+      "roof_height_ft": 27.83,
+      "roof_height_m": 8.48,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 WARREN STREET",
+      "bbl": "4015970017",
+      "bins": [
+        "4039862",
+        "4612980"
+      ],
+      "roof_height_ft": 32.07,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-23 95 STREET",
+      "bbl": "4015970039",
+      "bins": [
+        "4039881",
+        "4471777"
+      ],
+      "roof_height_ft": 28.57,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-24 WARREN STREET",
+      "bbl": "4015970018",
+      "bins": [
+        "4039863",
+        "4471771"
+      ],
+      "roof_height_ft": 33.66,
+      "roof_height_m": 10.26,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-25 95 STREET",
+      "bbl": "4015970038",
+      "bins": [
+        "4039880",
+        "4471776"
+      ],
+      "roof_height_ft": 27.98,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 WARREN STREET",
+      "bbl": "4015970118",
+      "bins": [
+        "4039889",
+        "4556380"
+      ],
+      "roof_height_ft": 33.19,
+      "roof_height_m": 10.12,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-27 95 STREET",
+      "bbl": "4015970037",
+      "bins": [
+        "4039879",
+        "4556375"
+      ],
+      "roof_height_ft": 27.79,
+      "roof_height_m": 8.47,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-28 WARREN STREET",
+      "bbl": "4015970019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-29 95 STREET",
+      "bbl": "4015970036",
+      "bins": [
+        "4039878"
+      ],
+      "roof_height_ft": 28.76,
+      "roof_height_m": 8.77,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 WARREN STREET",
+      "bbl": "4015970020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-31 95 STREET",
+      "bbl": "4015970035",
+      "bins": [
+        "4039877"
+      ],
+      "roof_height_ft": 29.72,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 46.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-33 95 STREET",
+      "bbl": "4015970034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-35 95 STREET",
+      "bbl": "4015970033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-06 41 AVENUE",
+      "bbl": "4015970001",
+      "bins": [
+        "4039851"
+      ],
+      "roof_height_ft": 43.18,
+      "roof_height_m": 13.16,
+      "ground_elevation_ft": 53.0,
+      "floors": 4.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "95-09 42 AVENUE",
+      "bbl": "4015970031",
+      "bins": [
+        "4039874",
+        "4556371"
+      ],
+      "roof_height_ft": 28.34,
+      "roof_height_m": 8.64,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-11 42 AVENUE",
+      "bbl": "4015970030",
+      "bins": [
+        "4039873"
+      ],
+      "roof_height_ft": 31.39,
+      "roof_height_m": 9.57,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-12 41 AVENUE",
+      "bbl": "4015970005",
+      "bins": [
+        "4039852",
+        "4613564"
+      ],
+      "roof_height_ft": 35.76,
+      "roof_height_m": 10.9,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-13 42 AVENUE",
+      "bbl": "4015970029",
+      "bins": [
+        "4039872"
+      ],
+      "roof_height_ft": 31.23,
+      "roof_height_m": 9.52,
+      "ground_elevation_ft": 45.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-14 41 AVENUE",
+      "bbl": "4015970006",
+      "bins": [
+        "4039853",
+        "4471769"
+      ],
+      "roof_height_ft": 35.74,
+      "roof_height_m": 10.89,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-15 42 AVENUE",
+      "bbl": "4015970028",
+      "bins": [
+        "4039871",
+        "4471774"
+      ],
+      "roof_height_ft": 24.78,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-17 42 AVENUE",
+      "bbl": "4015970027",
+      "bins": [
+        "4039870",
+        "4556367"
+      ],
+      "roof_height_ft": 24.78,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-18 41 AVENUE",
+      "bbl": "4015970007",
+      "bins": [
+        "4039854"
+      ],
+      "roof_height_ft": 30.21,
+      "roof_height_m": 9.21,
+      "ground_elevation_ft": 55.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-19 42 AVENUE",
+      "bbl": "4015970026",
+      "bins": [
+        "4039869"
+      ],
+      "roof_height_ft": 24.14,
+      "roof_height_m": 7.36,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-20 41 AVENUE",
+      "bbl": "4015970008",
+      "bins": [
+        "4039855"
+      ],
+      "roof_height_ft": 29.53,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 56.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-21 42 AVENUE",
+      "bbl": "4015970024",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-22 41 AVENUE",
+      "bbl": "4015970009",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-23 42 AVENUE",
+      "bbl": "4015970023",
+      "bins": [
+        "4039867",
+        "4556364"
+      ],
+      "roof_height_ft": 24.44,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-24 41 AVENUE",
+      "bbl": "4015970010",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S9",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "95-25 42 AVENUE",
+      "bbl": "4015970021",
+      "bins": [
+        "4039866",
+        "4471772"
+      ],
+      "roof_height_ft": 24.44,
+      "roof_height_m": 7.45,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 44,
+    "speciesBreakdown": {
+      "honeylocust": 11,
+      "Callery pear": 4,
+      "cherry": 3,
+      "London planetree": 3,
+      "sweetgum": 3,
+      "Norway maple": 3,
+      "green ash": 3,
+      "maple": 2,
+      "Unknown": 2,
+      "littleleaf linden": 2
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-28 WARREN STREET: missing NYC Building Footprint roof height",
+    "41-30 WARREN STREET: missing NYC Building Footprint roof height",
+    "41-33 95 STREET: missing NYC Building Footprint roof height",
+    "41-35 95 STREET: missing NYC Building Footprint roof height",
+    "95-21 42 AVENUE: missing NYC Building Footprint roof height",
+    "95-22 41 AVENUE: missing NYC Building Footprint roof height",
+    "95-24 41 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.216912+00:00",
+  "queensTaxBlock": 1695,
+  "blockLabel": "Queens Block 1695 (32 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "32 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.758989,
+    "latMax": 40.758997,
+    "lonMin": -73.868616,
+    "lonMax": -73.86854
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 2,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "100-02 32 AVENUE",
+      "bbl": "4016950101",
+      "bins": [
+        "4041947"
+      ],
+      "roof_height_ft": 19.6,
+      "roof_height_m": 5.97,
+      "ground_elevation_ft": 72.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "100-04 32 AVENUE",
+      "bbl": "4016950102",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 2,
+    "speciesBreakdown": {
+      "Unknown": 1,
+      "Norway maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "100-04 32 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

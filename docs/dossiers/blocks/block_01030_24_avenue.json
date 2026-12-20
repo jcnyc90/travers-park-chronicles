@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.661657+00:00",
+  "queensTaxBlock": 1030,
+  "blockLabel": "Queens Block 1030 (24 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "24 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765031,
+    "latMax": 40.765031,
+    "lonMin": -73.890907,
+    "lonMax": -73.890907
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "78-19 24 AVENUE",
+      "bbl": "4010307501",
+      "bins": [
+        "4441820",
+        "4449271",
+        "4449272",
+        "4449273",
+        "4449274",
+        "4449277",
+        "4449278",
+        "4449279",
+        "4449280",
+        "4449281",
+        "4449282",
+        "4449283",
+        "4449284",
+        "4449285",
+        "4449286",
+        "4449287",
+        "4449288",
+        "4449290",
+        "4449291",
+        "4449292",
+        "4449293",
+        "4449294",
+        "4449295",
+        "4449296",
+        "4449297",
+        "4449298",
+        "4449299",
+        "4449300",
+        "4449301",
+        "4449302",
+        "4449303",
+        "4449304",
+        "4449305",
+        "4449306",
+        "4449307",
+        "4449308",
+        "4449309",
+        "4449310",
+        "4449311",
+        "4449312",
+        "4449313",
+        "4449314",
+        "4449317",
+        "4449318",
+        "4449319",
+        "4449320",
+        "4449321",
+        "4449322",
+        "4449323",
+        "4449324",
+        "4449395"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1980,
+      "building_class": "R3",
+      "zoning": "R4",
+      "units_res": 51,
+      "units_total": 51,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

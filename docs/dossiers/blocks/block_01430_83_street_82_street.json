@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:20.643849+00:00",
+  "queensTaxBlock": 1430,
+  "blockLabel": "Queens Block 1430 (83 STREET, 82 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "83 STREET",
+    "82 STREET",
+    "NORTHERN BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754052,
+    "latMax": 40.755347,
+    "lonMin": -73.88514,
+    "lonMax": -73.884446
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 22,
+    "streetTrees": 51,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 9,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 5,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 32
+  },
+  "buildings": [
+    {
+      "address": "33-05 82 STREET",
+      "bbl": "4014300001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1914,
+      "building_class": "C7",
+      "zoning": "R4",
+      "units_res": 18,
+      "units_total": 19,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-11 82 STREET",
+      "bbl": "4014300059",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1914,
+      "building_class": "C6",
+      "zoning": "R4",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-14 83 STREET",
+      "bbl": "4014300012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 2013,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-17 82 STREET",
+      "bbl": "4014300057",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1914,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-18 83 STREET",
+      "bbl": "4014300014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-20 83 STREET",
+      "bbl": "4014300016",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-21 82 STREET",
+      "bbl": "4014300055",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1914,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-22 83 STREET",
+      "bbl": "4014300017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-24 83 STREET",
+      "bbl": "4014300018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-26 83 STREET",
+      "bbl": "4014300019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-28 83 STREET",
+      "bbl": "4014300020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-30 83 STREET",
+      "bbl": "4014300021",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-32 83 STREET",
+      "bbl": "4014300022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-33 82 STREET",
+      "bbl": "4014300043",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 84,
+      "units_total": 84,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-34 83 STREET",
+      "bbl": "4014300023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-38 83 STREET",
+      "bbl": "4014300025",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-40 83 STREET",
+      "bbl": "4014300026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-42 83 STREET",
+      "bbl": "4014300027",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-44 83 STREET",
+      "bbl": "4014300028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-53 82 STREET",
+      "bbl": "4014300035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1923,
+      "building_class": "C7",
+      "zoning": "R7-1",
+      "units_res": 29,
+      "units_total": 31,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-54 83 STREET",
+      "bbl": "4014300029",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1923,
+      "building_class": "C7",
+      "zoning": "R7-1",
+      "units_res": 29,
+      "units_total": 32,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82-06 NORTHERN BOULEVARD",
+      "bbl": "4014300006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "K2",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "34TH AVENUE PLAZA",
+      "type": "PEDESTRIAN PLAZA",
+      "address": ""
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "BARRELHOUSE",
+      "address": "82-13 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "EL RUMBERO",
+      "address": "82-05 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "70 COPAS",
+      "address": "82-11 NORTHERN BOULEVARD",
+      "cuisine": "Mexican",
+      "grade": "N"
+    },
+    {
+      "name": "NANCY BLAKE'S TAVERN + TAP",
+      "address": "82-19 NORTHERN BOULEVARD",
+      "cuisine": "Irish",
+      "grade": "A"
+    },
+    {
+      "name": "PARVA BAKE SHOP & CAFE",
+      "address": "82-01 NORTHERN BOULEVARD",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "STOP & CARRY",
+      "category": "Tobacco Retail Dealer",
+      "address": "8202 NORTHERN BLVD"
+    },
+    {
+      "name": "FLORAFRESH, INC",
+      "category": "Stoop Line Stand",
+      "address": "8209 NORTHERN BOULEVARD"
+    }
+  ],
+  "streetTrees": {
+    "total": 51,
+    "speciesBreakdown": {
+      "honeylocust": 16,
+      "Sophora": 12,
+      "Callery pear": 5,
+      "Japanese zelkova": 3,
+      "London planetree": 3,
+      "littleleaf linden": 3,
+      "Norway maple": 3,
+      "Amur maackia": 2,
+      "ginkgo": 2,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM <-> (SUPERSEDES SP-379C & SP-454C)": 5,
+    "NO PARKING 8AM-6PM EXCEPT SUNDAY <->": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 4,
+    "STAR (SYMBOL) AVO FIRE DEPARTMENT --> (SUPERSEDES PS-22EA)": 3,
+    "STAR (SYMBOL) AVO FIRE DEPARTMENT <-> (SUPERSEDES PS-22E)": 3,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 1,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 1
+  },
+  "missingEvidence": [
+    "33-05 82 STREET: missing NYC Building Footprint roof height",
+    "33-11 82 STREET: missing NYC Building Footprint roof height",
+    "33-14 83 STREET: missing NYC Building Footprint roof height",
+    "33-17 82 STREET: missing NYC Building Footprint roof height",
+    "33-18 83 STREET: missing NYC Building Footprint roof height",
+    "33-20 83 STREET: missing NYC Building Footprint roof height",
+    "33-21 82 STREET: missing NYC Building Footprint roof height",
+    "33-22 83 STREET: missing NYC Building Footprint roof height",
+    "33-24 83 STREET: missing NYC Building Footprint roof height",
+    "33-26 83 STREET: missing NYC Building Footprint roof height",
+    "33-28 83 STREET: missing NYC Building Footprint roof height",
+    "33-30 83 STREET: missing NYC Building Footprint roof height",
+    "33-32 83 STREET: missing NYC Building Footprint roof height",
+    "33-33 82 STREET: missing NYC Building Footprint roof height",
+    "33-34 83 STREET: missing NYC Building Footprint roof height",
+    "33-38 83 STREET: missing NYC Building Footprint roof height",
+    "33-40 83 STREET: missing NYC Building Footprint roof height",
+    "33-42 83 STREET: missing NYC Building Footprint roof height",
+    "33-44 83 STREET: missing NYC Building Footprint roof height",
+    "33-53 82 STREET: missing NYC Building Footprint roof height",
+    "33-54 83 STREET: missing NYC Building Footprint roof height",
+    "82-06 NORTHERN BOULEVARD: missing NYC Building Footprint roof height"
+  ]
+}

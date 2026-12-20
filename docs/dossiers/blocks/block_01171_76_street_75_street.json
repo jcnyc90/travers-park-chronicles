@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.931238+00:00",
+  "queensTaxBlock": 1171,
+  "blockLabel": "Queens Block 1171 (76 STREET, 75 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "76 STREET",
+    "75 STREET",
+    "NORTHERN BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.755164,
+    "latMax": 40.756932,
+    "lonMin": -73.891952,
+    "lonMax": -73.891316
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 45,
+    "streetTrees": 44,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 5,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "32-01 75 STREET",
+      "bbl": "4011710001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-02 76 STREET",
+      "bbl": "4011710006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-03 75 STREET",
+      "bbl": "4011710073",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-04 76 STREET",
+      "bbl": "4011710007",
+      "bins": [
+        "4026586"
+      ],
+      "roof_height_ft": 23.69,
+      "roof_height_m": 7.22,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-05 75 STREET",
+      "bbl": "4011710072",
+      "bins": [
+        "4026624"
+      ],
+      "roof_height_ft": 30.52,
+      "roof_height_m": 9.3,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1965,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-06 76 STREET",
+      "bbl": "4011710008",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-07 75 STREET",
+      "bbl": "4011710071",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-08 76 STREET",
+      "bbl": "4011710108",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-08A 76 STREET",
+      "bbl": "4011710009",
+      "bins": [
+        "4026588"
+      ],
+      "roof_height_ft": 24.7,
+      "roof_height_m": 7.53,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-09 75 STREET",
+      "bbl": "4011710070",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-10 76 STREET",
+      "bbl": "4011710109",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-11 75 STREET",
+      "bbl": "4011710069",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-12 76 STREET",
+      "bbl": "4011710010",
+      "bins": [
+        "4026589"
+      ],
+      "roof_height_ft": 23.62,
+      "roof_height_m": 7.2,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-14 76 STREET",
+      "bbl": "4011710011",
+      "bins": [
+        "4026590"
+      ],
+      "roof_height_ft": 23.43,
+      "roof_height_m": 7.14,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-15 75 STREET",
+      "bbl": "4011710068",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-16 76 STREET",
+      "bbl": "4011710012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-16A 76 STREET",
+      "bbl": "4011710013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-17 75 STREET",
+      "bbl": "4011710067",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-18 76 STREET",
+      "bbl": "4011710014",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-19 75 STREET",
+      "bbl": "4011710066",
+      "bins": [
+        "4026618"
+      ],
+      "roof_height_ft": 30.66,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-20 76 STREET",
+      "bbl": "4011710015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-21 75 STREET",
+      "bbl": "4011710065",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-22 76 STREET",
+      "bbl": "4011710016",
+      "bins": [
+        "4026595"
+      ],
+      "roof_height_ft": 23.33,
+      "roof_height_m": 7.11,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-23 75 STREET",
+      "bbl": "4011710064",
+      "bins": [
+        "4026616"
+      ],
+      "roof_height_ft": 30.82,
+      "roof_height_m": 9.39,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1934,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-24 76 STREET",
+      "bbl": "4011710017",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-24A 76 STREET",
+      "bbl": "4011710018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-25 75 STREET",
+      "bbl": "4011710063",
+      "bins": [
+        "4026615"
+      ],
+      "roof_height_ft": 31.11,
+      "roof_height_m": 9.48,
+      "ground_elevation_ft": 28.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-26 76 STREET",
+      "bbl": "4011710118",
+      "bins": [
+        "4026628"
+      ],
+      "roof_height_ft": 23.04,
+      "roof_height_m": 7.02,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-28 76 STREET",
+      "bbl": "4011710019",
+      "bins": [
+        "4545404"
+      ],
+      "roof_height_ft": 10.87,
+      "roof_height_m": 3.31,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-30 76 STREET",
+      "bbl": "4011710020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-32 76 STREET",
+      "bbl": "4011710021",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-34 76 STREET",
+      "bbl": "4011710022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-36 76 STREET",
+      "bbl": "4011710023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-38 76 STREET",
+      "bbl": "4011710024",
+      "bins": [
+        "4469475"
+      ],
+      "roof_height_ft": 9.14,
+      "roof_height_m": 2.79,
+      "ground_elevation_ft": 30.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-40 76 STREET",
+      "bbl": "4011710025",
+      "bins": [
+        "4613541"
+      ],
+      "roof_height_ft": 10.27,
+      "roof_height_m": 3.13,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-42 76 STREET",
+      "bbl": "4011710026",
+      "bins": [
+        "4026605",
+        "4469476"
+      ],
+      "roof_height_ft": 26.8,
+      "roof_height_m": 8.17,
+      "ground_elevation_ft": 33.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-44 76 STREET",
+      "bbl": "4011710027",
+      "bins": [
+        "4026606"
+      ],
+      "roof_height_ft": 27.67,
+      "roof_height_m": 8.43,
+      "ground_elevation_ft": 32.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-45 75 STREET",
+      "bbl": "4011710046",
+      "bins": [
+        "4026614"
+      ],
+      "roof_height_ft": 20.48,
+      "roof_height_m": 6.24,
+      "ground_elevation_ft": 31.0,
+      "floors": 1.0,
+      "year_built": 1959,
+      "building_class": "G8",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "32-46 76 STREET",
+      "bbl": "4011710028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-48 76 STREET",
+      "bbl": "4011710029",
+      "bins": [
+        "4026608"
+      ],
+      "roof_height_ft": 25.7,
+      "roof_height_m": 7.83,
+      "ground_elevation_ft": 34.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "32-50 76 STREET",
+      "bbl": "4011710030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-52 76 STREET",
+      "bbl": "4011710031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "32-56 76 STREET",
+      "bbl": "4011710032",
+      "bins": [
+        "4026611",
+        "4545406"
+      ],
+      "roof_height_ft": 35.43,
+      "roof_height_m": 10.8,
+      "ground_elevation_ft": 33.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "75-01 NORTHERN BOULEVARD",
+      "bbl": "4011710041",
+      "bins": [
+        "4026613"
+      ],
+      "roof_height_ft": 10.0,
+      "roof_height_m": 3.05,
+      "ground_elevation_ft": 30.0,
+      "floors": null,
+      "year_built": null,
+      "building_class": "G7",
+      "zoning": "C8-1",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "75-09 NORTHERN BOULEVARD",
+      "bbl": "4011710036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1958,
+      "building_class": "G4",
+      "zoning": "C8-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "SARDAR JI TOWING INC",
+      "type": "TOW TRUCK COMPANY",
+      "address": "7515 NORTHERN BLVD"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "SARDAR JI TOWING INC",
+      "category": "Tow Truck Company",
+      "address": "7515 NORTHERN BLVD"
+    },
+    {
+      "name": "BP",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7515 NORTHERN BLVD"
+    },
+    {
+      "name": "BP",
+      "category": "Tobacco Retail Dealer",
+      "address": "7515 NORTHERN BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 44,
+    "speciesBreakdown": {
+      "littleleaf linden": 15,
+      "sweetgum": 4,
+      "sugar maple": 4,
+      "northern red oak": 4,
+      "London planetree": 3,
+      "Norway maple": 3,
+      "Unknown": 3,
+      "Chinese elm": 3,
+      "pin oak": 2,
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "32-01 75 STREET: missing NYC Building Footprint roof height",
+    "32-02 76 STREET: missing NYC Building Footprint roof height",
+    "32-03 75 STREET: missing NYC Building Footprint roof height",
+    "32-06 76 STREET: missing NYC Building Footprint roof height",
+    "32-07 75 STREET: missing NYC Building Footprint roof height",
+    "32-08 76 STREET: missing NYC Building Footprint roof height",
+    "32-09 75 STREET: missing NYC Building Footprint roof height",
+    "32-10 76 STREET: missing NYC Building Footprint roof height",
+    "32-11 75 STREET: missing NYC Building Footprint roof height",
+    "32-15 75 STREET: missing NYC Building Footprint roof height",
+    "32-16 76 STREET: missing NYC Building Footprint roof height",
+    "32-16A 76 STREET: missing NYC Building Footprint roof height",
+    "32-17 75 STREET: missing NYC Building Footprint roof height",
+    "32-18 76 STREET: missing NYC Building Footprint roof height",
+    "32-20 76 STREET: missing NYC Building Footprint roof height",
+    "32-21 75 STREET: missing NYC Building Footprint roof height",
+    "32-24 76 STREET: missing NYC Building Footprint roof height",
+    "32-24A 76 STREET: missing NYC Building Footprint roof height",
+    "32-30 76 STREET: missing NYC Building Footprint roof height",
+    "32-32 76 STREET: missing NYC Building Footprint roof height",
+    "32-34 76 STREET: missing NYC Building Footprint roof height",
+    "32-36 76 STREET: missing NYC Building Footprint roof height",
+    "32-46 76 STREET: missing NYC Building Footprint roof height",
+    "32-50 76 STREET: missing NYC Building Footprint roof height",
+    "32-52 76 STREET: missing NYC Building Footprint roof height"
+  ]
+}

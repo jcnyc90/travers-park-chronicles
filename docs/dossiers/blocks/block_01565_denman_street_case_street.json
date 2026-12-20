@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.565467+00:00",
+  "queensTaxBlock": 1565,
+  "blockLabel": "Queens Block 1565 (DENMAN STREET, CASE STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "DENMAN STREET",
+    "CASE STREET",
+    "LAMONT AVENUE",
+    "LAMONT AVE",
+    "WHITNEY AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.745937,
+    "latMax": 40.746937,
+    "lonMin": -73.874667,
+    "lonMax": -73.872604
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 49,
+    "streetTrees": 60,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-03 DENMAN STREET",
+      "bbl": "4015650001",
+      "bins": [
+        "4039109"
+      ],
+      "roof_height_ft": 51.14,
+      "roof_height_m": 15.59,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.5,
+      "year_built": 2000,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-05 DENMAN STREET",
+      "bbl": "4015650002",
+      "bins": [
+        "4462414"
+      ],
+      "roof_height_ft": 49.97,
+      "roof_height_m": 15.23,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.5,
+      "year_built": 2000,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-06 CASE STREET",
+      "bbl": "4015650006",
+      "bins": [
+        "4039112"
+      ],
+      "roof_height_ft": 66.66,
+      "roof_height_m": 20.32,
+      "ground_elevation_ft": 60.0,
+      "floors": 6.0,
+      "year_built": 1939,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 60,
+      "units_total": 60,
+      "historic_district": null
+    },
+    {
+      "address": "41-07 DENMAN STREET",
+      "bbl": "4015650007",
+      "bins": [
+        "4462415"
+      ],
+      "roof_height_ft": 50.62,
+      "roof_height_m": 15.43,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.5,
+      "year_built": 2000,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-09 DENMAN STREET",
+      "bbl": "4015650008",
+      "bins": [
+        "4462416"
+      ],
+      "roof_height_ft": 50.26,
+      "roof_height_m": 15.32,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.5,
+      "year_built": 2000,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-13 DENMAN STREET",
+      "bbl": "4015650071",
+      "bins": [
+        "4039150",
+        "4471683"
+      ],
+      "roof_height_ft": 35.11,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 DENMAN STREET",
+      "bbl": "4015650070",
+      "bins": [
+        "4039149",
+        "4471682"
+      ],
+      "roof_height_ft": 36.15,
+      "roof_height_m": 11.02,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-16 CASE STREET",
+      "bbl": "4015650015",
+      "bins": [
+        "4039113"
+      ],
+      "roof_height_ft": 34.07,
+      "roof_height_m": 10.38,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 2012,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 DENMAN STREET",
+      "bbl": "4015650068",
+      "bins": [
+        "4039148"
+      ],
+      "roof_height_ft": 32.84,
+      "roof_height_m": 10.01,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 CASE STREET",
+      "bbl": "4015650016",
+      "bins": [
+        "4539524"
+      ],
+      "roof_height_ft": 33.05,
+      "roof_height_m": 10.07,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 2012,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 DENMAN STREET",
+      "bbl": "4015650067",
+      "bins": [
+        "4039147"
+      ],
+      "roof_height_ft": 28.54,
+      "roof_height_m": 8.7,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 DENMAN STREET",
+      "bbl": "4015650064",
+      "bins": [
+        "4039146"
+      ],
+      "roof_height_ft": 37.2,
+      "roof_height_m": 11.34,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 CASE STREET",
+      "bbl": "4015650018",
+      "bins": [
+        "4039114"
+      ],
+      "roof_height_ft": 30.71,
+      "roof_height_m": 9.36,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-24 CASE STREET",
+      "bbl": "4015650020",
+      "bins": [
+        "4039115"
+      ],
+      "roof_height_ft": 31.83,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 CASE STREET",
+      "bbl": "4015650021",
+      "bins": [
+        "4039116"
+      ],
+      "roof_height_ft": 30.07,
+      "roof_height_m": 9.17,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-27 DENMAN STREET",
+      "bbl": "4015650063",
+      "bins": [
+        "4039145"
+      ],
+      "roof_height_ft": 34.64,
+      "roof_height_m": 10.56,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-28 CASE STREET",
+      "bbl": "4015650022",
+      "bins": [
+        "4039117"
+      ],
+      "roof_height_ft": 29.01,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1957,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-29 DENMAN STREET",
+      "bbl": "4015650062",
+      "bins": [
+        "4039144"
+      ],
+      "roof_height_ft": 33.92,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 CASE STREET",
+      "bbl": "4015650023",
+      "bins": [
+        "4039118"
+      ],
+      "roof_height_ft": 29.7,
+      "roof_height_m": 9.05,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1957,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-31 DENMAN STREET",
+      "bbl": "4015650061",
+      "bins": [
+        "4039143",
+        "4471681"
+      ],
+      "roof_height_ft": 31.59,
+      "roof_height_m": 9.63,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 CASE STREET",
+      "bbl": "4015650025",
+      "bins": [
+        "4039119"
+      ],
+      "roof_height_ft": 29.95,
+      "roof_height_m": 9.13,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-33 DENMAN STREET",
+      "bbl": "4015650059",
+      "bins": [
+        "4039142",
+        "4471680"
+      ],
+      "roof_height_ft": 32.19,
+      "roof_height_m": 9.81,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 CASE STREET",
+      "bbl": "4015650026",
+      "bins": [
+        "4039120"
+      ],
+      "roof_height_ft": 30.87,
+      "roof_height_m": 9.41,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1957,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-37 DENMAN STREET",
+      "bbl": "4015650057",
+      "bins": [
+        "4039141"
+      ],
+      "roof_height_ft": 37.0,
+      "roof_height_m": 11.28,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-38 CASE STREET",
+      "bbl": "4015650027",
+      "bins": [
+        "4039121"
+      ],
+      "roof_height_ft": 37.75,
+      "roof_height_m": 11.51,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1974,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-39 DENMAN STREET",
+      "bbl": "4015650056",
+      "bins": [
+        "4039140"
+      ],
+      "roof_height_ft": 37.58,
+      "roof_height_m": 11.45,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-40 CASE STREET",
+      "bbl": "4015650028",
+      "bins": [
+        "4039122"
+      ],
+      "roof_height_ft": 37.54,
+      "roof_height_m": 11.44,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1974,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "41-41 DENMAN STREET",
+      "bbl": "4015650054",
+      "bins": [
+        "4039139"
+      ],
+      "roof_height_ft": 33.56,
+      "roof_height_m": 10.23,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-42 CASE STREET",
+      "bbl": "4015650030",
+      "bins": [
+        "4039123"
+      ],
+      "roof_height_ft": 28.12,
+      "roof_height_m": 8.57,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-43 DENMAN STREET",
+      "bbl": "4015650053",
+      "bins": [
+        "4039138"
+      ],
+      "roof_height_ft": 33.96,
+      "roof_height_m": 10.35,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-44 CASE STREET",
+      "bbl": "4015650032",
+      "bins": [
+        "4039124"
+      ],
+      "roof_height_ft": 28.32,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-46 CASE STREET",
+      "bbl": "4015650034",
+      "bins": [
+        "4039125"
+      ],
+      "roof_height_ft": 30.5,
+      "roof_height_m": 9.3,
+      "ground_elevation_ft": 61.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-47 DENMAN STREET",
+      "bbl": "4015650051",
+      "bins": [
+        "4039137"
+      ],
+      "roof_height_ft": 33.0,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 2005,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-48 CASE STREET",
+      "bbl": "4015650035",
+      "bins": [
+        "4039126"
+      ],
+      "roof_height_ft": 31.59,
+      "roof_height_m": 9.63,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-49 DENMAN STREET",
+      "bbl": "4015650050",
+      "bins": [
+        "4555616"
+      ],
+      "roof_height_ft": 32.67,
+      "roof_height_m": 9.96,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 2005,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-50 CASE STREET",
+      "bbl": "4015650036",
+      "bins": [
+        "4039127"
+      ],
+      "roof_height_ft": 31.57,
+      "roof_height_m": 9.62,
+      "ground_elevation_ft": 60.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-54 CASE STREET",
+      "bbl": "4015650136",
+      "bins": [
+        "4538688"
+      ],
+      "roof_height_ft": 39.0,
+      "roof_height_m": 11.89,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2010,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-55 DENMAN STREET",
+      "bbl": "4015650049",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-56 CASE STREET",
+      "bbl": "4015650137",
+      "bins": [
+        "4538689"
+      ],
+      "roof_height_ft": 38.0,
+      "roof_height_m": 11.58,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2010,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-57 DENMAN STREET",
+      "bbl": "4015650048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1973,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-58 CASE STREET",
+      "bbl": "4015650138",
+      "bins": [
+        "4538692"
+      ],
+      "roof_height_ft": 38.0,
+      "roof_height_m": 11.58,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2010,
+      "building_class": "C3",
+      "zoning": "R7B",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-59 DENMAN STREET",
+      "bbl": "4015650047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "91-06 WHITNEY AVENUE",
+      "bbl": "4015657501",
+      "bins": [
+        "4540125"
+      ],
+      "roof_height_ft": 74.98,
+      "roof_height_m": 22.85,
+      "ground_elevation_ft": 60.0,
+      "floors": null,
+      "year_built": 2010,
+      "building_class": "R4",
+      "zoning": "R7B",
+      "units_res": 18,
+      "units_total": 26,
+      "historic_district": null
+    },
+    {
+      "address": "93-09 LAMONT AVE",
+      "bbl": "4015657502",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 7.0,
+      "year_built": 2021,
+      "building_class": "R4",
+      "zoning": "R7B",
+      "units_res": 16,
+      "units_total": 25,
+      "historic_district": null
+    },
+    {
+      "address": "93-11 LAMONT AVENUE",
+      "bbl": "4015650042",
+      "bins": [
+        "4538684"
+      ],
+      "roof_height_ft": 45.0,
+      "roof_height_m": 13.72,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.5,
+      "year_built": 2007,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 7,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "93-13 LAMONT AVENUE",
+      "bbl": "4015650140",
+      "bins": [
+        "4538685"
+      ],
+      "roof_height_ft": 44.0,
+      "roof_height_m": 13.41,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.5,
+      "year_built": 2007,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "93-15 LAMONT AVENUE",
+      "bbl": "4015650040",
+      "bins": [
+        "4538686"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 60.0,
+      "floors": 4.5,
+      "year_built": 2007,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 8,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "93-17 LAMONT AVENUE",
+      "bbl": "4015650038",
+      "bins": [
+        "4541628"
+      ],
+      "roof_height_ft": 39.0,
+      "roof_height_m": 11.89,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2010,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-19 LAMONT AVENUE",
+      "bbl": "4015650139",
+      "bins": [
+        "4538693"
+      ],
+      "roof_height_ft": 39.0,
+      "roof_height_m": 11.89,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2010,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "CHILDREN'S BIG APPLE EARLY CHILDHOOD CENTER, INC.",
+      "type": "DAY CARE",
+      "address": "41-26 CASE STREET"
+    },
+    {
+      "name": "CHILDREN'S BIG APPLE",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "41-26 CASE STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 60,
+    "speciesBreakdown": {
+      "honeylocust": 26,
+      "Callery pear": 14,
+      "littleleaf linden": 5,
+      "Unknown": 4,
+      "serviceberry": 4,
+      "eastern redbud": 2,
+      "Norway maple": 2,
+      "cherry": 1,
+      "purple-leaf plum": 1,
+      "green ash": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "41-55 DENMAN STREET: missing NYC Building Footprint roof height",
+    "41-57 DENMAN STREET: missing NYC Building Footprint roof height",
+    "41-59 DENMAN STREET: missing NYC Building Footprint roof height",
+    "93-09 LAMONT AVE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

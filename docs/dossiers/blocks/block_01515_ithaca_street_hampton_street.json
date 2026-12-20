@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.141430+00:00",
+  "queensTaxBlock": 1515,
+  "blockLabel": "Queens Block 1515 (ITHACA STREET, HAMPTON STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "ITHACA STREET",
+    "HAMPTON STREET",
+    "ELMHURST AVENUE",
+    "BRITTON AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744543,
+    "latMax": 40.745626,
+    "lonMin": -73.880433,
+    "lonMax": -73.878644
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 49,
+    "streetTrees": 24,
+    "fireHydrants": 7,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "41-11 ITHACA STREET",
+      "bbl": "4015150063",
+      "bins": [
+        "4037440"
+      ],
+      "roof_height_ft": 23.61,
+      "roof_height_m": 7.2,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-13 ITHACA STREET",
+      "bbl": "4015150062",
+      "bins": [
+        "4037439"
+      ],
+      "roof_height_ft": 25.63,
+      "roof_height_m": 7.81,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-14 HAMPTON STREET",
+      "bbl": "4015150012",
+      "bins": [
+        "4037402"
+      ],
+      "roof_height_ft": 44.85,
+      "roof_height_m": 13.67,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "41-15 ITHACA STREET",
+      "bbl": "4015150061",
+      "bins": [
+        "4037438"
+      ],
+      "roof_height_ft": 24.76,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-17 ITHACA STREET",
+      "bbl": "4015150060",
+      "bins": [
+        "4037437"
+      ],
+      "roof_height_ft": 25.44,
+      "roof_height_m": 7.75,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-18 HAMPTON STREET",
+      "bbl": "4015150016",
+      "bins": [
+        "4037403"
+      ],
+      "roof_height_ft": 44.31,
+      "roof_height_m": 13.51,
+      "ground_elevation_ft": 64.0,
+      "floors": 4.0,
+      "year_built": 1927,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    },
+    {
+      "address": "41-19 ITHACA STREET",
+      "bbl": "4015150059",
+      "bins": [
+        "4037436"
+      ],
+      "roof_height_ft": 24.77,
+      "roof_height_m": 7.55,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-21 ITHACA STREET",
+      "bbl": "4015150058",
+      "bins": [
+        "4037435"
+      ],
+      "roof_height_ft": 25.25,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-22 HAMPTON STREET",
+      "bbl": "4015150017",
+      "bins": [
+        "4037404"
+      ],
+      "roof_height_ft": 33.84,
+      "roof_height_m": 10.31,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-23 ITHACA STREET",
+      "bbl": "4015150057",
+      "bins": [
+        "4037434"
+      ],
+      "roof_height_ft": 26.54,
+      "roof_height_m": 8.09,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-24 HAMPTON STREET",
+      "bbl": "4015150018",
+      "bins": [
+        "4037405"
+      ],
+      "roof_height_ft": 35.86,
+      "roof_height_m": 10.93,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-25 ITHACA STREET",
+      "bbl": "4015150056",
+      "bins": [
+        "4037433"
+      ],
+      "roof_height_ft": 26.4,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-26 HAMPTON STREET",
+      "bbl": "4015150019",
+      "bins": [
+        "4433152"
+      ],
+      "roof_height_ft": 29.72,
+      "roof_height_m": 9.06,
+      "ground_elevation_ft": 62.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-27 ITHACA STREET",
+      "bbl": "4015150055",
+      "bins": [
+        "4037432"
+      ],
+      "roof_height_ft": 26.13,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-29 ITHACA STREET",
+      "bbl": "4015150054",
+      "bins": [
+        "4037431"
+      ],
+      "roof_height_ft": 25.28,
+      "roof_height_m": 7.71,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-30 HAMPTON STREET",
+      "bbl": "4015150021",
+      "bins": [
+        "4037406",
+        "4543981"
+      ],
+      "roof_height_ft": 40.8,
+      "roof_height_m": 12.44,
+      "ground_elevation_ft": 61.0,
+      "floors": 4.0,
+      "year_built": 2001,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "41-31 ITHACA STREET",
+      "bbl": "4015150053",
+      "bins": [
+        "4037430"
+      ],
+      "roof_height_ft": 25.14,
+      "roof_height_m": 7.66,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-32 HAMPTON STREET",
+      "bbl": "4015150121",
+      "bins": [
+        "4037407",
+        "4611871"
+      ],
+      "roof_height_ft": 31.0,
+      "roof_height_m": 9.45,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-33 ITHACA STREET",
+      "bbl": "4015150052",
+      "bins": [
+        "4037429"
+      ],
+      "roof_height_ft": 25.45,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-34 HAMPTON STREET",
+      "bbl": "4015150023",
+      "bins": [
+        "4037408"
+      ],
+      "roof_height_ft": 30.45,
+      "roof_height_m": 9.28,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1925,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-35 ITHACA STREET",
+      "bbl": "4015150051",
+      "bins": [
+        "4037428"
+      ],
+      "roof_height_ft": 25.36,
+      "roof_height_m": 7.73,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-36 HAMPTON STREET",
+      "bbl": "4015150024",
+      "bins": [
+        "4037409",
+        "4471473"
+      ],
+      "roof_height_ft": 28.57,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.75,
+      "year_built": 1915,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-37 ITHACA STREET",
+      "bbl": "4015150050",
+      "bins": [
+        "4037427"
+      ],
+      "roof_height_ft": 26.41,
+      "roof_height_m": 8.05,
+      "ground_elevation_ft": 59.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-38 HAMPTON STREET",
+      "bbl": "4015150025",
+      "bins": [
+        "4037410",
+        "4543983"
+      ],
+      "roof_height_ft": 31.05,
+      "roof_height_m": 9.46,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-39 ITHACA STREET",
+      "bbl": "4015150049",
+      "bins": [
+        "4037426"
+      ],
+      "roof_height_ft": 24.79,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-40 HAMPTON STREET",
+      "bbl": "4015150027",
+      "bins": [
+        "4037411",
+        "4471474"
+      ],
+      "roof_height_ft": 31.37,
+      "roof_height_m": 9.56,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "41-41 ITHACA STREET",
+      "bbl": "4015150047",
+      "bins": [
+        "4037425"
+      ],
+      "roof_height_ft": 23.3,
+      "roof_height_m": 7.1,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-43 ITHACA STREET",
+      "bbl": "4015150046",
+      "bins": [
+        "4037424"
+      ],
+      "roof_height_ft": 24.04,
+      "roof_height_m": 7.33,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-44 HAMPTON STREET",
+      "bbl": "4015150028",
+      "bins": [
+        "4037412",
+        "4612505"
+      ],
+      "roof_height_ft": 31.24,
+      "roof_height_m": 9.52,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-46 HAMPTON STREET",
+      "bbl": "4015150030",
+      "bins": [
+        "4037413",
+        "4471475"
+      ],
+      "roof_height_ft": 32.49,
+      "roof_height_m": 9.9,
+      "ground_elevation_ft": 60.0,
+      "floors": 2.5,
+      "year_built": 1915,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "41-47 ITHACA STREET",
+      "bbl": "4015150045",
+      "bins": [
+        "4037423"
+      ],
+      "roof_height_ft": 34.98,
+      "roof_height_m": 10.66,
+      "ground_elevation_ft": 58.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "41-49 ITHACA STREET",
+      "bbl": "4015150044",
+      "bins": [
+        "4037422"
+      ],
+      "roof_height_ft": 32.06,
+      "roof_height_m": 9.77,
+      "ground_elevation_ft": 56.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-04 BRITTON AVENUE",
+      "bbl": "4015150001",
+      "bins": [
+        "4037394",
+        "4471465"
+      ],
+      "roof_height_ft": 36.37,
+      "roof_height_m": 11.09,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-06 BRITTON AVENUE",
+      "bbl": "4015150002",
+      "bins": [
+        "4037395",
+        "4471466"
+      ],
+      "roof_height_ft": 36.19,
+      "roof_height_m": 11.03,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-08 BRITTON AVENUE",
+      "bbl": "4015150003",
+      "bins": [
+        "4037396",
+        "4471467"
+      ],
+      "roof_height_ft": 36.1,
+      "roof_height_m": 11.0,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-10 BRITTON AVENUE",
+      "bbl": "4015150004",
+      "bins": [
+        "4037397",
+        "4471468"
+      ],
+      "roof_height_ft": 36.1,
+      "roof_height_m": 11.0,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-14 BRITTON AVENUE",
+      "bbl": "4015150006",
+      "bins": [
+        "4037398",
+        "4471469"
+      ],
+      "roof_height_ft": 36.37,
+      "roof_height_m": 11.09,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-16 BRITTON AVENUE",
+      "bbl": "4015150007",
+      "bins": [
+        "4037399",
+        "4471470"
+      ],
+      "roof_height_ft": 36.55,
+      "roof_height_m": 11.14,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-18 BRITTON AVENUE",
+      "bbl": "4015150008",
+      "bins": [
+        "4037400",
+        "4471471"
+      ],
+      "roof_height_ft": 36.1,
+      "roof_height_m": 11.0,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-20 BRITTON AVENUE",
+      "bbl": "4015150010",
+      "bins": [
+        "4037401",
+        "4471472"
+      ],
+      "roof_height_ft": 36.05,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1905,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-01 ELMHURST AVENUE",
+      "bbl": "4015150042",
+      "bins": [
+        "4037421"
+      ],
+      "roof_height_ft": 29.78,
+      "roof_height_m": 9.08,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-03 ELMHURST AVENUE",
+      "bbl": "4015150041",
+      "bins": [
+        "4037420"
+      ],
+      "roof_height_ft": 30.34,
+      "roof_height_m": 9.25,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-05 ELMHURST AVENUE",
+      "bbl": "4015150040",
+      "bins": [
+        "4037419"
+      ],
+      "roof_height_ft": 29.3,
+      "roof_height_m": 8.93,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1985,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-07 ELMHURST AVENUE",
+      "bbl": "4015150039",
+      "bins": [
+        "4037418"
+      ],
+      "roof_height_ft": 29.53,
+      "roof_height_m": 9.0,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-09 ELMHURST AVENUE",
+      "bbl": "4015150037",
+      "bins": [
+        "4037417"
+      ],
+      "roof_height_ft": 29.44,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 54.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-11 ELMHURST AVENUE",
+      "bbl": "4015150036",
+      "bins": [
+        "4037416"
+      ],
+      "roof_height_ft": 28.17,
+      "roof_height_m": 8.59,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-15 ELMHURST AVENUE",
+      "bbl": "4015150035",
+      "bins": [
+        "4037415"
+      ],
+      "roof_height_ft": 28.6,
+      "roof_height_m": 8.72,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "87-17 ELMHURST AVENUE",
+      "bbl": "4015150033",
+      "bins": [
+        "4543984"
+      ],
+      "roof_height_ft": 29.0,
+      "roof_height_m": 8.84,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1989,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "87-19 ELMHURST AVENUE",
+      "bbl": "4015150032",
+      "bins": [
+        "4314477"
+      ],
+      "roof_height_ft": 29.18,
+      "roof_height_m": 8.89,
+      "ground_elevation_ft": 55.0,
+      "floors": 3.0,
+      "year_built": 1989,
+      "building_class": "C3",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 24,
+    "speciesBreakdown": {
+      "honeylocust": 9,
+      "green ash": 6,
+      "Callery pear": 2,
+      "Unknown": 2,
+      "cherry": 1,
+      "Japanese tree lilac": 1,
+      "Japanese maple": 1,
+      "littleleaf linden": 1,
+      "scarlet oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

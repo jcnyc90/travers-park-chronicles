@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.141030+00:00",
+  "queensTaxBlock": 1089,
+  "blockLabel": "Queens Block 1089 (24 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "24 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.766414,
+    "latMax": 40.766469,
+    "lonMin": -73.874634,
+    "lonMax": -73.87411
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 8,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "95-01 24 AVENUE",
+      "bbl": "4010890044",
+      "bins": [
+        "4023755"
+      ],
+      "roof_height_ft": 26.03,
+      "roof_height_m": 7.93,
+      "ground_elevation_ft": 53.0,
+      "floors": 1.5,
+      "year_built": 1925,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-09 24 AVENUE",
+      "bbl": "4010890041",
+      "bins": [
+        "4023754"
+      ],
+      "roof_height_ft": 17.12,
+      "roof_height_m": 5.22,
+      "ground_elevation_ft": 53.0,
+      "floors": 1.0,
+      "year_built": 1925,
+      "building_class": "A2",
+      "zoning": "R3X",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "95-11 24 AVENUE",
+      "bbl": "4010890039",
+      "bins": [
+        "4023753"
+      ],
+      "roof_height_ft": 24.75,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-15 24 AVENUE",
+      "bbl": "4010890038",
+      "bins": [
+        "4023752"
+      ],
+      "roof_height_ft": 24.75,
+      "roof_height_m": 7.54,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-17 24 AVENUE",
+      "bbl": "4010890036",
+      "bins": [
+        "4023751"
+      ],
+      "roof_height_ft": 28.1,
+      "roof_height_m": 8.56,
+      "ground_elevation_ft": 54.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B2",
+      "zoning": "R3X",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 8,
+    "speciesBreakdown": {
+      "'Schubert' chokecherry": 3,
+      "Norway maple": 1,
+      "crab apple": 1,
+      "Amur maple": 1,
+      "silver maple": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

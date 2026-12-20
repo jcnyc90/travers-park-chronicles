@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.974460+00:00",
+  "queensTaxBlock": 1600,
+  "blockLabel": "Queens Block 1600 (43 AVENUE, 94 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "43 AVENUE",
+    "94 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744003,
+    "latMax": 40.744263,
+    "lonMin": -73.871446,
+    "lonMax": -73.870934
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 8,
+    "streetTrees": 3,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 9,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "43-10 94 STREET",
+      "bbl": "4016000053",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1950,
+      "building_class": "G2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "43-24 94 STREET",
+      "bbl": "4016000050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "G2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "93-26 43 AVENUE",
+      "bbl": "4016000042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 2016,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "93-30 43 AVENUE",
+      "bbl": "4016000045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "93-32 43 AVENUE",
+      "bbl": "4016000046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S4",
+      "zoning": "R5",
+      "units_res": 4,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "93-34 43 AVENUE",
+      "bbl": "4016000047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-36 43 AVENUE",
+      "bbl": "4016000048",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "S2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "93-38 43 AVENUE",
+      "bbl": "4016000049",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 3,
+    "speciesBreakdown": {
+      "littleleaf linden": 2,
+      "pin oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "43-10 94 STREET: missing NYC Building Footprint roof height",
+    "43-24 94 STREET: missing NYC Building Footprint roof height",
+    "93-26 43 AVENUE: missing NYC Building Footprint roof height",
+    "93-30 43 AVENUE: missing NYC Building Footprint roof height",
+    "93-32 43 AVENUE: missing NYC Building Footprint roof height",
+    "93-34 43 AVENUE: missing NYC Building Footprint roof height",
+    "93-36 43 AVENUE: missing NYC Building Footprint roof height",
+    "93-38 43 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

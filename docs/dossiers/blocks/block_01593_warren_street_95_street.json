@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.846888+00:00",
+  "queensTaxBlock": 1593,
+  "blockLabel": "Queens Block 1593 (WARREN STREET, 95 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "WARREN STREET",
+    "95 STREET",
+    "40 ROAD",
+    "ROOSEVELT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748407,
+    "latMax": 40.748882,
+    "lonMin": -73.87109,
+    "lonMax": -73.87034
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 18,
+    "streetTrees": 21,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 10,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 8,
+    "licensedBusinesses": 8,
+    "parkingSignRecords": 47
+  },
+  "buildings": [
+    {
+      "address": "40-04 WARREN STREET",
+      "bbl": "4015930010",
+      "bins": [
+        "4430216"
+      ],
+      "roof_height_ft": 23.63,
+      "roof_height_m": 7.2,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1990,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-06 WARREN STREET",
+      "bbl": "4015930110",
+      "bins": [
+        "4435525"
+      ],
+      "roof_height_ft": 24.4,
+      "roof_height_m": 7.44,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1990,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-07 95 STREET",
+      "bbl": "4015937501",
+      "bins": [
+        "4039771"
+      ],
+      "roof_height_ft": 34.11,
+      "roof_height_m": 10.4,
+      "ground_elevation_ft": 64.0,
+      "floors": 3.0,
+      "year_built": 2018,
+      "building_class": "RM",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-08 WARREN STREET",
+      "bbl": "4015930111",
+      "bins": [
+        "4435526"
+      ],
+      "roof_height_ft": 23.33,
+      "roof_height_m": 7.11,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1990,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-09 95 STREET",
+      "bbl": "4015930003",
+      "bins": [
+        "4039770",
+        "4520119"
+      ],
+      "roof_height_ft": 23.72,
+      "roof_height_m": 7.23,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1977,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-10 WARREN STREET",
+      "bbl": "4015930012",
+      "bins": [
+        "4039777"
+      ],
+      "roof_height_ft": 29.32,
+      "roof_height_m": 8.94,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-11 95 STREET",
+      "bbl": "4015930002",
+      "bins": [
+        "4039769",
+        "4533526"
+      ],
+      "roof_height_ft": 24.47,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-12 WARREN STREET",
+      "bbl": "4015930013",
+      "bins": [
+        "4039778"
+      ],
+      "roof_height_ft": 29.67,
+      "roof_height_m": 9.04,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-14 WARREN STREET",
+      "bbl": "4015930014",
+      "bins": [
+        "4039779"
+      ],
+      "roof_height_ft": 30.08,
+      "roof_height_m": 9.17,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-15 95 STREET",
+      "bbl": "4015930001",
+      "bins": [
+        "4039768"
+      ],
+      "roof_height_ft": 28.7,
+      "roof_height_m": 8.75,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 WARREN STREET",
+      "bbl": "4015930015",
+      "bins": [
+        "4039780",
+        "4533527"
+      ],
+      "roof_height_ft": 29.03,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-01 40 ROAD",
+      "bbl": "4015930022",
+      "bins": [
+        "4039784",
+        "4471760"
+      ],
+      "roof_height_ft": 30.7,
+      "roof_height_m": 9.36,
+      "ground_elevation_ft": 61.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-02 ROOSEVELT AVENUE",
+      "bbl": "4015930005",
+      "bins": [
+        "4039772"
+      ],
+      "roof_height_ft": 23.76,
+      "roof_height_m": 7.24,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1987,
+      "building_class": "K2",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "95-05 40 ROAD",
+      "bbl": "4015930020",
+      "bins": [
+        "4039783",
+        "4471759"
+      ],
+      "roof_height_ft": 29.5,
+      "roof_height_m": 8.99,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1910,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-06 ROOSEVELT AVENUE",
+      "bbl": "4015930006",
+      "bins": [
+        "4039773"
+      ],
+      "roof_height_ft": 15.17,
+      "roof_height_m": 4.62,
+      "ground_elevation_ft": 65.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "K1",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "95-09 40 ROAD",
+      "bbl": "4015930018",
+      "bins": [
+        "4039782"
+      ],
+      "roof_height_ft": 29.39,
+      "roof_height_m": 8.96,
+      "ground_elevation_ft": 62.0,
+      "floors": 4.0,
+      "year_built": 2009,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 5,
+      "units_total": 5,
+      "historic_district": null
+    },
+    {
+      "address": "95-11 40 ROAD",
+      "bbl": "4015930017",
+      "bins": [
+        "4039781"
+      ],
+      "roof_height_ft": 26.94,
+      "roof_height_m": 8.21,
+      "ground_elevation_ft": 62.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "95-28 ROOSEVELT AVENUE",
+      "bbl": "4015930008",
+      "bins": [
+        "4039774"
+      ],
+      "roof_height_ft": 24.57,
+      "roof_height_m": 7.49,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 9,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "MARTINIELLO'S",
+      "address": "95-06 ROOSEVELT AVENUE",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "SABOR PERUANO II",
+      "address": "95-13 ROOSEVELT AVENUE",
+      "cuisine": "Peruvian",
+      "grade": null
+    },
+    {
+      "name": "PUEBLA SEAFOOD",
+      "address": "95-27 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "DELICIAS CALENAS",
+      "address": "95-41 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "DON ALEX",
+      "address": "95-44 ROOSEVELT AVENUE",
+      "cuisine": "Peruvian",
+      "grade": null
+    },
+    {
+      "name": "CHIFLEZ",
+      "address": "95-02 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "MEJOR VIDA",
+      "address": "95-45 ROOSEVELT AVENUE",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": null
+    },
+    {
+      "name": "El RINCON GUAYAQUILENO",
+      "address": "40-04 WARREN ST",
+      "cuisine": "Spanish",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "POBLANO RECORDS CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "9510 ROOSEVELT AVE"
+    },
+    {
+      "name": "POBLANO RECORDS CORP.",
+      "category": "Electronics",
+      "address": "9510 ROOSEVELT AVE"
+    },
+    {
+      "name": "NEW YORK FOOD MARKET INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "9530 ROOSEVELT AVE"
+    },
+    {
+      "name": "SPDI NYC, LLC",
+      "category": "Electronics",
+      "address": "9542 ROOSEVELT AVE"
+    },
+    {
+      "name": "IMPRESSIVE INTERNATIONAL CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "9521 ROOSEVELT AVE"
+    },
+    {
+      "name": "NEO MOBILE, INC.",
+      "category": "Secondhand Dealer - General",
+      "address": "9543 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "BELLITA JEWELRY",
+      "category": "Secondhand Dealer - General",
+      "address": "9545 ROOSEVELT AVE"
+    },
+    {
+      "name": "MY FUTURE GOURMET DELI CORP.",
+      "category": "Stoop Line Stand",
+      "address": "9540 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 21,
+    "speciesBreakdown": {
+      "pin oak": 7,
+      "crab apple": 5,
+      "green ash": 4,
+      "honeylocust": 2,
+      "willow oak": 1,
+      "London planetree": 1,
+      "littleleaf linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 12,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 9,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 8,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 7,
+    "TAXI HAIL (SYMBOL) TAXI STAND MONDAY-FRIDAY 8AM-6PM <->": 1,
+    "TAXI HAIL (SYMBOL) TAXI STAND MONDAY-FRIDAY 8AM-6PM -->": 1,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 1
+  },
+  "missingEvidence": []
+}

@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.135620+00:00",
+  "queensTaxBlock": 1221,
+  "blockLabel": "Queens Block 1221 (68 STREET, 69 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "68 STREET",
+    "69 STREET",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747712,
+    "latMax": 40.748272,
+    "lonMin": -73.897488,
+    "lonMax": -73.89689
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 18,
+    "streetTrees": 16,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 40
+  },
+  "buildings": [
+    {
+      "address": "37-05 68 STREET",
+      "bbl": "4012210011",
+      "bins": [
+        "4028053"
+      ],
+      "roof_height_ft": 23.37,
+      "roof_height_m": 7.12,
+      "ground_elevation_ft": 47.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "C0",
+      "zoning": "R5D",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "37-06 69 STREET",
+      "bbl": "4012210015",
+      "bins": [
+        "4028054"
+      ],
+      "roof_height_ft": 67.15,
+      "roof_height_m": 20.47,
+      "ground_elevation_ft": 52.0,
+      "floors": 6.0,
+      "year_built": 1930,
+      "building_class": "D1",
+      "zoning": "R5D",
+      "units_res": 54,
+      "units_total": 54,
+      "historic_district": null
+    },
+    {
+      "address": "37-07 68 STREET",
+      "bbl": "4012210010",
+      "bins": [
+        "4028052"
+      ],
+      "roof_height_ft": 23.47,
+      "roof_height_m": 7.15,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-09 68 STREET",
+      "bbl": "4012210009",
+      "bins": [
+        "4028051"
+      ],
+      "roof_height_ft": 23.17,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-11 68 STREET",
+      "bbl": "4012210008",
+      "bins": [
+        "4028050"
+      ],
+      "roof_height_ft": 23.19,
+      "roof_height_m": 7.07,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-12 69 STREET",
+      "bbl": "4012210022",
+      "bins": [
+        "4028055"
+      ],
+      "roof_height_ft": 30.89,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 53.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-13 68 STREET",
+      "bbl": "4012210007",
+      "bins": [
+        "4028049"
+      ],
+      "roof_height_ft": 23.52,
+      "roof_height_m": 7.17,
+      "ground_elevation_ft": 47.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-14 69 STREET",
+      "bbl": "4012210023",
+      "bins": [
+        "4028056"
+      ],
+      "roof_height_ft": 31.47,
+      "roof_height_m": 9.59,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5D",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-15 68 STREET",
+      "bbl": "4012210006",
+      "bins": [
+        "4028048",
+        "4545288"
+      ],
+      "roof_height_ft": 28.8,
+      "roof_height_m": 8.78,
+      "ground_elevation_ft": 49.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5D",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-16 69 STREET",
+      "bbl": "4012210024",
+      "bins": [
+        "4028057",
+        "4469687"
+      ],
+      "roof_height_ft": 31.34,
+      "roof_height_m": 9.55,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-18 69 STREET",
+      "bbl": "4012210025",
+      "bins": [
+        "4028058",
+        "4469688"
+      ],
+      "roof_height_ft": 31.79,
+      "roof_height_m": 9.69,
+      "ground_elevation_ft": 52.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-19 68 STREET",
+      "bbl": "4012210005",
+      "bins": [
+        "4028047",
+        "4609015"
+      ],
+      "roof_height_ft": 29.61,
+      "roof_height_m": 9.02,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-21 68 STREET",
+      "bbl": "4012210004",
+      "bins": [
+        "4028046",
+        "4545285"
+      ],
+      "roof_height_ft": 29.78,
+      "roof_height_m": 9.08,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-22 69 STREET",
+      "bbl": "4012210026",
+      "bins": [
+        "4028059",
+        "4469689"
+      ],
+      "roof_height_ft": 33.19,
+      "roof_height_m": 10.12,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-23 68 STREET",
+      "bbl": "4012210003",
+      "bins": [
+        "4028045"
+      ],
+      "roof_height_ft": 30.41,
+      "roof_height_m": 9.27,
+      "ground_elevation_ft": 48.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5D",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "37-24 69 STREET",
+      "bbl": "4012210027",
+      "bins": [
+        "4028060",
+        "4469690"
+      ],
+      "roof_height_ft": 35.05,
+      "roof_height_m": 10.68,
+      "ground_elevation_ft": 51.0,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R5D",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "37-25 68 STREET",
+      "bbl": "4012210001",
+      "bins": [
+        "4028044",
+        "4545283"
+      ],
+      "roof_height_ft": 30.28,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 50.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A1",
+      "zoning": "R5D",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "68 STREET",
+      "bbl": "4012210012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R5D",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 16,
+    "speciesBreakdown": {
+      "London planetree": 8,
+      "American elm": 3,
+      "Callery pear": 1,
+      "littleleaf linden": 1,
+      "Norway maple": 1,
+      "cherry": 1,
+      "green ash": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM <-> (SUPERSEDES SP-464C)": 5,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 9:30AM-11AM <-> (SUPERSEDES SP-400C & SP-465C)": 4,
+    "NO STOPPING ANYTIME <-> (SUPERSEDES SP-14A)": 3,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY MONDAY-FRIDAY 9AM-6PM --> (SUPERSEDES SP-510BA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) FRIDAY 8:30AM-10AM --> (SUPERSEDES SP-464CA)": 2,
+    "PAY-BY-CELL LOCATOR NUMBER": 2
+  },
+  "missingEvidence": [
+    "68 STREET: missing NYC Building Footprint roof height",
+    "68 STREET: missing PLUTO year built",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

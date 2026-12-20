@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.003484+00:00",
+  "queensTaxBlock": 1078,
+  "blockLabel": "Queens Block 1078 (83 STREET, 24 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "83 STREET",
+    "24 AVENUE",
+    "23 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.765216,
+    "latMax": 40.766442,
+    "lonMin": -73.886003,
+    "lonMax": -73.885129
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 7,
+    "streetTrees": 3,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 3,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "23-51 83 STREET",
+      "bbl": "4010780054",
+      "bins": [
+        "4620227"
+      ],
+      "roof_height_ft": 22.0,
+      "roof_height_m": 6.71,
+      "ground_elevation_ft": 23.0,
+      "floors": 3.0,
+      "year_built": 2008,
+      "building_class": "H3",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 59,
+      "historic_district": null
+    },
+    {
+      "address": "23-53 83 STREET",
+      "bbl": "4010780052",
+      "bins": [
+        "4023529"
+      ],
+      "roof_height_ft": 24.46,
+      "roof_height_m": 7.46,
+      "ground_elevation_ft": 18.0,
+      "floors": 2.0,
+      "year_built": 1915,
+      "building_class": "B2",
+      "zoning": "M1-1",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-57 83 STREET",
+      "bbl": "4010780050",
+      "bins": [
+        "4535421"
+      ],
+      "roof_height_ft": 26.62,
+      "roof_height_m": 8.11,
+      "ground_elevation_ft": 21.0,
+      "floors": 2.0,
+      "year_built": 2000,
+      "building_class": "F5",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "23-59 83 STREET",
+      "bbl": "4010780049",
+      "bins": [
+        "4543155"
+      ],
+      "roof_height_ft": 12.59,
+      "roof_height_m": 3.84,
+      "ground_elevation_ft": 24.0,
+      "floors": 1.0,
+      "year_built": null,
+      "building_class": "GW",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "83-01 24 AVENUE",
+      "bbl": "4010780044",
+      "bins": [
+        "4023527"
+      ],
+      "roof_height_ft": 30.69,
+      "roof_height_m": 9.35,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "GW",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-15 24 AVENUE",
+      "bbl": "4010780001",
+      "bins": [
+        "4023526"
+      ],
+      "roof_height_ft": 25.27,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "E9",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "83-34 23 AVENUE",
+      "bbl": "4010780062",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1983,
+      "building_class": "G7",
+      "zoning": "M1-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "TRES SABORES TAQUERIA",
+      "address": "83-03 24 AVENUE",
+      "cuisine": "Mexican",
+      "grade": "B"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "LAGUARDIA HOSPITALITY LLC",
+      "category": "Hotel",
+      "address": "2345 83RD ST"
+    },
+    {
+      "name": "FLASHPOINT INVESTIGATIONS, INC.",
+      "category": "Process Serving Agency",
+      "address": "8303 24 AVENUE"
+    },
+    {
+      "name": "ASTORIA HI-TEK WASH & LUBE, INC.",
+      "category": "Car Wash",
+      "address": "8303 24 AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 3,
+    "speciesBreakdown": {
+      "maple": 2,
+      "red maple": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "23-59 83 STREET: missing PLUTO year built",
+    "83-34 23 AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

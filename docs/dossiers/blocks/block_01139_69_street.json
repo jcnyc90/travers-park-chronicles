@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.612679+00:00",
+  "queensTaxBlock": 1139,
+  "blockLabel": "Queens Block 1139 (69 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "69 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.756507,
+    "latMax": 40.757504,
+    "lonMin": -73.898449,
+    "lonMax": -73.898266
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 19,
+    "streetTrees": 7,
+    "fireHydrants": 2,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "31-14 69 STREET",
+      "bbl": "4011390013",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-16 69 STREET",
+      "bbl": "4011390014",
+      "bins": [
+        "4025346"
+      ],
+      "roof_height_ft": 27.97,
+      "roof_height_m": 8.53,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-18 69 STREET",
+      "bbl": "4011390015",
+      "bins": [
+        "4025347"
+      ],
+      "roof_height_ft": 25.52,
+      "roof_height_m": 7.78,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-20 69 STREET",
+      "bbl": "4011390016",
+      "bins": [
+        "4025348"
+      ],
+      "roof_height_ft": 25.58,
+      "roof_height_m": 7.8,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-22 69 STREET",
+      "bbl": "4011390017",
+      "bins": [
+        "4025349"
+      ],
+      "roof_height_ft": 24.9,
+      "roof_height_m": 7.59,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-24 69 STREET",
+      "bbl": "4011390018",
+      "bins": [
+        "4025350"
+      ],
+      "roof_height_ft": 25.09,
+      "roof_height_m": 7.65,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-26 69 STREET",
+      "bbl": "4011390019",
+      "bins": [
+        "4025351"
+      ],
+      "roof_height_ft": 25.58,
+      "roof_height_m": 7.8,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-28 69 STREET",
+      "bbl": "4011390020",
+      "bins": [
+        "4025352"
+      ],
+      "roof_height_ft": 26.1,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-30 69 STREET",
+      "bbl": "4011390021",
+      "bins": [
+        "4025353"
+      ],
+      "roof_height_ft": 26.25,
+      "roof_height_m": 8.0,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-32 69 STREET",
+      "bbl": "4011390023",
+      "bins": [
+        "4025354"
+      ],
+      "roof_height_ft": 27.31,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-34 69 STREET",
+      "bbl": "4011390024",
+      "bins": [
+        "4025355"
+      ],
+      "roof_height_ft": 27.31,
+      "roof_height_m": 8.32,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-36 69 STREET",
+      "bbl": "4011390025",
+      "bins": [
+        "4025356"
+      ],
+      "roof_height_ft": 26.31,
+      "roof_height_m": 8.02,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-38 69 STREET",
+      "bbl": "4011390026",
+      "bins": [
+        "4025357"
+      ],
+      "roof_height_ft": 26.43,
+      "roof_height_m": 8.06,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-40 69 STREET",
+      "bbl": "4011390027",
+      "bins": [
+        "4025358"
+      ],
+      "roof_height_ft": 27.34,
+      "roof_height_m": 8.33,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-42 69 STREET",
+      "bbl": "4011390028",
+      "bins": [
+        "4025359"
+      ],
+      "roof_height_ft": 27.16,
+      "roof_height_m": 8.28,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-44 69 STREET",
+      "bbl": "4011390029",
+      "bins": [
+        "4025360"
+      ],
+      "roof_height_ft": 25.03,
+      "roof_height_m": 7.63,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "31-46 69 STREET",
+      "bbl": "4011390030",
+      "bins": [
+        "4025361"
+      ],
+      "roof_height_ft": 27.01,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-48 69 STREET",
+      "bbl": "4011390031",
+      "bins": [
+        "4025362"
+      ],
+      "roof_height_ft": 26.1,
+      "roof_height_m": 7.96,
+      "ground_elevation_ft": 27.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "31-50 69 STREET",
+      "bbl": "4011390032",
+      "bins": [
+        "4025363"
+      ],
+      "roof_height_ft": 33.55,
+      "roof_height_m": 10.23,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1940,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 7,
+    "speciesBreakdown": {
+      "Callery pear": 2,
+      "black cherry": 1,
+      "green ash": 1,
+      "littleleaf linden": 1,
+      "Sophora": 1,
+      "sweetgum": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "31-14 69 STREET: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

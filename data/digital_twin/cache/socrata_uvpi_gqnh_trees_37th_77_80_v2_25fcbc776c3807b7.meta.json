@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24where=zipcode%3D%2711372%27+AND+latitude+%3E%3D+40.74855+AND+latitude+%3C%3D+40.75015+AND+longitude+%3E%3D+-73.8894+AND+longitude+%3C%3D+-73.88595&%24select=tree_id%2Cspc_common%2Cspc_latin%2Ctree_dbh%2Cstatus%2Chealth%2Ccurb_loc%2Caddress%2Clatitude%2Clongitude&%24limit=300",
+  "retrieved_at_utc": "2026-12-12T05:13:26.682788+00:00",
+  "sha256": "ca4abe6b967a3e3f7bf4e81627b207e3eba5a2ea2f06f75b44c2aa3590acfd02",
+  "status": "retrieved",
+  "observation_date": null
+}

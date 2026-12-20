@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.375602+00:00",
+  "queensTaxBlock": 1254,
+  "blockLabel": "Queens Block 1254 (NORTHERN BOULEVARD, 82ND STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "NORTHERN BOULEVARD",
+    "82ND STREET",
+    "81 STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754028,
+    "latMax": 40.755257,
+    "lonMin": -73.885967,
+    "lonMax": -73.88542
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 32,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 4,
+    "publicAndCulturalFacilities": 5,
+    "restaurantsAndBakeries": 9,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 32
+  },
+  "buildings": [
+    {
+      "address": "33-15 81 STREET",
+      "bbl": "4012540012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1951,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 270,
+      "units_total": 270,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "33-50 82ND STREET",
+      "bbl": "4012540032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1948,
+      "building_class": "M1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-02 NORTHERN BOULEVARD",
+      "bbl": "4012540001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1949,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "81-14 NORTHERN BOULEVARD",
+      "bbl": "4012540006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1949,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 5,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "82ND STREET",
+      "bbl": "4012540030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "JACKSON HEIGHTS EARLY LEARNING CENTER",
+      "type": "DAY CARE",
+      "address": "33-50 82 STREET"
+    },
+    {
+      "name": "THE JACKSON HEIGHTS ART CLUB INC",
+      "type": "CITY COUNCIL AWARDS",
+      "address": "33-50 82 STREET"
+    },
+    {
+      "name": "SUPER KICKERS INC",
+      "type": "CAMP - ALL AGE",
+      "address": "33-50 82 STREET"
+    },
+    {
+      "name": "FARM SPOT CSA FOOD DROP-OFF SITE",
+      "type": "COMPOST",
+      "address": "33-50 82 STREET"
+    },
+    {
+      "name": "JHELC- ST MARKS",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "33-50 82 STREET"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "GIANNI'S PIZZERIA",
+      "address": "81-13 NORTHERN BOULEVARD",
+      "cuisine": "Pizza",
+      "grade": null
+    },
+    {
+      "name": "MY BLACK THAI",
+      "address": "81-16 NORTHERN BOULEVARD",
+      "cuisine": "Thai",
+      "grade": null
+    },
+    {
+      "name": "MOJITOS",
+      "address": "81-01 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "AREPAS BURGER",
+      "address": "81-05 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "CHOLADOS Y MANGOS 2",
+      "address": "81-09 NORTHERN BOULEVARD",
+      "cuisine": "Juice, Smoothies, Fruit Salads",
+      "grade": "A"
+    },
+    {
+      "name": "MAKARA",
+      "address": "81-14 NORTHERN BOULEVARD",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "EMPANADAS MIX",
+      "address": "81-03 NORTHERN BOULEVARD",
+      "cuisine": "Spanish",
+      "grade": "A"
+    },
+    {
+      "name": "PAVELAND",
+      "address": "81-18 NORTHERN BOULEVARD",
+      "cuisine": "Frozen Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "WHITEXICANS",
+      "address": "81-15 NORTHERN BOULEVARD",
+      "cuisine": "Mexican",
+      "grade": "N"
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 32,
+    "speciesBreakdown": {
+      "honeylocust": 11,
+      "Sophora": 7,
+      "London planetree": 5,
+      "Unknown": 2,
+      "ginkgo": 2,
+      "Callery pear": 2,
+      "pin oak": 1,
+      "littleleaf linden": 1,
+      "Amur maackia": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 11:30AM-1PM <-> (SUPERSEDES SP-379C & SP-454C)": 5,
+    "NO PARKING 8AM-6PM EXCEPT SUNDAY <->": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 11:30AM-1PM <-> (SUPERSEDES SP-385C)": 4,
+    "STAR (SYMBOL) AVO FIRE DEPARTMENT --> (SUPERSEDES PS-22EA)": 3,
+    "STAR (SYMBOL) AVO FIRE DEPARTMENT <-> (SUPERSEDES PS-22E)": 3,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 1,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 1
+  },
+  "missingEvidence": [
+    "33-15 81 STREET: missing NYC Building Footprint roof height",
+    "33-50 82ND STREET: missing NYC Building Footprint roof height",
+    "81-02 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "81-14 NORTHERN BOULEVARD: missing NYC Building Footprint roof height",
+    "82ND STREET: missing NYC Building Footprint roof height",
+    "82ND STREET: missing PLUTO year built"
+  ]
+}

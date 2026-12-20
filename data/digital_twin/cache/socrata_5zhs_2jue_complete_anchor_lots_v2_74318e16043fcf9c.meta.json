@@ -1,0 +1,7 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24where=mappluto_bbl+in+%28%274012880001%27%2C%274012890001%27%2C%274012900001%27%29&%24limit=5000",
+  "retrieved_at_utc": "2026-12-12T05:13:14.052778+00:00",
+  "sha256": "9711a125a4cbe542c1321a9f28958c4ce5748c913c810f62f2ac7e36e1955a72",
+  "status": "retrieved",
+  "observation_date": null
+}

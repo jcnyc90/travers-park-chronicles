@@ -1,0 +1,848 @@
+{
+  "schema_version": 2,
+  "corridor": "37th Avenue, 77th\u201380th Street",
+  "building_base_elevations": [
+    {
+      "id": "4029668_616186",
+      "bin": "4029668",
+      "ground_elevation_ft": 67.0,
+      "evidence": {
+        "value": 67.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:25:52.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029671_157542",
+      "bin": "4029671",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:20:24.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029652_588644",
+      "bin": "4029652",
+      "ground_elevation_ft": 70.0,
+      "evidence": {
+        "value": 70.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:14:44.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029657_343701",
+      "bin": "4029657",
+      "ground_elevation_ft": 69.0,
+      "evidence": {
+        "value": 69.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:22:04.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029587_585337",
+      "bin": "4029587",
+      "ground_elevation_ft": 72.0,
+      "evidence": {
+        "value": 72.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:02:56.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029677_300037",
+      "bin": "4029677",
+      "ground_elevation_ft": 65.0,
+      "evidence": {
+        "value": 65.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:19:07.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029964_756572",
+      "bin": "4029964",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:20:49.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029578_537171",
+      "bin": "4029578",
+      "ground_elevation_ft": 65.0,
+      "evidence": {
+        "value": 65.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T17:50:23.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029591_319425",
+      "bin": "4029591",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:16:14.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029922_750031",
+      "bin": "4029922",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:17:35.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4545703_528514",
+      "bin": "4545703",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2013-05-20T00:00:00.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029961_511491",
+      "bin": "4029961",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:26:19.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029864_1061536",
+      "bin": "4029864",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:00:36.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029588_73276",
+      "bin": "4029588",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:16:34.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029653_32780",
+      "bin": "4029653",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:26:14.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029577_487167",
+      "bin": "4029577",
+      "ground_elevation_ft": 67.0,
+      "evidence": {
+        "value": 67.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:21:42.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029915_171184",
+      "bin": "4029915",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:19:25.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029918_644643",
+      "bin": "4029918",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:17:46.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029967_499890",
+      "bin": "4029967",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:21:37.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029867_923352",
+      "bin": "4029867",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T19:33:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029921_169854",
+      "bin": "4029921",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:18:04.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029963_845290",
+      "bin": "4029963",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:17:44.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029654_797772",
+      "bin": "4029654",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:19:01.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029576_312352",
+      "bin": "4029576",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:16:43.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029589_114185",
+      "bin": "4029589",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T17:58:45.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029656_705319",
+      "bin": "4029656",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:15:48.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029892_148496",
+      "bin": "4029892",
+      "ground_elevation_ft": 65.0,
+      "evidence": {
+        "value": 65.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2012-01-01T00:00:00.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029920_338867",
+      "bin": "4029920",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:17:18.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029917_432529",
+      "bin": "4029917",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:23:24.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029863_478354",
+      "bin": "4029863",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:03:17.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029966_429815",
+      "bin": "4029966",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:26:17.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029962_483377",
+      "bin": "4029962",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:23:54.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029919_674959",
+      "bin": "4029919",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:23:31.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029916_270802",
+      "bin": "4029916",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:17:18.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029960_112166",
+      "bin": "4029960",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:14:35.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029924_95896",
+      "bin": "4029924",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:15:13.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029923_639956",
+      "bin": "4029923",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:18:33.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029868_923372",
+      "bin": "4029868",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:32:32.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029575_90406",
+      "bin": "4029575",
+      "ground_elevation_ft": 68.0,
+      "evidence": {
+        "value": 68.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:21:33.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029965_361099",
+      "bin": "4029965",
+      "ground_elevation_ft": 61.0,
+      "evidence": {
+        "value": 61.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:24:18.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029655_805633",
+      "bin": "4029655",
+      "ground_elevation_ft": 65.0,
+      "evidence": {
+        "value": 65.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:54:37.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029866_1304948",
+      "bin": "4029866",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2025-12-15T18:32:07.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029865_1304949",
+      "bin": "4029865",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2025-12-15T18:32:31.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029590_339152",
+      "bin": "4029590",
+      "ground_elevation_ft": 72.0,
+      "evidence": {
+        "value": 72.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:25:21.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4431331_395009",
+      "bin": "4431331",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029676_266388",
+      "bin": "4029676",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029669_691748",
+      "bin": "4029669",
+      "ground_elevation_ft": 66.0,
+      "evidence": {
+        "value": 66.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:22:07.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029986_724641",
+      "bin": "4029986",
+      "ground_elevation_ft": 60.0,
+      "evidence": {
+        "value": 60.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T17:55:30.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029984_703438",
+      "bin": "4029984",
+      "ground_elevation_ft": 60.0,
+      "evidence": {
+        "value": 60.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T17:36:12.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4030008_833880",
+      "bin": "4030008",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2020-01-28T17:24:50.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4431332_330348",
+      "bin": "4431332",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4449490_121711",
+      "bin": "4449490",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:57:20.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4449493_211978",
+      "bin": "4449493",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029985_832683",
+      "bin": "4029985",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029670_820790",
+      "bin": "4029670",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2017-08-22T18:43:56.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4029968_77085",
+      "bin": "4029968",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4449496_498968",
+      "bin": "4449496",
+      "ground_elevation_ft": 63.0,
+      "evidence": {
+        "value": 63.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4431333_550262",
+      "bin": "4431333",
+      "ground_elevation_ft": 64.0,
+      "evidence": {
+        "value": 64.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    },
+    {
+      "id": "4431334_506834",
+      "bin": "4431334",
+      "ground_elevation_ft": 62.0,
+      "evidence": {
+        "value": 62.0,
+        "source": "https://data.cityofnewyork.us/resource/5zhs-2jue.json",
+        "date": "2022-05-26T17:18:59.000Z",
+        "confidence": "source_reported",
+        "units": "ft",
+        "date_kind": "record_last_edited; measurement_date_unknown",
+        "source_field": "ground_elevation"
+      }
+    }
+  ],
+  "known_count": 59,
+  "unknown_count": 0,
+  "range_ft": [
+    60.0,
+    72.0
+  ],
+  "street_grade": {
+    "value": null,
+    "source": null,
+    "date": null,
+    "confidence": "unknown",
+    "note": "Footprint ground_elevation is the lowest building ground level, not sidewalk samples. Do not infer flatness, curb heights or camera ground bands from this range."
+  },
+  "vertical_datum": "Modern NYC sources generally NAVD88; record-specific method/date must be reconciled before combining with surveyed or USGS values.",
+  "legacy_epqs": "Previous named query points were not validated entrances/centroids. Retained only in scope1_legacy; not reused as named-place measurements.",
+  "geology_and_lore_status": "Legacy unsourced interpretation retired from active geometry; separate research needed."
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": ".agents/skills/create-game-assets/assets/art-direction-brief.md",
+  "assets": [
+    {
+      "id": "jusselia-v1-portrait",
+      "role": "hero dialogue portrait (Option A V1: Lavender Nuptse + Beats Solo 4)",
+      "path": "game/assets/portraits/jusselia_v1_portrait.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "64x64",
+        "alpha": true,
+        "anchor": "center",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "authored",
+        "url_or_tool": "Travers Park Chronicles (npc) pixel pipeline (master_palette.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "AGENTS.md DJ-003 / DJ-032 Option A V1"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jusselia-v3-portrait",
+      "role": "hero dialogue portrait (V3: Chili Red sunflower dress + Sheer Lavender glasses)",
+      "path": "game/assets/portraits/jusselia_v3_portrait.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "64x64",
+        "alpha": true,
+        "anchor": "center",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "authored",
+        "url_or_tool": "Travers Park Chronicles (npc) pixel pipeline (master_palette.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "AGENTS.md DJ-003 / DJ-032 V3"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jusselia-walk-atlas",
+      "role": "hero 4-direction Mother 3 walk sprite sheet (5x4 grid, 36x54 cells at 2x scale)",
+      "path": "game/assets/slice1_path2/walk_atlas.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "180x216",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 20,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "authored",
+        "url_or_tool": "Travers Park Chronicles (npc) Mother 3 sprite pipeline (world_metrics.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "proofs/slice1/native_walk_test_mother3"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "slice1-street-block",
+      "role": "exterior 37th Ave 3-screen Track A oblique block plate (77-02 to 79-28)",
+      "path": "game/assets/slice1_path2/street_block_3840x720.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "3840x720",
+        "alpha": false,
+        "anchor": "top-left",
+        "frames": 1,
+        "filtering": "linear"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "generated-or-authored",
+        "url_or_tool": "Travers Park Chronicles (npc) Track A plate pipeline (eb_materials.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "proofs/slice1/mother3_oblique_style_slice/street_source.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "post-office-lobby",
+      "role": "interior 78-02 US Post Office lobby plate",
+      "path": "game/assets/slice1_path2/post_office_lobby_1280x720.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "1280x720",
+        "alpha": false,
+        "anchor": "top-left",
+        "frames": 1,
+        "filtering": "linear"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "generated-or-authored",
+        "url_or_tool": "Travers Park Chronicles (npc) Track A interior pipeline (master_palette.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "DG-01 curated photos + I1-C floor plan"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "post-office-78-02-main",
+      "role": "hero civic landmark facade cutout (78-02 37th Ave US Post Office)",
+      "path": "game/assets/buildings/post_office_78_02_main.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "384x118",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "generated-or-authored",
+        "url_or_tool": "Travers Park Chronicles (npc) building sprite pipeline (eb_materials.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "DG-01 dated street photos (78-02)"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "ps69-77-02",
+      "role": "public building facade cutout (77-02 P.S. 69Q)",
+      "path": "game/assets/buildings/ps69_77_02.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "192x112",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "generated-or-authored",
+        "url_or_tool": "Travers Park Chronicles (npc) building sprite pipeline (eb_materials.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "DG-01 dated street photos (77-02)"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "robert-morris-79-06",
+      "role": "neighboring residential facade cutout (79-02 to 79-28 Robert Morris Apartments)",
+      "path": "game/assets/buildings/robert_morris_79_06.png",
+      "status": "authored",
+      "technical": {
+        "dimensions": "240x118",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "nearest"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "generated-or-authored",
+        "url_or_tool": "Travers Park Chronicles (npc) building sprite pipeline (eb_materials.json)",
+        "creator": "Travers Park Chronicles (npc)",
+        "created_at": "2026-12-06",
+        "license": "project-owned",
+        "attribution": "",
+        "prompt_or_source_record": "DG-01 dated street photos (79-06)"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": true,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    }
+  ]
+}

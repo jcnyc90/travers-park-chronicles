@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:22.026463+00:00",
+  "queensTaxBlock": 1508,
+  "blockLabel": "Queens Block 1508 (KETCHAM STREET, PETTIT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "KETCHAM STREET",
+    "PETTIT AVENUE",
+    "LAYTON STREET",
+    "BRITTON AVENUE",
+    "BAXTER AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.744001,
+    "latMax": 40.744908,
+    "lonMin": -73.884285,
+    "lonMax": -73.881976
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 24,
+    "streetTrees": 26,
+    "fireHydrants": 8,
+    "sewerCatchBasins": 15,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "42-15 LAYTON STREET",
+      "bbl": "4015080027",
+      "bins": [
+        "4037278"
+      ],
+      "roof_height_ft": 67.39,
+      "roof_height_m": 20.54,
+      "ground_elevation_ft": 64.0,
+      "floors": 6.0,
+      "year_built": 1931,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 53,
+      "units_total": 53,
+      "historic_district": null
+    },
+    {
+      "address": "42-22 KETCHAM STREET",
+      "bbl": "4015080011",
+      "bins": [
+        "4037276"
+      ],
+      "roof_height_ft": 67.29,
+      "roof_height_m": 20.51,
+      "ground_elevation_ft": 63.0,
+      "floors": 6.0,
+      "year_built": 1926,
+      "building_class": "D4",
+      "zoning": "R7B",
+      "units_res": 127,
+      "units_total": 127,
+      "historic_district": null
+    },
+    {
+      "address": "42-25 LAYTON STREET",
+      "bbl": "4015080022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1930,
+      "building_class": "D1",
+      "zoning": "R7B",
+      "units_res": 65,
+      "units_total": 65,
+      "historic_district": null
+    },
+    {
+      "address": "42-51 LAYTON STREET",
+      "bbl": "4015080079",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-52 KETCHAM STREET",
+      "bbl": "4015080053",
+      "bins": [
+        "4037287"
+      ],
+      "roof_height_ft": 31.81,
+      "roof_height_m": 9.7,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-53 LAYTON STREET",
+      "bbl": "4015080078",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "42-54 KETCHAM STREET",
+      "bbl": "4015080054",
+      "bins": [
+        "4037288"
+      ],
+      "roof_height_ft": 29.63,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B2",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "42-56 KETCHAM STREET",
+      "bbl": "4015080055",
+      "bins": [
+        "4037289"
+      ],
+      "roof_height_ft": 29.63,
+      "roof_height_m": 9.03,
+      "ground_elevation_ft": 75.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-60 KETCHAM STREET",
+      "bbl": "4015080056",
+      "bins": [
+        "4037290"
+      ],
+      "roof_height_ft": 30.91,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 73.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "42-64 KETCHAM STREET",
+      "bbl": "4015080057",
+      "bins": [
+        "4037291"
+      ],
+      "roof_height_ft": 36.02,
+      "roof_height_m": 10.98,
+      "ground_elevation_ft": 72.0,
+      "floors": 3.0,
+      "year_built": 1961,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "42-66 KETCHAM STREET",
+      "bbl": "4015080059",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1961,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "42-68 KETCHAM STREET",
+      "bbl": "4015080060",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1961,
+      "building_class": "C1",
+      "zoning": "R5",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "80-26 BAXTER AVENUE",
+      "bbl": "4015080001",
+      "bins": [
+        "4037274"
+      ],
+      "roof_height_ft": 65.89,
+      "roof_height_m": 20.08,
+      "ground_elevation_ft": 65.0,
+      "floors": 6.0,
+      "year_built": 1929,
+      "building_class": "D7",
+      "zoning": "R7B",
+      "units_res": 48,
+      "units_total": 52,
+      "historic_district": null
+    },
+    {
+      "address": "80-50 BAXTER AVENUE",
+      "bbl": "4015080006",
+      "bins": [
+        "4037275"
+      ],
+      "roof_height_ft": 67.74,
+      "roof_height_m": 20.65,
+      "ground_elevation_ft": 63.0,
+      "floors": 6.0,
+      "year_built": 1955,
+      "building_class": "D7",
+      "zoning": "R7B",
+      "units_res": 65,
+      "units_total": 68,
+      "historic_district": null
+    },
+    {
+      "address": "82-02 PETTIT AVENUE",
+      "bbl": "4015080041",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-04 PETTIT AVENUE",
+      "bbl": "4015080043",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "82-08 PETTIT AVENUE",
+      "bbl": "4015080044",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-10 PETTIT AVENUE",
+      "bbl": "4015080046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-12 PETTIT AVENUE",
+      "bbl": "4015080047",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-16 PETTIT AVENUE",
+      "bbl": "4015080049",
+      "bins": [
+        "4471434"
+      ],
+      "roof_height_ft": 7.31,
+      "roof_height_m": 2.23,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "82-18 PETTIT AVENUE",
+      "bbl": "4015080050",
+      "bins": [
+        "4471435"
+      ],
+      "roof_height_ft": 7.4,
+      "roof_height_m": 2.26,
+      "ground_elevation_ft": 69.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "82-20 PETTIT AVENUE",
+      "bbl": "4015080052",
+      "bins": [
+        "4037286",
+        "4520039"
+      ],
+      "roof_height_ft": 24.62,
+      "roof_height_m": 7.5,
+      "ground_elevation_ft": 71.0,
+      "floors": 2.0,
+      "year_built": 1925,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-17 BRITTON AVENUE",
+      "bbl": "4015080062",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "83-19 BRITTON AVENUE",
+      "bbl": "4015080061",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "LILL'S PLACE",
+      "category": "Tobacco Retail Dealer",
+      "address": "8040 BAXTER AVE"
+    },
+    {
+      "name": "METRO BUILDING COMPLIANCE INC.",
+      "category": "Home Improvement Contractor",
+      "address": "4243 KETCHAM ST"
+    }
+  ],
+  "streetTrees": {
+    "total": 26,
+    "speciesBreakdown": {
+      "ginkgo": 7,
+      "Callery pear": 5,
+      "littleleaf linden": 2,
+      "Unknown": 2,
+      "Sophora": 2,
+      "Norway maple": 2,
+      "cherry": 1,
+      "Japanese tree lilac": 1,
+      "mimosa": 1,
+      "London planetree": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "42-25 LAYTON STREET: missing NYC Building Footprint roof height",
+    "42-51 LAYTON STREET: missing NYC Building Footprint roof height",
+    "42-53 LAYTON STREET: missing NYC Building Footprint roof height",
+    "42-66 KETCHAM STREET: missing NYC Building Footprint roof height",
+    "42-68 KETCHAM STREET: missing NYC Building Footprint roof height",
+    "82-02 PETTIT AVENUE: missing NYC Building Footprint roof height",
+    "82-04 PETTIT AVENUE: missing NYC Building Footprint roof height",
+    "82-08 PETTIT AVENUE: missing NYC Building Footprint roof height",
+    "82-10 PETTIT AVENUE: missing NYC Building Footprint roof height",
+    "82-12 PETTIT AVENUE: missing NYC Building Footprint roof height",
+    "83-17 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "83-19 BRITTON AVENUE: missing NYC Building Footprint roof height",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

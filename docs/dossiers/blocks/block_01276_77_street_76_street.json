@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.729541+00:00",
+  "queensTaxBlock": 1276,
+  "blockLabel": "Queens Block 1276 (77 STREET, 76 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "77 STREET",
+    "76 STREET",
+    "35 AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.749442,
+    "latMax": 40.751026,
+    "lonMin": -73.889905,
+    "lonMax": -73.889333
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 16,
+    "streetTrees": 38,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 3,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 115
+  },
+  "buildings": [
+    {
+      "address": "35-13 76 STREET",
+      "bbl": "4012760071",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-14 77 STREET",
+      "bbl": "4012760012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-19 76 STREET",
+      "bbl": "4012760067",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-20 77 STREET",
+      "bbl": "4012760015",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-27 76 STREET",
+      "bbl": "4012760064",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-28 77 STREET",
+      "bbl": "4012760019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-33 76 STREET",
+      "bbl": "4012760060",
+      "bins": [
+        "4029582"
+      ],
+      "roof_height_ft": 59.33,
+      "roof_height_m": 18.08,
+      "ground_elevation_ft": 66.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-34 77 STREET",
+      "bbl": "4012760022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-41 76 STREET",
+      "bbl": "4012760057",
+      "bins": [
+        "4029581"
+      ],
+      "roof_height_ft": 58.82,
+      "roof_height_m": 17.93,
+      "ground_elevation_ft": 66.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-42 77 STREET",
+      "bbl": "4012760026",
+      "bins": [
+        "4029575"
+      ],
+      "roof_height_ft": 59.33,
+      "roof_height_m": 18.08,
+      "ground_elevation_ft": 68.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-49 76 STREET",
+      "bbl": "4012760053",
+      "bins": [
+        "4029580"
+      ],
+      "roof_height_ft": 58.99,
+      "roof_height_m": 17.98,
+      "ground_elevation_ft": 65.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-50 77 STREET",
+      "bbl": "4012760029",
+      "bins": [
+        "4029576"
+      ],
+      "roof_height_ft": 57.83,
+      "roof_height_m": 17.63,
+      "ground_elevation_ft": 68.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-55 76 STREET",
+      "bbl": "4012760050",
+      "bins": [
+        "4029579"
+      ],
+      "roof_height_ft": 58.72,
+      "roof_height_m": 17.9,
+      "ground_elevation_ft": 64.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 11,
+      "units_total": 11,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "35-56 77 STREET",
+      "bbl": "4012760033",
+      "bins": [
+        "4029577"
+      ],
+      "roof_height_ft": 56.17,
+      "roof_height_m": 17.12,
+      "ground_elevation_ft": 67.0,
+      "floors": 5.0,
+      "year_built": 1922,
+      "building_class": "C6",
+      "zoning": "R7-1",
+      "units_res": 10,
+      "units_total": 10,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "76-01 37 AVENUE",
+      "bbl": "4012760037",
+      "bins": [
+        "4029578"
+      ],
+      "roof_height_ft": 28.08,
+      "roof_height_m": 8.56,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1949,
+      "building_class": "K2",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "76-12 35 AVENUE",
+      "bbl": "4012760001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 6.0,
+      "year_built": 1940,
+      "building_class": "D4",
+      "zoning": "R7-1",
+      "units_res": 82,
+      "units_total": 82,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "QUEENS LESBIAN AND GAY COMMUNITY CENTER INC.",
+      "type": "MULTI-DISCIPL, PERF & NON-PERF",
+      "address": "76-11 37 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "ESPRESSO 77",
+      "address": "35-57 77 STREET",
+      "cuisine": "American",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "ENJOY CONVENIENCE STORE INC",
+      "category": "Tobacco Retail Dealer",
+      "address": "7615 37TH AVE"
+    },
+    {
+      "name": "ENJOY CONVENIENCE STORE INC",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7615 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 38,
+    "speciesBreakdown": {
+      "littleleaf linden": 4,
+      "Japanese zelkova": 4,
+      "pin oak": 4,
+      "black oak": 4,
+      "Norway maple": 3,
+      "Callery pear": 3,
+      "honeylocust": 3,
+      "Sophora": 2,
+      "silver linden": 2,
+      "London planetree": 2
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 8:30AM-10AM <-> (SUPERSEDES SP-381C)": 16,
+    "PAY-BY-CELL LOCATOR NUMBER": 14,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-10AM <-> (SUPERSEDES SP-375C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 8,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5,
+    "METERS ARE NOT IN EFFECT ABOVE TIMES (TO BE USED ONLY FOR CONFLICTING STREET CLEANING AND METERED PARKING REGULATIONS) (SUPERSEDES SW-473)": 4,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-182RBA)": 4,
+    "30 MMP COMMERCIAL VEHICLES ONLY 9AM-10PM EXCEPT SUNDAY <->": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 3
+  },
+  "missingEvidence": [
+    "35-13 76 STREET: missing NYC Building Footprint roof height",
+    "35-14 77 STREET: missing NYC Building Footprint roof height",
+    "35-19 76 STREET: missing NYC Building Footprint roof height",
+    "35-20 77 STREET: missing NYC Building Footprint roof height",
+    "35-27 76 STREET: missing NYC Building Footprint roof height",
+    "35-28 77 STREET: missing NYC Building Footprint roof height",
+    "35-34 77 STREET: missing NYC Building Footprint roof height",
+    "76-12 35 AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

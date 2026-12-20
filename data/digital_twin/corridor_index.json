@@ -1,0 +1,603 @@
+{
+  "schema_version": 2,
+  "corridor": "37th Avenue, 77th\u201380th Street",
+  "bounding_box_wgs84": {
+    "south": 40.74855,
+    "north": 40.75015,
+    "west": -73.8894,
+    "east": -73.88595
+  },
+  "coordinate_frame": {
+    "units": "meters",
+    "horizontal_crs": "WGS84 local tangent plane, rotated",
+    "origin_wgs84": [
+      40.7492642,
+      -73.8890297
+    ],
+    "origin_osm_node": 42816022,
+    "heading_end_wgs84": [
+      40.749562,
+      -73.8861768
+    ],
+    "heading_end_osm_node": 42816032,
+    "avenue_east_en": [
+      0.9907111996138467,
+      0.13598278920397516
+    ],
+    "cross_south_en": [
+      0.13598278920397516,
+      -0.9907111996138467
+    ],
+    "axis_source": "https://www.openstreetmap.org/way/670330452",
+    "axis_source_date": "2026-12-11 retrieval; survey date unknown",
+    "camera_transform": null,
+    "actor_physical_height_m": null,
+    "limitations": "Tangent approximation at this corridor; map data are not a surveyed curb or doorway. No ground-grade flattening, screen partitions or prop nudges."
+  },
+  "building_count": 59,
+  "anchor_lot_coverage": {
+    "4029892": {
+      "name": "P.S. 69Q Jackson Heights",
+      "bbl": "4012880001",
+      "lot_member_ids": [
+        "4545703_528514",
+        "4029892_148496"
+      ],
+      "complete_source_lot_query": true,
+      "architectural_completeness": "unverified; footprints do not resolve facade bays, additions by construction phase, or every entrance"
+    },
+    "4029915": {
+      "name": "United States Post Office \u2014 Jackson Heights Station",
+      "bbl": "4012890001",
+      "lot_member_ids": [
+        "4029915_171184"
+      ],
+      "complete_source_lot_query": true,
+      "architectural_completeness": "unverified; footprints do not resolve facade bays, additions by construction phase, or every entrance"
+    },
+    "4029968": {
+      "name": "Robert Morris Apartments",
+      "bbl": "4012900001",
+      "lot_member_ids": [
+        "4449493_211978",
+        "4029968_77085"
+      ],
+      "complete_source_lot_query": true,
+      "architectural_completeness": "unverified; footprints do not resolve facade bays, additions by construction phase, or every entrance"
+    }
+  },
+  "reference_date": null,
+  "buildings": [
+    {
+      "id": "4029668_616186",
+      "display_name": "35-48 80 STREET",
+      "address": "35-48 80 STREET",
+      "bin": "4029668",
+      "bbl": "4012790027",
+      "dossier_file": "buildings/4029668_616186.json",
+      "art_brief_file": "buildings/4029668_616186_art_brief.md"
+    },
+    {
+      "id": "4029671_157542",
+      "display_name": "Hampshire House",
+      "address": "35-45 79 STREET",
+      "bin": "4029671",
+      "bbl": "4012790046",
+      "dossier_file": "buildings/4029671_157542.json",
+      "art_brief_file": "buildings/4029671_157542_art_brief.md"
+    },
+    {
+      "id": "4029652_588644",
+      "display_name": "35-46 79 STREET",
+      "address": "35-46 79 STREET",
+      "bin": "4029652",
+      "bbl": "4012780027",
+      "dossier_file": "buildings/4029652_588644.json",
+      "art_brief_file": "buildings/4029652_588644_art_brief.md"
+    },
+    {
+      "id": "4029657_343701",
+      "display_name": "35-45 78 STREET",
+      "address": "35-45 78 STREET",
+      "bin": "4029657",
+      "bbl": "4012780054",
+      "dossier_file": "buildings/4029657_343701.json",
+      "art_brief_file": "buildings/4029657_343701_art_brief.md"
+    },
+    {
+      "id": "4029587_585337",
+      "display_name": "35-24 78 STREET",
+      "address": "35-24 78 STREET",
+      "bin": "4029587",
+      "bbl": "4012770012",
+      "dossier_file": "buildings/4029587_585337.json",
+      "art_brief_file": "buildings/4029587_585337_art_brief.md"
+    },
+    {
+      "id": "4029677_300037",
+      "display_name": "35-55 80 STREET",
+      "address": "35-55 80 STREET",
+      "bin": "4029677",
+      "bbl": "4012800048",
+      "dossier_file": "buildings/4029677_300037.json",
+      "art_brief_file": "buildings/4029677_300037_art_brief.md"
+    },
+    {
+      "id": "4029964_756572",
+      "display_name": "37-19 78 STREET",
+      "address": "37-19 78 STREET",
+      "bin": "4029964",
+      "bbl": "4012890068",
+      "dossier_file": "buildings/4029964_756572.json",
+      "art_brief_file": "buildings/4029964_756572_art_brief.md"
+    },
+    {
+      "id": "4029578_537171",
+      "display_name": "76-01 37 AVENUE",
+      "address": "76-01 37 AVENUE",
+      "bin": "4029578",
+      "bbl": "4012760037",
+      "dossier_file": "buildings/4029578_537171.json",
+      "art_brief_file": "buildings/4029578_537171_art_brief.md"
+    },
+    {
+      "id": "4029591_319425",
+      "display_name": "Jackson Condominium",
+      "address": "35-50 78 STREET",
+      "bin": "4029591",
+      "bbl": "4012777501",
+      "dossier_file": "buildings/4029591_319425.json",
+      "art_brief_file": "buildings/4029591_319425_art_brief.md"
+    },
+    {
+      "id": "4029922_750031",
+      "display_name": "37-26 79 STREET",
+      "address": "37-26 79 STREET",
+      "bin": "4029922",
+      "bbl": "4012890019",
+      "dossier_file": "buildings/4029922_750031.json",
+      "art_brief_file": "buildings/4029922_750031_art_brief.md"
+    },
+    {
+      "id": "4545703_528514",
+      "display_name": "77-02 37 AVENUE",
+      "address": "77-02 37 AVENUE",
+      "bin": "4545703",
+      "bbl": "4012880001",
+      "dossier_file": "buildings/4545703_528514.json",
+      "art_brief_file": "buildings/4545703_528514_art_brief.md"
+    },
+    {
+      "id": "4029961_511491",
+      "display_name": "37-25 78 STREET",
+      "address": "37-25 78 STREET",
+      "bin": "4029961",
+      "bbl": "4012890065",
+      "dossier_file": "buildings/4029961_511491.json",
+      "art_brief_file": "buildings/4029961_511491_art_brief.md"
+    },
+    {
+      "id": "4029864_1061536",
+      "display_name": "Jewish Center of Jackson Heights",
+      "address": "37-06 77 STREET",
+      "bin": "4029864",
+      "bbl": "4012870010",
+      "dossier_file": "buildings/4029864_1061536.json",
+      "art_brief_file": "buildings/4029864_1061536_art_brief.md"
+    },
+    {
+      "id": "4029588_73276",
+      "display_name": "77-01 37 AVENUE",
+      "address": "77-01 37 AVENUE",
+      "bin": "4029588",
+      "bbl": "4012770036",
+      "dossier_file": "buildings/4029588_73276.json",
+      "art_brief_file": "buildings/4029588_73276_art_brief.md"
+    },
+    {
+      "id": "4029653_32780",
+      "display_name": "35-56 79 STREET",
+      "address": "35-56 79 STREET",
+      "bin": "4029653",
+      "bbl": "4012780032",
+      "dossier_file": "buildings/4029653_32780.json",
+      "art_brief_file": "buildings/4029653_32780_art_brief.md"
+    },
+    {
+      "id": "4029577_487167",
+      "display_name": "35-56 77 STREET",
+      "address": "35-56 77 STREET",
+      "bin": "4029577",
+      "bbl": "4012760033",
+      "dossier_file": "buildings/4029577_487167.json",
+      "art_brief_file": "buildings/4029577_487167_art_brief.md"
+    },
+    {
+      "id": "4029915_171184",
+      "display_name": "United States Post Office \u2014 Jackson Heights Station",
+      "address": "78-02 37 AVENUE",
+      "bin": "4029915",
+      "bbl": "4012890001",
+      "dossier_file": "buildings/4029915_171184.json",
+      "art_brief_file": "buildings/4029915_171184_art_brief.md"
+    },
+    {
+      "id": "4029918_644643",
+      "display_name": "37-18 79 STREET",
+      "address": "37-18 79 STREET",
+      "bin": "4029918",
+      "bbl": "4012890015",
+      "dossier_file": "buildings/4029918_644643.json",
+      "art_brief_file": "buildings/4029918_644643_art_brief.md"
+    },
+    {
+      "id": "4029967_499890",
+      "display_name": "3711 78 STREET",
+      "address": "3711 78 STREET",
+      "bin": "4029967",
+      "bbl": "4012890072",
+      "dossier_file": "buildings/4029967_499890.json",
+      "art_brief_file": "buildings/4029967_499890_art_brief.md"
+    },
+    {
+      "id": "4029867_923352",
+      "display_name": "37-20 77 STREET",
+      "address": "37-20 77 STREET",
+      "bin": "4029867",
+      "bbl": "4012870015",
+      "dossier_file": "buildings/4029867_923352.json",
+      "art_brief_file": "buildings/4029867_923352_art_brief.md"
+    },
+    {
+      "id": "4029921_169854",
+      "display_name": "37-24 79 STREET",
+      "address": "37-24 79 STREET",
+      "bin": "4029921",
+      "bbl": "4012890018",
+      "dossier_file": "buildings/4029921_169854.json",
+      "art_brief_file": "buildings/4029921_169854_art_brief.md"
+    },
+    {
+      "id": "4029963_845290",
+      "display_name": "37-21 78 STREET",
+      "address": "37-21 78 STREET",
+      "bin": "4029963",
+      "bbl": "4012890067",
+      "dossier_file": "buildings/4029963_845290.json",
+      "art_brief_file": "buildings/4029963_845290_art_brief.md"
+    },
+    {
+      "id": "4029654_797772",
+      "display_name": "78-19 37 AVENUE",
+      "address": "78-19 37 AVENUE",
+      "bin": "4029654",
+      "bbl": "4012780038",
+      "dossier_file": "buildings/4029654_797772.json",
+      "art_brief_file": "buildings/4029654_797772_art_brief.md"
+    },
+    {
+      "id": "4029576_312352",
+      "display_name": "35-50 77 STREET",
+      "address": "35-50 77 STREET",
+      "bin": "4029576",
+      "bbl": "4012760029",
+      "dossier_file": "buildings/4029576_312352.json",
+      "art_brief_file": "buildings/4029576_312352_art_brief.md"
+    },
+    {
+      "id": "4029589_114185",
+      "display_name": "Jackson House",
+      "address": "35-53 77 STREET",
+      "bin": "4029589",
+      "bbl": "4012770050",
+      "dossier_file": "buildings/4029589_114185.json",
+      "art_brief_file": "buildings/4029589_114185_art_brief.md"
+    },
+    {
+      "id": "4029656_705319",
+      "display_name": "35-55 78 STREET",
+      "address": "35-55 78 STREET",
+      "bin": "4029656",
+      "bbl": "4012780050",
+      "dossier_file": "buildings/4029656_705319.json",
+      "art_brief_file": "buildings/4029656_705319_art_brief.md"
+    },
+    {
+      "id": "4029892_148496",
+      "display_name": "P.S. 69Q Jackson Heights",
+      "address": "77-02 37 AVENUE",
+      "bin": "4029892",
+      "bbl": "4012880001",
+      "dossier_file": "buildings/4029892_148496.json",
+      "art_brief_file": "buildings/4029892_148496_art_brief.md"
+    },
+    {
+      "id": "4029920_338867",
+      "display_name": "37-22 79 STREET",
+      "address": "37-22 79 STREET",
+      "bin": "4029920",
+      "bbl": "4012890017",
+      "dossier_file": "buildings/4029920_338867.json",
+      "art_brief_file": "buildings/4029920_338867_art_brief.md"
+    },
+    {
+      "id": "4029917_432529",
+      "display_name": "37-16 79 STREET",
+      "address": "37-16 79 STREET",
+      "bin": "4029917",
+      "bbl": "4012890014",
+      "dossier_file": "buildings/4029917_432529.json",
+      "art_brief_file": "buildings/4029917_432529_art_brief.md"
+    },
+    {
+      "id": "4029863_478354",
+      "display_name": "76-02 37 AVENUE",
+      "address": "76-02 37 AVENUE",
+      "bin": "4029863",
+      "bbl": "4012870001",
+      "dossier_file": "buildings/4029863_478354.json",
+      "art_brief_file": "buildings/4029863_478354_art_brief.md"
+    },
+    {
+      "id": "4029966_429815",
+      "display_name": "37-15 78 STREET",
+      "address": "37-15 78 STREET",
+      "bin": "4029966",
+      "bbl": "4012890071",
+      "dossier_file": "buildings/4029966_429815.json",
+      "art_brief_file": "buildings/4029966_429815_art_brief.md"
+    },
+    {
+      "id": "4029962_483377",
+      "display_name": "37-23 78 STREET",
+      "address": "37-23 78 STREET",
+      "bin": "4029962",
+      "bbl": "4012890066",
+      "dossier_file": "buildings/4029962_483377.json",
+      "art_brief_file": "buildings/4029962_483377_art_brief.md"
+    },
+    {
+      "id": "4029919_674959",
+      "display_name": "37-20 79 STREET",
+      "address": "37-20 79 STREET",
+      "bin": "4029919",
+      "bbl": "4012890016",
+      "dossier_file": "buildings/4029919_674959.json",
+      "art_brief_file": "buildings/4029919_674959_art_brief.md"
+    },
+    {
+      "id": "4029916_270802",
+      "display_name": "37-14 79 STREET",
+      "address": "37-14 79 STREET",
+      "bin": "4029916",
+      "bbl": "4012890013",
+      "dossier_file": "buildings/4029916_270802.json",
+      "art_brief_file": "buildings/4029916_270802_art_brief.md"
+    },
+    {
+      "id": "4029960_112166",
+      "display_name": "37-27 78 STREET",
+      "address": "37-27 78 STREET",
+      "bin": "4029960",
+      "bbl": "4012890064",
+      "dossier_file": "buildings/4029960_112166.json",
+      "art_brief_file": "buildings/4029960_112166_art_brief.md"
+    },
+    {
+      "id": "4029924_95896",
+      "display_name": "37-30 79 STREET",
+      "address": "37-30 79 STREET",
+      "bin": "4029924",
+      "bbl": "4012890021",
+      "dossier_file": "buildings/4029924_95896.json",
+      "art_brief_file": "buildings/4029924_95896_art_brief.md"
+    },
+    {
+      "id": "4029923_639956",
+      "display_name": "37-28 79 STREET",
+      "address": "37-28 79 STREET",
+      "bin": "4029923",
+      "bbl": "4012890020",
+      "dossier_file": "buildings/4029923_639956.json",
+      "art_brief_file": "buildings/4029923_639956_art_brief.md"
+    },
+    {
+      "id": "4029868_923372",
+      "display_name": "37-22 77 STREET",
+      "address": "37-22 77 STREET",
+      "bin": "4029868",
+      "bbl": "4012870016",
+      "dossier_file": "buildings/4029868_923372.json",
+      "art_brief_file": "buildings/4029868_923372_art_brief.md"
+    },
+    {
+      "id": "4029575_90406",
+      "display_name": "35-42 77 STREET",
+      "address": "35-42 77 STREET",
+      "bin": "4029575",
+      "bbl": "4012760026",
+      "dossier_file": "buildings/4029575_90406.json",
+      "art_brief_file": "buildings/4029575_90406_art_brief.md"
+    },
+    {
+      "id": "4029965_361099",
+      "display_name": "37-17 78 STREET",
+      "address": "37-17 78 STREET",
+      "bin": "4029965",
+      "bbl": "4012890069",
+      "dossier_file": "buildings/4029965_361099.json",
+      "art_brief_file": "buildings/4029965_361099_art_brief.md"
+    },
+    {
+      "id": "4029655_805633",
+      "display_name": "78-01 37 AVENUE",
+      "address": "78-01 37 AVENUE",
+      "bin": "4029655",
+      "bbl": "4012780044",
+      "dossier_file": "buildings/4029655_805633.json",
+      "art_brief_file": "buildings/4029655_805633_art_brief.md"
+    },
+    {
+      "id": "4029866_1304948",
+      "display_name": "37-18 77TH STREET",
+      "address": "37-18 77TH STREET",
+      "bin": "4029866",
+      "bbl": "4012870014",
+      "dossier_file": "buildings/4029866_1304948.json",
+      "art_brief_file": "buildings/4029866_1304948_art_brief.md"
+    },
+    {
+      "id": "4029865_1304949",
+      "display_name": "37-16 77TH STREET",
+      "address": "37-16 77TH STREET",
+      "bin": "4029865",
+      "bbl": "4012870013",
+      "dossier_file": "buildings/4029865_1304949.json",
+      "art_brief_file": "buildings/4029865_1304949_art_brief.md"
+    },
+    {
+      "id": "4029590_339152",
+      "display_name": "35-25 77 STREET",
+      "address": "35-25 77 STREET",
+      "bin": "4029590",
+      "bbl": "4012770058",
+      "dossier_file": "buildings/4029590_339152.json",
+      "art_brief_file": "buildings/4029590_339152_art_brief.md"
+    },
+    {
+      "id": "4431331_395009",
+      "display_name": "37-16 80 STREET",
+      "address": "37-16 80 STREET",
+      "bin": "4431331",
+      "bbl": "4012900013",
+      "dossier_file": "buildings/4431331_395009.json",
+      "art_brief_file": "buildings/4431331_395009_art_brief.md"
+    },
+    {
+      "id": "4029676_266388",
+      "display_name": "80-01 37 AVENUE",
+      "address": "80-01 37 AVENUE",
+      "bin": "4029676",
+      "bbl": "4012800038",
+      "dossier_file": "buildings/4029676_266388.json",
+      "art_brief_file": "buildings/4029676_266388_art_brief.md"
+    },
+    {
+      "id": "4029669_691748",
+      "display_name": "35-54 80 STREET",
+      "address": "35-54 80 STREET",
+      "bin": "4029669",
+      "bbl": "4012790030",
+      "dossier_file": "buildings/4029669_691748.json",
+      "art_brief_file": "buildings/4029669_691748_art_brief.md"
+    },
+    {
+      "id": "4029986_724641",
+      "display_name": "37-05 80 STREET",
+      "address": "37-05 80 STREET",
+      "bin": "4029986",
+      "bbl": "4012910001",
+      "dossier_file": "buildings/4029986_724641.json",
+      "art_brief_file": "buildings/4029986_724641_art_brief.md"
+    },
+    {
+      "id": "4029984_703438",
+      "display_name": "37-27 79 STREET",
+      "address": "37-27 79 STREET",
+      "bin": "4029984",
+      "bbl": "4012900061",
+      "dossier_file": "buildings/4029984_703438.json",
+      "art_brief_file": "buildings/4029984_703438_art_brief.md"
+    },
+    {
+      "id": "4030008_833880",
+      "display_name": "The Eldorado",
+      "address": "37-21 80 STREET",
+      "bin": "4030008",
+      "bbl": "4012910064",
+      "dossier_file": "buildings/4030008_833880.json",
+      "art_brief_file": "buildings/4030008_833880_art_brief.md"
+    },
+    {
+      "id": "4431332_330348",
+      "display_name": "37-16 80 STREET",
+      "address": "37-16 80 STREET",
+      "bin": "4431332",
+      "bbl": "4012900013",
+      "dossier_file": "buildings/4431332_330348.json",
+      "art_brief_file": "buildings/4431332_330348_art_brief.md"
+    },
+    {
+      "id": "4449490_121711",
+      "display_name": "79-01 37 AVENUE",
+      "address": "79-01 37 AVENUE",
+      "bin": "4449490",
+      "bbl": "4012790035",
+      "dossier_file": "buildings/4449490_121711.json",
+      "art_brief_file": "buildings/4449490_121711_art_brief.md"
+    },
+    {
+      "id": "4449493_211978",
+      "display_name": "37-06 80 STREET",
+      "address": "37-06 80 STREET",
+      "bin": "4449493",
+      "bbl": "4012900001",
+      "dossier_file": "buildings/4449493_211978.json",
+      "art_brief_file": "buildings/4449493_211978_art_brief.md"
+    },
+    {
+      "id": "4029985_832683",
+      "display_name": "37-15 79 STREET",
+      "address": "37-15 79 STREET",
+      "bin": "4029985",
+      "bbl": "4012900067",
+      "dossier_file": "buildings/4029985_832683.json",
+      "art_brief_file": "buildings/4029985_832683_art_brief.md"
+    },
+    {
+      "id": "4029670_820790",
+      "display_name": "79-01 37 AVENUE",
+      "address": "79-01 37 AVENUE",
+      "bin": "4029670",
+      "bbl": "4012790035",
+      "dossier_file": "buildings/4029670_820790.json",
+      "art_brief_file": "buildings/4029670_820790_art_brief.md"
+    },
+    {
+      "id": "4029968_77085",
+      "display_name": "Robert Morris Apartments",
+      "address": "37-06 80 STREET",
+      "bin": "4029968",
+      "bbl": "4012900001",
+      "dossier_file": "buildings/4029968_77085.json",
+      "art_brief_file": "buildings/4029968_77085_art_brief.md"
+    },
+    {
+      "id": "4449496_498968",
+      "display_name": "37-15 79 STREET",
+      "address": "37-15 79 STREET",
+      "bin": "4449496",
+      "bbl": "4012900067",
+      "dossier_file": "buildings/4449496_498968.json",
+      "art_brief_file": "buildings/4449496_498968_art_brief.md"
+    },
+    {
+      "id": "4431333_550262",
+      "display_name": "37-16 80 STREET",
+      "address": "37-16 80 STREET",
+      "bin": "4431333",
+      "bbl": "4012900013",
+      "dossier_file": "buildings/4431333_550262.json",
+      "art_brief_file": "buildings/4431333_550262_art_brief.md"
+    },
+    {
+      "id": "4431334_506834",
+      "display_name": "37-16 80 STREET",
+      "address": "37-16 80 STREET",
+      "bin": "4431334",
+      "bbl": "4012900013",
+      "dossier_file": "buildings/4431334_506834.json",
+      "art_brief_file": "buildings/4431334_506834_art_brief.md"
+    }
+  ]
+}

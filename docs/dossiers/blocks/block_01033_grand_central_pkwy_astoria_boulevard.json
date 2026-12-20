@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.691867+00:00",
+  "queensTaxBlock": 1033,
+  "blockLabel": "Queens Block 1033 (GRAND CENTRAL PKWY, ASTORIA BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "GRAND CENTRAL PKWY",
+    "ASTORIA BOULEVARD",
+    "81 STREET",
+    "24 AVENUE",
+    "80 STREET",
+    "AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.764938,
+    "latMax": 40.766014,
+    "lonMin": -73.888985,
+    "lonMax": -73.888279
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "22"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 24,
+    "streetTrees": 33,
+    "fireHydrants": 6,
+    "sewerCatchBasins": 16,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 1
+  },
+  "buildings": [
+    {
+      "address": "23-35 80 STREET",
+      "bbl": "4010330043",
+      "bins": [
+        "4022742",
+        "4469196"
+      ],
+      "roof_height_ft": 22.82,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-36 81 STREET",
+      "bbl": "4010330024",
+      "bins": [
+        "4022735",
+        "4469195"
+      ],
+      "roof_height_ft": 27.21,
+      "roof_height_m": 8.29,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.75,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "23-38 81 STREET",
+      "bbl": "4010330026",
+      "bins": [
+        "4022736"
+      ],
+      "roof_height_ft": 27.0,
+      "roof_height_m": 8.23,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 2006,
+      "building_class": "M1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "23-39 80 STREET",
+      "bbl": "4010330042",
+      "bins": [
+        "4022741",
+        "4613635"
+      ],
+      "roof_height_ft": 29.91,
+      "roof_height_m": 9.12,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1901,
+      "building_class": "A1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "23-44 81 STREET",
+      "bbl": "4010330029",
+      "bins": [
+        "4022737",
+        "4543130"
+      ],
+      "roof_height_ft": 21.62,
+      "roof_height_m": 6.59,
+      "ground_elevation_ft": 28.0,
+      "floors": 1.0,
+      "year_built": 1910,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "24 AVENUE",
+      "bbl": "4010330067",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "80-02 ASTORIA BOULEVARD",
+      "bbl": "4010330061",
+      "bins": [
+        "4022743"
+      ],
+      "roof_height_ft": 10.55,
+      "roof_height_m": 3.22,
+      "ground_elevation_ft": 30.0,
+      "floors": 1.0,
+      "year_built": 1933,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "80-02 GRAND CENTRAL PKWY",
+      "bbl": "4010330001",
+      "bins": [
+        "4022727",
+        "4519578"
+      ],
+      "roof_height_ft": 28.56,
+      "roof_height_m": 8.71,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-03 24 AVENUE",
+      "bbl": "4010330062",
+      "bins": [
+        "4022744"
+      ],
+      "roof_height_ft": 25.47,
+      "roof_height_m": 7.76,
+      "ground_elevation_ft": 31.0,
+      "floors": 1.75,
+      "year_built": 1935,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "80-03 ASTORIA BOULEVARD",
+      "bbl": "4010330039",
+      "bins": [
+        "4022740"
+      ],
+      "roof_height_ft": 31.89,
+      "roof_height_m": 9.72,
+      "ground_elevation_ft": 25.0,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-04 GRAND CENTRAL PKWY",
+      "bbl": "4010330002",
+      "bins": [
+        "4022728"
+      ],
+      "roof_height_ft": 27.92,
+      "roof_height_m": 8.51,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-07 24 AVENUE",
+      "bbl": "4010330063",
+      "bins": [
+        "4022745",
+        "4610675"
+      ],
+      "roof_height_ft": 26.75,
+      "roof_height_m": 8.15,
+      "ground_elevation_ft": 31.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-08 GRAND CENTRAL PKWY",
+      "bbl": "4010330003",
+      "bins": [
+        "4022730",
+        "4543122"
+      ],
+      "roof_height_ft": 27.48,
+      "roof_height_m": 8.38,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-09 ASTORIA BOULEVARD",
+      "bbl": "4010330036",
+      "bins": [
+        "4022739",
+        "4543131"
+      ],
+      "roof_height_ft": 17.81,
+      "roof_height_m": 5.43,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1935,
+      "building_class": "A2",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "80-10 GRAND CENTRAL PKWY",
+      "bbl": "4010330005",
+      "bins": [
+        "4450457"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-12 ASTORIA BOULEVARD",
+      "bbl": "4010330065",
+      "bins": [
+        "4022747"
+      ],
+      "roof_height_ft": 29.04,
+      "roof_height_m": 8.85,
+      "ground_elevation_ft": 31.0,
+      "floors": 3.0,
+      "year_built": 1901,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-12 GRAND CENTRAL PKWY",
+      "bbl": "4010330006",
+      "bins": [
+        "4022731"
+      ],
+      "roof_height_ft": 28.32,
+      "roof_height_m": 8.63,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-13 ASTORIA BOULEVARD",
+      "bbl": "4010330035",
+      "bins": [
+        "4022738"
+      ],
+      "roof_height_ft": 22.84,
+      "roof_height_m": 6.96,
+      "ground_elevation_ft": 28.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "S1",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-14 GRAND CENTRAL PKWY",
+      "bbl": "4010330007",
+      "bins": [
+        "4022732"
+      ],
+      "roof_height_ft": 28.22,
+      "roof_height_m": 8.6,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-18 GRAND CENTRAL PKWY",
+      "bbl": "4010330009",
+      "bins": [
+        "4022734"
+      ],
+      "roof_height_ft": 27.56,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-20 GRAND CENTRAL PKWY",
+      "bbl": "4010330010",
+      "bins": [
+        "4450458"
+      ],
+      "roof_height_ft": 27.36,
+      "roof_height_m": 8.34,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1955,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-21 ASTORIA BOULEVARD",
+      "bbl": "4010330031",
+      "bins": [
+        "4430193"
+      ],
+      "roof_height_ft": 30.89,
+      "roof_height_m": 9.42,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1994,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-90 24 AVENUE",
+      "bbl": "4010330064",
+      "bins": [
+        "4022746"
+      ],
+      "roof_height_ft": 30.59,
+      "roof_height_m": 9.32,
+      "ground_elevation_ft": 30.0,
+      "floors": 3.0,
+      "year_built": 1984,
+      "building_class": "C3",
+      "zoning": "R4",
+      "units_res": 4,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "ASTORIA BOULEVARD",
+      "bbl": "4010330040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "V0",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "ASTORIA SOUNDS & TIRE SHOP CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "8013 ASTORIA BLVD"
+    }
+  ],
+  "streetTrees": {
+    "total": 33,
+    "speciesBreakdown": {
+      "honeylocust": 7,
+      "cherry": 3,
+      "London planetree": 3,
+      "Norway maple": 3,
+      "pin oak": 3,
+      "mulberry": 2,
+      "Japanese zelkova": 2,
+      "Unknown": 2,
+      "Sophora": 2,
+      "sycamore maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "24 AVENUE: missing NYC Building Footprint roof height",
+    "24 AVENUE: missing PLUTO year built",
+    "ASTORIA BOULEVARD: missing NYC Building Footprint roof height",
+    "ASTORIA BOULEVARD: missing PLUTO year built"
+  ]
+}

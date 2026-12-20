@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:16.800007+00:00",
+  "queensTaxBlock": 1046,
+  "blockLabel": "Queens Block 1046 (30 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "30 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.760319,
+    "latMax": 40.760319,
+    "lonMin": -73.897885,
+    "lonMax": -73.897885
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 4,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 0
+  },
+  "buildings": [
+    {
+      "address": "69-05 30 AVENUE",
+      "bbl": "4010460001",
+      "bins": [
+        "4022911"
+      ],
+      "roof_height_ft": 13.18,
+      "roof_height_m": 4.02,
+      "ground_elevation_ft": 27.0,
+      "floors": 1.0,
+      "year_built": 1960,
+      "building_class": "G4",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 4,
+    "speciesBreakdown": {
+      "pin oak": 2,
+      "maple": 1,
+      "Schumard's oak": 1
+    }
+  },
+  "parkingSignSummary": {},
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage.",
+    "No DOT parking sign rules matched block cross-streets; verify street signs from streetview photos."
+  ]
+}

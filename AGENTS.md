@@ -3,6 +3,8 @@
 **Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
 Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
 
+**Resuming the exterior foundation on this Mac.** Run `git worktree list` and open the `codex/milestone-a` worktree, normally `/Users/computer/Projects/travers-park-chronicles-milestone-a`. Start with `docs/MILESTONE_A_STATUS.md` in that worktree for the current playtest checkpoint and pending work.
+
 ---
 
 ## 1. Non-Negotiable Technical & Anti-Drift Rules
@@ -31,9 +33,11 @@ Always check and follow the relevant `SKILL.md` before building scenes, characte
 - `GAME_DESIGN.md` — Locked design doc & phased roadmap.
 - `ARCHITECTURE.md` — Locked coordinate math, physics, Depth16, JSON schemas, PWA, and QA contracts.
 - `docs/` — Queens geography briefs, storefront rosters, and NYC public data guide.
+  - `docs/dossiers/blocks/` — **397 verified Block & Building Dossiers** (`.md` + `.json` + `INDEX.md`) covering the entire `69th–94th St` final world (exact roof heights, floor counts, year built, zoning, storefronts, trees, hydrants, sewer catch basins, parking signs, and `63 RCNY Chapter 8` Historic District flags). **Rule:** Always read the relevant block dossier(s) before building any exterior zone—never guess real-world measurements.
 - `data/digital_twin/` & `data/gis/` — Read-only real Jackson Heights street, building, tree, and storefront data.
+- `data/full_world_nyc/` — Local-only (gitignored) **48,859 official NYC Open Data records** across 12 layers (`json/` + `csv/` + `manifest.json` + `civic_offices.json`) covering `69th–94th St`, `Astoria Blvd–Roosevelt Ave`.
 - `references/` — Real Queens photos, Jusselia/Spencer character references, and `style_lock/` swatches.
-- `pipeline/` — Offline Three.js graybox exporter, asset bakers, and QA utilities.
+- `pipeline/` — Offline graybox exporters, asset bakers, QA utilities, `fetch_full_world_nyc_data.py` (refreshes `data/full_world_nyc/`), and `build_block_dossiers.py` (regenerates `docs/dossiers/blocks/`).
 - `web/` — GitHub Pages deploy root (`index.html`, `manifest.json`, `sw.js`, `assets/`, `data/`, `src/`).
 - `tests/` — Automated Node + Playwright headless QA suite.
 

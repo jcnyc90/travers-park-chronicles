@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:17.517234+00:00",
+  "queensTaxBlock": 1124,
+  "blockLabel": "Queens Block 1124 (75 STREET, 77 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "75 STREET",
+    "77 STREET",
+    "31 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.759061,
+    "latMax": 40.759704,
+    "lonMin": -73.892389,
+    "lonMax": -73.89114
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 5,
+    "streetTrees": 6,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 1,
+    "publicAndCulturalFacilities": 2,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 2,
+    "parkingSignRecords": 24
+  },
+  "buildings": [
+    {
+      "address": "30-45 75 STREET",
+      "bbl": "4011240056",
+      "bins": [
+        "4535438"
+      ],
+      "roof_height_ft": 36.22,
+      "roof_height_m": 11.04,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 2004,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-47 75 STREET",
+      "bbl": "4011240058",
+      "bins": [
+        "4535439"
+      ],
+      "roof_height_ft": 36.28,
+      "roof_height_m": 11.06,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 2004,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-49 75 STREET",
+      "bbl": "4011240060",
+      "bins": [
+        "4535440"
+      ],
+      "roof_height_ft": 36.22,
+      "roof_height_m": 11.04,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 2004,
+      "building_class": "S2",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "30-50 77 STREET",
+      "bbl": "4011240100",
+      "bins": [
+        "4463821"
+      ],
+      "roof_height_ft": 21.41,
+      "roof_height_m": 6.53,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1995,
+      "building_class": "K1",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "75-11 31 AVENUE",
+      "bbl": "4011240001",
+      "bins": [
+        "4439601",
+        "4439602"
+      ],
+      "roof_height_ft": 28.67,
+      "roof_height_m": 8.74,
+      "ground_elevation_ft": 26.0,
+      "floors": 2.0,
+      "year_built": 1960,
+      "building_class": "K6",
+      "zoning": "R4",
+      "units_res": 0,
+      "units_total": 29,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "A CHILD'S PLACE TOO, INC.",
+      "type": "DAY CARE",
+      "address": "75-01 31 AVENUE"
+    },
+    {
+      "name": "A CHILD'S PLACE ACADEMY",
+      "type": "EARLY EDUCATION PROGRAM",
+      "address": "75-01 31 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [
+    {
+      "name": "JACKSON HEIGHTS STATIONERY INC.",
+      "category": "Tobacco Retail Dealer",
+      "address": "7523 31ST AVE"
+    },
+    {
+      "name": "JACKSON HEIGHTS STATIONERY INC.",
+      "category": "Electronic Cigarette Dealer",
+      "address": "7523 31ST AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 6,
+    "speciesBreakdown": {
+      "London planetree": 3,
+      "Sophora": 2,
+      "katsura tree": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 11:30AM-1PM <-> (SUPERSEDES SP-460C)": 9,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM <-> (SUPERSEDES SP-463C)": 9,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 1,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 1,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 1,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-463CA)": 1,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1
+  },
+  "missingEvidence": []
+}

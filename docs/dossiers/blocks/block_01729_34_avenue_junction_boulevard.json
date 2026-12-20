@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:23.323434+00:00",
+  "queensTaxBlock": 1729,
+  "blockLabel": "Queens Block 1729 (34 AVENUE, JUNCTION BOULEVARD)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "34 AVENUE",
+    "JUNCTION BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.754211,
+    "latMax": 40.754705,
+    "lonMin": -73.872144,
+    "lonMax": -73.871968
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 2,
+    "streetTrees": 21,
+    "fireHydrants": 1,
+    "sewerCatchBasins": 2,
+    "publicAndCulturalFacilities": 4,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 9
+  },
+  "buildings": [
+    {
+      "address": "34-35 JUNCTION BOULEVARD",
+      "bbl": "4017290027",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1940,
+      "building_class": "I5",
+      "zoning": "R5A",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "95-02 34 AVENUE",
+      "bbl": "4017290001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1989,
+      "building_class": "Q2",
+      "zoning": "R5A",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "CORONA DISTRICT HEALTH CENTER",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC",
+      "address": "34-33 JUNCTION BOULEVARD"
+    },
+    {
+      "name": "CORONA HEALTH CENTER",
+      "type": "DIAGNOSTIC AND TREATMENT CENTER EXTENSION CLINIC",
+      "address": "34-33 JUNCTION BOULEVARD"
+    },
+    {
+      "name": "JUNCTION PLAYGROUND",
+      "type": "NEIGHBORHOOD PARK",
+      "address": "95-02 34 AVENUE"
+    },
+    {
+      "name": "JUNCTION BOULEVARD CHILD HEALTH CLINIC",
+      "type": "CHILD HEALTH CENTER",
+      "address": "34 33 JUNCTION BOULEVARD JACKSON HEIGHTS NY"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 21,
+    "speciesBreakdown": {
+      "honeylocust": 14,
+      "Japanese zelkova": 3,
+      "purple-leaf plum": 2,
+      "littleleaf linden": 1,
+      "American linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 3,
+    "NO PARKING (SANITATION BROOM SYMBOL) TUESDAY 9:30AM-11AM<-> (SUPERSEDES SP-382C)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 9:30AM-11AM <-> (SUPERSEDES SP-453C)": 2
+  },
+  "missingEvidence": [
+    "34-35 JUNCTION BOULEVARD: missing NYC Building Footprint roof height",
+    "95-02 34 AVENUE: missing NYC Building Footprint roof height",
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}

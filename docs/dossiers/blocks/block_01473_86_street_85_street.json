@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.404838+00:00",
+  "queensTaxBlock": 1473,
+  "blockLabel": "Queens Block 1473 (86 STREET, 85 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "86 STREET",
+    "85 STREET",
+    "ROOSEVELT AVENUE",
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748196,
+    "latMax": 40.749856,
+    "lonMin": -73.881147,
+    "lonMax": -73.880547
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "21"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": true,
+    "rulesReference": "63 RCNY Chapter 8 (NYC Landmarks Preservation Commission)",
+    "districtNames": [
+      "Jackson Heights Historic District"
+    ]
+  },
+  "counts": {
+    "taxLots": 17,
+    "streetTrees": 27,
+    "fireHydrants": 4,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 5,
+    "licensedBusinesses": 1,
+    "parkingSignRecords": 56
+  },
+  "buildings": [
+    {
+      "address": "37-13 85 STREET",
+      "bbl": "4014730071",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C7",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-14 86 STREET",
+      "bbl": "4014730012",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-21 85 STREET",
+      "bbl": "4014730070",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 17,
+      "units_total": 17,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-22 86 STREET",
+      "bbl": "4014730016",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 17,
+      "units_total": 17,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-27 85 STREET",
+      "bbl": "4014730064",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-28 86 STREET",
+      "bbl": "4014730022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 15,
+      "units_total": 15,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-35 85 STREET",
+      "bbl": "4014730063",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-36 86 STREET",
+      "bbl": "4014730023",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 12,
+      "units_total": 12,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-41 85 STREET",
+      "bbl": "4014730057",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 20,
+      "units_total": 20,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-42 86 STREET",
+      "bbl": "4014730029",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-49 85 STREET",
+      "bbl": "4014730054",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-50 86 STREET",
+      "bbl": "4014730030",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-57 85 STREET",
+      "bbl": "4014730049",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "37-58 86 STREET",
+      "bbl": "4014730033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1922,
+      "building_class": "C1",
+      "zoning": "R7-1",
+      "units_res": 18,
+      "units_total": 18,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "85-01 ROOSEVELT AVENUE",
+      "bbl": "4014730045",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1936,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 6,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "85-02 37 AVENUE",
+      "bbl": "4014730001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1947,
+      "building_class": "K1",
+      "zoning": "R7-1",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": "Jackson Heights Historic District"
+    },
+    {
+      "address": "85-15 ROOSEVELT AVENUE",
+      "bbl": "4014730038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 1.0,
+      "year_built": 1936,
+      "building_class": "K1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": "Jackson Heights Historic District"
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "LA GRAN URUGUAYA PANADERIA",
+      "address": "85-06 37 AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": null
+    },
+    {
+      "name": "NOVA SUSHI & TERIYAKI",
+      "address": "85-17 37 AVENUE",
+      "cuisine": "Other",
+      "grade": "N"
+    },
+    {
+      "name": "HOMBRES LOUNGE",
+      "address": "85-28 37 AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "POT NOODLE & TEA HOUSE",
+      "address": "85-17 37 AVENUE",
+      "cuisine": "Japanese",
+      "grade": null
+    },
+    {
+      "name": "LA HUECA MANABITA",
+      "address": "85-30 37 AVENUE",
+      "cuisine": "Spanish",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "El Sol Mini Market Corp",
+      "category": "Stoop Line Stand",
+      "address": "8525 37TH AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 27,
+    "speciesBreakdown": {
+      "littleleaf linden": 13,
+      "Norway maple": 5,
+      "cherry": 3,
+      "black locust": 2,
+      "northern red oak": 1,
+      "Callery pear": 1,
+      "Unknown": 1,
+      "maple": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 16,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 10,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 10,
+    "2 HMP 8:30AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-146EB)": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8AM-8:30AM EXCEPT SUNDAY <->": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY 8:30AM-9AM <-> (SUPERSEDES SP-576C)": 3,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 6AM-6PM EXCEPT SUNDAY --> (SUPERSEDES SP-579BA)": 2,
+    "NO STANDING SCHOOL DAYS 7AM-4PM --> (SUPERSEDES SP-279CA)": 1,
+    "NO STANDING SCHOOL DAYS 7AM-4PM <-> (SUPERSEDES SP-279C)": 1,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "37-13 85 STREET: missing NYC Building Footprint roof height",
+    "37-14 86 STREET: missing NYC Building Footprint roof height",
+    "37-21 85 STREET: missing NYC Building Footprint roof height",
+    "37-22 86 STREET: missing NYC Building Footprint roof height",
+    "37-27 85 STREET: missing NYC Building Footprint roof height",
+    "37-28 86 STREET: missing NYC Building Footprint roof height",
+    "37-35 85 STREET: missing NYC Building Footprint roof height",
+    "37-36 86 STREET: missing NYC Building Footprint roof height",
+    "37-41 85 STREET: missing NYC Building Footprint roof height",
+    "37-42 86 STREET: missing NYC Building Footprint roof height",
+    "37-49 85 STREET: missing NYC Building Footprint roof height",
+    "37-50 86 STREET: missing NYC Building Footprint roof height",
+    "37-57 85 STREET: missing NYC Building Footprint roof height",
+    "37-58 86 STREET: missing NYC Building Footprint roof height",
+    "85-01 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "85-02 37 AVENUE: missing NYC Building Footprint roof height",
+    "85-15 ROOSEVELT AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

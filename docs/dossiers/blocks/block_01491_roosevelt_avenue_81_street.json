@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.731836+00:00",
+  "queensTaxBlock": 1491,
+  "blockLabel": "Queens Block 1491 (ROOSEVELT AVENUE, 81 STREET)",
+  "episode1Corridor": true,
+  "primaryStreets": [
+    "ROOSEVELT AVENUE",
+    "81 STREET",
+    "80 STREET",
+    "41 AVENUE",
+    "STREET"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746295,
+    "latMax": 40.747272,
+    "lonMin": -73.885609,
+    "lonMax": -73.884985
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 23,
+    "streetTrees": 18,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 8,
+    "licensedBusinesses": 5,
+    "parkingSignRecords": 45
+  },
+  "buildings": [
+    {
+      "address": "40-11 80 STREET",
+      "bbl": "4014910057",
+      "bins": [
+        "4036859",
+        "4612827"
+      ],
+      "roof_height_ft": 36.78,
+      "roof_height_m": 11.21,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-12 81 STREET",
+      "bbl": "4014910012",
+      "bins": [
+        "4036846"
+      ],
+      "roof_height_ft": 29.99,
+      "roof_height_m": 9.14,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-13 80 STREET",
+      "bbl": "4014910055",
+      "bins": [
+        "4036858",
+        "4471379"
+      ],
+      "roof_height_ft": 36.78,
+      "roof_height_m": 11.21,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-14 81 STREET",
+      "bbl": "4014910013",
+      "bins": [
+        "4036847",
+        "4471371"
+      ],
+      "roof_height_ft": 29.43,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-15 80 STREET",
+      "bbl": "4014910053",
+      "bins": [
+        "4036857",
+        "4471378"
+      ],
+      "roof_height_ft": 35.09,
+      "roof_height_m": 10.7,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 81 STREET",
+      "bbl": "4014910014",
+      "bins": [
+        "4036848",
+        "4471372"
+      ],
+      "roof_height_ft": 29.43,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-17 80 STREET",
+      "bbl": "4014910052",
+      "bins": [
+        "4036856"
+      ],
+      "roof_height_ft": 34.59,
+      "roof_height_m": 10.54,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 81 STREET",
+      "bbl": "4014910016",
+      "bins": [
+        "4036849",
+        "4520016"
+      ],
+      "roof_height_ft": 29.43,
+      "roof_height_m": 8.97,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "S1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-19 80 STREET",
+      "bbl": "4014910051",
+      "bins": [
+        "4036855"
+      ],
+      "roof_height_ft": 34.4,
+      "roof_height_m": 10.49,
+      "ground_elevation_ft": 66.0,
+      "floors": 2.75,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 81 STREET",
+      "bbl": "4014910017",
+      "bins": [
+        "4036850",
+        "4471373"
+      ],
+      "roof_height_ft": 29.87,
+      "roof_height_m": 9.1,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-22 81 STREET",
+      "bbl": "4014910018",
+      "bins": [
+        "4036851",
+        "4471374"
+      ],
+      "roof_height_ft": 30.27,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-26 81 STREET",
+      "bbl": "4014910019",
+      "bins": [
+        "4036852",
+        "4471375"
+      ],
+      "roof_height_ft": 30.27,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "A1",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-28 81 STREET",
+      "bbl": "4014910020",
+      "bins": [
+        "4036853"
+      ],
+      "roof_height_ft": 30.27,
+      "roof_height_m": 9.23,
+      "ground_elevation_ft": 67.0,
+      "floors": 2.0,
+      "year_built": 1920,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80 STREET",
+      "bbl": "4014910050",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "G7",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    },
+    {
+      "address": "80-02 ROOSEVELT AVENUE",
+      "bbl": "4014910001",
+      "bins": [
+        "4036838",
+        "4520009"
+      ],
+      "roof_height_ft": 33.93,
+      "roof_height_m": 10.34,
+      "ground_elevation_ft": 63.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 8,
+      "historic_district": null
+    },
+    {
+      "address": "80-04 ROOSEVELT AVENUE",
+      "bbl": "4014910002",
+      "bins": [
+        "4036839",
+        "4520010"
+      ],
+      "roof_height_ft": 24.13,
+      "roof_height_m": 7.35,
+      "ground_elevation_ft": 63.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "80-06 ROOSEVELT AVENUE",
+      "bbl": "4014910003",
+      "bins": [
+        "4036840",
+        "4520011"
+      ],
+      "roof_height_ft": 24.17,
+      "roof_height_m": 7.37,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-08 ROOSEVELT AVENUE",
+      "bbl": "4014910004",
+      "bins": [
+        "4036841",
+        "4520012"
+      ],
+      "roof_height_ft": 24.17,
+      "roof_height_m": 7.37,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-10 ROOSEVELT AVENUE",
+      "bbl": "4014910005",
+      "bins": [
+        "4036842",
+        "4520013"
+      ],
+      "roof_height_ft": 23.17,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "S9",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "80-12 ROOSEVELT AVENUE",
+      "bbl": "4014910006",
+      "bins": [
+        "4036843",
+        "4520014"
+      ],
+      "roof_height_ft": 23.17,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1930,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-14 ROOSEVELT AVENUE",
+      "bbl": "4014910007",
+      "bins": [
+        "4036844",
+        "4520015"
+      ],
+      "roof_height_ft": 23.17,
+      "roof_height_m": 7.06,
+      "ground_elevation_ft": 64.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "80-15 41 AVENUE",
+      "bbl": "4014910021",
+      "bins": [
+        "4036854"
+      ],
+      "roof_height_ft": 66.29,
+      "roof_height_m": 20.21,
+      "ground_elevation_ft": 71.0,
+      "floors": 6.0,
+      "year_built": 1959,
+      "building_class": "D7",
+      "zoning": "R7B",
+      "units_res": 276,
+      "units_total": 281,
+      "historic_district": null
+    },
+    {
+      "address": "80-20 ROOSEVELT AVENUE",
+      "bbl": "4014910008",
+      "bins": [
+        "4036845"
+      ],
+      "roof_height_ft": 24.92,
+      "roof_height_m": 7.6,
+      "ground_elevation_ft": 65.0,
+      "floors": 2.0,
+      "year_built": 1931,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 13,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "ELMHURST PARKING CORPORATION",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "8015 41 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "CHRIS GRILL HOUSE",
+      "address": "40-09 81 STREET",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "PICO DE GALLO",
+      "address": "80-09 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "C"
+    },
+    {
+      "name": "MI LINDA GUATEMALA",
+      "address": "80-06 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "COPACABANA",
+      "address": "80-26 ROOSEVELT AVENUE",
+      "cuisine": "Brazilian",
+      "grade": null
+    },
+    {
+      "name": "PECOSHITAS CAFE BAKERY",
+      "address": "80-03 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "EL CANELAZO",
+      "address": "80-04 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "MAMA'S",
+      "address": "80-14 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "ESQUINA DEL CAMARON MEXICANO",
+      "address": "80-02 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": "N"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "marjan new york inc",
+      "category": "Electronics",
+      "address": "8012 ROOSEVELT AVE"
+    },
+    {
+      "name": "GULXAR NY INC.",
+      "category": "Electronics",
+      "address": "8018 ROOSEVELT AVE"
+    },
+    {
+      "name": "E SMOKE & CONVENIENCE",
+      "category": "Electronic Cigarette Dealer",
+      "address": "8002 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "E SMOKE & CONVENIENCE",
+      "category": "Tobacco Retail Dealer",
+      "address": "8002 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "ELMHURST PARKING CORPORATION",
+      "category": "Garage & Parking Lot",
+      "address": "8015 41 AVENUE"
+    }
+  ],
+  "streetTrees": {
+    "total": 18,
+    "speciesBreakdown": {
+      "pin oak": 9,
+      "London planetree": 4,
+      "Japanese zelkova": 2,
+      "red maple": 1,
+      "ginkgo": 1,
+      "Callery pear": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 11,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 6,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 6,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 5,
+    "2 HMP 10AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES SP-134E)": 3,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 9AM-10AM EXCEPT SUNDAY <-> (SUPERSEDES SP-1037B)": 3,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 3,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 2,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 2,
+    "TRUCK (SYMBOL) TRUCK LOADING ONLY 8AM-10AM EXCEPT SUNDAY --> (SUPERSEDES SP-797BA)": 1
+  },
+  "missingEvidence": [
+    "80 STREET: missing NYC Building Footprint roof height",
+    "80 STREET: missing PLUTO year built"
+  ]
+}

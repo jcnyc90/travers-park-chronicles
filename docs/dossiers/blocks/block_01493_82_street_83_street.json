@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.768962+00:00",
+  "queensTaxBlock": 1493,
+  "blockLabel": "Queens Block 1493 (82 STREET, 83 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "82 STREET",
+    "83 STREET",
+    "ROOSEVELT AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.746881,
+    "latMax": 40.747594,
+    "lonMin": -73.883717,
+    "lonMax": -73.882808
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 10,
+    "streetTrees": 27,
+    "fireHydrants": 3,
+    "sewerCatchBasins": 13,
+    "publicAndCulturalFacilities": 4,
+    "restaurantsAndBakeries": 25,
+    "licensedBusinesses": 13,
+    "parkingSignRecords": 91
+  },
+  "buildings": [
+    {
+      "address": "40-06 82 STREET",
+      "bbl": "4014930003",
+      "bins": [
+        "4449557",
+        "4449558",
+        "4449559",
+        "4449562",
+        "4449563",
+        "4449564"
+      ],
+      "roof_height_ft": 22.05,
+      "roof_height_m": 6.72,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1925,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 27,
+      "historic_district": null
+    },
+    {
+      "address": "40-11 82 STREET",
+      "bbl": "4014930037",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-12 83 STREET",
+      "bbl": "4014930012",
+      "bins": [
+        "4036895"
+      ],
+      "roof_height_ft": 33.0,
+      "roof_height_m": 10.06,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-13 82 STREET",
+      "bbl": "4014930035",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S2",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-14 83 STREET",
+      "bbl": "4014930013",
+      "bins": [
+        "4036896"
+      ],
+      "roof_height_ft": 33.09,
+      "roof_height_m": 10.09,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "S9",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-15 82 STREET",
+      "bbl": "4014930033",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1931,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 4,
+      "units_total": 10,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 83 STREET",
+      "bbl": "4014930014",
+      "bins": [
+        "4036897"
+      ],
+      "roof_height_ft": 33.09,
+      "roof_height_m": 10.09,
+      "ground_elevation_ft": 67.0,
+      "floors": 3.0,
+      "year_built": 1930,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 1,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-31 82 STREET",
+      "bbl": "4014930015",
+      "bins": [
+        "4619702"
+      ],
+      "roof_height_ft": 35.0,
+      "roof_height_m": 10.67,
+      "ground_elevation_ft": 68.0,
+      "floors": 2.0,
+      "year_built": 2019,
+      "building_class": "K4",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 7,
+      "historic_district": null
+    },
+    {
+      "address": "82-02 ROOSEVELT AVENUE",
+      "bbl": "4014930001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1927,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 9,
+      "historic_district": null
+    },
+    {
+      "address": "ROOSEVELT AVENUE",
+      "bbl": "4014930085",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": null,
+      "year_built": null,
+      "building_class": "Q1",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "MANUEL DE DIOS UNANUE TRIANGLE",
+      "type": "TRIANGLE/PLAZA",
+      "address": "ROOSEVELT AVE., 83 ST., BAXTER AVE."
+    },
+    {
+      "name": "PARKING SYSTEMS PLUS INC",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "4025 82ND ST"
+    },
+    {
+      "name": "PENARANDA INST OF DENTAL LAB TECH",
+      "type": "LICENSED PRIVATE SCHOOLS",
+      "address": "40-17 82 STREET"
+    },
+    {
+      "name": "82-27 BAXTER PARKING LLC",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "4025 82ND ST"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "KUMO CAFE",
+      "address": "40-07 82 STREET",
+      "cuisine": "Coffee/Tea",
+      "grade": "A"
+    },
+    {
+      "name": "CALIFORNIA SPORTS BAR",
+      "address": "82-18 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "PARIS BAGUETTE",
+      "address": "40-22 82 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "TULCINGO",
+      "address": "40-11 82 STREET",
+      "cuisine": "Mexican",
+      "grade": "A"
+    },
+    {
+      "name": "POPEYES",
+      "address": "40-10 82 STREET",
+      "cuisine": "Chicken",
+      "grade": null
+    },
+    {
+      "name": "SMASHBURGER #1743",
+      "address": "40-35 82 STREET",
+      "cuisine": "Hamburgers",
+      "grade": "A"
+    },
+    {
+      "name": "LAS AMERICAS BAKERY",
+      "address": "40-30 82 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "C"
+    },
+    {
+      "name": "JUQUILA",
+      "address": "40-12 83 STREET",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "TAQUERIA EL ITACATE",
+      "address": "40-06 83 STREET",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "LOS TRES POTRILLOS",
+      "address": "82-11 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "MIRA CALI BAKERY #6",
+      "address": "82-02 ROOSEVELT AVENUE",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "FAY DA BAKERY",
+      "address": "40-36 82 STREET",
+      "cuisine": "Bakery Products/Desserts",
+      "grade": "A"
+    },
+    {
+      "name": "TECOLOTE",
+      "address": "82-12 ROOSEVELT AVENUE",
+      "cuisine": "Spanish",
+      "grade": "B"
+    },
+    {
+      "name": "TERIYAKI ONE",
+      "address": "40-32 82 STREET",
+      "cuisine": "Japanese",
+      "grade": "A"
+    },
+    {
+      "name": "GATO VERDE",
+      "address": "82-14 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "KUNG FU TEA",
+      "address": "82-02 ROOSEVELT AVENUE",
+      "cuisine": "Coffee/Tea",
+      "grade": null
+    },
+    {
+      "name": "LIBERTY BAGELS",
+      "address": "82-10 ROOSEVELT AVENUE",
+      "cuisine": "Bagels/Pretzels",
+      "grade": null
+    },
+    {
+      "name": "LAS TOXICAS",
+      "address": "40-09 82 STREET",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "EL ZOCALO",
+      "address": "40-10 83 STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "STARBUCKS",
+      "address": "40-23 82 STREET",
+      "cuisine": "Coffee/Tea",
+      "grade": "A"
+    },
+    {
+      "name": "CHICK-FIL-A",
+      "address": "40-27 82 STREET",
+      "cuisine": "Chicken",
+      "grade": "A"
+    },
+    {
+      "name": "FLORENCE  DINER",
+      "address": "40-13 82 STREET",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "CHICK-FIL-A",
+      "address": "40-27 82 STREET",
+      "cuisine": "Chicken",
+      "grade": "A"
+    },
+    {
+      "name": "MR. PIZZA",
+      "address": "82-16 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "address": "40-37 82 STREET",
+      "cuisine": "Tex-Mex",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "EFRAIN, A CARPIO",
+      "category": "Employment Agency",
+      "address": "82-18 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "EFRAIN, A CARPIO",
+      "category": "Secondhand Dealer - General",
+      "address": "82-18 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "INGRID  M. CARPIO MULTISERVICES",
+      "category": "Secondhand Dealer - General",
+      "address": "4009 82ND ST"
+    },
+    {
+      "name": "Golden Lucky Supermarket LLC",
+      "category": "Stoop Line Stand",
+      "address": "8220 ROOSEVELT AVE"
+    },
+    {
+      "name": "Fredy Emerzon Aquino Broncano",
+      "category": "Secondhand Dealer - General",
+      "address": "8208 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "82-27 BAXTER PARKING LLC",
+      "category": "Garage & Parking Lot",
+      "address": "4025 82ND ST"
+    },
+    {
+      "name": "82 MARKET INC.",
+      "category": "Stoop Line Stand",
+      "address": "4017 82 STREET"
+    },
+    {
+      "name": "CELL PHONES FOR LESS INCORPORATED",
+      "category": "Electronics",
+      "address": "8305 ROOSEVELT AVE"
+    },
+    {
+      "name": "A & O JEWELRY CORP.",
+      "category": "Secondhand Dealer - General",
+      "address": "8207 ROOSEVELT AVE"
+    },
+    {
+      "name": "OMEGA EMPLOYMENT AGENCY INC",
+      "category": "Employment Agency",
+      "address": "8203 ROOSEVELT AVE"
+    },
+    {
+      "name": "MANGO RICO NY CORP.",
+      "category": "Stoop Line Stand",
+      "address": "4018 82ND ST"
+    },
+    {
+      "name": "MANGO RICO NY CORP.",
+      "category": "Stoop Line Stand",
+      "address": "4018 82ND ST"
+    },
+    {
+      "name": "CAPRI EMPLOYMENT AGENCY CORP",
+      "category": "Employment Agency",
+      "address": "82-07 Roosevelt Ave"
+    }
+  ],
+  "streetTrees": {
+    "total": 27,
+    "speciesBreakdown": {
+      "honeylocust": 10,
+      "Japanese zelkova": 10,
+      "Callery pear": 4,
+      "dawn redwood": 1,
+      "two-winged silverbell": 1,
+      "Sophora": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 15,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 6,
+    "LOCAL MTA BUS DESTINATION PANEL (TEXT TO BE MODIFIED AS REQUIRED)": 5,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 5,
+    "2 HMP 9AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-182RB)": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY <->": 5,
+    "NO PARKING (SANITATION BROOM SYMBOL) 8:30AM-9AM EXCEPT SUNDAY -->": 4,
+    "LOCAL MTA BUS ROUTE PANEL (TEXT TO BE MODIFIED AS REQUESTED)": 3,
+    "14 STREET & UNION SQ (BOTTOM LOCATION PANEL)(USE AS EXAMPLE FOR DIFFERENT LOCATION)": 3,
+    "BUS STOP SIGN (BUS & HANDICAP SYMBOLS) NO STANDING W/ SINGLE ARROW": 3
+  },
+  "missingEvidence": [
+    "40-11 82 STREET: missing NYC Building Footprint roof height",
+    "40-13 82 STREET: missing NYC Building Footprint roof height",
+    "40-15 82 STREET: missing NYC Building Footprint roof height",
+    "82-02 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "ROOSEVELT AVENUE: missing PLUTO year built"
+  ]
+}

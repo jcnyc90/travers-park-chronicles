@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.200416+00:00",
+  "queensTaxBlock": 1243,
+  "blockLabel": "Queens Block 1243 (70 STREET, 71 STREET)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "70 STREET",
+    "71 STREET",
+    "34 AVENUE",
+    "NORTHERN BOULEVARD"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.752833,
+    "latMax": 40.75418,
+    "lonMin": -73.896187,
+    "lonMax": -73.895445
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "403"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 46,
+    "streetTrees": 57,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 6,
+    "publicAndCulturalFacilities": 0,
+    "restaurantsAndBakeries": 1,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 11
+  },
+  "buildings": [
+    {
+      "address": "33-11 70 STREET",
+      "bbl": "4012430063",
+      "bins": [
+        "4028555"
+      ],
+      "roof_height_ft": 39.57,
+      "roof_height_m": 12.06,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-12 71 STREET",
+      "bbl": "4012430011",
+      "bins": [
+        "4028512",
+        "4469711"
+      ],
+      "roof_height_ft": 39.94,
+      "roof_height_m": 12.17,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-13 70 STREET",
+      "bbl": "4012430061",
+      "bins": [
+        "4028554"
+      ],
+      "roof_height_ft": 24.42,
+      "roof_height_m": 7.44,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-14 71 STREET",
+      "bbl": "4012430013",
+      "bins": [
+        "4028513",
+        "4469712"
+      ],
+      "roof_height_ft": 35.23,
+      "roof_height_m": 10.74,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-15 70 STREET",
+      "bbl": "4012430060",
+      "bins": [
+        "4028553"
+      ],
+      "roof_height_ft": 24.79,
+      "roof_height_m": 7.56,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-16 71 STREET",
+      "bbl": "4012430015",
+      "bins": [
+        "4028514",
+        "4469713"
+      ],
+      "roof_height_ft": 35.15,
+      "roof_height_m": 10.71,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-17 70 STREET",
+      "bbl": "4012430059",
+      "bins": [
+        "4028552"
+      ],
+      "roof_height_ft": 25.27,
+      "roof_height_m": 7.7,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-18 71 STREET",
+      "bbl": "4012430016",
+      "bins": [
+        "4028515",
+        "4469714"
+      ],
+      "roof_height_ft": 35.66,
+      "roof_height_m": 10.87,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-19 70 STREET",
+      "bbl": "4012430058",
+      "bins": [
+        "4028551"
+      ],
+      "roof_height_ft": 27.28,
+      "roof_height_m": 8.31,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-20 71 STREET",
+      "bbl": "4012430017",
+      "bins": [
+        "4028516",
+        "4469715"
+      ],
+      "roof_height_ft": 40.14,
+      "roof_height_m": 12.23,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-21 70 STREET",
+      "bbl": "4012430057",
+      "bins": [
+        "4028550"
+      ],
+      "roof_height_ft": 39.65,
+      "roof_height_m": 12.09,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-22 71 STREET",
+      "bbl": "4012430018",
+      "bins": [
+        "4028517",
+        "4469716"
+      ],
+      "roof_height_ft": 40.83,
+      "roof_height_m": 12.44,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-23 70 STREET",
+      "bbl": "4012430056",
+      "bins": [
+        "4028549"
+      ],
+      "roof_height_ft": 40.4,
+      "roof_height_m": 12.31,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-25 70 STREET",
+      "bbl": "4012430055",
+      "bins": [
+        "4028548"
+      ],
+      "roof_height_ft": 28.36,
+      "roof_height_m": 8.64,
+      "ground_elevation_ft": 22.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-26 71 STREET",
+      "bbl": "4012430019",
+      "bins": [
+        "4028518",
+        "4469717"
+      ],
+      "roof_height_ft": 35.92,
+      "roof_height_m": 10.95,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-27 70 STREET",
+      "bbl": "4012430054",
+      "bins": [
+        "4028547"
+      ],
+      "roof_height_ft": 28.94,
+      "roof_height_m": 8.82,
+      "ground_elevation_ft": 22.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-28 71 STREET",
+      "bbl": "4012430020",
+      "bins": [
+        "4028519",
+        "4469718"
+      ],
+      "roof_height_ft": 35.76,
+      "roof_height_m": 10.9,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-29 70 STREET",
+      "bbl": "4012430053",
+      "bins": [
+        "4028546"
+      ],
+      "roof_height_ft": 41.08,
+      "roof_height_m": 12.52,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-30 71 STREET",
+      "bbl": "4012430021",
+      "bins": [
+        "4028520",
+        "4469719"
+      ],
+      "roof_height_ft": 35.92,
+      "roof_height_m": 10.95,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-31 70 STREET",
+      "bbl": "4012430052",
+      "bins": [
+        "4028545"
+      ],
+      "roof_height_ft": 26.64,
+      "roof_height_m": 8.12,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-32 71 STREET",
+      "bbl": "4012430022",
+      "bins": [
+        "4028521",
+        "4469720"
+      ],
+      "roof_height_ft": 35.76,
+      "roof_height_m": 10.9,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R5",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "33-33 70 STREET",
+      "bbl": "4012430051",
+      "bins": [
+        "4028544"
+      ],
+      "roof_height_ft": 26.88,
+      "roof_height_m": 8.19,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-34 71 STREET",
+      "bbl": "4012430023",
+      "bins": [
+        "4028522",
+        "4469721"
+      ],
+      "roof_height_ft": 35.66,
+      "roof_height_m": 10.87,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-35 70 STREET",
+      "bbl": "4012430050",
+      "bins": [
+        "4028543"
+      ],
+      "roof_height_ft": 39.47,
+      "roof_height_m": 12.03,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-36 71 STREET",
+      "bbl": "4012430024",
+      "bins": [
+        "4028523",
+        "4469722"
+      ],
+      "roof_height_ft": 39.74,
+      "roof_height_m": 12.11,
+      "ground_elevation_ft": 23.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-37 70 STREET",
+      "bbl": "4012430049",
+      "bins": [
+        "4028542"
+      ],
+      "roof_height_ft": 38.91,
+      "roof_height_m": 11.86,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "B3",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-38 71 STREET",
+      "bbl": "4012430026",
+      "bins": [
+        "4028524",
+        "4469723"
+      ],
+      "roof_height_ft": 41.76,
+      "roof_height_m": 12.73,
+      "ground_elevation_ft": 25.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-39 70 STREET",
+      "bbl": "4012430048",
+      "bins": [
+        "4028541"
+      ],
+      "roof_height_ft": 26.8,
+      "roof_height_m": 8.17,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-40 71 STREET",
+      "bbl": "4012430027",
+      "bins": [
+        "4028525",
+        "4469724"
+      ],
+      "roof_height_ft": 35.79,
+      "roof_height_m": 10.91,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-41 70 STREET",
+      "bbl": "4012430047",
+      "bins": [
+        "4028540"
+      ],
+      "roof_height_ft": 27.57,
+      "roof_height_m": 8.4,
+      "ground_elevation_ft": 23.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-42 71 STREET",
+      "bbl": "4012430028",
+      "bins": [
+        "4028526",
+        "4469725"
+      ],
+      "roof_height_ft": 35.05,
+      "roof_height_m": 10.68,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-43 70 STREET",
+      "bbl": "4012430046",
+      "bins": [
+        "4028539"
+      ],
+      "roof_height_ft": 26.49,
+      "roof_height_m": 8.07,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-44 71 STREET",
+      "bbl": "4012430029",
+      "bins": [
+        "4028527",
+        "4469726"
+      ],
+      "roof_height_ft": 35.19,
+      "roof_height_m": 10.73,
+      "ground_elevation_ft": 24.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-45 70 STREET",
+      "bbl": "4012430045",
+      "bins": [
+        "4028538"
+      ],
+      "roof_height_ft": 26.81,
+      "roof_height_m": 8.17,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-47 70 STREET",
+      "bbl": "4012430043",
+      "bins": [
+        "4028537"
+      ],
+      "roof_height_ft": 40.26,
+      "roof_height_m": 12.27,
+      "ground_elevation_ft": 24.0,
+      "floors": 2.75,
+      "year_built": 1935,
+      "building_class": "A5",
+      "zoning": "R5",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "33-48 71 STREET",
+      "bbl": "4012430030",
+      "bins": [
+        "4028528",
+        "4469727"
+      ],
+      "roof_height_ft": 40.33,
+      "roof_height_m": 12.29,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R5",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "33-54 71 STREET",
+      "bbl": "4012430032",
+      "bins": [
+        "4028529"
+      ],
+      "roof_height_ft": 32.97,
+      "roof_height_m": 10.05,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-01 34 AVENUE",
+      "bbl": "4012430039",
+      "bins": [
+        "4028536"
+      ],
+      "roof_height_ft": 33.98,
+      "roof_height_m": 10.36,
+      "ground_elevation_ft": 29.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-02 NORTHERN BOULEVARD",
+      "bbl": "4012430001",
+      "bins": [
+        "4028511"
+      ],
+      "roof_height_ft": 14.39,
+      "roof_height_m": 4.39,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1945,
+      "building_class": "G1",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "70-05 34 AVENUE",
+      "bbl": "4012430038",
+      "bins": [
+        "4028535"
+      ],
+      "roof_height_ft": 35.64,
+      "roof_height_m": 10.86,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-07 34 AVENUE",
+      "bbl": "4012430037",
+      "bins": [
+        "4028534"
+      ],
+      "roof_height_ft": 36.01,
+      "roof_height_m": 10.98,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-09 34 AVENUE",
+      "bbl": "4012430036",
+      "bins": [
+        "4028533"
+      ],
+      "roof_height_ft": 36.05,
+      "roof_height_m": 10.99,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-11 34 AVENUE",
+      "bbl": "4012430035",
+      "bins": [
+        "4028532"
+      ],
+      "roof_height_ft": 35.6,
+      "roof_height_m": 10.85,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-15 34 AVENUE",
+      "bbl": "4012430034",
+      "bins": [
+        "4028531"
+      ],
+      "roof_height_ft": 35.96,
+      "roof_height_m": 10.96,
+      "ground_elevation_ft": 26.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    },
+    {
+      "address": "70-16 NORTHERN BOULEVARD",
+      "bbl": "4012430006",
+      "bins": [
+        "4437105"
+      ],
+      "roof_height_ft": 14.36,
+      "roof_height_m": 4.38,
+      "ground_elevation_ft": 26.0,
+      "floors": 1.0,
+      "year_built": 1930,
+      "building_class": "K5",
+      "zoning": "R5",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "70-17 34 AVENUE",
+      "bbl": "4012430033",
+      "bins": [
+        "4028530"
+      ],
+      "roof_height_ft": 34.93,
+      "roof_height_m": 10.65,
+      "ground_elevation_ft": 27.0,
+      "floors": 3.0,
+      "year_built": 1928,
+      "building_class": "C2",
+      "zoning": "R5",
+      "units_res": 6,
+      "units_total": 6,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [],
+  "restaurantsAndBakeries": [
+    {
+      "name": "DUNKIN",
+      "address": "70-16 NORTHERN BOULEVARD",
+      "cuisine": "American",
+      "grade": "A"
+    }
+  ],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 57,
+    "speciesBreakdown": {
+      "London planetree": 28,
+      "littleleaf linden": 6,
+      "Norway maple": 4,
+      "ginkgo": 3,
+      "Japanese zelkova": 3,
+      "Unknown": 2,
+      "crimson king maple": 2,
+      "cherry": 2,
+      "silver birch": 1,
+      "silver linden": 1
+    }
+  },
+  "parkingSignSummary": {
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM <-> (SUPERSEDES SP-394C)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM --> (SUPERSEDES SP-388CA)": 2,
+    "NO PARKING (SANITATION BROOM SYMBOL) WEDNESDAY 9:30AM-11AM <-> (SUPERSEDES SP-388C)": 2,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) MONDAY THURSDAY 11:30AM-1PM --> (SUPERSEDES SP-850CA)": 1,
+    "NO PARKING (SANITATION BROOM SYMBOL) THURSDAY 9:30AM-11AM --> (SUPERSEDES SP-394CA)": 1
+  },
+  "missingEvidence": []
+}

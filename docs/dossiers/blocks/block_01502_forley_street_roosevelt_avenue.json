@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:21.925319+00:00",
+  "queensTaxBlock": 1502,
+  "blockLabel": "Queens Block 1502 (FORLEY STREET, ROOSEVELT AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "FORLEY STREET",
+    "ROOSEVELT AVENUE",
+    "ELBERTSON STREET",
+    "BRITTON AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.747272,
+    "latMax": 40.747809,
+    "lonMin": -73.880811,
+    "lonMax": -73.87921
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "25"
+    ],
+    "communityBoard": [
+      "404"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 20,
+    "streetTrees": 13,
+    "fireHydrants": 5,
+    "sewerCatchBasins": 7,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 10,
+    "licensedBusinesses": 6,
+    "parkingSignRecords": 37
+  },
+  "buildings": [
+    {
+      "address": "40-14 ELBERTSON STREET",
+      "bbl": "4015020018",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1955,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-16 ELBERTSON STREET",
+      "bbl": "4015020019",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-18 ELBERTSON STREET",
+      "bbl": "4015020020",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1964,
+      "building_class": "S3",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-20 ELBERTSON STREET",
+      "bbl": "4015020021",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1970,
+      "building_class": "C0",
+      "zoning": "R7B",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-25 FORLEY STREET",
+      "bbl": "4015020046",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 4,
+      "historic_district": null
+    },
+    {
+      "address": "40-29 FORLEY STREET",
+      "bbl": "4015020044",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R6",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-31 FORLEY STREET",
+      "bbl": "4015020042",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "C0",
+      "zoning": "R6",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-33 FORLEY STREET",
+      "bbl": "4015020040",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-35 FORLEY STREET",
+      "bbl": "4015020038",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.75,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-39 FORLEY STREET",
+      "bbl": "4015020036",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 3.0,
+      "year_built": 1995,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "40-43 FORLEY STREET",
+      "bbl": "4015020034",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "A5",
+      "zoning": "R4",
+      "units_res": 1,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "40-45 FORLEY STREET",
+      "bbl": "4015020032",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1930,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-49 FORLEY STREET",
+      "bbl": "4015020031",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1935,
+      "building_class": "B1",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "40-53 FORLEY STREET",
+      "bbl": "4015020028",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1950,
+      "building_class": "C0",
+      "zoning": "R4",
+      "units_res": 3,
+      "units_total": 3,
+      "historic_district": null
+    },
+    {
+      "address": "85-06 ROOSEVELT AVENUE",
+      "bbl": "4015020001",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1923,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "85-10 ROOSEVELT AVENUE",
+      "bbl": "4015020003",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1923,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 1,
+      "historic_district": null
+    },
+    {
+      "address": "85-14 ROOSEVELT AVENUE",
+      "bbl": "4015020005",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1923,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "86-10 ROOSEVELT AVENUE",
+      "bbl": "4015020006",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.0,
+      "year_built": 1989,
+      "building_class": "K2",
+      "zoning": "R6",
+      "units_res": 0,
+      "units_total": 20,
+      "historic_district": null
+    },
+    {
+      "address": "87-05 FORLEY STREET",
+      "bbl": "4015020026",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 2.5,
+      "year_built": 1940,
+      "building_class": "B3",
+      "zoning": "R4",
+      "units_res": 2,
+      "units_total": 2,
+      "historic_district": null
+    },
+    {
+      "address": "87-15 BRITTON AVENUE",
+      "bbl": "4015020022",
+      "bins": [],
+      "roof_height_ft": null,
+      "roof_height_m": null,
+      "ground_elevation_ft": null,
+      "floors": 4.0,
+      "year_built": 1964,
+      "building_class": "C1",
+      "zoning": "R7B",
+      "units_res": 16,
+      "units_total": 16,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "86 ST. PARKING GARAGE CORP.",
+      "type": "COMMERCIAL GARAGE & PARKING LOT",
+      "address": "86-10 ROOSEVELT AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [
+    {
+      "name": "SOL BAKERY CAFE",
+      "address": "86-10 ROOSEVELT AVENUE",
+      "cuisine": "",
+      "grade": null
+    },
+    {
+      "name": "BORA BORA",
+      "address": "86-09 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "TORNADO CREPE",
+      "address": "86-10 ROOSEVELT AVENUE",
+      "cuisine": "Pancakes/Waffles",
+      "grade": null
+    },
+    {
+      "name": "EL GRAN COFFEE SHOP",
+      "address": "86-10 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "LITTLE CAESARS",
+      "address": "86-10 ROOSEVELT AVENUE",
+      "cuisine": "Pizza",
+      "grade": "A"
+    },
+    {
+      "name": "FLAMINGO",
+      "address": "85-12 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": "B"
+    },
+    {
+      "name": "PRONTITO",
+      "address": "40-25 FORLEY STREET",
+      "cuisine": "Latin American",
+      "grade": "A"
+    },
+    {
+      "name": "LA TAVERNA",
+      "address": "85-14 ROOSEVELT AVENUE",
+      "cuisine": "Mexican",
+      "grade": null
+    },
+    {
+      "name": "BAR BURGER",
+      "address": "85-16 ROOSEVELT AVENUE",
+      "cuisine": "Latin American",
+      "grade": null
+    },
+    {
+      "name": "TACO VELOZ",
+      "address": "86-10 ROOSEVELT AVENUE",
+      "cuisine": "Tex-Mex",
+      "grade": null
+    }
+  ],
+  "licensedBusinesses": [
+    {
+      "name": "86 ST. PARKING GARAGE CORP.",
+      "category": "Garage & Parking Lot",
+      "address": "86-10 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "SAN MARTINSITO",
+      "category": "Secondhand Dealer - General",
+      "address": "8610 ROOSEVELT AVE"
+    },
+    {
+      "name": "GULXAR NY INC.",
+      "category": "Electronics",
+      "address": "8610 ROOSEVELT AVENUE"
+    },
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Secondhand Dealer - General",
+      "address": "8601 ROOSEVELT AVE"
+    },
+    {
+      "name": "T-MOBILE NORTHEAST LLC",
+      "category": "Electronics",
+      "address": "8601 ROOSEVELT AVE"
+    },
+    {
+      "name": "FYZ NY INC.",
+      "category": "Stoop Line Stand",
+      "address": "8624 ROOSEVELT AVE"
+    }
+  ],
+  "streetTrees": {
+    "total": 13,
+    "speciesBreakdown": {
+      "honeylocust": 3,
+      "Callery pear": 2,
+      "Unknown": 2,
+      "green ash": 2,
+      "littleleaf linden": 1,
+      "pin oak": 1,
+      "American linden": 1,
+      "cherry": 1
+    }
+  },
+  "parkingSignSummary": {
+    "PAY-BY-CELL LOCATOR NUMBER": 8,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY <-> (SUPERSEDES R7-128RB)": 7,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY <->": 7,
+    "NO STANDING ANYTIME --> (SUPERSEDES SP-1044BA, SP-10BA, SP-216BA & SP-270BA)": 4,
+    "2 HMP 8AM-7PM EXCEPT SUNDAY --> (SUPERSEDES R7-128RBA)": 4,
+    "NO PARKING (SANITATION BROOM SYMBOL) 7:30AM-8AM EXCEPT SUNDAY -->": 4,
+    "NO PARKING ANYTIME <-> (SUPERSEDES SP-854C)": 2,
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "40-14 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "40-16 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "40-18 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "40-20 ELBERTSON STREET: missing NYC Building Footprint roof height",
+    "40-25 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-29 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-31 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-33 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-35 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-39 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-43 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-45 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-49 FORLEY STREET: missing NYC Building Footprint roof height",
+    "40-53 FORLEY STREET: missing NYC Building Footprint roof height",
+    "85-06 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "85-10 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "85-14 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "86-10 ROOSEVELT AVENUE: missing NYC Building Footprint roof height",
+    "87-05 FORLEY STREET: missing NYC Building Footprint roof height",
+    "87-15 BRITTON AVENUE: missing NYC Building Footprint roof height"
+  ]
+}

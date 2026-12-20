@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-19T00:08:18.104482+00:00",
+  "queensTaxBlock": 1205,
+  "blockLabel": "Queens Block 1205 (37 AVENUE)",
+  "episode1Corridor": false,
+  "primaryStreets": [
+    "37 AVENUE"
+  ],
+  "boundsLatLon": {
+    "latMin": 40.748752,
+    "latMax": 40.748752,
+    "lonMin": -73.897325,
+    "lonMax": -73.897325
+  },
+  "civicDistricts": {
+    "cityCouncil": [
+      "26"
+    ],
+    "communityBoard": [
+      "402"
+    ]
+  },
+  "historicDistrict": {
+    "inJacksonHeightsHistoricDistrict": false,
+    "rulesReference": null,
+    "districtNames": []
+  },
+  "counts": {
+    "taxLots": 1,
+    "streetTrees": 0,
+    "fireHydrants": 0,
+    "sewerCatchBasins": 0,
+    "publicAndCulturalFacilities": 1,
+    "restaurantsAndBakeries": 0,
+    "licensedBusinesses": 0,
+    "parkingSignRecords": 1
+  },
+  "buildings": [
+    {
+      "address": "65-01 37 AVENUE",
+      "bbl": "4012050001",
+      "bins": [
+        "4545116"
+      ],
+      "roof_height_ft": 15.08,
+      "roof_height_m": 4.6,
+      "ground_elevation_ft": 47.0,
+      "floors": 1.0,
+      "year_built": 1931,
+      "building_class": "Q1",
+      "zoning": "PARK",
+      "units_res": 0,
+      "units_total": 0,
+      "historic_district": null
+    }
+  ],
+  "publicAndCulturalFacilities": [
+    {
+      "name": "GENERAL HART PLAYGROUND",
+      "type": "NEIGHBORHOOD PARK",
+      "address": "65-01 37 AVENUE"
+    }
+  ],
+  "restaurantsAndBakeries": [],
+  "licensedBusinesses": [],
+  "streetTrees": {
+    "total": 0,
+    "speciesBreakdown": {}
+  },
+  "parkingSignSummary": {
+    "NO STANDING ANYTIME <-> (SUPERSEDES SP-1044B, SP-10B, SP-216B & SP-270B)": 1
+  },
+  "missingEvidence": [
+    "No active DCWP businesses or DOHMH restaurants matched; field-verify ground-floor retail/residential frontage."
+  ]
+}
