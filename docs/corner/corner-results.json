@@ -3,56 +3,83 @@
     "startPixels": 1570,
     "out": [
       {
-        "steps": 92,
+        "steps": 93,
         "peak": 0.8287961229660624,
         "reacted": true,
         "resumed": false,
         "held": false,
+        "signalStates": [
+          "walk"
+        ],
         "minimumPixels": 1571,
         "u": 124.97086226777142
       },
       {
-        "steps": 547,
+        "steps": 548,
         "peak": 0.8287961229670409,
         "reacted": true,
         "resumed": true,
         "held": false,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
         "minimumPixels": 1577,
         "u": 104.998469853176
       },
       {
-        "steps": 642,
+        "steps": 644,
         "peak": 0.8287961229673819,
         "reacted": true,
         "resumed": true,
         "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1567,
         "u": 92.997704779764
       },
       {
-        "steps": 925,
+        "steps": 927,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1593,
         "u": 84.98275337694372
       },
       {
-        "steps": 1080,
+        "steps": 1083,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1400,
         "u": 77.96425539177136
       },
       {
-        "steps": 1170,
+        "steps": 1172,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1576,
         "u": 74.19685622319398
       }
@@ -60,45 +87,65 @@
     "profile": {
       "frames": 180,
       "p50ms": 16.699999999999818,
-      "p95ms": 16.700000000000273,
+      "p95ms": 16.799999999999727,
       "plateBytes": 117325824,
       "frameBytes": 5202736,
       "canvasPixels": 1296000
     },
     "return": [
       {
-        "steps": 694,
+        "steps": 693,
         "peak": 1.6159446489083307,
         "reacted": false,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1518,
         "u": 85.02425920091531
       },
       {
-        "steps": 1110,
+        "steps": 1109,
         "peak": 1.6159446489083307,
         "reacted": false,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1772,
         "u": 103.00227441139248
       },
       {
-        "steps": 1617,
+        "steps": 1616,
         "peak": 1.6159446489083307,
         "reacted": true,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1760,
         "u": 125.00898657197303
       },
       {
-        "steps": 1710,
+        "steps": 1709,
         "peak": 1.6159446489083307,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1608,
         "u": 129.03777442814197
       }
@@ -126,51 +173,78 @@
         "reacted": true,
         "resumed": false,
         "held": false,
+        "signalStates": [
+          "walk"
+        ],
         "minimumPixels": 1599,
         "u": 124.97086226777142
       },
       {
-        "steps": 546,
+        "steps": 544,
         "peak": 0.8287961229670409,
         "reacted": true,
         "resumed": true,
         "held": false,
-        "minimumPixels": 1398,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
+        "minimumPixels": 1392,
         "u": 104.998469853176
       },
       {
-        "steps": 642,
+        "steps": 640,
         "peak": 0.8287961229673819,
         "reacted": true,
         "resumed": true,
         "held": false,
-        "minimumPixels": 1595,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1597,
         "u": 92.997704779764
       },
       {
-        "steps": 924,
+        "steps": 920,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1571,
         "u": 84.98275337694372
       },
       {
-        "steps": 1079,
+        "steps": 1075,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
-        "minimumPixels": 1566,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1394,
         "u": 77.96425539177136
       },
       {
-        "steps": 1168,
+        "steps": 1164,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1396,
         "u": 74.19685622319398
       }
@@ -190,7 +264,12 @@
         "reacted": false,
         "resumed": false,
         "held": true,
-        "minimumPixels": 1592,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1600,
         "u": 85.02425920091531
       },
       {
@@ -199,24 +278,39 @@
         "reacted": false,
         "resumed": false,
         "held": true,
-        "minimumPixels": 1759,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1675,
         "u": 103.00227441139248
       },
       {
-        "steps": 1617,
+        "steps": 1618,
         "peak": 1.6159446489083307,
         "reacted": true,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1679,
         "u": 125.00898657197303
       },
       {
-        "steps": 1710,
+        "steps": 1711,
         "peak": 1.6159446489083307,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1599,
         "u": 129.03777442814197
       }
@@ -239,11 +333,14 @@
     "startPixels": 1570,
     "out": [
       {
-        "steps": 93,
+        "steps": 92,
         "peak": 0.8287961229660624,
         "reacted": true,
         "resumed": false,
         "held": false,
+        "signalStates": [
+          "walk"
+        ],
         "minimumPixels": 1599,
         "u": 124.97086226777142
       },
@@ -253,42 +350,66 @@
         "reacted": true,
         "resumed": true,
         "held": false,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
         "minimumPixels": 1392,
         "u": 104.998469853176
       },
       {
-        "steps": 643,
+        "steps": 642,
         "peak": 0.8287961229673819,
         "reacted": true,
         "resumed": true,
         "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1597,
         "u": 92.997704779764
       },
       {
-        "steps": 926,
+        "steps": 925,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1571,
         "u": 84.98275337694372
       },
       {
-        "steps": 1081,
+        "steps": 1079,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1394,
         "u": 77.96425539177136
       },
       {
-        "steps": 1170,
+        "steps": 1169,
         "peak": 0.8374627896341856,
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
         "minimumPixels": 1396,
         "u": 74.19685622319398
       }
@@ -296,18 +417,23 @@
     "profile": {
       "frames": 180,
       "p50ms": 16.699999999999818,
-      "p95ms": 16.700000000000273,
+      "p95ms": 16.799999999999727,
       "plateBytes": 117325824,
       "frameBytes": 2977264,
       "canvasPixels": 2962440
     },
     "return": [
       {
-        "steps": 694,
+        "steps": 693,
         "peak": 1.6159446489083307,
         "reacted": false,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1600,
         "u": 85.02425920091531
       },
@@ -317,6 +443,11 @@
         "reacted": false,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1675,
         "u": 103.00227441139248
       },
@@ -326,6 +457,11 @@
         "reacted": true,
         "resumed": false,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1679,
         "u": 125.00898657197303
       },
@@ -335,6 +471,11 @@
         "reacted": true,
         "resumed": true,
         "held": true,
+        "signalStates": [
+          "clear",
+          "stop",
+          "walk"
+        ],
         "minimumPixels": 1599,
         "u": 129.03777442814197
       }

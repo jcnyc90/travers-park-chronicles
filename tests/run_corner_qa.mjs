@@ -99,10 +99,17 @@ function setup() {
   for (let t = 0; t < 1000 && street.light.state === start; t++) q.stepFixed(1, false);
   check(street.light.state !== start, "Frozen signal");
   let steps, reacted, resumed, held, states, peak, crumbs, path;
+  // The real-time frame profile and screenshots also advance the simulation.
+  // Observe each real and fixed tick, including transitions between CDP calls.
+  const stepStreet = street.step.bind(street);
+  street.step = (...args) => {
+    stepStreet(...args);
+    states?.add(street.light.state);
+  };
   window.begin = () => {
     steps = 0;
     reacted = resumed = held = false;
-    states = new Set();
+    states = new Set([street.light.state]);
     peak = 0;
     crumbs = q.companionAI.breadcrumbs;
     document.getElementById("btn-map").click();
@@ -143,7 +150,6 @@ function setup() {
         held = true;
         check(!distance(p, prev), "Red entry");
       }
-      states.add(street.light.state);
       if (n.reacting) {
         reacted = true;
         check(
@@ -161,9 +167,11 @@ function setup() {
     if (target === null) {
       check(distance(p, goal) < 0.35, "Wrong destination");
       check(reacted && resumed, "Neighbor did not react and resume");
-      check(states.size === 3, "Signal cycle incomplete");
+      for (const phase of ["stop", "walk", "clear"]) {
+        check(states.has(phase), "Signal missed " + phase + " during " + (back ? "return" : "outbound") + " walk");
+      }
     }
-    return { steps, peak, reacted, resumed, held, minimumPixels: pixels(), u: p.u };
+    return { steps, peak, reacted, resumed, held, signalStates: [...states], minimumPixels: pixels(), u: p.u };
   };
   window.profile = async () => {
     const samples = [];
