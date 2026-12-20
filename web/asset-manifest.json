@@ -1,5 +1,5 @@
 {
-  "buildVersion": "876d082527b961be1c48",
+  "buildVersion": "3b54dea952070e7f01bb",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -112,7 +112,7 @@
     "./src/engine/isoCamera.js": "cb1bce9e437aff6fdca7c3807ce63a20f18c951491a4ec538286e1f659c6d6c5",
     "./src/engine/renderer25d.js": "7c7ab5da7bff470f4851f6c0754fe2a4b529ce23680fb6aecf0eee23ac75e20f",
     "./src/engine/saveSystem.js": "dbad4806c3cbeaa5a3e6297be14407388527e3d3d96b7cc0a6ee4217abde0948",
-    "./src/engine/spriteFactory.js": "16597b64e07d2e8aa7045ac7470f466006e6672926c73b28e84d03215029e65f",
+    "./src/engine/spriteFactory.js": "86f5076b8385e1d12cd48cc989b18233c0550e67615e4f3d3d8c187e6a3fe6cd",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
     "./src/engine/stridePose.js": "f9702137cf903889525d11bc2f81950a4fe85de29aaa5e696fda52783cab9122",
     "./src/engine/strideRig.js": "29facf04678e6757475a3c4ba83b75faada99fc2a8af8f672e943addcb19be42",
