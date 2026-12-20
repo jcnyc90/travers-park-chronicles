@@ -112,15 +112,20 @@ export class Renderer25D {
     const outlineSoft = this.zone.softOcclusionOutline === true;
     const sorted = [...actors].sort((a, b) => (a.u + a.v) - (b.u + b.v));
 
-    // 3. Blit contact shadows + depth16-tested actor sprites
+    // Lay all shadows on the floor before drawing any nearby actor.
+    for (const actor of sorted) {
+      const frame = actor.spriteFrame;
+      if (actor.noShadow || !frame?.shadow) continue;
+      const { sx, sy } = camera.worldToScene(actor.u, actor.v, actor.z);
+      this._blitShadow(Math.round(sx) - frame.anchorX, Math.round(sy), frame,
+        Renderer25D.actorDepth16(actor.u, actor.v));
+    }
+
     for (const actor of sorted) {
       const proj = camera.worldToScene(actor.u, actor.v, actor.z);
       const footX = Math.round(proj.sx);
       const footY = Math.round(proj.sy);
       const actorD = Renderer25D.actorDepth16(actor.u, actor.v);
-
-      // Soft dark contact shadow on ground surface (only where not occluded)
-      if (!actor.noShadow) this._blitShadowEllipse(footX, footY, actor.shadowRx || 6, actor.shadowRy || 3, actorD);
 
       const frame = actor.spriteFrame;
       if (!frame) continue;
@@ -217,20 +222,22 @@ export class Renderer25D {
     }
   }
 
-  _blitShadowEllipse(cx, cy, rx, ry, actorD) {
-    for (let dy = -ry; dy <= ry; dy++) {
-      const wy = cy + dy;
+  _blitShadow(left, footY, frame, actorD) {
+    const { alpha, radius } = frame.shadow;
+    for (let dy = -radius; dy <= radius; dy++) {
+      const wy = footY + dy;
       if (wy < this.top || wy >= this.bottom) continue;
-      for (let dx = -rx; dx <= rx; dx++) {
-        const wx = cx + dx;
-        if (wx < this.left || wx >= this.left + this.stride) continue;
-        if ((dx * dx) / (rx * rx) + (dy * dy) / (ry * ry) > 1) continue;
+      const row = (dy + radius) * frame.w;
+      for (let x = 0; x < frame.w; x++) {
+        const a = alpha[row + x];
+        const wx = left + x;
+        if (!a || wx < this.left || wx >= this.left + this.stride) continue;
         if (this.sampleDepthOcclusion(wx, wy, actorD) !== 0) continue;
         const idx = (wy - this.top) * this.stride + wx - this.left;
         const dst = this.frameU32[idx];
-        const r = ((dst & 255) * 170) >> 8;
-        const g = (((dst >>> 8) & 255) * 165) >> 8;
-        const b = (((dst >>> 16) & 255) * 178) >> 8;
+        const r = ((dst & 255) * (256 - a)) >> 8;
+        const g = (((dst >>> 8) & 255) * (256 - a)) >> 8;
+        const b = (((dst >>> 16) & 255) * (256 - a * 0.86)) >> 8;
         this.frameU32[idx] = 0xff000000 | (b << 16) | (g << 8) | r;
       }
     }

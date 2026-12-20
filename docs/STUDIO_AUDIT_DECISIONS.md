@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 20 follow-up. Josh said everything looked good except that the characters seemed to float. Keep the controls and pace. Check the contact of shoes and paws with the sidewalk, both at rest and in motion.
+
 - December 20 street test. Josh found the temporary scenery and objective confusing and the blocks felt long. Put the next action in the game, make the test art explicit, support continuous thumb steering and provide a 3× speed toggle. Review the new pace on a phone before changing any mapped distances.
 
 - All items captured during the 2026-12-20 `/grill-me` session (Mac + iPhone continuity, cross-LLM quota handoff, Multi-AI Traffic Light, "Anchor + Capture + Return" working style, "Golden Slice Feel & Cohesion First" gate, and Codex's Git-worktree safety rule) have been promoted into **§0–§5** above.

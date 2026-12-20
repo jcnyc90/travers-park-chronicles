@@ -10,6 +10,7 @@ import path from "node:path";
 import { decodePngRGBA, encodePngRGBA } from "./png.mjs";
 import { fileURLToPath } from "node:url";
 
+import { groundFrame } from "../web/src/engine/spriteFactory.js";
 import { IsoCamera25D } from "../web/src/engine/isoCamera.js";
 import { WorldPhysics } from "../web/src/engine/worldPhysics.js";
 import { createDefaultSave, validateAndSanitizeSave } from "../web/src/app/progress.js";
@@ -44,7 +45,8 @@ function sliceSpriteFrame(sheetPng, meta, facing = "s", col = 0) {
     const dstOff = y * cellW * 4;
     rgba.set(sheetPng.rgba.subarray(srcOff, srcOff + cellW * 4), dstOff);
   }
-  return { w: cellW, h: cellH, anchorX, anchorY, rgba };
+  const shadow = groundFrame(new Uint32Array(rgba.buffer), cellW, cellH, anchorX, anchorY);
+  return { w: cellW, h: cellH, anchorX, anchorY, rgba, shadow };
 }
 
 function actorDepth16(u, v) {
@@ -78,20 +80,18 @@ function renderVerificationPng(outPath, basePng, depthPng, camera, spriteSheets,
     const drawX = fx - spr.anchorX;
     const drawY = fy - spr.anchorY;
 
-    // Ground contact shadow
-    const rx = a.kind === "spencer" ? 16 : 19, ry = a.kind === "spencer" ? 6 : 9;
-    for (let dy = -ry; dy <= ry; dy++) {
+    const { alpha, radius } = spr.shadow;
+    for (let dy = -radius; dy <= radius; dy++) {
       const wy = fy + dy;
       if (wy < 0 || wy >= h) continue;
-      for (let dx = -rx; dx <= rx; dx++) {
-        const wx = fx + dx;
-        if (wx < 0 || wx >= w) continue;
-        if ((dx * dx) / (rx * rx) + (dy * dy) / (ry * ry) > 1) continue;
-        if (sampleDepthOcclusion(depthPng, wx, wy, d) !== 0) continue;
+      for (let x = 0; x < spr.w; x++) {
+        const wx = drawX + x;
+        const opacity = alpha[(dy + radius) * spr.w + x];
+        if (!opacity || wx < 0 || wx >= w || sampleDepthOcclusion(depthPng, wx, wy, d)) continue;
         const idx = (wy * w + wx) * 4;
-        out[idx] = (out[idx] * 170) >> 8;
-        out[idx + 1] = (out[idx + 1] * 165) >> 8;
-        out[idx + 2] = (out[idx + 2] * 178) >> 8;
+        out[idx] = (out[idx] * (256 - opacity)) >> 8;
+        out[idx + 1] = (out[idx + 1] * (256 - opacity)) >> 8;
+        out[idx + 2] = (out[idx + 2] * (256 - 0.86 * opacity)) >> 8;
       }
     }
 
@@ -282,6 +282,31 @@ function main() {
   assert(checkOcc(11.3, 8.1, 0, -36) !== 0, "Inside front EXIT glass doors must be soft-faded or frame-occluded");
   assert(checkOcc(8.8, 6.2, 0, -24) !== 0, "Spencer behind taller EXIT vestibule must NEVER float on roof!");
   assert(checkOcc(3.6, 1.0, 0.44, 0) === 0, "Top marble step feet must have ZERO floor-leak occlusion (0)");
+
+  let poses = 0;
+  for (const [sheet, meta] of [[jPng, jMeta], [sPng, sMeta]]) {
+    assert(meta.anchorY === meta.cellH - 4 && meta.anchorX === meta.cellW / 2, "Invalid foot anchor");
+    for (const [row, dir] of meta.dirs.entries()) {
+      const idle = meta.idleFrames[row];
+      assert(Number.isInteger(idle) && idle >= 0 && idle < meta.cols, "Missing standing pose " + dir);
+      for (let col = 0; col < meta.cols; col++) {
+        const { w, h, rgba, anchorY, shadow } = sliceSpriteFrame(sheet, meta, dir, col);
+        const label = meta.id + " " + dir + " " + col;
+        let lowest = -1;
+        for (let i = 0; i < w * h; i++) {
+          if (rgba[4 * i + 3] < 128) continue;
+          lowest = Math.floor(i / w);
+          if (lowest === anchorY) {
+            const below = (shadow.radius + 1) * w + i % w;
+            assert(shadow.alpha[below] >= 128, "Detached foot shadow " + label);
+          }
+        }
+        assert(lowest === anchorY, "Foot off floor " + label);
+        poses++;
+      }
+    }
+  }
+  results.push("Gate 6 ground contact across " + poses + " walking frames and idle selections: PASS");
 
   // Render 12-position REAL PNG SPRITE visual proof across EVERY zone feature & 8-dir facing!
   renderVerificationPng(

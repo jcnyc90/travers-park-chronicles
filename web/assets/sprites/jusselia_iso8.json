@@ -15,6 +15,7 @@
     "sw"
   ],
   "anchorX": 48,
-  "anchorY": 114,
+  "anchorY": 116,
+  "idleFrames": [1, 1, 3, 1, 1, 1, 3, 1],
   "fps": 8.0
 }

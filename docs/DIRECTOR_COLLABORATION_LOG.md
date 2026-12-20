@@ -1,5 +1,11 @@
 # Director collaboration log
 
+## December 20, 2026 · Foot placement
+
+Josh spotted floating characters after the controls pass. The old check proved visibility but missed the frozen mid-stride pose and shadows that stopped short of the paws. Compare the same starting position [before](corner/feet-before.png) and [after](corner/feet-after.png).
+
+Each direction now uses a steadier resting pose from the existing art. The loader aligns the lowest solid pixel with the projected foot and builds a soft shadow from the shoe or paw edges. Gate 6 checks all 64 frames across both sheets. For future characters, check the resting pose in every direction as well as the walk. Still check how the steps and turns feel on a physical iPhone.
+
 ## December 20, 2026 · First opening-walk controls pass
 
 Josh wanted clearer instructions, shorter walks, a 360° pad and 3× speed. The game now labels this street as a test, and the gold action button walks to the next clue. The lower-left pad steers continuously and the lower-right 3× button or Shift toggles speed in the corner and the painted game.

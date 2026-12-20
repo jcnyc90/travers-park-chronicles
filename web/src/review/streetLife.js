@@ -113,8 +113,6 @@ export class StreetLife {
     if (n)
       actors.push({
         ...n,
-        shadowRx: 18,
-        shadowRy: 9,
         spriteFrame: this.sprites.getFrame(n.facing, n.animT, n.moving),
       });
     for (const item of this.items) {

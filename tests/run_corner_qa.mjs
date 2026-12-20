@@ -75,7 +75,7 @@ function setup() {
             point.x > 0 && point.x < innerWidth && point.y > 0 && point.y < innerHeight,
             "Actor off screen",
           );
-          actor.spriteFrame = null;
+          actor.spriteFrame = { ...sprite, u32: new Uint32Array(sprite.u32.length) };
           render.apply(r, args);
           actor.spriteFrame = sprite;
           let n = 0;

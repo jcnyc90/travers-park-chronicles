@@ -125,14 +125,10 @@ export function startLoop(game) {
     const actors = [
       {
         u: player.u, v: player.v, z: player.z,
-        shadowRx: state.zoneMeta.sceneW >= 1600 ? 18 : state.zoneMeta.sceneW >= 1000 ? 12 : 6,
-        shadowRy: state.zoneMeta.sceneW >= 1600 ? 9 : state.zoneMeta.sceneW >= 1000 ? 6 : 3,
         spriteFrame: jusseliaSprites.getFrame(player.facing, player.animT, player.moving),
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
-        shadowRx: state.zoneMeta.sceneW >= 1600 ? 15 : state.zoneMeta.sceneW >= 1000 ? 10 : 5,
-        shadowRy: state.zoneMeta.sceneW >= 1600 ? 6 : state.zoneMeta.sceneW >= 1000 ? 4 : 2,
         spriteFrame: spencerSprites.getFrame(spencer.facing, spencer.animT, spencer.moving),
       },
     ];
