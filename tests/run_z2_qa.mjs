@@ -8,7 +8,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import zlib from "node:zlib";
+import { decodePngRGBA } from "./png.mjs";
 import { fileURLToPath } from "node:url";
 
 import { IsoCamera25D } from "../web/src/engine/isoCamera.js";
@@ -33,56 +33,6 @@ function assert(cond, msg) {
   if (!cond) throw new Error(`ASSERTION FAILED: ${msg}`);
 }
 
-function decodePngRGBA(filePath) {
-  const buf = fs.readFileSync(filePath);
-  assert(buf.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])), `Invalid PNG: ${filePath}`);
-  let pos = 8;
-  let w = 0, h = 0, colorType = 6;
-  const idatParts = [];
-  while (pos < buf.length) {
-    const len = buf.readUInt32BE(pos);
-    const type = buf.subarray(pos + 4, pos + 8).toString("ascii");
-    const data = buf.subarray(pos + 8, pos + 8 + len);
-    if (type === "IHDR") { w = data.readUInt32BE(0); h = data.readUInt32BE(4); colorType = data[9]; }
-    else if (type === "IDAT") idatParts.push(data);
-    pos += 12 + len;
-  }
-  const bpp = colorType === 6 ? 4 : colorType === 2 ? 3 : 4;
-  const raw = zlib.inflateSync(Buffer.concat(idatParts));
-  const stride = w * bpp;
-  const recon = new Uint8Array(h * stride);
-  const paeth = (a, b, c) => {
-    const p = a + b - c;
-    const pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
-    return pa <= pb && pa <= pc ? a : pb <= pc ? b : c;
-  };
-  for (let y = 0; y < h; y++) {
-    const filter = raw[y * (stride + 1)];
-    const rowIn = y * (stride + 1) + 1;
-    const rowOut = y * stride;
-    for (let x = 0; x < stride; x++) {
-      const val = raw[rowIn + x];
-      const a = x >= bpp ? recon[rowOut + x - bpp] : 0;
-      const b = y > 0 ? recon[rowOut - stride + x] : 0;
-      const c = x >= bpp && y > 0 ? recon[rowOut - stride + x - bpp] : 0;
-      let out = val;
-      if (filter === 1) out = (val + a) & 255;
-      else if (filter === 2) out = (val + b) & 255;
-      else if (filter === 3) out = (val + ((a + b) >> 1)) & 255;
-      else if (filter === 4) out = (val + paeth(a, b, c)) & 255;
-      recon[rowOut + x] = out;
-    }
-  }
-  const rgba = new Uint8ClampedArray(w * h * 4);
-  if (bpp === 4) rgba.set(recon);
-  else {
-    for (let i = 0, j = 0; i < w * h; i++, j += 3) {
-      rgba[i * 4] = recon[j]; rgba[i * 4 + 1] = recon[j + 1]; rgba[i * 4 + 2] = recon[j + 2]; rgba[i * 4 + 3] = 255;
-    }
-  }
-  return { w, h, rgba };
-}
-
 function actorDepth16(u, v) {
   return Math.max(0, Math.min(65535, Math.round(1000 + (u + v) * 16)));
 }
@@ -94,7 +44,7 @@ function sampleDepthOcclusion(depthPng, wx, wy, actorD) {
   const sceneD = (depthPng.rgba[i] << 8) | depthPng.rgba[i + 2];
   if (sceneD > actorD) {
     const tag = depthPng.rgba[i + 1];
-    return tag >= 100 && tag <= 160 ? 2 : 1;
+    return tag === 128 ? 2 : 1;
   }
   return 0;
 }
@@ -228,7 +178,7 @@ function main() {
     }
   }
   assert(ghostHits === 0, `Open-intersection sweep found ${ghostHits} ghost-occlusion cells!`);
-  results.push("Gate 6 (Pixel-Exact Depth16, Soft-Fade Tree Canopies & Zero Ghost-Occlusion): PASS");
+  results.push("Gate 6 smoke cases (Depth16 canopy, trunk and intersection samples): PASS");
 
   // --- GATE 7: Save/Import Roundtrip & Viewport Scaling ---
   const save = createDefaultSave(zoneMeta);
@@ -245,7 +195,7 @@ function main() {
 
   console.log("\n=== TRAVERS PARK CHRONICLES — FULL-SCALE ZONE 2 QA REPORT ===");
   for (const r of results) console.log("  [OK]", r);
-  console.log("ALL 7/7 AUTOMATED QA GATES PASSED FOR FULL-SCALE ZONE 2!\n");
+  console.log("Zone 2 engine assertions passed. Full coverage is evaluated by run_milestone_a_qa.mjs.\n");
 }
 
 main();

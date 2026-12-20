@@ -21,6 +21,18 @@ Both archived prototypes contain an identical full map, plus the 3D archive reta
 
 The records and story characters are fictional. The clue should prompt investigation, and sex work, immigration status and trafficking are distinct. Later, Jusselia’s investigation inspires **S-WORK Legal**, short for **Sex Workers Organizing Revolutionary Knowledge**, with community know-your-rights work, legal representation, case management and a related c4 that organizes for political change. This is a long-term story destination. The relationship between this thread and the existing Notario case remains open.
 
+## Exterior blockout approval
+
+| Check | Pass condition |
+| --- | --- |
+| Spatial continuity | Walk west from the Post Office frontage, cross 78th Street, and turn south at 77th Street. The camera follows the same outdoor world and the player and companion remain in world coordinates throughout. Building interiors may use door transitions. |
+| Environmental animation and reactivity | A player standing still can observe an ambient change or routine. During the walk at least one neighbor or streetscape element responds to the player's presence. Check behavior during the walk and on return. Label simulated activity and timing as gameplay data. |
+| Geospatial accuracy | Keep the shared metric frame. Trace each intersection, sidewalk, crossing, building footprint, and positioned fixture to a dated source and stable feature ID where available. Compare in plan view and record any discrepancy or deliberate gameplay exception. Mark provisional crossings or anchor points visibly. |
+| Geospatial fidelity | Walk the blocks in their real sequence and review sightlines against dated photographs. Street signs show the correct wording, pole or support, and orientation where evidence supports those details. A named institution or store belongs on its own verified parcel or frontage. |
+| Architectural fidelity | Use the relevant block dossier, footprint, and measured height for building massing. Use dated photos for roof form, floor count checks, façade bays, stairs, and entrances before painting. Review the Post Office, P.S. 69, and adjacent frontages independently. |
+
+Review the Post Office to 77th Street segment as a plain playable exterior before final art. Unverified visual details remain labeled or omitted from the proof. Green engine checks establish that the route works. The Director separately approves its geography and how the street feels.
+
 ## First work order
 
 - Recover and cite the established world boundary. Mark features already confirmed, known features awaiting art, and places requiring a source check. Track missing evidence without removing the location. If the boundary source is unavailable, record the missing reference and continue with the specifically directed opening route without assuming an outer limit.
@@ -28,4 +40,4 @@ The records and story characters are fictional. The clue should prompt investiga
 - Prepare one isolated rough playable route. Start with the mail interaction and one redacted-document clue. Make the tree-lined detour, the elevated train pass, the brighter-to-grey transition and the arrival upstairs readable with placeholders. End before specifying the reveal. A reviewable result shows one start-to-arrival run with the route legible, the clue recorded, the train beat understandable and the upstairs entrance working.
 - Keep the saved Slice 1 proof and East paint workspace as references. Route geometry and pacing come before another corner art pass.
 
-See [What Finished Means](WHAT_FINISHED_MEANS.md) for the existing formal Slice 1 and release gates. This brief defines map coverage and the opening proof.
+See the [exterior blockout approval checks](#exterior-blockout-approval) for the opening walk and the [Episode 1 Definition of Done](../GAME_DESIGN.md#episode-1-definition-of-done) for the release gate.

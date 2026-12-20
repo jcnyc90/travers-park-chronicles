@@ -1,0 +1,9 @@
+[submodule ".agents/skills/nb3-pixel-character-craft"]
+	path = .agents/skills/nb3-pixel-character-craft
+	url = https://github.com/cayden970207/nb3-pixel-character-craft.git
+[submodule ".agents/skills/nb3-pixel-scene-craft"]
+	path = .agents/skills/nb3-pixel-scene-craft
+	url = https://github.com/cayden970207/nb3-pixel-scene-craft.git
+[submodule ".agents/skills/pixel-water-and-25d-layers"]
+	path = .agents/skills/pixel-water-and-25d-layers
+	url = https://github.com/cayden970207/pixel-water-and-25d-layers.git

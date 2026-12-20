@@ -3,7 +3,7 @@
 **Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
 Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
 
-**Resuming the exterior foundation on this Mac.** Run `git worktree list` and open the `codex/milestone-a` worktree, normally `/Users/computer/Projects/travers-park-chronicles-milestone-a`. Start with `docs/MILESTONE_A_STATUS.md` in that worktree for the current playtest checkpoint and pending work.
+**Resuming work.** Read the [current checkpoint and pending work](docs/MILESTONE_A_STATUS.md#resume-here) for the latest playtest result, task order, and review gates.
 
 ---
 
@@ -16,7 +16,8 @@ Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Googl
 - **Vertical Scale Lock:** Lock `30.0°` Three.js orthographic projection (`32.0 ortho-px/m` horizontal, exact camera `z` projection exported in `zone_meta.json`) as the single math contract between graybox and runtime.
 - **Engine vs. Content Wall:** `web/src/engine/` MUST remain 100% generic and reusable. NEVER hardcode zone names, dialogue text, clues, or story flags inside `web/src/engine/`. All content belongs in `web/data/*.json`.
 - **Episode 1 Clock Scope:** Use story-triggered lighting/time phases (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`) for Episode 1 while preserving schedule-ready JSON schemas for Episode 2+.
-- **Strict Phase Gate:** Complete and pass all 7 automated QA gates + Director visual review for **Phase 1A/1B (Zone 1 — US Post Office Lobby)** before creating any Zone 2 files. When building Zone `K+1`, re-run QA across Zones `1..K` so earlier zones never regress.
+- **Strict Phase Gate:** Run the plain-map engine checks first, then run the same checks and the seven scene gates on existing zones. Obtain Director visual approval before advancing content. Zones 1 and 2 must pass this sequence before further art work or Zone 3. For later zones, retain the engine checks and regressions across all prior zones. See `ARCHITECTURE.md` §11.
+- **Exterior Proof:** Follow the [exterior world build instructions](ARCHITECTURE.md#exterior-world-build-instructions). Review the continuous playable blockout against the relevant block dossiers, mapped features, and dated photos before painting. Apply the [exterior blockout approval checks](docs/DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) for street life, layout, signs, and buildings.
 
 ---
 

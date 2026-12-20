@@ -35,15 +35,30 @@ Built episode-by-episode so every chapter ships playable to your friend. **Episo
 3. **Zone 3 — Under the 7 Train (Roosevelt Ave):** Elevated-track shadows, passing train rumble, and dramatic lighting shift from bright sun to moody grey.
 4. **Zone 4 — Upstairs at Solange's Spa (fictional interior near `79-17 Roosevelt Ave`):** Resident Evil-style room puzzle/investigation + climactic reveal—Jusselia uncovers an illegal sex work and human trafficking operation exploiting both undocumented migrant sex workers and U.S. citizen sex workers—plus 1–2 EarthBound-style encounters that launch the wider multi-episode story.
 
+### Episode 1 Definition of Done
+
+Episode 1 is finished when all of the following are true.
+
+- [ ] A new player can collect the parcel, follow the clue through all four zones, solve the upstairs investigation, complete the one or two planned encounters, and reach a clear chapter ending without developer help.
+- [ ] The Director approves the walk from the Post Office through the neighborhood, the exterior's geographic and architectural fidelity, the street activity, and the chapter's pacing and ending. Lighting and audio carry the in-scope story beats.
+- [ ] Each shipped zone passes the [seven automated gates](ARCHITECTURE.md#11-mandatory-pre-handoff-automated-qa-gates). Mac keyboard and physical iPhone Safari playthroughs confirm the required controls and HUD. The installed iPhone Home Screen build opens offline in both orientations, restores progress after a cold launch, and passes save export, import, and update checks.
+- [ ] The approved build is published on GitHub Pages and a friend can start it from the release link.
+
+Treat a blocked required route or story action, an unapproved required exterior, a reproducible crash, loss of progress, or failure of a supported control or offline flow as a release blocker. Once the checklist passes, ship Episode 1. Additional blocks, optional systems, and polish beyond the approved chapter go into a later release backlog.
+
+### Full-Game Finish Milestone
+
+The full game is finished when the approved episodes and required locations within the documented world boundary are shipped, a new player can complete the story through its approved ending, and a save can carry progress across episodes on the supported platforms. The final episode list, case outcomes, ending, and required playable locations still need Director approval. Those decisions will set the finite full-game scope. Episode 1 is the current release commitment.
+
 ---
 
 ## 4. Phased Build Order (Camera & Physics First)
 - **Phase 0 — Setup & Repo Lock:** Folder cleaned, 2.5D isometric skills installed, `GAME_DESIGN.md` & `AGENTS.md` locked, GitHub repo + GitHub Pages initialized.
-- **Phase 1A — World Camera & 2.5D Physics Engine First (`web/`):** Build the reusable HTML5/Canvas2D engine core **before scaling content**:
+- **Phase 1A — Engine Foundation:** Prove the reusable HTML5/Canvas2D runtime in the plain test map before painted-scene review. Run the common engine checks described in [ARCHITECTURE.md §11](ARCHITECTURE.md#11-mandatory-pre-handoff-automated-qa-gates):
   1. Exact 2:1 isometric coordinate projection & smooth panning camera.
   2. Walkable elevation grid, prop collision, keyboard + iPhone tap-to-walk pathfinding, and Spencer follow-AI.
-  3. 2.5D depth-sorting renderer (base plate + elevation sprites + foreground overlay/depth occlusion).
-- **Phase 1B — Single-Zone Vertical Slice Proof:** Wire **Zone 1 (US Post Office Lobby)** into that engine (Three.js 2:1 graybox → painted pixel art via Gemini Neon / Colab ComfyUI → playable walk & behind-the-counter/railing depth check). **Do not build Zone 2 until Phase 1B passes visual & playtest QA.**
+  3. Dialogue input ownership, portal transitions, local progress, and offline recovery. The world remains driven by geometry as its presentation changes.
+- **Phase 1B — Painted-Scene Regression & Director Review:** Run the same engine checks against each playable scene, then verify the painted geometry and occlusion with the seven gates. For the current foundation pass, Zones 1 and 2 both need fresh evidence and Director review before further art work or Zone 3.
 - **Phase 2 — Episode 1 Skeleton (Zones 1–4):** Connect all 4 zones with exits, dialogue box, clue notebook, and local + 1-tap Export/Import saves.
 - **Phase 3 — Gameplay Pillars:** Add sun-to-grey mood lighting shift, Resident Evil clue/key-item puzzle, and 1–2 EarthBound-style encounters.
 - **Phase 4 — Audio, Offline PWA & Friend Ship:** Add Queens ambient audio, Offline PWA Service Worker + iPhone Home Screen icon, iPhone Safari QA, and publish Episode 1 live on GitHub Pages.

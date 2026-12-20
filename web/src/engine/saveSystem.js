@@ -6,8 +6,14 @@
  */
 const DB_NAME = "tpc_saves_db";
 const STORE_NAME = "saves";
-const SLOT_KEY = "autosave";
-const LS_MIRROR_KEY = "tpc_save_schema_v1";
+let SLOT_KEY = "autosave";
+let LS_MIRROR_KEY = "tpc_save_schema_v1";
+// Called at boot, before opening either store. Review progress stays separate.
+export function useReviewSlot(id) {
+  SLOT_KEY = 'review:' + id;
+  LS_MIRROR_KEY = 'tpc_save_schema_v1:' + SLOT_KEY;
+}
+
 export const CURRENT_SCHEMA_VERSION = 1;
 
 export function createDefaultSave(zoneMeta) {
@@ -46,11 +52,14 @@ const MIGRATIONS = {
   // Future migrations: 1: (data) => ({ ...data, schemaVersion: 2 })
 };
 
-function migrateSave(raw, fallbackZoneMeta) {
+function migrateSave(raw) {
+  if (!Number.isInteger(raw.schemaVersion) || raw.schemaVersion > CURRENT_SCHEMA_VERSION) {
+    throw new Error("Unsupported save version");
+  }
   let data = structuredClone(raw);
   while ((data.schemaVersion || 0) < CURRENT_SCHEMA_VERSION) {
     const fn = MIGRATIONS[data.schemaVersion];
-    if (!fn) return createDefaultSave(fallbackZoneMeta);
+    if (!fn) throw new Error("Unsupported save version");
     data = fn(data);
   }
   return data;
@@ -83,65 +92,80 @@ export async function requestDurableStorage() {
   }
 }
 
-export async function writeSave(state) {
-  const payload = {
-    ...state,
-    schemaVersion: CURRENT_SCHEMA_VERSION,
-    savedAt: new Date().toISOString(),
-  };
+let pendingWrite = Promise.resolve();
+
+export function writeSave(state) {
+  const payload = structuredClone(state);
+  payload.schemaVersion = CURRENT_SCHEMA_VERSION;
+  payload.savedAt = new Date().toISOString();
   payload.checksum = computeChecksum(payload);
-  const serialized = JSON.stringify(payload);
+  const write = pendingWrite.then(() => storeSave(payload));
+  pendingWrite = write.catch(() => {});
+  return write;
+}
 
+async function storeSave(payload) {
+  let stored = false;
+  let db;
   try {
-    localStorage.setItem(LS_MIRROR_KEY, serialized);
-  } catch {
-    // Ignore quota error on mirror
-  }
-
-  try {
-    const db = await openDB();
+    db = await openDB();
     await new Promise((resolve, reject) => {
       const tx = db.transaction(STORE_NAME, "readwrite");
       tx.objectStore(STORE_NAME).put(payload, SLOT_KEY);
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => reject(tx.error);
+      tx.oncomplete = resolve;
+      tx.onabort = () => reject(tx.error);
     });
-    db.close();
+    stored = true;
   } catch {
-    // Fallback mirror already written
+    // The mirror can keep saving when IndexedDB is unavailable.
+  } finally {
+    db?.close();
   }
+  try {
+    localStorage.setItem(LS_MIRROR_KEY, JSON.stringify(payload));
+    stored = true;
+  } catch {
+    // IndexedDB is sufficient when browser storage denies a mirror write.
+  }
+  if (!stored) throw new Error("Browser storage is unavailable");
   return payload;
 }
 
-export async function loadSave(zoneMeta, physics) {
-  let parsed = null;
+export async function loadSave(zoneMeta, physics, acceptsZone = () => true) {
+  const candidates = [];
+  let db;
   try {
-    const db = await openDB();
-    parsed = await new Promise((resolve, reject) => {
+    db = await openDB();
+    const saved = await new Promise((resolve, reject) => {
       const tx = db.transaction(STORE_NAME, "readonly");
       const req = tx.objectStore(STORE_NAME).get(SLOT_KEY);
-      req.onsuccess = () => resolve(req.result || null);
+      req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
+      tx.onabort = () => reject(tx.error);
     });
-    db.close();
+    if (saved) candidates.push(saved);
   } catch {
-    parsed = null;
+    // The mirror may still be available.
+  } finally {
+    db?.close();
   }
-
-  if (!parsed) {
+  try {
+    const mirror = localStorage.getItem(LS_MIRROR_KEY);
+    if (mirror) candidates.push(JSON.parse(mirror));
+  } catch {
+    // IndexedDB may still be available.
+  }
+  candidates.sort((a, b) => (Date.parse(b?.savedAt) || 0) - (Date.parse(a?.savedAt) || 0));
+  for (const candidate of candidates) {
     try {
-      const raw = localStorage.getItem(LS_MIRROR_KEY);
-      if (raw) parsed = JSON.parse(raw);
+      if (!acceptsZone(candidate.zoneId)) continue;
+      return validateAndSanitizeSave(candidate, zoneMeta, physics);
     } catch {
-      parsed = null;
+      // Try the other storage copy.
     }
   }
-
-  if (!parsed || typeof parsed !== "object") {
-    return createDefaultSave(zoneMeta);
-  }
-
-  return validateAndSanitizeSave(parsed, zoneMeta, physics, false);
+  if (candidates.length) throw new Error("Saved progress could not be opened");
+  return createDefaultSave(zoneMeta);
 }
 
 export function validateAndSanitizeSave(raw, zoneMeta, physics, strictChecksum = true) {
@@ -152,7 +176,7 @@ export function validateAndSanitizeSave(raw, zoneMeta, physics, strictChecksum =
     throw new Error("Save checksum mismatch — file may be corrupted");
   }
 
-  const migrated = migrateSave(raw, zoneMeta);
+  const migrated = migrateSave(raw);
   const defaults = createDefaultSave(zoneMeta);
   const merged = {
     ...defaults,
@@ -170,16 +194,20 @@ export function validateAndSanitizeSave(raw, zoneMeta, physics, strictChecksum =
   // Safety guard: never spawn inside a wall if a zone was updated
   if (physics && merged.zoneId === zoneMeta.zoneId) {
     const j = merged.party.jusselia;
-    if (!physics.canStandAt(j.u, j.v, 0.28)) {
+    if (!Number.isFinite(j.u) || !Number.isFinite(j.v) || !physics.canStandAt(j.u, j.v, 0.28)) {
       j.u = defaults.party.jusselia.u;
       j.v = defaults.party.jusselia.v;
     }
     j.z = physics.getElevation(j.u, j.v);
 
     const s = merged.party.spencer;
-    if (!physics.canStandAt(s.u, s.v, 0.20)) {
+    if (!Number.isFinite(s.u) || !Number.isFinite(s.v) || !physics.canStandAt(s.u, s.v, 0.20)) {
       s.u = defaults.party.spencer.u;
       s.v = defaults.party.spencer.v;
+      if (!physics.canStandAt(s.u, s.v, 0.20)) {
+        s.u = j.u;
+        s.v = j.v;
+      }
     }
     s.z = physics.getElevation(s.u, s.v);
   }
@@ -197,30 +225,10 @@ export function exportSaveCode(state) {
   return "TPC1:" + btoa(unescape(encodeURIComponent(json)));
 }
 
-export async function importSaveInput(text, zoneMeta, physics) {
+export function parseSaveInput(text) {
   const trimmed = text.trim();
-  let jsonText = trimmed;
-  if (trimmed.startsWith("TPC1:")) {
-    jsonText = decodeURIComponent(escape(atob(trimmed.slice(5))));
-  }
-  const parsed = JSON.parse(jsonText);
-  const validated = validateAndSanitizeSave(parsed, zoneMeta, physics, true);
-  return await writeSave(validated);
-}
-
-export async function resetSave(zoneMeta) {
-  try {
-    localStorage.removeItem(LS_MIRROR_KEY);
-  } catch {}
-  try {
-    const db = await openDB();
-    await new Promise((resolve, reject) => {
-      const tx = db.transaction(STORE_NAME, "readwrite");
-      tx.objectStore(STORE_NAME).delete(SLOT_KEY);
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => reject(tx.error);
-    });
-    db.close();
-  } catch {}
-  return createDefaultSave(zoneMeta);
+  const json = trimmed.startsWith("TPC1:")
+    ? decodeURIComponent(escape(atob(trimmed.slice(5))))
+    : trimmed;
+  return JSON.parse(json);
 }

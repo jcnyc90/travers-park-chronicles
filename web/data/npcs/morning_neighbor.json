@@ -1,0 +1,14 @@
+{
+  "id":"morning_neighbor",
+  "tint":"#158783",
+  "schedule":[{
+    "phase":"sunny_morning","zoneId":"z2_corner",
+    "u":126.45,"v":8.65,"facing":"nw","speed":0.96,
+    "patrolWaypoints":[{"u":124.75,"v":8.65},{"u":126.45,"v":8.65}],
+    "approach":3.25,"resume":3.4,
+    "label":"Rosa · Talk",
+    "greeting":"Rosa, your neighbor · “Hi, Spencer!”",
+    "repeatFlag":"rosaMet","repeatDialogue":"rosa_again",
+    "dialogueId":"morning_hello"
+  }]
+}

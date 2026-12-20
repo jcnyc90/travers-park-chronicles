@@ -41,6 +41,7 @@
   },
   "z2_chhaya_rowhouse": {
     "id": "z2_chhaya_rowhouse",
+    "dismissOnMove": true,
     "nodes": [
       {
         "speaker": "Jusselia",
@@ -56,6 +57,7 @@
   },
   "z2_tree_walk_bench": {
     "id": "z2_tree_walk_bench",
+    "dismissOnMove": true,
     "nodes": [
       {
         "speaker": "Jusselia",

@@ -1,0 +1,28 @@
+name: Game QA
+
+on:
+  push:
+    branches: [main, "codex/**"]
+  pull_request:
+
+jobs:
+  milestone-a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Run zone gates
+        env:
+          TPC_QA_OUT: ${{ runner.temp }}/tpc-qa
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -x "$CHROME_PATH"
+          node tests/run_milestone_a_qa.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zone-qa-evidence
+          path: ${{ runner.temp }}/tpc-qa/

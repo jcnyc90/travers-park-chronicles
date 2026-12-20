@@ -71,10 +71,10 @@ All PNGs must be lossless (`imageSmoothingEnabled = false`, zero JPEG ringing):
 - `depth16.png` — Lossless RGBA occluder buffer:
   - `A = 255`: vertical occluder (walls, counters, railings, tree trunks, canopies); `A = 0`: floors, stairs, rugs (zero foot clipping).
   - `D = R * 256 + B` (`uint16`, up to `65,535px`, zero overflow on multi-story zones).
-  - `G = 0`: solid hard occlusion; `G = 128`: overhead canopy / awning / 7-train trestle (`2×2` Bayer X-Ray silhouette).
+  - `G = 0`: solid hard occlusion; `G = 128`: overhead canopy / awning / 7-train trestle or glazing (42% sprite opacity per §1).
 - `water.png` *(optional)* — `pixel-water-and-25d-layers` channel contract (`R` water type, `G` shoreline SDF, `B` obstacle distance), stepped at `7 FPS` (or `3 FPS` calm puddles).
 - `zone_meta.json` — Camera projection constants, `0.25m` World NavGrid, spawns, exits, interactables, NPC anchors, and lighting preset.
-- **Route A 2.5D Trees:** Keep trees out of 3D grayboxes (`canopy_px == 0`); leave empty stone tree pits in `base.png` and render `1:1` 2.5D tree sprites sorted by trunk `(u, v)` with `2×2` Bayer X-Ray canopies.
+- **Route A 2.5D Trees:** Keep trees out of 3D grayboxes (`canopy_px == 0`); leave empty stone tree pits in `base.png` and render `1:1` 2.5D tree sprites sorted by trunk `(u, v)` with 42% soft-fade canopies.
 
 ### Runtime Rendering Performance Rules
 - **Zero Per-Frame Canvas Allocations:** Load pre-baked sprite sheets (`jusselia_iso8.png`, `spencer_quad_iso8.png`) once at startup into cached offscreen `ImageData` buffers.
@@ -85,6 +85,16 @@ All PNGs must be lossless (`imageSmoothingEnabled = false`, zero JPEG ringing):
 ### Cross-Zone Style Lock & Zero Hand-Guessed Boxes Rule
 - Store the canonical **Master Style Swatch (`C0`)** and **Cool-Grey Ground Craft Twin** in `references/style_lock/`. Every zone paint pass MUST reference these swatches and pass `audit_map_completeness.py` (`R - B <= 18`, `delta_rb <= 15`).
 - **STRICT BAN ON HAND-GUESSED COLLISION / DEPTH BOXES:** Never hand-guess rough rectangular `(u, v)` boxes for `depth16.png` or `navGrid` on top of a freehand 2D image. For all new zones, export `depth16.png` and `navGrid` mathematically from the **3D Three.js graybox first** and paint locked `(+0, +0)` over it (`IoU >= 0.99`). When locking a Director-edited 2D image, extract **exact pixel-accurate foreground prop silhouettes** directly from the painted image (perimeter flood-fill over floor colors) and derive `navGrid` footprints from those exact silhouettes—guaranteeing **0 ghost-occlusion pixels** on open floor.
+
+### Exterior World Build Instructions
+
+- **Geospatial accuracy.** Start with the relevant block dossiers, GIS records, and dated photos. Record each feature's source, date, stable ID where available, and which properties the source verifies. Convert map coordinates into the shared local metric frame once. Preserve scale and alignment through the Three.js graybox, NavGrid, and projection. Compare the walkable layout and landmarks with the source in plan view. Document discrepancies and approved gameplay exceptions. Label provisional geometry and omit unverified fixture placements pending evidence.
+- **Geospatial fidelity.** Lay out the route in the real order of blocks, intersections, and crossings. Put each named building and storefront on its verified frontage. Treat each street sign's wording, support, position, and orientation as separate facts to verify against dated references. Review the route at player scale so the street sequence and sightlines read correctly.
+- **Architectural fidelity.** Build each structure from its identified footprint and sourced roof height. Use the dossier and photos to check the number of stories, roof form, façade bays, entrances, and stairs. Model verified entrances at the correct building and elevation before locating interaction anchors. Export the approved geometry and its navigation and occlusion data together using the locked projection.
+- **Spatial continuity.** Build connected outdoor paths in a shared `(u, v, z)` frame. Join sidewalk and crossing geometry and verify capsule clearance at every join. Keep the camera, player position, Spencer's follow state, and the active walking path continuous across exterior asset boundaries. Use the transition mode for doors into separate interiors. If exterior assets need partitioning for memory, keep their boundaries transparent to the player and test the production approach within the memory contract in §8.
+- **Environmental animation and reactivity.** Keep pedestrians and animated or reactive props in separate world-anchored layers composited with the existing depth rules. Define routes, phases, triggers, and responses in content data and run gameplay state on the fixed timestep in §8. Use the Episode 1 story phases from §1 and the schedule-ready structure in §5. In the blockout, show one ambient routine while the player stands still and one visible response as the player approaches or interacts. Recheck the behavior on the return walk.
+
+Review a source-aligned plan view and a continuous playable graybox before painting. The [opening route brief](docs/DIGITAL_TWIN_AND_OPENING_ROUTE_2026-12-13.md#exterior-blockout-approval) defines the Director's pass conditions. The [37th Avenue fixture](tests/street_review/README.md) demonstrates the blockout stage. Production exports and regression checks follow §11.
 
 ---
 
@@ -256,11 +266,22 @@ travers-park-chronicles/
 
 *Local Mac Toolchain Note:* QA scripts MUST prepend `/opt/homebrew/bin` to `PATH` so Homebrew Node (`node`) and Google Chrome resolve consistently in non-login shells.
 
+The seven gates provide the technical evidence for the [Episode 1 Definition of Done](GAME_DESIGN.md#episode-1-definition-of-done), which also requires a complete chapter playthrough, Director approval, physical iPhone verification, and publication.
+
+### Engine verification before scene review
+
+The plain test map is generated from world-space geometry under `tests/` and boots a temporary build of the shipping runtime. It has its own HTTP origin and save slot in the browser, two connected rooms, a narrow doorway, a blocker, stairs, a sheer ledge, and a checkpoint. The normal release manifest contains only shipped content. Plain geometry and actor markers are sufficient for this foundation stage.
+
+Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_foundation_qa.mjs`. It must pass the plain map first, including normalized eight-direction movement, wall sliding, touch routing, elevation, Spencer's follow, dialogue input ownership, positions and progress after reload, a failed transition, a failed update, and offline travel. Movement is also replayed with a changed Depth16 buffer to verify that rendering data leaves world state intact. The same core assertions then run against Zones 1 and 2 using scene-specific landmarks.
+
+Run `PATH="/opt/homebrew/bin:$PATH" node tests/run_milestone_a_qa.mjs` for the full review gate. It runs the foundation command first, then checks each painted scene against the seven gates below. Diagnose failures in the engine fixture before tuning scene content. The Director reviews painted-scene fit and feel after both layers of verification are green. Zone 3 work follows that review.
+
+
 Before any build is handed to the Director for review, `tests/` MUST pass all **7 headless automated checks**:
 1. **Asset & Schema Integrity:** All zone files exist, match dimensions, pass the exact §9 JSON key-name schema, and have zero broken portal/dialogue/item IDs.
 2. **Spawn & Anchor Validity:** Player spawn, Spencer spawn, NPCs, interactables, and exits sit on walkable `(u, v)` cells with valid `floorZ`.
 3. **Graph Reachability:** BFS/A* confirms every interactable, stair/mezzanine area, and exit is reachable from default spawn.
 4. **8-Dir Wall-Sliding & Elevation Stress Test:** Zero deadlocks, zero clipping into blocked cells, zero falling off ledges, zero double-counted `z` under fixed `1/60s` stepping.
 5. **Companion Follow & Anti-Snag Test:** Spencer follows Jusselia around counters, up stairs, and through doorways without snagging.
-6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and `2×2` Bayer X-Ray behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
+6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and 42% soft fade behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
 7. **Save/Reload & Zero Runtime Errors:** Save → reload restores exact `(u, v, z)` and clues; Export/Import roundtrips cleanly; **0 console errors, 0 uncaught exceptions, 0 404s**, and **0 HUD overlaps** at desktop (`1440×900`) and iPhone (`390×844` portrait + `844×390` landscape).

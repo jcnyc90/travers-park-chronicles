@@ -1,0 +1,126 @@
+{
+  "zoneId": "z2_corner",
+  "displayName": "37th Ave & 78th St",
+  "spawns": {
+    "default": {
+      "u": 129,
+      "v": 11,
+      "facing": "nw"
+    },
+    "spencer_default": {
+      "u": 129.74,
+      "v": 11,
+      "facing": "nw"
+    }
+  },
+  "mobileAutoScale": 0.5,
+  "exits": [],
+  "interactables": [
+    {
+      "id": "loose_page",
+      "label": "Torn page",
+      "u": 75.5,
+      "v": 10.75,
+      "approachU": 76.35,
+      "approachV": 10.5,
+      "radiusMeters": 1.5,
+      "dialogueId": "page",
+      "hideFlag": "paperFound",
+      "marker": "paper"
+    }
+  ],
+  "lighting": {
+    "preset": "sunny_morning",
+    "triggers": []
+  },
+  "street": {
+    "npc": "morning_neighbor",
+    "plan": "plan.png",
+    "guide": [
+      {
+        "label": "Auto walk to school",
+        "u": 74,
+        "v": 9.6
+      },
+      {
+        "label": "Auto walk to Post Office",
+        "u": 129,
+        "v": 11
+      }
+    ],
+    "signal": {
+      "anchors": [
+        {
+          "u": 90.598,
+          "v": 10.375
+        },
+        {
+          "u": 79.742,
+          "v": 9.918
+        }
+      ],
+      "height": 2.05,
+      "approachRadius": 1.45,
+      "cycle": [
+        {
+          "state": "stop",
+          "seconds": 4,
+          "label": "Wait"
+        },
+        {
+          "state": "walk",
+          "seconds": 7,
+          "label": "Walk"
+        },
+        {
+          "state": "clear",
+          "seconds": 5,
+          "label": "Finish crossing"
+        }
+      ]
+    },
+    "hint": "Tap mint pavement or drag to steer",
+    "frontage": "Post Office · Explore the mint sidewalk",
+    "crossing": "78th St",
+    "objective": {
+      "parts": [
+        "rosaMet",
+        "paperFound"
+      ],
+      "document": "z1_redacted_records",
+      "finish": "match",
+      "stages": [
+        [
+          "Recover the torn address  ·  0/2",
+          "Ask Rosa or search by the school across 78th St."
+        ],
+        [
+          "Find the torn address  ·  1/2",
+          "Find the page by P.S. 69. Tap Map to see it."
+        ],
+        [
+          "Find the torn address  ·  1/2",
+          "Ask Rosa by the Post Office. Tap Map to find her."
+        ],
+        [
+          "✓  Address found  ·  2/2",
+          "Open Clues to read the file or keep exploring."
+        ]
+      ],
+      "empty": "Wind tore the address off your records. Rosa and the school sidewalk are good places to look.",
+      "labels": [
+        "P.S. 69",
+        "Post Office"
+      ],
+      "wait": "Waiting for WALK",
+      "obstacles": {
+        "edge": "End of this map. Follow the mint sidewalk.",
+        "pit": "Tree pit. Walk around the dark square.",
+        "road": "Road. Use the stripes at 78th St.",
+        "front": "Post Office closed. Try the steps or sidewalk.",
+        "yard": "School grounds. Stay on the mint sidewalk.",
+        "blocked": "Try a spot on the mint sidewalk."
+      }
+    }
+  }
+}

@@ -1,7 +1,9 @@
 # Travers Park Chronicles foundation audit
 
-**Baseline** · `73e215a` plus the local operating rules and world inventory.  
-**Decision** · Keep the engine and qualify Zones 1 and 2 as the foundation for Episode 1. Zone 3 begins after both zones pass the seven gates and the Director approves the visual proof.  
+**Baseline** · `73e215a` plus the local operating rules and world inventory.
+
+**Decision** · Keep the engine and qualify Zones 1 and 2 as the foundation for Episode 1. Zone 3 begins after both zones pass the seven gates and the Director approves the visual proof.
+
 **Status** · Audit complete. The work below is proposed for Milestone A. The signed-off contracts remain in [ARCHITECTURE.md](../ARCHITECTURE.md) and the player experience in [GAME_DESIGN.md](../GAME_DESIGN.md).
 
 ## What the foundation has to support
