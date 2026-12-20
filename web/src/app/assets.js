@@ -55,10 +55,12 @@ export async function loadPlate(blob) {
 
 export async function loadSpriteClips(meta, pilotDirection) {
   // Extra gait strips are still under review. Only decode the requested pilot.
-  const gaits = meta.gaitClips?.[pilotDirection];
+  const groups = pilotDirection === "*" ? Object.values(meta.gaitClips || {}) : [meta.gaitClips?.[pilotDirection]];
   const files = new Set();
-  for (const clip of Object.values(gaits || {})) {
-    if (clip?.file) files.add(clip.file);
+  for (const gaits of groups) {
+    for (const clip of Object.values(gaits || {})) {
+      if (clip?.file) files.add(clip.file);
+    }
   }
   const entries = await Promise.all([...files].map(async (file) => [
     file,

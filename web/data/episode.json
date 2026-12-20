@@ -30,7 +30,7 @@
     "patha": {
       "slot": "corner_patha_storybook",
       "clipKey": "pathaClips",
-      "clipDir": "se",
+      "clipDir": "*",
       "jusselia": {
         "u": 96.5,
         "v": 10.5,

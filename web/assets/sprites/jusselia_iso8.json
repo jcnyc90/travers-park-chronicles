@@ -871,6 +871,1392 @@
           }
         ]
       }
+    },
+    "s": {
+      "walk": {
+        "file": "jusselia_s_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 61,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 63,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 61,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 70,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 62,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 62,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_s_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 61,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 63,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 61,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 70,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 62,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 62,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "e": {
+      "walk": {
+        "file": "jusselia_e_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 68,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 78,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 82,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 83,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 78,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 82,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 78,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_e_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 68,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 78,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 82,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 83,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 78,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 82,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 70,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 78,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ne": {
+      "walk": {
+        "file": "jusselia_ne_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 58,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 58,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 61,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 58,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_ne_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 58,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 58,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 61,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 58,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "n": {
+      "walk": {
+        "file": "jusselia_n_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 60,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 67,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 68,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 67,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 66,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_n_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 60,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 67,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 68,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 67,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 66,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "nw": {
+      "walk": {
+        "file": "jusselia_nw_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 68,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 77,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 72,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 72,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_nw_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 68,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 77,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 72,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 72,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 68,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 72,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "w": {
+      "walk": {
+        "file": "jusselia_w_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 60,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 47,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 45,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 47,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 50,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_w_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 60,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 47,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 60,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 45,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 47,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 50,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sw": {
+      "walk": {
+        "file": "jusselia_sw_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 1.65,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 62,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 46,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 62,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 45,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 50,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 46,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 51,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "jusselia_sw_patha_walk.png",
+        "cellW": 128,
+        "cellH": 128,
+        "cols": 8,
+        "anchorX": 64,
+        "anchorY": 124,
+        "idleCol": 2,
+        "strideMeters": 2.05,
+        "frameLiftPx": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "restContact": {
+          "foot": "right",
+          "stage": "flat",
+          "x": 62,
+          "y": 124
+        },
+        "contacts": [
+          {
+            "foot": "right",
+            "startPhase": 0,
+            "liftPhase": 0.5,
+            "poses": [
+              {
+                "col": 0,
+                "stage": "heel",
+                "untilPhase": 0.125,
+                "x": 51,
+                "y": 124
+              },
+              {
+                "col": 1,
+                "stage": "flat",
+                "untilPhase": 0.25,
+                "x": 46,
+                "y": 124
+              },
+              {
+                "col": 2,
+                "stage": "flat",
+                "untilPhase": 0.375,
+                "x": 62,
+                "y": 124
+              },
+              {
+                "col": 3,
+                "stage": "toe",
+                "untilPhase": 0.5,
+                "x": 45,
+                "y": 124
+              }
+            ]
+          },
+          {
+            "foot": "left",
+            "startPhase": 0.5,
+            "liftPhase": 1,
+            "poses": [
+              {
+                "col": 4,
+                "stage": "heel",
+                "untilPhase": 0.625,
+                "x": 50,
+                "y": 124
+              },
+              {
+                "col": 5,
+                "stage": "flat",
+                "untilPhase": 0.75,
+                "x": 46,
+                "y": 124
+              },
+              {
+                "col": 6,
+                "stage": "flat",
+                "untilPhase": 0.875,
+                "x": 58,
+                "y": 124
+              },
+              {
+                "col": 7,
+                "stage": "toe",
+                "untilPhase": 1,
+                "x": 51,
+                "y": 124
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }
