@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 20 animation decision. Josh wants the full [character motion plan](CHARACTER_MOTION.md), including Jusselia's weight and personality, Spencer's natural movement, Rosa's reactions and contact sounds. Prepare the plan, tests and checkpoint now. Start gameplay changes in the next implementation session. Keep the existing controls and travel pace. Visual approval remains open.
+
 - December 20 motion review. After the foot placement pass, Josh still sees floating and wants Jusselia to feel alive and fluid. Character motion is an open visual issue. Review actual play at gameplay size, including time spent standing still, before judging the result.
 
 - December 20 follow-up. Josh said everything looked good except that the characters seemed to float. Keep the controls and pace. Check the contact of shoes and paws with the sidewalk, both at rest and in motion.

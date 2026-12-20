@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 20, 2026 · Animation checkpoint before implementation
+
+Josh approved pursuing the [full motion plan](CHARACTER_MOTION.md). This checkpoint adds tests, documentation and the two original recordings. Gameplay, character assets and sound are unchanged from `3e2722e`. The previous foot-placement check could pass while shoes slid along the ground. Future reviews must compare motion against a fixed patch of floor.
+
+- **Verified** · The plain map, painted zones and corner passed the seven technical gates through `node tools/director/health.mjs`. The [regular motion replay](../tests/run_motion_qa.mjs) is now part of that run. Its measurements are in `motion.json` beside `checks.log` in the Desk's local QA output (this run used `.studio/qa-9VF5ji`).
+- **Still open** · The separate `--targets` run correctly failed all five proposed motion goals at desktop, portrait and landscape sizes. These are 15 observations of five issues. The [baseline table](CHARACTER_MOTION.md#running-the-checks) explains the limits of the measurements. We have no cross-pose contact labels, physical phone result or visual approval yet.
+- **Resume** · [Step 1](CHARACTER_MOTION.md#resume-here) begins with actual distance traveled after collision. Preserve the immediate input response. Keep Spencer's behavior change in the next tested commit. Leave exterior paint and Zone 3 paused.
+
 ## December 20, 2026 · Motion review remains open
 
 Josh still saw floating after the shadow change. The previous check measured vertical contact in separate pictures. It missed whether the planted shoe stays over the same piece of pavement while her weight passes over it.

@@ -62,4 +62,6 @@ The full game is finished when the approved episodes and required locations with
 
 ## Decisions
 
+December 20, 2026 · The [character motion plan](docs/CHARACTER_MOTION.md) sets the order for the Phase 1 walk, companion behavior, expressions and sound. Keep the existing controls and travel pace. Judge the result in motion at gameplay size. Implementation and visual approval are pending.
+
 On December 20, 2026, the [five Director decisions](docs/STUDIO_AUDIT_DECISIONS.md) superseded the previous HD art and Episode 1 combat targets. This keeps the first release focused on exploration, neighborhood detail and the investigation. The art conversion and street pacing changes belong to Phase 1.

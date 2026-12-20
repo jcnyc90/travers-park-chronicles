@@ -23,6 +23,7 @@ const checks = [
   ["Painted browser route, controls, saves and HUD", "tests/run_qa.mjs", "--skip-recovery"],
   ["Gate 6 · all walkable cells", "tests/audit_depth16.mjs"],
   ["Corner common engine checks", "tests/run_foundation_qa.mjs", "corner"],
+  ["Movement regressions and motion diagnostics", "tests/run_motion_qa.mjs"],
   ["Corner sources, routes and Depth16 sweep", "tests/audit_corner.mjs"],
   ["Corner browser walk, signal, neighbor and persistence", "tests/run_corner_qa.mjs"],
 ];
