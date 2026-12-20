@@ -30,6 +30,6 @@ The three business names are evidence-backed candidates for the 2026 study. The 
 - Juancho Valdez Coffee [Google Maps listing and March 2026 owner photo](https://www.google.com/maps/place/Juancho+Valdez/@40.7493881,-73.886791,17z)
 - [Woks Google Maps listing and storefront photo](https://www.google.com/maps/place/Woks/@40.7496465,-73.8867868,17z)
 - [Seba Seba Google Maps listing and storefront photo](https://www.google.com/maps/place/Seba+Seba/@40.7494074,-73.8863178,17z)
-- [2015 Robert Morris storefront-bay photo](../data_reference/photos/79-02_79-28_37th_Ave_robert_morris_storefront_bay_2015-12-30.jpg)
+- [2015 Robert Morris storefront-bay photo](../references/photos/79-02_79-28_37th_Ave_robert_morris_storefront_bay_2015-12-30.jpg)
 
 Google Maps photo dates are shown only where verified. Health inspections verify a named business at a reported address on a recorded date; they do not prove the exact storefront bay. The photo checks add the visible sign wording, and the unverified bay placement remains open.

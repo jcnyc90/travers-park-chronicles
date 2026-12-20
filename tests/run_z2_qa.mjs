@@ -13,11 +13,10 @@ import { fileURLToPath } from "node:url";
 
 import { IsoCamera25D } from "../web/src/engine/isoCamera.js";
 import { WorldPhysics } from "../web/src/engine/worldPhysics.js";
+import { createDefaultSave, validateAndSanitizeSave } from "../web/src/app/progress.js";
 import { CompanionAI, vectorToIsoFacing } from "../web/src/engine/companionAI.js";
 import {
-  createDefaultSave,
   computeChecksum,
-  validateAndSanitizeSave,
   exportSaveCode,
 } from "../web/src/engine/saveSystem.js";
 

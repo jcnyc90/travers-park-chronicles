@@ -104,7 +104,7 @@ export class Renderer25D {
   }
 
   /** Render complete logical 2.5D frame and blit with crisp integer pixel scaling onto viewport */
-  render(viewportCtx, viewW, viewH, camera, actors, tapTarget, physics, lightingPreset = "sunny_morning") {
+  render(viewportCtx, viewW, viewH, camera, actors, tapTarget, physics, tint = null) {
     if (!this.baseU32 || !this.depthBytes) return;
     this._prepareFrame(camera, viewW, viewH);
 
@@ -170,12 +170,8 @@ export class Renderer25D {
     // Commit Uint32Array frame into offscreen logical canvas
     this.frameCtx.putImageData(this.frameImg, 0, 0);
 
-    // Optional Lighting/Mood overlay (clean pass-through in sunny_morning per ARCHITECTURE.md)
-    if (lightingPreset === "moody_grey") {
-      this.frameCtx.fillStyle = "rgba(42, 52, 72, 0.28)";
-      this.frameCtx.fillRect(0, 0, this.w, this.h);
-    } else if (lightingPreset === "dim_interior") {
-      this.frameCtx.fillStyle = "rgba(26, 20, 40, 0.22)";
+    if (tint) {
+      this.frameCtx.fillStyle = tint;
       this.frameCtx.fillRect(0, 0, this.w, this.h);
     }
 

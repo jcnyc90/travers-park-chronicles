@@ -1,6 +1,6 @@
 # ARCHITECTURE.md — Travers Park Chronicles Technical Canon
 
-**Status:** Locked & Signed Off by Game Director (2026-12-18)  
+**Status:** Updated for the [Director decisions of December 20, 2026](docs/STUDIO_AUDIT_DECISIONS.md)
 **Companion Docs:** `GAME_DESIGN.md` (story & Episode 1 scope), `AGENTS.md` (agent operating rules)  
 **Rule:** Every agent (Gemini, OpenCode, local Qwen, Colab) MUST follow these contracts verbatim. No Phase 1A engine code may deviate from this specification without explicit Director sign-off.
 
@@ -10,9 +10,10 @@
 1. **Depth16 Standard:** All zones use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)**. The legacy 511px V2.0 encoding (`R * 2 + parity`) is permanently retired.
 2. **iPhone Orientation Parity:** HUD, modals, and camera MUST work cleanly in **both Portrait and Landscape** on iPhone Safari (never landscape-only).
 3. **Episode 1 Clock Scope:** Episode 1 uses **story-triggered time & lighting phases** (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`), while keeping the JSON schema forward-compatible for full Stardew-style daily NPC schedules in Episode 2+.
-4. **Option 2 Smooth Hand-Illustrated Full HD & Universal Human-Scale Ruler (LOCKED 2026-12-18):**
-   - **One Universal Scale Everywhere:** `tileW = 96`, `tileH = 48`, `zScalePxPerMeter = 83.1384` (`30.0°` orthographic isometric, `45.0°` azimuth) is locked identically across **both interiors and exteriors**.
-   - **Full-Scale Scrolling Streets (NO Shrunk Dollhouses):** Never shrink an outdoor city block to fit into `1920×1080`. Small rooms fit `1920×1080`; outdoor street blocks render as **larger scrolling world maps** (e.g., `3200×1800`+) that `IsoCamera25D` pans smoothly across so Jusselia (`1.65m`), Spencer (`0.62m`), doors (`2.15m`), counters (`1.0m`), tables (`0.78m`), sidewalks (`3.5m` wide), and rowhouse stories (`3.2m` per floor) remain 100% consistent in size everywhere.
+4. **Pixel Barista V6.2 production target** (Phase 1)
+   - Use the same 32.0 ortho-px/m horizontal ruler at 30° elevation and 45° azimuth for indoor and outdoor assets. Export the camera projection to the bundle. Target 3× integer display and audit Jusselia’s 57 px sheet height, foot row and edges with Spencer at gameplay size. Recheck the art and depth together before replacing a bundle.
+   - Keep both curbs full height, with a separate top overlay and a soft local roof reveal around the party. Preserve a north-up SE-to-NW outdoor compass without corner flips. Use aligned fixed indoor views and close-up landmark cards. Tree movement uses whole pixels. Use dithered lighting where appropriate.
+   - Keep people, buildings, entrances and crossings at real scale and retain verified storefront order. Map repetitive mid-block residential stretches to about 1/2.2–1/2.5 of their length. Document the source-to-play mapping and apply it consistently before exporting geometry, triggers and navigation. Preserve the raw GIS. Target a 3.2–4.2 m/s brisk jog and 45–60 seconds of uninterrupted opening travel. Verify by playtest.
    - **Unified Realistic-Cozy Character Proportions:** Every human NPC (postal clerks, neighbors, shopkeepers) MUST match Jusselia's realistic-cozy proportions (`~5.5` heads tall, clean fine dark ink linework, warm gouache shading)—never mixing chibi/big-head NPCs with realistic-proportioned Jusselia.
    - **Soft Semi-Transparent Occlusion Fade (NO Green Dotted X-Ray):** Walking behind glass doors, awnings, or tree canopies (`G = 128` in `depth16.png`) renders a clean **42% soft semi-transparent fade** through the occluder—permanently retiring the retro green pixelated Bayer X-Ray.
 5. **Repo Hygiene:** Unused `godot-*` skills are archived in `.agents/skills_archived_godot/`. All runtime code lives under `web/`.
@@ -33,7 +34,7 @@
      sx = originX + (u - v) * (tileW * 0.5)
      sy = originY + (u + v) * (tileH * 0.5) - z * zScalePxPerMeter
      ```
-   - `tileW = 96.0`, `tileH = 48.0` (Full HD `1920×1080` exact `2:1` ratio from `sin(30°) = 0.5`), and `zScalePxPerMeter = 83.1384` exported directly from the Three.js orthographic camera (eliminating double-counted elevation).
+   - Derive `tileW`, `tileH` and `zScalePxPerMeter` from the same camera, including the diagonal basis. Verify the 2:1 ratio and projection of a one-meter step on each axis. The existing painted zones and corner still use legacy 96 × 48 tiles and 83.1384 px/m elevation. Keep those values for regression until the corresponding art, camera, fixtures and tests migrate together.
    - Screen taps convert `(clientX, clientY) → (sx, sy) → (u, v)` by intersecting the camera ray against the zone's World NavGrid heightmap, then pass `(u, v)` to World-Space A*.
 3. **Baked 2D Art & Depth Space (Pixel Buffers)**
    - Used strictly for drawing and occlusion testing (`base.png`, `depth16.png`, `water.png`).
@@ -111,7 +112,7 @@ Only the active mode receives input; transitions clear held movement keys and ac
 - **Resident Evil Inventory, Redacted Documents & Puzzles (`items.json`, `documents.json`, `puzzles.json`):**
   - Inspectable redacted documents with per-line `redacted` flags, `revealConditionFlag`, and tappable `clueId` highlights that log into the Clue Notebook.
   - Declarative locked-door / keypad / key-item puzzles (`puzzleId`, `type`, `requiredItemId | solutionCode`, `unlocksExitId`, `onFailDialogueId`, `onSolveEffects`).
-- **EarthBound Encounters (`encounters/<id>.json`, `skills.json`):**
+- **Episode 2+ only · EarthBound Encounters (`encounters/<id>.json`, `skills.json`):**
   - State machine: `PLAYER_MENU → TARGET_SELECT → ACTION_RESOLVE → ENEMY_TURN → VICTORY | REGROUP`.
   - Rolling Resolve odometer (`resolveCurrent` ticks smoothly toward `resolveTarget` at `~12 pts/sec`; healing or winning before it hits `0` saves the party member).
 
@@ -162,7 +163,7 @@ Only the active mode receives input; transitions clear held movement keys and ac
 ## 8. Simulation Determinism, Memory Lifecycle & iOS Audio
 
 ### Fixed-Timestep Simulation Loop
-- Physics, Spencer AI, lighting timers, and EarthBound rolling-HP odometers MUST run on a **fixed timestep (`FIXED_DT = 1 / 60`, ~16.67ms)** inside a `requestAnimationFrame` accumulator loop (clamping incoming frame `dt <= 0.05s` to survive tab switches and Low Power Mode).
+- Physics, Spencer AI, lighting timers and any future Episode 2 rolling-HP odometers MUST run on a **fixed timestep (`FIXED_DT = 1 / 60`, ~16.67ms)** inside a `requestAnimationFrame` accumulator loop (clamping incoming frame `dt <= 0.05s` to survive tab switches and Low Power Mode).
 - Rendering reads interpolated positions; simulation logic never depends on variable monitor refresh rates (120Hz ProMotion vs. 60Hz vs. 30Hz).
 
 ### Active-Zone Memory Lifecycle (EarthBound-Scale Guardrail)
@@ -178,7 +179,7 @@ Only the active mode receives input; transitions clear held movement keys and ac
 
 ## 9. Locked JSON Field-Name Contract (`zone_meta.json`)
 
-Every agent and pipeline script MUST use these exact camelCase keys so no cross-agent drift occurs:
+Use these exact camelCase keys. Example values below describe the legacy painted lobby fixture. Read the projection from each export.
 
 ```json
 {
@@ -248,6 +249,7 @@ travers-park-chronicles/
 ├── data/                   # Read-only GIS, digital_twin & local full_world_nyc/ (48,859 NYC Open Data records)
 ├── references/             # Real Queens photos, character refs, style_lock/
 ├── pipeline/               # Offline graybox exporter, asset bakers, NYC data & dossier scripts, QA runners
+├── tools/director/         # Local Desk, outside the published game
 ├── web/                    # GitHub Pages deploy root (ONLY runtime files)
 │   ├── index.html
 │   ├── manifest.json
@@ -256,6 +258,9 @@ travers-park-chronicles/
 │   ├── data/               # zones/, dialogue/, npcs/, items, documents, encounters
 │   └── src/
 │       ├── engine/         # Generic reusable systems (ZERO hardcoded story/zones)
+│       ├── app/            # Session, party schema, input, zone loading and simulation
+│       ├── ui/             # HUD, story, street and save controls
+│       ├── review/         # Experimental pedestrian and signal presentation
 │       └── main.js         # Thin bootstrapper (< 150 lines)
 └── tests/                  # Automated Node + Playwright headless QA suite
 ```
@@ -267,6 +272,8 @@ travers-park-chronicles/
 *Local Mac Toolchain Note:* QA scripts MUST prepend `/opt/homebrew/bin` to `PATH` so Homebrew Node (`node`) and Google Chrome resolve consistently in non-login shells.
 
 The seven gates provide the technical evidence for the [Episode 1 Definition of Done](GAME_DESIGN.md#episode-1-definition-of-done), which also requires a complete chapter playthrough, Director approval, physical iPhone verification, and publication.
+
+The local [Director Desk](docs/DIRECTOR_COLLABORATION_LOG.md) records evidence for the exact game and test files. A corner-only lighting preview selects a tint from `web/data/episode.json` without changing the story phase. Phase 1 art and full streets remain pending.
 
 ### Engine verification before scene review
 

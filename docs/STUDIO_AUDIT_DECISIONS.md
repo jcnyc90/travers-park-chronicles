@@ -2,7 +2,7 @@
 
 **Last Updated:** 2026-12-20  
 **Status:** `/grill-me` Audit Complete — **All `5 of 5` Core Decisions LOCKED by Creative Director (Josh)**  
-**Next Execution Step:** **Phase 0 — Safe Backup, Single-Folder Unification, Multi-AI Traffic Light, Canonical Doc Sync & Visual Director Desk** (awaiting Director "Go / Proceed")
+**Phase 0 complete locally.** See the [collaboration log](DIRECTOR_COLLABORATION_LOG.md) for backups, the Desk and verification. Phase 1 starts with the opening walk review. The audit and inventory below record conditions at decision time.
 
 ---
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 3. Concrete Inventory: What to Keep, Edit, Create, Archive & Remove
+## 3. Original Audit Inventory: What to Keep, Edit, Create, Archive & Remove
 
 - **KEEP:** `data/digital_twin/`, `data/gis/`, `data/full_world_nyc/` (gitignored local), `docs/dossiers/blocks/` (397 dossiers), `references/photos/`, `references/characters/`, `.agents/skills/nb3-pixel-*`, `.agents/skills/pixel-water-and-25d-layers`, `web/src/engine/` core modules (`worldPhysics.js`, `companionAI.js`, `isoCamera.js`, `renderer25d.js`, `saveSystem.js`, `stateMachine.js`), and `tests/` 7-Gate QA suite.
 - **EDIT / REFACTOR:**
@@ -78,7 +78,7 @@
 
 ## 5. Ordered Execution Roadmap (Zero-Code Creative Director Milestones)
 
-- **Phase 0 — Safe Backup, Folder Unification, Multi-AI Traffic Light & Visual Director Desk *(Next Immediate Step)*:**
+- **Phase 0 — Safe Backup, Folder Unification, Multi-AI Traffic Light & Visual Director Desk *(Completed locally on December 20)*:**
   1. Create a timestamped safety backup archive of both folders before touching Git.
   2. Commit uncommitted work cleanly on both branches, merge `codex/milestone-a` into `travers-park-chronicles` (`main`) with zero lost files, and clean up the permanent duplicate worktree.
   3. Update `ARCHITECTURE.md`, `GAME_DESIGN.md`, `AGENTS.md`, and add `GEMINI.md`, `CLAUDE.md`, `docs/DIRECTOR_COLLABORATION_LOG.md`, and the `.studio/ACTIVE_AGENT_LOCK.json` Traffic Light; archive legacy `visual-director-qa`.

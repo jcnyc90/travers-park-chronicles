@@ -1,0 +1,21 @@
+# Director collaboration log
+
+## December 20, 2026 · Codex completed Phase 0 locally
+
+One permanent project home on this Mac, on `main`. Read [AGENTS.md](../AGENTS.md) first. The [five creative decisions](STUDIO_AUDIT_DECISIONS.md) remain locked. Share this log when changing editors. The lock coordinates agents that follow the rulebook on this Mac. It cannot stop an editor that ignores it or reach independent copies on other computers.
+
+- Backups in `~/Backups/TraversPark/20261220-024141/` include both complete folders, Git history and local-only data. Both archives were extracted, compared and checked against SHA256SUMS. Restore both together in a separate location for recovery. The linked checkout's Git pointer refers to the original Mac paths.
+- Main checkpoint `5189e36` and milestone checkpoint `5130aca` joined at `4b0f992`. Only the operating rules and foundation audit needed reconciliation. The clean sibling worktree was retired after comparison. The branch remains for rollback. The three pixel skills retain their original repositories and revisions as submodules. On a fresh clone, initialize them with `git submodule update --init`. The full NYC dump stays local.
+- Release `b1d297996bbf618249d0` passed all seven checks in Chrome. The [corner evidence](corner/README.md) includes both orders of Rosa's clue and the school scrap, notebook, routes, persistence and offline reload. The story still has a separate save. No art migration, device approval or online release is implied.
+- The old preview servers on ports 8787 and 8790 are separate snapshots. Use the Desk for the current build. Avoid sharing test results across builds.
+- **Next** · [Phase 1 review](MILESTONE_A_STATUS.md#resume-here). Check controls and sightlines on an actual iPhone, reconcile the provisional entrance, crossing and street details, and check the route to 77th Street. Compare the actual characters at play size before committing to final paint. Keep Zone 3 paused. Turn-based showdowns begin in Episode 2.
+
+## Director Desk on this Mac
+
+Open **Director Desk.command** in the project folder or [open the running Desk](http://127.0.0.1:8796/studio.html). Use Play corner for the street investigation, Play story for the painted route. Lighting is a preview on the corner only. Use the photos and map for comparison. Open any image full size. The QR opens the game on the same Wi-Fi. The Mac must stay awake. This HTTP preview is for playtesting. Home Screen offline testing needs HTTPS.
+
+The launcher starts a local login-session service. The Desk, checks, selected photo references and reports are restricted to loopback. The game under `/play/` is available to other devices on the same private Wi-Fi. Agent maintenance commands follow.
+
+- Stop with `launchctl remove local.traverspark.director`. Relaunch after a Wi-Fi address or server code change. The QR encoder uses the offline JavaScript library bundled with this Mac's npm. The direct URL remains available if npm lacks that library.
+- With the traffic light green, **Run all 7 checks** refreshes the build result. The active writer can use `node tools/director/health.mjs`. Results and captures live under the ignored `.studio/` folder. Changing game or test files invalidates a pass. Rebuild the release manifest after runtime changes.
+- Run `node tools/director/verify.mjs` against the running Desk after a full pass. This checks desktop and phone layouts in Chrome, photo and scene controls, lighting links, local launches and the LAN game address when available. Test the lock separately with `node tests/studio_lock.mjs`. These checks do not establish physical iPhone performance or permission to ship.

@@ -3,7 +3,14 @@
 **Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
 Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
 
-**Resuming work.** Read the [current checkpoint and pending work](docs/MILESTONE_A_STATUS.md#resume-here) for the latest playtest result, task order, and review gates.
+## Start here before editing
+
+Use the single permanent home `/Users/computer/Projects/travers-park-chronicles` on `main`. Check `git worktree list` and both staged and unstaged changes. The old milestone branch is retained for rollback. Only isolated engine experiments may use temporary worktrees. Merge and retire them immediately after QA.
+
+1. Read [the five decisions](docs/STUDIO_AUDIT_DECISIONS.md), [the collaboration log](docs/DIRECTOR_COLLABORATION_LOG.md) and [the checkpoint](docs/MILESTONE_A_STATUS.md#resume-here). Keep the same instructions for Codex, Gemini, Claude and other editors. Use `export PATH="/opt/homebrew/bin:$PATH"` on this Mac.
+2. Run `node pipeline/studio_lock.mjs status`. Red or unreadable means stay read-only. On green, run `node pipeline/studio_lock.mjs acquire AgentName` before making any changes. Only a successful acquisition authorizes edits. Keep its unique lease for this session. The ignored `.studio/ACTIVE_AGENT_LOCK.json` is shared across linked worktrees. Never replace another writer's file or assume a timeout means permission.
+3. Anchor + Capture + Return. Explain the current step simply, capture new Director insights in §6 of the audit, answer the concern and resume. Retain approved decisions unless Josh changes them. Record progress, evidence and outstanding work in the log at handoff.
+4. Rebuild with `node pipeline/build_release_manifest.mjs` after runtime or asset changes. Run `node tools/director/health.mjs` to run the complete seven-gate suite and refresh the local Desk. Check `node tests/studio_lock.mjs` after lock edits. Commit the tested work. Release your own lease with `node pipeline/studio_lock.mjs release <lease>` on every exit, including a blocked handoff. Check for green. If interrupted, verify the previous writer has stopped before arranging recovery with its owner.
 
 ---
 
@@ -25,7 +32,7 @@ Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Googl
 Always check and follow the relevant `SKILL.md` before building scenes, characters, or layers:
 - `nb3-pixel-scene-craft` — 3D orthographic graybox → `2:1` isometric painted pixel scene (`uint16` Depth16, cool-grey ground albedo `R - B <= 18`, Route A empty tree pits).
 - `nb3-pixel-character-craft` — 8-direction isometric sprite sheets (Jusselia `iso8`, Spencer `quad_iso8`).
-- `pixel-water-and-25d-layers` — Stepped `7 FPS` pixel water + `2×2` Bayer X-Ray canopies (**use Web Canvas2D path + V6.2 Depth16 encoding per `ARCHITECTURE.md`**).
+- `pixel-water-and-25d-layers` — Stepped `7 FPS` pixel water and layered canopies (**use Web Canvas2D, the §1 soft fade and V6.2 Depth16 per `ARCHITECTURE.md`**).
 *(Legacy Godot 4.7 skills have been archived in `.agents/skills_archived_godot/` — do not use them.)*
 
 ---

@@ -1,6 +1,12 @@
 {
   "startZone": "z1_post_office",
   "reviewSlots": {"corner":"corner_records"},
+  "lighting": {
+    "sunny_morning": null,
+    "moody_grey": "rgba(42, 52, 72, 0.28)",
+    "dim_interior": "rgba(26, 20, 40, 0.22)"
+  },
+  "emptyNotebook": "No clues logged yet. Inspect the parcel on the Post Office counter!",
   "reviews": {"corner":"z2_corner"},
   "zones": [
     "z1_post_office",

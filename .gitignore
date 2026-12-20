@@ -17,3 +17,6 @@ pixel_scenes/*/work_domino/
 
 # Raw NYC Open Data full-world dumps (keep local; track generated dossiers & web/data)
 data/full_world_nyc/
+
+# Per-Mac studio ownership and latest review evidence
+.studio/

@@ -6,12 +6,12 @@
 
 **Pass or fail**
 
-1. Stand still. The pink neighbor should patrol. Approach, tap them to talk, walk away, then come back. They should greet you again and resume walking after you leave.
-2. Choose **Cross 78 St**. On red the guided walk should wait, keep its destination and continue on white. Watch the striped path and both actors. Use **Walk back** on the school side.
+1. Stand still. Rosa should patrol. Approach, tap them to talk, walk away, then come back. They should greet you again and resume walking after you leave.
+2. Tap **Map** and choose **Auto walk to school**. On red the guided walk should wait, keep its destination and continue on white. Watch the striped path and both actors. Pick up the page by the school, check **Clues** for the restored address and use **Map** to return to the Post Office.
 3. Try tap, drag and WASD. Approach the curb away from the crossing, the empty pits and the steps. The curb and pits should block you. Check that Spencer follows up and down the steps.
-4. Open **Plan** to compare the street and the front entrance with the map. Check the order, distances, sightlines and readability in both orientations. Report unclear or misplaced features separately from control issues.
+4. Open the Director Desk block map to compare the street and the front entrance with the map. Check the order, distances, sightlines and readability in both orientations. Report unclear or misplaced features separately from control issues.
 
-**Ignore** the block colors, reused pink sprite, plan lettering and signal graphics for art approval. Their placement, the walking space and the characters' visibility still matter. The signal timing is fictional and the street grade is provisional.
+**Ignore** the block colors, recolored neighbor sprite, plan lettering and signal graphics for art approval. Their placement, the walking space and the characters' visibility still matter. The signal timing is fictional and the street grade is provisional.
 
 ## Open and reproduce
 
@@ -24,7 +24,7 @@ Serve the milestone worktree's `web/` over localhost. For example, run `python3 
 
 ## Source comparison • 19 December 2026
 
-The main checkout contains the local dossiers, GIS and photos. The [metric export](../../tests/street_review/geometry.json) records the input URLs and SHA-256 digests. The three NYC extracts and the local `data/digital_twin/metric_world.json` matched those digests. The origin is OSM node 42816022, with u along 37th Avenue way 670330452 and v south. The projection uses the current architecture's 96 × 48 tiles and 83.1384 px/m elevation at 30°. No legacy hero-corner dimensions or door triggers were imported.
+The unified checkout contains the local dossiers, GIS and photos. The [metric export](../../tests/street_review/geometry.json) records the input URLs and SHA-256 digests. The three NYC extracts and the local `data/digital_twin/metric_world.json` matched those digests. The origin is OSM node 42816022, with u along 37th Avenue way 670330452 and v south. The projection uses the legacy proof’s 96 × 48 tiles and 83.1384 px/m elevation at 30°. No legacy hero-corner dimensions or door triggers were imported.
 
 | Feature | Evidence and limits |
 | --- | --- |
@@ -40,4 +40,6 @@ The independent depth audit projects the source rings and sweeps their side face
 
 ## Playback evidence
 
-On release `65493088201dde18811c`, a real-time Chrome run with the QA API disabled used the two touch buttons and changed viewport orientation during travel. It reached the west end in 26.75 s and returned in 27.48 s with no browser errors. A prior short test timed out after about 28 s on return. Four additional immediate-turnaround round trips completed with the fixed-step API, including one 28.57 s return. Allow the signal cycle to finish before diagnosing a stopped walk. The [automated measurements](corner-results.json) use fixed stepping between checkpoints and live rendering during the frame sample.
+The [current measurements](corner-results.json) for `b1d297996bbf618249d0` include the torn-address task in both orders. Play corner from the [Director Desk](../DIRECTOR_COLLABORATION_LOG.md) for this build.
+
+On the earlier release `65493088201dde18811c`, a real-time Chrome run with the QA API disabled used the two touch buttons and changed viewport orientation during travel. It reached the west end in 26.75 s and returned in 27.48 s with no browser errors. A prior short test timed out after about 28 s on return. Four additional immediate-turnaround round trips completed with the fixed-step API, including one 28.57 s return. Allow the signal cycle to finish before diagnosing a stopped walk. The current automated checks use fixed stepping between checkpoints and live rendering during the frame sample.

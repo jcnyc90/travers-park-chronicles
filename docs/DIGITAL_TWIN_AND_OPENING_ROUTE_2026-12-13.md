@@ -10,7 +10,7 @@ Keep two things separate in the inventory: the feature’s location and existenc
 
 ## Recovered original boundary
 
-Both archived prototypes contain an identical full map, plus the 3D archive retains its earlier narrow Northern Boulevard export. The original expanded decisions D-03 and D-13 name the four borders: 69th Street/BQE west, Astoria Boulevard/Grand Central Parkway north, Junction Boulevard/94th Street east, Roosevelt Avenue/Broadway south. The larger builder also keeps a context margin. The greybox carries that full map export and marks the old browser border separately. [Boundary comparison, map sources and the playable walk](../proofs/opening/the_letter_v1_2026-12-13/README.md).
+Both archived prototypes contain an identical full map, plus the 3D archive retains its earlier narrow Northern Boulevard export. The original expanded decisions D-03 and D-13 name the four borders: 69th Street/BQE west, Astoria Boulevard/Grand Central Parkway north, Junction Boulevard/94th Street east, Roosevelt Avenue/Broadway south. The larger builder also keeps a context margin. The greybox carries that full map export and marks the old browser border separately. The archived boundary comparison was recorded at `proofs/opening/the_letter_v1_2026-12-13/README.md`. That historical proof is absent from this checkout. See the [current walk evidence](corner/README.md) for the smaller playable area.
 
 ## The first playable route
 
