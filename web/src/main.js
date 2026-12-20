@@ -59,7 +59,11 @@ async function boot() {
   const spencer = {
     u: 0, v: 0, z: 0, facing: "nw",
     animT: 0, moving: false,
+    stridePhase: 0, strideCount: 0, distanceMeters: 0,
+    gait: "walk", strideMeters: spencerSprites.strideLength("walk"),
+    lastStepMeters: 0, support: null, lastLift: null, liftCount: 0,
   };
+  spencerSprites.syncActor(spencer);
 
   const keys = new Set();
   function unlockOnce() {

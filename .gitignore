@@ -13,6 +13,7 @@ __pycache__/
 # Local AI / Temp Working Renders (keep final game assets tracked)
 pixel_scenes/*/raw/
 pixel_scenes/*/work_domino/
+pixel_chars/*/raw/
 *.tmp
 
 # Raw NYC Open Data full-world dumps (keep local; track generated dossiers & web/data)

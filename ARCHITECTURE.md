@@ -59,7 +59,7 @@
 
 ### Snag-Proof Companion AI (Spencer)
 1. **Distance-Sampled Breadcrumbs:** Record Jusselia's `(u, v, z)` into a ring buffer only when she moves `>= 0.25m` from the previous breadcrumb (never frame-rate dependent).
-2. **Leash & Follow:** When Spencer is `> 0.85m` from Jusselia, he follows the breadcrumb queue at `1.05×` her speed, stopping `0.70m` behind her.
+2. **Smooth Follow, U-Turns & Side-Stepping:** Keep the `0.85m` leash start and `0.70m` stop buffer. Advance Spencer's paw phase from actual post-collision horizontal meters traveled (excluding snaps/loads). Match Jusselia's actual travel pace continuously once moving (up to `1.05×` her speed to catch up). Prune stale behind-companion breadcrumbs on reversals when clear walkable line-of-sight exists, waiting cleanly for her to pass rather than backtracking. Hold a persistent lateral sidewalk offset (`~0.49m` beside, `~0.55m` trailing) when wide open clearance (`>= 0.52m` capsule) exists, collapsing automatically to single-file through narrow doorways and stairs.
 3. **Stuck Detection & Recovery:** If Spencer advances `< 0.05m` for `0.35s`, run World-Space A* to Jusselia's `(u, v)`. If separated `> 6.0m`, stuck `> 2.5s`, or after a zone transition, softly reposition him to Jusselia's last valid breadcrumb behind her.
 
 ---

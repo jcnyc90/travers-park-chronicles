@@ -17,5 +17,11 @@
   "anchorX": 36,
   "anchorY": 68,
   "idleFrames": [1, 1, 1, 1, 0, 1, 1, 1],
-  "fps": 8.5
+  "fps": 8.5,
+  "strideMeters": 0.96,
+  "boostStrideScale": 2.2,
+  "gaits": {
+    "walk": { "strideMeters": 0.96, "enterBelow": 2.9 },
+    "jog": { "strideMeters": 1.16, "enterAbove": 3.1 }
+  }
 }

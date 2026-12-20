@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 20 Flintstones walk diagnosis & Step 2/3 approval. After playtesting Step 1 (`600fdba`), Josh reported Jusselia's walk still felt like the Flintstones legs spinning in place. Pixel/timing measurements found two root causes: (1) 6 of 8 directions (`se, e, ne, nw, w, sw`) in the legacy `jusselia_iso8.png` sheet duplicate the same right leg in Col 0 and Col 2 (`open → shut → open → shut` with zero left-leg alternation or knee-bend passing), and (2) `3.6 m/s` (`10.8 m/s` on `3×`) without `3×` stride scaling forced `313–939` leg snaps/min. Josh approved both fixes via choice cards: (a) Step 2 smooth speed-matched Spencer follow with clean U-turns and open-sidewalk side-stepping (single-file in narrow doors/stairs), and (b) Step 3 four-call Pixel Barista Southeast `2×4` walk & jog pilot (`jusselia` walk/jog, `spencer` walk/trot) before expanding to the remaining 7 directions.
+
 - December 20 animation decision. Josh wants the full [character motion plan](CHARACTER_MOTION.md), including Jusselia's weight and personality, Spencer's natural movement, Rosa's reactions and contact sounds. Prepare the plan, tests and checkpoint now. Start gameplay changes in the next implementation session. Keep the existing controls and travel pace. Visual approval remains open.
 
 - December 20 motion review. After the foot placement pass, Josh still sees floating and wants Jusselia to feel alive and fluid. Character motion is an open visual issue. Review actual play at gameplay size, including time spent standing still, before judging the result.

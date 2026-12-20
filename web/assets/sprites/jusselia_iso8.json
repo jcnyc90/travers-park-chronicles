@@ -18,10 +18,11 @@
   "anchorY": 116,
   "idleFrames": [1, 1, 3, 1, 1, 1, 3, 1],
   "fps": 8.0,
-  "strideMeters": 1.2,
+  "strideMeters": 1.36,
+  "boostStrideScale": 2.2,
   "gaits": {
-    "walk": { "strideMeters": 1.2, "enterBelow": 2.9 },
-    "jog": { "strideMeters": 1.38, "enterAbove": 3.1 }
+    "walk": { "strideMeters": 1.36, "enterBelow": 2.9 },
+    "jog": { "strideMeters": 1.6, "enterAbove": 3.1 }
   },
   "restContacts": {
     "s":  { "foot": "right", "stage": "flat", "x": 42, "y": 116 },

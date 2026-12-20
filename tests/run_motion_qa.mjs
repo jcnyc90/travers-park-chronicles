@@ -94,7 +94,7 @@ function replay(pointerId, u, v, corner) {
   function segment(tilt, ticks) {
     steer(tilt);
     const start = player.u;
-    let lastDog = spencer.u, moving = false, starts = 0, backwards = 0;
+    let lastDog = spencer.u, moving = false, starts = 0, backwards = 0, overlaps = 0, peakSeparation = 0;
     const poses = [], dogPoses = [];
     let previous, previousDog, firstStep, maxHoldPx = 0, maxVisiblePx = 0;
     let originX, originY, sole, visibleAtStart;
@@ -105,6 +105,9 @@ function replay(pointerId, u, v, corner) {
       if (Math.abs(delta) > 1e-7 && !moving) starts++;
       moving = Math.abs(delta) > 1e-7;
       if (tilt * delta < -1e-7) backwards++;
+      const sep = Math.hypot(player.u - spencer.u, player.v - spencer.v);
+      if (sep < 0.46) overlaps++;
+      peakSeparation = Math.max(peakSeparation, sep);
       lastDog = spencer.u;
       const [human, dog] = frames;
       if (!human?.u32 || !dog?.u32) throw Error("Missing cached sprite pixels");
@@ -133,7 +136,7 @@ function replay(pointerId, u, v, corner) {
       if (Math.abs(player.v - v) > 1e-6 || !q.physics.canStandAt(spencer.u, spencer.v, .20))
         throw Error("Motion lane obstructed or companion outside floor");
     }
-    return { ticks, firstStep, meters: start - player.u, poses, dogPoses, starts, backwards, maxHoldPx, maxVisiblePx };
+    return { ticks, firstStep, meters: start - player.u, poses, dogPoses, starts, backwards, overlaps, peakSeparation, maxHoldPx, maxVisiblePx };
   }
   try {
     q.teleportForVisualQA(u, v);
@@ -211,7 +214,7 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
       padSteer(0);
     } else {
       const slowWalk = runToDist("corner-pad-0.5", "walk", () => { padSteer(0.5); q.stepFixed(1); });
-      assertOk(Math.abs(slowWalk.strideMeters - 1.2) < 1e-6, "corner slow pad did not use walk stride");
+      assertOk(Math.abs(slowWalk.strideMeters - jusseliaSprites.strideLength("walk", player.facing)) < 1e-6, "corner slow pad did not use walk stride");
       padSteer(0);
     }
     const mainGait = corner ? "jog" : "walk";
@@ -336,6 +339,21 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
       assertOk(feetSeen.has("right") && feetSeen.has("left"), "Stair climb did not alternate both feet");
       assertOk(stagesSeen.has("heel") && stagesSeen.has("flat") && stagesSeen.has("toe"), "Stair climb missing heel/flat/toe stages");
       assertOk(player.liftCount >= 2 && Boolean(player.lastLift?.foot), "Stair climb did not record foot lifts");
+      if (stairRoute.to[0] === 9.25 && stairRoute.to[1] === 8) {
+        // Also verify Spencer follows single-file cleanly through the 1.5m workroom doorway
+        // and advances distanceMeters purely by post-collision paw travel.
+        reset(3.2, 4.0, "walk");
+        spencer.distanceMeters = 0;
+        player.path = physics.findPath(player.u, player.v, 7.0, 4.0, player.radius);
+        for (let i = 0; i < 160 && player.path.length > 0; i++) {
+          const prevSU = spencer.u, prevSV = spencer.v, prevSD = spencer.distanceMeters;
+          q.stepFixed(1);
+          const dStep = Math.hypot(spencer.u - prevSU, spencer.v - prevSV);
+          assertOk(Math.abs((spencer.distanceMeters - prevSD) - dStep) < 1e-6, "Spencer distanceMeters mismatch");
+          assertOk(physics.canStandAt(spencer.u, spencer.v, 0.20), "Spencer clipped doorway");
+        }
+        assertOk(spencer.u > 5.5 && spencer.distanceMeters > 2.0, `Spencer failed doorway follow: u=${spencer.u}, d=${spencer.distanceMeters}`);
+      }
       return { runs: sameGaitRuns.length, feet: [...feetSeen], stages: [...stagesSeen], liftCount: player.liftCount };
     } finally {
       q.zoneMeta.exits = exits;
@@ -381,8 +399,9 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
     }
     assert(m.full.poses.length >= m.slow.poses.length + 2, zone + " cadence did not scale with distance");
     if (corner) {
-      assert(m.slow.starts > 0 && m.slow.starts <= 11, "Slow follow regressed");
-      assert(m.reverse.backwards <= 4, "Reversal regressed");
+      assert.equal(m.slow.starts, 1, "Slow follow must sustain one continuous run");
+      assert.equal(m.reverse.backwards, 0, "Companion must not backtrack on open reversal");
+      assert.equal(m.reverse.overlaps, 0, "Companion must not pass through player on open reversal");
       assert(m.full.maxHoldPx <= 24, "Held drawing traveled farther than baseline");
     }
 

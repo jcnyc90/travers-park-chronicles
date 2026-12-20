@@ -8,7 +8,7 @@ import { writeSave } from "../engine/saveSystem.js";
 import { fetchAsset, loadPlate, readJson, waitMs, qaEnabled } from "./assets.js";
 
 export function zoneController(game) {
-  const { state, actions, zoneFade, telemetryLine, zoneTitleEl, btnDebug, showNotice, guide, mapButton, renderer, companionAI, fsm, audio, player, spencer, previewExits, validZones, jusseliaSprites, jusseliaImg, jusseliaMeta } = game;
+  const { state, actions, zoneFade, telemetryLine, zoneTitleEl, btnDebug, showNotice, guide, mapButton, renderer, companionAI, fsm, audio, player, spencer, previewExits, validZones, jusseliaSprites, spencerSprites, jusseliaImg, jusseliaMeta } = game;
 
   async function fetchZoneBundle(zoneId) {
     const zoneBase = `./assets/zones/${zoneId}`;
@@ -118,6 +118,15 @@ export function zoneController(game) {
       player.liftCount = 0;
       jusseliaSprites.syncActor(player);
       Object.assign(spencer, nextState.party.spencer);
+      spencer.moving = false;
+      spencer.stridePhase = 0;
+      spencer.strideCount = 0;
+      spencer.distanceMeters = 0;
+      spencer.gait = "walk";
+      spencer.lastStepMeters = 0;
+      spencer.lastLift = null;
+      spencer.liftCount = 0;
+      spencerSprites.syncActor(spencer);
       if (state.street) {
         state.streetUI = new StreetUI(state.street, player, state.saveState.flags, actions.approach, (point) => {
           actions.closeMap();

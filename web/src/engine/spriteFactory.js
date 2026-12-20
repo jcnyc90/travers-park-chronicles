@@ -231,8 +231,11 @@ export function loadSpriteSheetSet(img, meta) {
       const strip = byDir[facing] || byDir.s;
       return strip[Math.floor(animT * fps) % strip.length];
     },
-    strideLength(gait = "walk") {
-      return meta.gaits?.[gait]?.strideMeters ?? meta.strideMeters ?? 1.2;
+    strideLength(gait = "walk", facing = "s") {
+      return meta.gaitClips?.[facing]?.[gait]?.strideMeters
+        ?? meta.gaits?.[gait]?.strideMeters
+        ?? meta.strideMeters
+        ?? 1.36;
     },
     resolveGait(currentGait = "walk", paceMetersPerSec = 0) {
       if (!meta.gaits) return "walk";
@@ -262,10 +265,10 @@ export function loadSpriteSheetSet(img, meta) {
     },
     syncActor(actor) {
       actor.gait = actor.gait || "walk";
-      actor.strideMeters = this.strideLength(actor.gait);
+      actor.strideMeters = this.strideLength(actor.gait, actor.facing);
       actor.support = this.resolveSupport(actor.facing, actor.stridePhase ?? 0, Boolean(actor.moving));
     },
-    advanceActor(actor, movedMeters, dt) {
+    advanceActor(actor, movedMeters, dt, boost = false) {
       if (!(movedMeters > 0)) {
         this.syncActor(actor);
         return;
@@ -274,7 +277,8 @@ export function loadSpriteSheetSet(img, meta) {
       const prevPhase = (((actor.stridePhase ?? 0) % 1) + 1) % 1;
       const prevSupport = actor.support ?? this.resolveSupport(actor.facing, prevPhase, true);
       const nextGait = this.resolveGait(actor.gait || "walk", pace);
-      const cycle = this.strideLength(nextGait);
+      const baseCycle = this.strideLength(nextGait, actor.facing);
+      const cycle = boost ? baseCycle * (meta.boostStrideScale ?? 2.2) : baseCycle;
       const deltaPhase = movedMeters / cycle;
       const rawNext = prevPhase + deltaPhase;
       const wraps = Math.floor(rawNext);

@@ -15,6 +15,7 @@ export function startLoop(game) {
       player.moving = false;
       spencer.moving = false;
       jusseliaSprites.syncActor(player);
+      spencerSprites.syncActor(spencer);
       return;
     }
 
@@ -97,9 +98,11 @@ export function startLoop(game) {
     }
 
     const movedMeters = player.moving ? Math.hypot(player.u - prevU, player.v - prevV) : 0;
-    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, dt);
+    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, dt, state.boost);
     else jusseliaSprites.syncActor(player);
     companionAI.update(spencer, player, state.physics, dt);
+    if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, dt, state.boost);
+    else spencerSprites.syncActor(spencer);
     actions.checkExitTriggers();
   }
 
@@ -134,7 +137,7 @@ export function startLoop(game) {
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
-        spriteFrame: spencerSprites.getFrame(spencer.facing, spencer.animT, spencer.moving),
+        spriteFrame: spencerSprites.getFrameForActor(spencer),
       },
     ];
 
@@ -150,7 +153,7 @@ export function startLoop(game) {
   }
 
   if (qaEnabled) window.__TPC_QA__ = {
-    zoneMeta: state.zoneMeta, camera: state.camera, physics: state.physics, street: state.street, renderer, companionAI, fsm, player, spencer, jusseliaSprites,
+    zoneMeta: state.zoneMeta, camera: state.camera, physics: state.physics, street: state.street, renderer, companionAI, fsm, player, spencer, jusseliaSprites, spencerSprites,
     actions: { walkTo: actions.walkTo },
     loadZone: actions.loadZone,
     getSave: () => state.saveState,

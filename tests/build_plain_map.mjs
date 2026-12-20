@@ -161,10 +161,11 @@ function drawMarkers(web) {
     encodePngRGBA(path.join(folder, file + ".png"), w, h, pixels);
     const meta = { id, cellW, cellH, cols, rows, dirs, anchorX, anchorY, fps: 8 };
     if (id === "jusselia") {
-      meta.strideMeters = 1.2;
+      meta.strideMeters = 1.36;
+      meta.boostStrideScale = 2.2;
       meta.gaits = {
-        walk: { strideMeters: 1.2, enterBelow: 2.9 },
-        jog: { strideMeters: 1.38, enterAbove: 3.1 },
+        walk: { strideMeters: 1.36, enterBelow: 2.9 },
+        jog: { strideMeters: 1.6, enterAbove: 3.1 },
       };
       meta.restContacts = Object.fromEntries(dirs.map((d) => [d, { foot: "right", stage: "flat", x: 43, y: 114 }]));
       meta.contacts = [
@@ -189,6 +190,13 @@ function drawMarkers(web) {
           ]])),
         },
       ];
+    } else {
+      meta.strideMeters = 0.96;
+      meta.boostStrideScale = 2.2;
+      meta.gaits = {
+        walk: { strideMeters: 0.96, enterBelow: 2.9 },
+        jog: { strideMeters: 1.16, enterAbove: 3.1 },
+      };
     }
     fs.writeFileSync(path.join(folder, file + ".json"), JSON.stringify(meta));
   }
