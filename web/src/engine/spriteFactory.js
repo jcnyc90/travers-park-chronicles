@@ -144,7 +144,7 @@ export function measureContactDrift(samples, camera) {
 
   for (let i = 0; i < samples.length; i++) {
     const sample = samples[i];
-    if (sample?.boost || sample?.recovery) {
+    if (sample?.boost || sample?.recovery || sample?.support?.airborne) {
       activeRun = null;
       continue;
     }
@@ -371,7 +371,8 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       if (clip) {
         if (!moving) return clip.contacts.restContact;
         const p = ((phase % 1) + 1) % 1;
-        const { intervals } = clip.contacts;
+        const { intervals, supports } = clip.contacts;
+        if (supports) return supports[Math.floor(p * supports.length)];
         let interval = intervals[0];
         for (let i = 0; i < intervals.length; i++) {
           if (p >= intervals[i].startPhase && p < intervals[i].liftPhase) {
@@ -431,7 +432,8 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       actor.stridePhase = nextPhase;
 
       const nextSupport = this.resolveSupport(actor.facing, nextPhase, true, nextGait);
-      if (prevSupport && nextSupport && (prevSupport.foot !== nextSupport.foot || deltaPhase >= (prevSupport.liftPhase - prevSupport.startPhase))) {
+      if (prevSupport && nextSupport && !prevSupport.airborne &&
+          (nextSupport.airborne || prevSupport.foot !== nextSupport.foot || deltaPhase >= prevSupport.liftPhase - prevSupport.startPhase)) {
         actor.liftCount = (actor.liftCount ?? 0) + 1;
         actor.lastLift = {
           foot: prevSupport.foot,

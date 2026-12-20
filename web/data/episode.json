@@ -10,7 +10,8 @@
   "reviews": {"corner":"z2_corner"},
   "reviewPilots": {
     "se": {
-      "slot": "corner_se_pilot",
+      "slot": "corner_walk_review",
+      "walkRig": "walk_rig.json",
       "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
       "spencer": { "u": 95.95, "v": 10.99, "facing": "se" }
     }

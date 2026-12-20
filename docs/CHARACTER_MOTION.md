@@ -1,18 +1,18 @@
 # Character motion plan
 
-**Status** · Steps 1 and 2 are complete. Step 3 needs Josh’s review. The southeast test uses eight distinct drawings per cycle. Shoe and paw placement still needs work.
+**Status** · Step 3 is back in review. Josh flagged the abrupt change in detail, marching cadence and crossing feet on December 20. The original eight-frame southeast test is retired. The revised motion test uses the existing character sheets.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
 
-[Watch the 14-second side-by-side comparison](corner/motion-se-comparison.mp4). Both halves use the same sidewalk, path, camera and controls. The original four-frame version is on the left. The eight-frame pilot is on the right. At 8 seconds the pavement stays fixed for a quarter-speed walk and jog. Compare the planted shoe, Spencer’s front paws and the change in character size and detail.
+[Compare the turn in motion](corner/walk-turn-comparison.mp4). The left half shows the previous test. The right half uses the revised walk. At about 2.4 seconds Jusselia turns toward the camera. At 3.4 seconds she turns down-right. Both halves have the same inputs, world path and camera. The last four seconds replay a walk at quarter speed with the pavement held still.
 
-[Play the southeast test on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Director Desk running. Hold **S + D** or steer along the sidewalk toward the lower right. Half tilt walks, full tilt jogs. For a phone on the same Wi-Fi, append `&pilot=se` to the Desk’s corner URL. The pilot uses a separate save. Standard story and corner sessions use their original drawings and stride lengths.
+[Play the revised test on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Desk running. Steer down-right, briefly toward the camera, then down-right again. Half tilt walks, full tilt jogs. On a keyboard try **S + D**, **S**, then **S + D** again. The phone URL is the Desk’s Wi-Fi corner link with `&pilot=se` added. The revised test uses its own save. Story play and the regular corner link are unchanged.
 
-Keep the work on southeast until Josh approves the look and movement. Verify which shoe or paw supports each pose against the fixed pavement before adjusting the art. Keep the other seven directions and Step 4 on hold. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
+Keep the previous strips out of normal play. Wait for Josh’s read on this revision before adopting it, generating more art, or starting Step 4. Review the face and glasses on turns, foot separation from the front and natural movement at normal speed. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
 
-Earlier recordings follow.
+[Earlier four-frame and eight-frame comparison](corner/motion-se-comparison.mp4)
 
 [Watch the original walk](corner/motion-before.mp4) · [Watch the shoes at quarter speed](corner/motion-before-slow.mp4) · [Watch the Southeast 8-frame pilot](corner/motion-se-after.mp4) · [Watch the Southeast pilot at quarter speed](corner/motion-se-after-slow.mp4) · [View the 8-frame contact sheet](corner/se-pilot-contact-sheet.png)
 
@@ -30,7 +30,7 @@ The first clip is a gameplay-size crop from the desktop street test on `3e2722e`
 
 ## Implementation notes for the next editor
 
-- Keep generic clip selection and contact handling in the engine. Put character choices in data. [spriteFactory.js](../web/src/engine/spriteFactory.js) currently selects four cached drawings per direction at 8 fps for Jusselia and 8.5 for Spencer. Rest uses a walk frame. [renderer25d.js](../web/src/engine/renderer25d.js) already supports anchors, contact shadows and depth. Preserve cached buffers, integer pixels, original world collision and save compatibility.
+- Keep generic clip selection and contact handling in the engine. Put character choices in data. [spriteFactory.js](../web/src/engine/spriteFactory.js) selects cached poses based on travel distance. Rest uses a frame from the original sheet. [renderer25d.js](../web/src/engine/renderer25d.js) already supports anchors, contact shadows and depth. Preserve cached buffers, integer pixels, original world collision and save compatibility.
 - **Proposed starting values, subject to review.** Try 8–12 distinct drawings per direction for walk and jog, 6–8 for idle and 3–5 for starts, stops and pivots. Choose stride length from the drawn support-foot travel and projection. Test the slow pad as a walk and the corner's 3.6 m/s as a jog. Avoid rapid switching between gaits near the threshold. Treat 3× as accelerated travel.
 - A contact needs a named foot or paw, a support interval and an artist-verified point within each pose. Track that point relative to a fixed patch of floor. Compensate with the limb drawing or a small bounded visual correction. Keep the body advancing, the shadow on the ground and the nav capsule unchanged. A lifted paw, swinging shoe or lowest pixel alone cannot establish support. Preserve intended lift during loading. Review the current automatic bottom alignment before adding airborne poses.
 - For the first annotated cycle, try **at most two native production pixels** of ground drift during a continuous flat-foot support interval. This is a proposed visual tolerance. Convert via the actual projection when testing legacy scenes. Track heel, flat sole and toe separately as the foot rolls. Reject missing or empty contacts. Verify with a deliberately shifted sample. For elevation, compare against the projected support surface. Keep 3× and recovery snaps separate from normal gait measurements.
@@ -58,9 +58,22 @@ node tests/run_motion_qa.mjs --targets
 
 The regular test protects pace and first-step response, rejects frozen travel and guards against worsening the measured corner limits. It writes `motion.json` in the printed evidence folder. Pose runs use cached frame identities. The report also checks the color of the lowest opaque pixel against the composited buffer at both ends of a hold. That is a sliding diagnostic, not proof of a planted foot. Plain markers have identical artwork.
 
+### Revised walk measurements
+
+[The motion settings](../web/data/walk_rig.json) identify the original art used for the body, shoes and limbs. [The pose calculation](../web/src/engine/stridePose.js) keeps each foot on its own side of the line of travel. [The renderer for this test](../web/src/engine/strideRig.js) samples the original clothing along the thigh and shin, bends the knee during the swing, and caches the resulting poses once. The original head moves only by whole pixels. No new character sheets were generated. The additional pose buffers and shadows take about 42 MiB in the test. Verify performance on a real iPhone before adoption.
+
+| At the same travel speed | Original four-frame cycle | Previous southeast test | Revised test |
+| --- | ---: | ---: | ---: |
+| Walk at 1.8 m/s, steps per minute | 159 | 123 | 113 |
+| Jog at 3.6 m/s, steps per minute | 270 | 230 | 164 |
+| Peak marked flat shoe drift during southeast walk | Unverified | 8.19 px | 1.22 px |
+| Peak marked flat shoe drift during southeast jog | Unverified | 6.12 px | 0.99 px |
+
+Step rates are rounded from distance per two-step cycle. The drift check uses equivalent 32 px/m production pixels and applies to the flat part of a stride on the test lane. Heel roll, toe release, turning and 3× still need review by eye. The rig uses 40 walk samples and 56 jog samples per cycle. Chrome checks the original head pixels and contact points across 768 poses and exercises changes of direction. Spencer is back on the original sheet to avoid a change in style and scale. His paw contacts are unmarked.
+
 ### Southeast pilot measurements
 
-The replay opens the real pilot URL in Chrome at all three sizes. It checks the spawn, compares the pixel buffers for duplicate drawings, and matches each moving drawing to its contact record. Both characters use eight distinct frames at each pace. Spencer starts once per run with zero backward steps or overlaps. Jusselia travels at most 11.18 scene pixels in one walking pose and 10.30 in one jogging pose.
+Historical baseline only. The replay opens the previous test through a loopback QA flag in Chrome at all three sizes. It checks the spawn, compares the pixel buffers for duplicate drawings, and matches each moving drawing to its contact record. Both characters use eight distinct frames at each pace. Spencer starts once per run with zero backward steps or overlaps. Jusselia travels at most 11.18 scene pixels in one walking pose and 10.30 in one jogging pose.
 
 The next check tracks the point labeled flat across **multiple** poses until the foot lifts. Peak displacement from the first sample, converted to the 32 px/m production scale, exceeded the proposed 2 px goal in all four cases.
 
@@ -71,7 +84,7 @@ The next check tracks the point labeled flat across **multiple** poses until the
 
 These are displacements of the recorded points. A mislabeled paw can inflate the result. For example, Spencer’s walk assigns the same left front paw to columns 5 and 6 while its local x moves from 67 to 90 in the direction of travel. Some jog poses mark flat contact even with a positive lift. Review the labels and airborne frames before treating those numbers as visible sliding distances.
 
-The separate `--targets` run reports 18 open observations across three layouts. Each has four newly measured contact issues plus the existing northwest hold and idle variation issues. The regular suite guards controls, pace, follow behavior and frame selection. The two-pixel target remains open.
+The previous `--targets` run reported 18 open observations across three layouts. The revised test now has 12 open observations. Each of three layouts has the legacy northwest hold, idle variation and two unverified Spencer paw checks. The regular suite enforces the two-pixel target for Jusselia’s revised southeast flat contacts.
 
 After runtime or asset changes rebuild with `node pipeline/build_release_manifest.mjs`. Run `node tools/director/health.mjs` for the full suite, including the regular motion checks. Record the report, open targets and next action in the [collaboration log](DIRECTOR_COLLABORATION_LOG.md). Commit tested work and release only your own lease.
 

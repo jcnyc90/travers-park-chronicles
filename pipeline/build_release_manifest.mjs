@@ -24,6 +24,9 @@ const files = new Set([
   ...listFiles("assets/sprites").filter((file) => /\.(png|json)$/.test(file)),
   ...episode.documents.map((id) => `data/documents/${id}.json`),
 ]);
+for (const pilot of Object.values(episode.reviewPilots || {})) {
+  if (pilot.walkRig) files.add(`data/${pilot.walkRig}`);
+}
 for (const id of [...episode.zones, ...Object.values(episode.reviews || {})]) {
   for (const file of ["base.png", "depth16.png", "zone_meta.json"]) {
     files.add(`assets/zones/${id}/${file}`);

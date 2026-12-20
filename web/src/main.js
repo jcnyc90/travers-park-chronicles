@@ -13,6 +13,7 @@ import { CompanionAI } from "./engine/companionAI.js";
 import { Renderer25D } from "./engine/renderer25d.js";
 import { GAME_MODES, GameStateMachine } from "./engine/stateMachine.js";
 import { AudioBus } from "./engine/audioBus.js";
+import { buildStrideRig } from "./engine/strideRig.js";
 import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
 async function boot() {
@@ -25,7 +26,10 @@ async function boot() {
   const pilot = requestedPilot && Object.hasOwn(episode.reviewPilots || {}, requestedPilot)
     ? episode.reviewPilots[requestedPilot]
     : null;
-  if (review) useReviewSlot(pilot?.slot || episode.reviewSlots?.[requested] || review);
+  // The retired strips remain available only to the local QA comparison.
+  const baseline = qaEnabled && urlParams.has("baseline") && pilot ? requestedPilot : null;
+  const slot = pilot?.slot || episode.reviewSlots?.[requested] || review;
+  if (review) useReviewSlot(baseline ? slot + "_baseline" : slot);
   const validZones = new Set(review ? [review] : episode.zones);
   const initialZone = review || episode.startZone;
   const previewExits = new Set(episode.previewExits);
@@ -47,9 +51,10 @@ async function boot() {
   const companionAI = new CompanionAI(0.20);
   const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
   const audio = new AudioBus();
-  const [jusseliaClipImgs, spencerClipImgs] = await Promise.all([
-    loadSpriteClips(jusseliaMeta, pilot && requestedPilot),
-    loadSpriteClips(spencerMeta, pilot && requestedPilot),
+  const [jusseliaClipImgs, spencerClipImgs, walkRig] = await Promise.all([
+    loadSpriteClips(jusseliaMeta, baseline),
+    loadSpriteClips(spencerMeta, baseline),
+    pilot?.walkRig && !baseline ? readJson(`./data/${pilot.walkRig}`) : null,
   ]);
   const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta, jusseliaClipImgs);
   const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta, spencerClipImgs);
@@ -111,6 +116,7 @@ async function boot() {
   const urlZone = qaEnabled ? urlParams.get("zone") : null;
   const initialMetaRaw = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
   const initialMeta = applyPilotSpawns(initialMetaRaw, pilot);
+  if (walkRig) buildStrideRig(jusseliaSprites, walkRig, initialMeta.projection);
   state.saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));
   telemetryLine.textContent = "Downloading scene…";
   if (urlZone && validZones.has(urlZone)) {

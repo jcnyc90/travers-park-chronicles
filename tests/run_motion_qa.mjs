@@ -369,7 +369,7 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
 
 // Read the exact submitted frames and their authored support pixels before camera follow.
 // Run via the pilot URL, without substituting the pilot spawns in a normal corner session.
-function replaySE(pointerId) {
+function replaySE(pointerId, baseline) {
   const q = window.__TPC_QA__;
   const { player, spencer, jusseliaSprites, spencerSprites, renderer, camera } = q;
   const pad = document.getElementById("move-pad"), r = pad.getBoundingClientRect();
@@ -386,8 +386,8 @@ function replaySE(pointerId) {
       clientY: r.y + r.height / 2 + dist / Math.sqrt(5),
     }));
     q.setKeys(gait === "jog" ? ["s", "d"] : []);
-    const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se[gait].frames);
-    for (const strip of clips) {
+    const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se?.[gait].frames);
+    if (baseline) for (const strip of clips) {
       if (strip.length !== 8 || strip.some(frame => frame.w !== 128 || frame.h !== 128))
         throw Error("Expected eight 128px " + gait + " drawings");
       for (const [i, frame] of strip.entries()) {
@@ -409,6 +409,11 @@ function replaySE(pointerId) {
       for (const [k, actor] of [player, spencer].entries()) {
         if (!actor.moving) continue;
         const frame = frames[k], { u, v, z, support } = actor;
+        if (!baseline && k === 1) {
+          if (!spencerSprites.byDir.se.includes(frame)) throw Error("Spencer changed scale on turn");
+          seen[k].add(frame);
+          continue;
+        }
         if (actor.facing !== "se" || actor.gait !== gait || frame !== clips[k][support?.col])
           throw Error("Unexpected pilot drawing for actor " + k + " at " + gait + " tick " + i);
         seen[k].add(frame);
@@ -419,7 +424,7 @@ function replaySE(pointerId) {
       if (frames[0] !== previous) { previous = frames[0]; ox = x; oy = y; }
       maxHoldPx = Math.max(maxHoldPx, Math.hypot(x - ox, y - oy));
     }
-    return { meters: player.u - start, unique: seen.map(s => s.size), starts, backwards, overlaps, maxHoldPx, samples };
+    return { stride: player.strideMeters, meters: player.u - start, unique: seen.map(s => s.size), starts, backwards, overlaps, maxHoldPx, samples };
   }
   try {
     const spawn = [player.u, player.v, spencer.u, spencer.v];
@@ -450,29 +455,78 @@ async function withPad(chrome, touch, fn, ...args) {
   }
 }
 
-async function measurePilot(chrome, url, width, touch) {
-  await chrome.send("Page.navigate", { url: url + "/?qa=1&review=corner&pilot=se" });
-  await until(chrome, 'location.search.includes("pilot=se") && !!window.__TPC_QA__');
-  const result = await withPad(chrome, touch, replaySE);
+// Compare the rendered head to the corresponding source pose, accounting only for
+// integer weight shifts. Verify every sample, including the front-facing pass.
+function verifyWalkRig() {
+  const {jusseliaSprites: sheet} = window.__TPC_QA__;
+  let total = 0;
+  for (const dir of sheet.dirs) for (const gait of ["walk", "jog"]) {
+    const clip = sheet.clipsByDir[dir][gait], base = sheet.idle[dir];
+    if (clip.idleFrame !== base) throw Error("Changed rest pose");
+    const first = base.u32.findIndex(p => (p >>> 24) >= 128);
+    for (const [i, frame] of clip.frames.entries()) {
+      const delta = frame.u32.findIndex(p => (p >>> 24) >= 128) - first;
+      if (frame.w !== base.w || Math.abs(delta) > 3 * base.w) throw Error("Changed scale or excess bounce");
+      for (let j = 4 * base.w; j < 39 * base.w; j++)
+        if (base.u32[j] !== frame.u32[j + delta]) throw Error("Face changed in " + dir + " " + gait);
+      const {x,y,foot,stage} = clip.contacts.supports[i];
+      if ((frame.u32[y * frame.w + x] >>> 24) < 128) throw Error("Empty contact");
+      if (dir === "s" && (foot === "right" ? x >= frame.anchorX : x <= frame.anchorX))
+        throw Error("Front-facing shoe crossed center");
+      if (stage === "flat" && frame.shadow.alpha[(y - frame.anchorY + frame.shadow.radius) * frame.w + x] < 50)
+        throw Error("Missing shoe shadow " + dir + " " + gait);
+      total++;
+    }
+  }
+  return total;
+}
+
+async function measurePilot(chrome, url, width, touch, baseline) {
+  const query = "?qa=1&review=corner&pilot=se" + (baseline ? "&baseline" : "");
+  await chrome.send("Page.navigate", { url: url + "/" + query });
+  await until(chrome, `location.search === "${query}" && !!window.__TPC_QA__`);
+  const result = await withPad(chrome, touch, replaySE, baseline);
   assert.deepEqual(result.spawn, [96.5, 10.5, 95.95, 10.99], "Pilot must open on its own clean sidewalk save");
   const camera = new IsoCamera25D({projection: result.projection});
   for (const gait of ["walk", "jog"]) {
     const run = result[gait];
     assert(Math.abs(run.meters - (gait === "walk" ? 3.6 : 7.2)) < 1e-5);
-    assert.deepEqual(run.unique, [8, 8]);
+    if (baseline) assert.deepEqual(run.unique, [8, 8]);
+    else {
+      assert(run.unique[0] >= 32 && run.unique[1] === 4, "Stiff walk or dog changed sheets");
+      // Two seconds of travel, two footfalls per stride.
+      run.stepsPerMinute = run.meters / run.stride * 2 * (60 / 2);
+      assert(run.stepsPerMinute < (gait === "walk" ? 120 : 170), "Marching cadence");
+    }
     assert.equal(run.starts, 1);
     assert.equal(run.backwards, 0);
     assert.equal(run.overlaps, 0);
     assert(run.maxHoldPx <= 12, "SE held drawing traveled over 12 scene pixels");
     for (const [k, name] of ["jusselia", "spencer"].entries()) {
+      if (!baseline && k === 1) continue; // Original dog sheet has no annotated paws.
       const drift = measureContactDrift(run.samples[k], camera);
       assert(drift.flatRuns >= 2 && drift.stagesSeen.length === 3, "Missing SE contact phases");
+      if (!baseline) assert(drift.maxFlatDriftProdPx <= 2, "SE flat sole slipped during " + gait);
       run[name] = drift;
     }
     delete run.samples;
-    console.log("SE", width, gait, "peak flat-contact drift (production px)",
-      run.jusselia.maxFlatDriftProdPx.toFixed(2), run.spencer.maxFlatDriftProdPx.toFixed(2));
+    console.log(baseline ? "Retired SE" : "Walk review", width, gait, run.unique, "peak flat-contact drift (production px)",
+      run.jusselia.maxFlatDriftProdPx.toFixed(2), run.spencer?.maxFlatDriftProdPx.toFixed(2) ?? "unmarked");
   }
+  if (baseline) return result;
+  result.poses = await chrome.evalJS(`(${verifyWalkRig})()`);
+  assert.equal(result.poses, 8 * (40 + 56));
+  // Change direction under live input, then return to the original test heading.
+  await chrome.evalJS(`(() => {
+    const q = window.__TPC_QA__;
+    for (const [keys, facing] of [[["s"],"s"], [["s","d"],"se"], [["d"],"e"], [["s","d"],"se"]]) {
+      q.setKeys(keys);
+      q.stepFixed(12);
+      const frame = q.jusseliaSprites.getFrameForActor(q.player);
+      if (q.player.facing !== facing || !q.player.moving || frame.w !== q.jusseliaSprites.idle[facing].w)
+        throw Error("Style changed or stalled during turn to " + facing);
+    }
+  })()`);
   await chrome.evalJS('window.__TPC_QA__.setKeys(["s","d"]); window.__TPC_QA__.stepFixed(8)');
   const view = width === 1440 ? "desktop" : width === 390 ? "portrait" : "landscape";
   await chrome.screenshot(path.join(out, "se-" + view + ".png"));
@@ -515,7 +569,10 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
       console.log(zone, "stride/contact proof:", JSON.stringify(proof));
     }
 
-    if (corner) m.pilot = await measurePilot(chrome, app.url, width, touch);
+    if (corner) {
+      m.baseline = await measurePilot(chrome, app.url, width, touch, true);
+      m.pilot = await measurePilot(chrome, app.url, width, touch, false);
+    }
     assert.deepEqual([...chrome.exceptions, ...chrome.consoleErrors, ...app.failed404s], []);
     measurements.push({ width, height, ...m });
     console.log(zone, width, "slow/full pose runs", m.slow.poses.length, m.full.poses.length,
@@ -543,7 +600,8 @@ try {
     check(m.idle.poses.length > 1 && m.idle.dogPoses.length > 1, "missing settle or idle variation");
     check(m.full.maxHoldPx <= 12, "held drawing traveled over 12 scene pixels");
     for (const gait of ["walk", "jog"]) for (const name of ["jusselia", "spencer"]) {
-      check(m.pilot[gait][name].maxFlatDriftProdPx <= 2, "SE " + gait + " " + name + " flat contact moved over 2 production pixels");
+      const drift = m.pilot[gait][name];
+      check(drift?.maxFlatDriftProdPx <= 2, gait + " " + name + (drift ? " excess flat contact drift" : " lacks verified paw contacts"));
     }
   }
   fs.mkdirSync(out, {recursive:true});

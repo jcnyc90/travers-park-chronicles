@@ -1,5 +1,14 @@
 # Director collaboration log
 
+## December 20, 2026 · Revised walk after Josh’s turn screenshots
+
+Josh’s Mac screenshots at 12:21:14 and 12:21:19 showed a sudden change in character detail. He also saw fast marching and crossing legs outside sprint. The previous straight-line comparison missed the switch between the original sheet and the enlarged southeast drawings. Future motion reviews should include a turn toward the camera and back at the same zoom, slow walking, normal jogging and 3×.
+
+- [Matched turn replay](corner/walk-turn-comparison.mp4) shows the previous test on the left and the revised walk on the right. All 629 ticks had matching party positions and camera windows. The revised `?review=corner&pilot=se` uses the original sheets and a fresh review save. The same leg and arm motion applies across existing headings so the direction change can be judged. No new artwork was generated. Story and regular corner play are unchanged.
+- Release `b79adaa79db8f319d888` passed the plain map, 7/7 technical gates and the live Desk verification. Both Mac and Wi-Fi pilot URLs loaded the new data in Chrome. See `.studio/qa-Z5GJa4/motion.json` and the [desktop](corner/walk-desktop.png), [portrait](corner/walk-portrait.png) and [landscape](corner/walk-landscape.png) captures.
+- [Motion results](CHARACTER_MOTION.md#revised-walk-measurements) cover 768 poses, original head pixels, front shoe separation, live direction changes, step rate and the flat sole on the southeast test lane. The separate `--targets` run remains red for the original northwest hold, idle variation and Spencer’s unmarked walk and trot contacts in each of three layouts.
+- Next, wait for Josh’s visual review. Confirm weight transfer, the look of the clothing in motion and phone performance before considering adoption. Physical iPhone testing, Steps 4–7, exterior artwork and Zone 3 remain open.
+
 ## December 20, 2026 · Southeast pilot isolation and foot placement review
 
 [Compare both versions](corner/motion-se-comparison.mp4) at gameplay size. The path and camera window matched on all 576 simulation ticks. The final 6.4 seconds show a walk and jog at quarter speed on fixed pavement. The larger Spencer and the change in face and clothing detail also merit review.
