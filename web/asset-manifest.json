@@ -1,5 +1,5 @@
 {
-  "buildVersion": "65493088201dde18811c",
+  "buildVersion": "7e234424b0dd1390387e",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -36,6 +36,7 @@
     "./src/engine/spriteFactory.js",
     "./src/engine/stateMachine.js",
     "./src/engine/streetLife.js",
+    "./src/engine/streetUI.js",
     "./src/engine/worldPhysics.js",
     "./src/main.js"
   ],
@@ -54,17 +55,17 @@
     "./assets/zones/z2_78th_77th_walk/depth16.png": "cc020486e14989d8775848ae3210c7e1632231e83c40f6fe2f51119ada23380f",
     "./assets/zones/z2_78th_77th_walk/signs.png": "4e1a6ab628fc9bb5910d4de89b175b566259711e66b036e7bcfd845493d88d00",
     "./assets/zones/z2_78th_77th_walk/zone_meta.json": "a9f348745a28c5546132e0a98fb4c4fb92869e8b8929c37102b083cf5741ab95",
-    "./assets/zones/z2_corner/base.png": "7aa612d36a9d5e055b10ac4e0a1643c247b9873601282b67badca225027c2d4c",
+    "./assets/zones/z2_corner/base.png": "464cc34edf147acd3f646a34983084b31b8acc6d1106f9d25c346f6eb5771477",
     "./assets/zones/z2_corner/depth16.png": "ef3a5daff7ec43bb8283ce2123e85e47283eba938ffcd05bc56ac140e8c819ba",
     "./assets/zones/z2_corner/plan.png": "7eb00f4859901f3d7b9aa9fa0d531e91d72fe056ca739eb962cfd11a8d7bea8e",
-    "./assets/zones/z2_corner/zone_meta.json": "992a62ffb713b8e881cd29aa08db076e78edf0a2dc18e09ef563cea35692ff4b",
+    "./assets/zones/z2_corner/zone_meta.json": "afe8f17b18e9389cbf464fb5d43da6d57b5b175ebf7cbccc4ee184ddfb9705b8",
     "./data/dialogue/z1_post_office.json": "47583ac985b912838f0809dd0ed5daccabaa60bbdf434a703681991cb7480365",
     "./data/dialogue/z2_78th_77th_walk.json": "2c16e61c5306616286eb1a2d991769308b3b31f3c9f6e233d1ae92eeda6e29d8",
-    "./data/dialogue/z2_corner.json": "c20dd0be0b272e36bc6e693b5556835527b89f993dca3d546f77679811356116",
+    "./data/dialogue/z2_corner.json": "516ec044c7826c5f8787dc891e40aa81064f3e31de56708e1d99ed5753d5c96b",
     "./data/documents/z1_redacted_records.json": "a22420f792e7b70bc3d6d9b05539f0956e1528b5d585d86f62d34ea75988bb22",
-    "./data/episode.json": "99cd12217589ce71dbde4e08c5a5cd24989d923c4c09d9769f2fa71f81f6ab59",
-    "./data/npcs/morning_neighbor.json": "671de4b642e67e402c14c2a34e4434586b8032f3794bbb634fa79b80b7035f97",
-    "./index.html": "212b4d1494dd5d45d8be61e9fb90ba83e0ef06805c9535d8629a5f7124d73971",
+    "./data/episode.json": "4c7a2d17505ad388fa29cc8df50d487415ea0e78ee2807ded1fb3313b32cf336",
+    "./data/npcs/morning_neighbor.json": "8e15455ceb083714b72e2535d4d954de7255236c91c83310999a1cc80e2da08a",
+    "./index.html": "0a20d76a8853fb69f0dd7a629dfa285272b6dbf6f6b5eb650f037f8957ef24f3",
     "./manifest.json": "7ee481dec4899ee9dbd2c862f937825e89f3e069236af0dd39a51ba4ea6822e8",
     "./src/engine/audioBus.js": "00a4cd9008a83f5d52367300a6efd8fb4fafbdae000c2d814f27b9c8ae647694",
     "./src/engine/companionAI.js": "abd410033ab54263bf433735f4ccba2bdfcdd73d40dd01704ebd91b2588039bb",
@@ -73,8 +74,9 @@
     "./src/engine/saveSystem.js": "dbb354a5a3a532b5687d1bff0e5dda528b38ea8b66c477bc0a9ba0782f5ac19b",
     "./src/engine/spriteFactory.js": "f8410e1bbe58188cbd4c7595ee394a351d93b50cbf7267acec63d4112e0b19d8",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
-    "./src/engine/streetLife.js": "7e749e9d3a36de086e9dee38314643e29a14336092f9b2f7998b1605ac0be53f",
+    "./src/engine/streetLife.js": "adf73936440855859dcca381e93368d8537f8f02d93c5dc2ba93d169471c61f2",
+    "./src/engine/streetUI.js": "96a3072aac5bc5a5cedb81546b1ed6aa07944ebb9b9dfbc409590519a7904d93",
     "./src/engine/worldPhysics.js": "489224975625ffca17a497b93317831dcaef13a435bb05381369305baf7681c1",
-    "./src/main.js": "352ec9503323e26a428d54d4d67505ebd7392c56ae657b8aa91fe56e9530fa93"
+    "./src/main.js": "922a831223b21cce9e58850893528c933e74f90097d2ff12dc1df6949ffccd42"
   }
 }

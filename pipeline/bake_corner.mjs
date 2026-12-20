@@ -39,6 +39,7 @@ const pits = [
   [118.218, 9.035],
   [133.702, 9.04],
 ];
+zone.street.pits = pits;
 const south = source.sidewalks.filter((s) => ["9380000964.0", "9380000950.0"].includes(s.sourceId));
 const crossing = source.crossings[0];
 const rect = (a, b, c, d) => [
@@ -205,15 +206,35 @@ for (const { u, v } of [east, west]) {
 label("37 AV", 111, 5.5, 1.3, "#c4d0d4");
 label("78 ST", 84.5, 5.3, 1.15, "#d6dfe1", -Math.PI / 2);
 label("P.S. 69   /   YARD", 72.8, 14, 0.72, "#405c50");
-for (const s of south) {
-  g.save();
-  trace(s.rings);
-  g.clip();
-  for (const x of [72, 138]) {
-    g.setLineDash([0.22, 0.16]);
-    stroke(rect(x, 6, x + 0.01, 16), "#788798", 0.09);
+// Tint only exported pavement. Unmapped sidewalk beyond the cut stays grey.
+g.beginPath();
+for (let r = 0; r < rows; r++) {
+  for (let c = 0; c < cols; c++) {
+    if (navGrid.surfaceId[r * cols + c] !== 1) continue;
+    const first = c;
+    while (c + 1 < cols && navGrid.surfaceId[r * cols + c + 1] === 1) c++;
+    g.rect(worldBounds.uMin + first * cell, worldBounds.vMin + r * cell, (c - first + 1) * cell, cell);
   }
-  g.restore();
+}
+g.fillStyle = "rgba(90,218,181,0.43)";
+g.fill();
+g.beginPath();
+for (let r = 0; r < rows; r++) {
+  for (let c = 0; c < cols; c++) {
+    if (navGrid.surfaceId[r * cols + c] !== 1) continue;
+    const u = worldBounds.uMin + c * cell, v = worldBounds.vMin + r * cell;
+    for (const [x, y] of [[1,0], [-1,0], [0,1], [0,-1]]) {
+      if (c+x >= 0 && c+x < cols && navGrid.walkable[(r+y)*cols+c+x]) continue;
+      g.moveTo(u + (1+x-y)*cell/2, v + (1+y-x)*cell/2);
+      g.lineTo(u + (1+x+y)*cell/2, v + (1+y+x)*cell/2);
+    }
+  }
+}
+g.lineWidth = 0.065;
+g.strokeStyle = "#28796e";
+g.stroke();
+for (const [x, y] of [[worldBounds.uMin, 8.25], [worldBounds.uMax, 8]]) {
+  label("MAP EDGE", x, y + 2, 0.44, "#214d50", -Math.PI / 2);
 }
 const solids = scene.children.filter((m) => !m.userData.kind);
 // Section the foreground massing above the plinth to keep the sidewalk

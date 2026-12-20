@@ -19,7 +19,19 @@ for (const file of ["./assets/zones/z2_corner/plan.png", "./data/npcs/" + street
   assert(manifest.core.includes(file));
 assert.equal(npc.zoneId, zone.zoneId);
 assert.equal(npc.phase, zone.lighting.preset);
-assert(read("web/data/dialogue/z2_corner.json")[npc.dialogueId].nodes.length);
+const dialogues = read("web/data/dialogue/z2_corner.json");
+const task = street.objective;
+const record = read("web/data/documents/" + task.document + ".json")[task.document];
+assert(record.lines.some(line => line.clueId && line.setsFlag));
+assert(dialogues[task.finish].nodes.length && dialogues[npc.repeatDialogue].nodes.length);
+assert.deepEqual(task.parts, [npc.repeatFlag, zone.interactables[0].hideFlag]);
+for (const [i,item] of [npc,...zone.interactables].entries()) {
+  const effects = dialogues[item.dialogueId].nodes[0].effects;
+  assert(effects.some(effect => effect.setFlag?.key === task.parts[i]));
+}
+const items = zone.interactables.flatMap(item => [
+  item, {u:item.approachU, v:item.approachV}
+]);
 assert.deepEqual(
   street.signal.cycle.map((s) => s.state),
   ["stop", "walk", "clear"],
@@ -27,7 +39,7 @@ assert.deepEqual(
 assert(street.signal.cycle.every((s) => s.seconds > 0));
 const dist = (a, b) => Math.hypot(a.u - b.u, a.v - b.v);
 for (const from of [zone.spawns.default, ...street.guide]) {
-  for (const target of [npc, ...npc.patrolWaypoints, ...street.guide, ...street.signal.anchors]) {
+  for (const target of [npc, ...items, ...npc.patrolWaypoints, ...street.guide, ...street.signal.anchors]) {
     assert(physics.canStandAt(target.u, target.v, 0.28));
     const end = physics.findPath(from.u, from.v, target.u, target.v, 0.28, 0).at(-1);
     assert(end && dist(end, target) < 0.2, "unreachable " + JSON.stringify(target));

@@ -1,0 +1,99 @@
+# Travers Park Chronicles — Studio Foundation Audit & Locked Blueprint (`5 of 5` Locked)
+
+**Last Updated:** 2026-12-20  
+**Status:** `/grill-me` Audit Complete — **All `5 of 5` Core Decisions LOCKED by Creative Director (Josh)**  
+**Next Execution Step:** **Phase 0 — Safe Backup, Single-Folder Unification, Multi-AI Traffic Light, Canonical Doc Sync & Visual Director Desk** (awaiting Director "Go / Proceed")
+
+---
+
+## 0. Handoff Banner for Any LLM (Gemini, Antigravity Desktop/iPhone, Codex, Claude, OpenCode, Qwen)
+
+1. **All 5 Studio Audit decisions are LOCKED (§4 below).** Do **not** re-interview Josh on these 5 decisions unless he explicitly asks to revise one.
+2. **Always follow Josh's Working-Style Protocol ("Anchor + Capture + Return"):**
+   - Keep replies short and in plain-English bullets (zero developer jargon; never ask Josh to run terminal commands or review raw code).
+   - When Josh shares stream-of-consciousness insights or new realizations mid-task, **capture every insight into §6 (Director Parking Lot), answer his concern plainly, and calmly return to the active step** without losing the blueprint.
+3. **Strict Execution Sequence (§5 below):** Complete **Phase 0 (Studio Unification, Traffic Light & Director Desk)** first, then **Phase 1 ("Golden Slice" Feel, Physics, Living Neighborhood & Pixel Barista Cohesion Gate)**, before touching Zone 3/4 mystery rooms or Episode 2 battle menus.
+
+---
+
+## 1. Plain-English Audit Summary: What's Strong vs. What Held Your Studio Back
+
+### What You Built That Is Already Strong (Keep 100%)
+- **Extraordinary Real-World Queens Foundation:** 397 verified Jackson Heights block dossiers (`docs/dossiers/blocks/`), 48,859 local NYC Open Data records (`data/full_world_nyc/`), and dated street/character reference photos (`references/`).
+- **Rock-Solid World-Space Math & Physics Core:** True 3D metric coordinates `(u, v, z)` in meters (`worldPhysics.js`), stair/curb elevation, 8-direction wall-sliding, tap-to-walk A* pathfinding, Spencer's anti-snag breadcrumb leash (`companionAI.js`), and `uint16` `Depth16` software occlusion (`renderer25d.js`).
+- **Smart Delivery & Save Stack:** Free GitHub Pages HTML5/Canvas2D offline iPhone + Mac PWA with versioned IndexedDB/localStorage saves, 1-tap export/import backup codes (`saveSystem.js`), and a strict 7-Gate headless Playwright/Chrome QA runner (`tests/`).
+- **Right Art Toolchain Identified:** Cayden's open-source **Pixel Barista V6.2** skills (`nb3-pixel-scene-craft`, `nb3-pixel-character-craft`, `pixel-water-and-25d-layers`).
+
+### Five Root Causes That Held the Studio Back (Now Resolved by Decisions #1–#5)
+1. **Two Unsynced Folders:** Codex smartly created the `travers-park-chronicles-milestone-a` Git worktree on Dec 18 to protect uncommitted files in `travers-park-chronicles`. Leaving it open long-term while `docs/dossiers/`, `references/photos/`, and `.agents/skills/` stayed uncommitted on `main` meant the active engine folder couldn't see your Queens data or skills, and now both folders hold uncommitted work.
+2. **Four Conflicting Art Rules:** `ARCHITECTURE.md` locked oversized `96×48` Full HD single-shot paintings (~9× extra iPhone RAM, causing "Pixel Soup" and frozen painted props), `GAME_DESIGN.md` + NB3 skills demanded `32 px/m` pixel art, and legacy `visual-director-qa` still ordered agents to build *"Paseo Park Chronicles"* in Godot.
+3. **37th Ave Camera & "Sawed-Off Building Stump" Bug:** Using a single `SE → NW` outdoor camera without a separate roof-peel layer forced the Zone 2 blockout to chop south-curb landmarks (US Post Office, P.S. 69) off at `0.66 m` ankle height, leave the north side of 37th Ave empty, and flip Zone 1's exit door 180°.
+4. **Missing "Golden Slice" Feel, Living Neighborhood & Cohesion (Plus `main.js` Bloat):** `web/src/main.js` grew to 1,024 lines (~7× its 150-line cap), review helpers leaked into `web/src/engine/`, Zone 1 / Zone 2 / corner blockout look like three different games, audio is a `0.05s` synth beep, and tree breeze, real neighbor variety, 7-Train rumble/shadows, and mystery lock puzzles aren't wired yet.
+5. **No Multi-AI Traffic Light & Too Much Developer Friction:** No lockfile stopped two LLMs from editing simultaneously, shared handoff docs (`GEMINI.md`, `DIRECTOR_COLLABORATION_LOG.md`) were missing, and tools like `QuickRun.swift` required terminal commands instead of a visual Creative Director desk.
+
+---
+
+## 2. Five World-Building Pillars + Game Feel Audit Scorecard
+
+| Pillar | What's Strong Today | What Was Weak / Missing | Locked Fix |
+| :--- | :--- | :--- | :--- |
+| **1. Geospatial Accuracy** *(Real NYC map math)* | 397 block dossiers + GIS metric transform into `(u, v, z)` meters (`0.25 m` NavGrid). | Literal `1:1` walking across 10 Queens blocks (`~1,300 m`) takes `~8.5 min` nonstop one way. | Keep `1:1` human/building scale & true street math; condense only repetitive mid-block apartment bays `~2.2×–2.5×` + add brisk jog (`3.2–4.2 m/s`). |
+| **2. Geospatial Fidelity** *(Real block, shop & sign order)* | Verified storefront rosters, street sign wording checks, and dated photo rules. | Old painted Zone 2 hallucinated buildings out of order; new blockout left north side of 37th Ave blank. | Populate *both* curbs from block dossiers in exact real-world sequence; verify sign wording + blade angle in Director Desk. |
+| **3. Architectural Fidelity** *(True massing, stories & doors)* | Dossiers record exact floor counts, roof heights, year built, and historic district flags. | Post Office & P.S. 69 were chopped off at `0.66 m` ankle height; south-facing facades couldn't be admired. | Render full-height buildings on both curbs via `04_top_overlay_rgba.png` + local Roof-Peel halo around Jusselia + pop-up close-up cards on south-curb landmarks. |
+| **4. Spatial Continuity** *(Seamless navigation)* | Continuous `(u, v, z)` outdoor path + breadcrumb companion follow across block joins. | Zone 1 Post Office interior exit flipped 180° relative to 37th Ave; risk of jarring corner camera cuts. | Lock **one unbroken North-Up (`SE → NW`) compass** across all outdoor Queens streets (zero corner flips); align interior doorway entry/exit vectors; use *Resident Evil* angles indoors only. |
+| **5. Environmental Animation** *(Living neighborhood)* | Fixed-timestep loop + 1 prototype scheduled neighbor & crosswalk timer (`streetLife.js`). | Frozen painted trees, placeholder recolored sprite, no 7-Train shadow/rumble, `0.05s` beep audio. | Ship 4 living layers in Canvas2D: whole-pixel tree wind sway, varied scheduled neighbors + signals, 7-Train rumble/scrolling shadow + mood lighting shift, and real Queens street audio. |
+| **6. Game Feel & Cohesion** *(The 3Cs & Golden Slice)* | Responsive tap-to-walk A*, wall-sliding, and crisp integer Retina scaling. | Flat `2.6 m/s` speed, untuned walk cycle at new scale, 3 mismatched visual styles across zones. | Make the **"Golden Slice Feel & Cohesion Gate"** (`Post Office ↔ 37th Ave & 78th–77th St`) mandatory before building later mystery rooms or Episode 2 battle menus. |
+
+---
+
+## 3. Concrete Inventory: What to Keep, Edit, Create, Archive & Remove
+
+- **KEEP:** `data/digital_twin/`, `data/gis/`, `data/full_world_nyc/` (gitignored local), `docs/dossiers/blocks/` (397 dossiers), `references/photos/`, `references/characters/`, `.agents/skills/nb3-pixel-*`, `.agents/skills/pixel-water-and-25d-layers`, `web/src/engine/` core modules (`worldPhysics.js`, `companionAI.js`, `isoCamera.js`, `renderer25d.js`, `saveSystem.js`, `stateMachine.js`), and `tests/` 7-Gate QA suite.
+- **EDIT / REFACTOR:**
+  - `ARCHITECTURE.md` & `GAME_DESIGN.md` — Replace the conflicting `96×48` smooth-HD lock with Pixel Barista V6.2 (`32 px/m`, `3×` crisp zoom), Option A North-Up + local Roof-Peel + Landmark Postcards, `~2.2×–2.5×` mid-block signature pacing, and Episode 1 pure story/mystery scope (deferring turn-based showdowns to Episode 2).
+  - `AGENTS.md` — Point to single unified folder, `.studio/ACTIVE_AGENT_LOCK.json` traffic-light check, `docs/STUDIO_AUDIT_DECISIONS.md`, and Josh's **"Anchor + Capture + Return"** rule.
+  - `web/src/main.js` — Split the 1,024-line monolith back under clean modular controllers (`<= 200` lines per module) and move corner-review UI (`streetUI.js`) out of `web/src/engine/` into `web/src/ui/` or `web/src/review/` so `engine/` stays 100% content-free.
+  - `web/src/engine/renderer25d.js` — Add `topOverlay` local Roof-Peel halo around Jusselia/Spencer, whole-pixel foliage wind sway, and dithered mood/lamp lighting.
+- **CREATE:**
+  - `.studio/ACTIVE_AGENT_LOCK.json` + `pipeline/studio_lock.mjs` — Multi-AI red/green traffic light so Codex, Gemini, and Claude never edit simultaneously.
+  - `GEMINI.md`, `CLAUDE.md`, and `docs/DIRECTOR_COLLABORATION_LOG.md` — Cross-LLM startup pointers so any AI picks up seamlessly on Mac or iPhone even after usage limits.
+  - `web/studio.html` (or local **Visual Director Desk** server mode) — Zero-code browser dashboard with 1-tap **Play**, **iPhone Wi-Fi QR code**, **Real Photo vs. Block Map vs. Game Scene** comparison, lighting mood buttons, and plain-English **7-Gate Green/Red Health Check**.
+  - `pipeline/audit_sprites.mjs` — Automated `dotomata`-style sprite QA (`57px` Jusselia height ruler, exact foot row, zero blurry halo pixels).
+  - `web/data/items.json` & `web/data/puzzles.json` + `web/src/engine/puzzleSystem.js` — Tactile *Resident Evil* key-item, code, and redacted-document clue locks (after Golden Slice approval).
+- **ARCHIVE / REMOVE:**
+  - Archive `.agents/skills/visual-director-qa/` into `.agents/skills_archived_godot/` (retiring legacy *"Paseo Park Chronicles"* Godot instructions).
+  - After full safety backup + clean Git commit/merge into `travers-park-chronicles`, retire the permanent `travers-park-chronicles-milestone-a` worktree (allowing future AIs to use *temporary, short-lived* worktrees only during isolated engine tests that merge back immediately after QA).
+
+---
+
+## 4. The 5 Locked `/grill-me` Decisions (Canonical Record)
+
+1. **Visual Style & Pipeline (`LOCKED`):** Cayden's **Pixel Barista V6.2** at native `32.0 ortho-px/m` `2:1` isometric `storybook-ink` pixel art (`3×` crisp integer zoom in HTML5/Canvas2D offline iPhone PWA, ~9× lower RAM) + automated `57px` sprite QA + Canvas2D whole-pixel tree wind sway & dithered lighting.
+2. **Camera & Spatial Continuity (`LOCKED`):** **Option A Outdoors** (one unbroken North-Up `SE → NW` compass across all Queens streets, zero 180° corner flips, full-height buildings on both curbs + soft local Roof-Peel halo around Jusselia) + ***Resident Evil* Fixed-Camera Indoors & Pop-Up Landmark Close-Up Cards** for south-facing facades like the Post Office.
+3. **Street Scale & Walking Pacing (`LOCKED`):** ***EarthBound* "Signature Block" Proportion** — 100% real human/building scale and 100% real street, corner, landmark, courtyard, and named storefront order, with `~2.2×–2.5×` mid-block compression on repetitive residential bays + walk/brisk-jog (`3.2–4.2 m/s`) so `74th St ↔ 80th & Northern` takes `~1.5–2 min` one way (and Episode 1's opening route takes `~45–60 sec` pure walk / `5–8 min` exploring).
+4. **Gameplay, Feel & Episode 1 Scope (`LOCKED`):** **"Golden Slice Feel & Cohesion First" → Pure Story, Living Neighborhood & *Resident Evil* Mystery in Episode 1.** Nail Game Feel (3Cs), Physics + Roof-Peel, Living Neighborhood (tree breeze, varied neighbors, signals, 7-Train rumble/shadows, real Queens audio), and Pixel Barista cohesion across `Post Office ↔ 37th Ave / 78th–77th St` *first*; finish Episode 1 with redacted documents, locked-door puzzles, and clue-driven dialogue upstairs at `79-17`, saving turn-based *EarthBound* verbal showdowns for Episode 2.
+5. **Studio Setup, Multi-AI Safety & Director Workflow (`LOCKED`):** **One Permanent Unified Home Folder (`travers-park-chronicles`) + Multi-AI Traffic Light Lock + 1-Click Visual "Director Desk" Browser Page** (full backup first; temporary short-lived AI worktrees permitted only for isolated engine experiments that merge back immediately after QA).
+
+---
+
+## 5. Ordered Execution Roadmap (Zero-Code Creative Director Milestones)
+
+- **Phase 0 — Safe Backup, Folder Unification, Multi-AI Traffic Light & Visual Director Desk *(Next Immediate Step)*:**
+  1. Create a timestamped safety backup archive of both folders before touching Git.
+  2. Commit uncommitted work cleanly on both branches, merge `codex/milestone-a` into `travers-park-chronicles` (`main`) with zero lost files, and clean up the permanent duplicate worktree.
+  3. Update `ARCHITECTURE.md`, `GAME_DESIGN.md`, `AGENTS.md`, and add `GEMINI.md`, `CLAUDE.md`, `docs/DIRECTOR_COLLABORATION_LOG.md`, and the `.studio/ACTIVE_AGENT_LOCK.json` Traffic Light; archive legacy `visual-director-qa`.
+  4. Split `web/src/main.js` cleanly, purify `web/src/engine/`, keep `7/7` automated QA gates green, and launch Josh's **Visual Director Desk** (`studio.html` with 1-tap Play, iPhone Wi-Fi QR code, Photo/Map/Scene compare, lighting toggles, and Green/Red Health Check).
+- **Phase 1 — The "Golden Slice" Feel, Physics, Living Street & Cohesion Gate (`Post Office ↔ 37th Ave & 78th–77th St`):**
+  - Build the unified `32 px/m` Pixel Barista `C0` style lock, Jusselia (`57px`) & Spencer 8-dir sheets, local Roof-Peel halo, Pop-Up Post Office facade card, tuned walk/brisk-jog feel, tree wind sway, varied neighbors, crosswalk signals, and real Queens street audio—pausing for Josh's physical iPhone sign-off.
+- **Phase 2 — Roosevelt Ave Under the 7 Train (`Zone 3` Living Atmosphere):**
+  - Extend the continuous North-Up outdoor walk down 77th St onto Roosevelt Ave with passing 7-Train steel rumble, scrolling track shadows, and the `sunny_morning → under_7_train → moody_grey` mood shift.
+- **Phase 3 — Upstairs at Solange's Spa (`Zone 4` *Resident Evil* Investigation & Episode 1 Ending):**
+  - Wire `items.json` + `puzzles.json` locked doors/buzzers, redacted mail + Legal Pad clue payoffs, clue-gated dialogue climax at `79-17`, and Episode 1 ending.
+- **Phase 4 — Physical iPhone Offline PWA Sign-Off & Friend Release Link:**
+  - Verify Home Screen offline cold-launch, portrait + landscape HUD, save export/import, and publish Episode 1 live on GitHub Pages.
+
+---
+
+## 6. Captured Director Insights / Parking Lot
+
+- All items captured during the 2026-12-20 `/grill-me` session (Mac + iPhone continuity, cross-LLM quota handoff, Multi-AI Traffic Light, "Anchor + Capture + Return" working style, "Golden Slice Feel & Cohesion First" gate, and Codex's Git-worktree safety rule) have been promoted into **§0–§5** above.

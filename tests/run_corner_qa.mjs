@@ -25,7 +25,7 @@ function setup() {
   const distance = (a, b) => Math.hypot(a.u - b.u, a.v - b.v);
   const walk = document.getElementById("btn-guide");
   function hud() {
-    const els = [...document.querySelectorAll("#hud-controls button:not([hidden]), #telemetry-pill")];
+    const els = [...document.querySelectorAll("#hud-controls button:not([hidden]), #telemetry-pill, #touch-hint:not([hidden]), .world-label:not([hidden])")];
     const boxes = els.map((el) => el.getBoundingClientRect());
     for (const [i, b] of boxes.entries()) {
       check(
@@ -47,7 +47,7 @@ function setup() {
     const head = foot.y - 110 * camera.scale;
     const margin = Math.max(
       ...Array.from(
-        document.querySelectorAll(".hud-top button:not([hidden])"),
+        document.querySelectorAll("#telemetry-pill"),
         (b) => b.getBoundingClientRect().bottom,
       ),
     );
@@ -105,6 +105,7 @@ function setup() {
     states = new Set();
     peak = 0;
     crumbs = q.companionAI.breadcrumbs;
+    document.getElementById("btn-map").click();
     walk.click();
     path = p.path;
     check(path.length, "No guided path");
@@ -146,13 +147,15 @@ function setup() {
       if (n.reacting) {
         reacted = true;
         check(
-          !n.moving && document.querySelector("#telemetry-line").textContent === n.greeting,
+          !n.moving && street.status(p) === n.greeting,
           "No visible reaction",
         );
       } else if (reacted && n.moving) resumed = true;
     }
     if (target === 125) {
       check(n.reacting, "No greeting at encounter");
+      q.stepFixed(0);
+      check(!document.querySelector(".world-label").hidden && document.querySelector("#touch-hint").textContent === n.greeting, "Missing label or greeting");
       visibleNeighbor();
     }
     if (target === null) {
@@ -219,11 +222,12 @@ try {
     }
     report.startPixels = await run("(" + setup.toString() + ")()");
     await snap("frontage");
-    await run('document.querySelector("#btn-clues").click();true');
+    await run('document.querySelector("#btn-map").click();true');
     await until(
       c,
       'document.querySelector("#street-map img").naturalWidth>0 && !document.querySelector("#map-modal").hidden',
     );
+    await snap("map");
     await run('document.querySelector("#close-map").click();true');
     for (const back of [false, true]) {
       await run("begin()");
@@ -245,6 +249,44 @@ try {
       })()`),
       );
     }
+    // Play in either order via the world labels and arbitrary map taps.
+    // No teleports or auto walk for this part of the check.
+    report.case = await run(`(()=>{
+      const q=__TPC_QA__, el=id=>document.getElementById(id);
+      const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+      const to = (u,v) => {
+        el("btn-map").click();
+        const map=el("walk-map"), b=map.getBoundingClientRect(), p=q.physics;
+        map.dispatchEvent(new MouseEvent("click",{
+          clientX:b.left+b.width*(u-p.uMin)/(p.uMax-p.uMin),
+          clientY:b.top+b.height*(v-p.vMin)/(p.vMax-p.vMin)
+        }));
+        q.stepFixed(2400);
+        check(Math.hypot(q.player.u-u,q.player.v-v)<.65, "Missed chosen map spot "+[u,v,q.player.u,q.player.v]);
+      };
+      const collect=(i,total)=>{
+        const badge=document.querySelectorAll(".world-label")[i];
+        check(!badge.hidden, "Missing label "+i);
+        badge.click();
+        q.stepFixed(240);
+        check(q.fsm.is("DIALOGUE"),"No interaction");
+        check(el("zone-title").textContent.includes(total+"/2"),"Missing progress");
+        q.advanceDialogue();
+      };
+      const reversed=innerWidth===844;
+      if(!reversed)collect(0,1);
+      to(115,11);
+      to(76.5,10.5);
+      collect(1,reversed?1:2);
+      if(reversed){to(127,10);collect(0,2)}
+      check(q.fsm.is("DIALOGUE") && el("dialogue-text").textContent.includes("79-17"),"Missing reward");
+      q.advanceDialogue();q.stepFixed(1);
+      el("btn-clues").click();
+      check(el("clue-list").children.length===3 && el("clue-list").textContent.includes("79-17"),"Notebook");
+      el("btn-close-clues").click();
+      return {reversed, clues:q.getSave().clues, flags:q.getSave().flags};
+    })()`);
+    await snap("solved");
     console.log(label, report.out.at(-1), report.return.at(-1), report.profile);
   }
   const saved = await run(`(async()=>{
@@ -263,7 +305,7 @@ try {
   await c.send("Page.reload");
   await until(c, 'window.__TPC_QA__?.getSave().clues.includes("qa-only")');
   const restored = await run("__TPC_QA__.getSave()");
-  for (const field of ["party", "clues", "zoneId", "clock"]) assert.deepEqual(restored[field], saved[field]);
+  for (const field of ["party", "clues", "flags", "zoneId", "clock"]) assert.deepEqual(restored[field], saved[field]);
   assert(await run('localStorage.getItem("tpc_save_schema_v1")===null'));
   await c.send("Page.navigate", { url: app.url + "/?qa=1" });
   await until(c, 'window.__TPC_QA__?.zoneMeta.zoneId==="z1_post_office"');

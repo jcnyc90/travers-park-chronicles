@@ -1,6 +1,31 @@
 {
-  "morning_hello":{
-    "dismissOnMove":true,
-    "nodes":[{"speaker":"Neighbor","text":"Morning, Spencer! Still taking your human for a walk?"}]
+  "morning_hello": {
+    "dismissOnMove": true,
+    "nodes": [{
+      "speaker": "Rosa · Your neighbor",
+      "text": "The wind tore your records! I caught this bit. “Upstairs near 79-17…”",
+      "effects": [
+        {"setFlag":{"key":"rosaMet","value":true}},
+        {"addClue":"Rosa’s scrap  ·  Upstairs near 79-17 …"}
+      ]
+    }]
+  },
+  "rosa_again": {
+    "dismissOnMove": true,
+    "nodes": [{"speaker":"Rosa · Your neighbor","text":"Spencer, you’re getting a biscuit for helping with the mail."}]
+  },
+  "page": {
+    "dismissOnMove": true,
+    "nodes": [{
+      "speaker": "Jusselia · School sidewalk",
+      "text": "Good catch, Spencer! You pinned it with your paw. “…Roosevelt Ave (Solange’s).”",
+      "effects": [
+        {"setFlag":{"key":"paperFound","value":true}},
+        {"addClue":"Spencer’s scrap  ·  … Roosevelt Ave (Solange’s)"}
+      ]
+    }]
+  },
+  "match": {
+    "nodes":[{"speaker":"✓  Address restored · Clue logged","text":"The edges fit! Solange’s is upstairs near 79-17 Roosevelt Ave. I’ll file it under Clues."}]
   }
 }

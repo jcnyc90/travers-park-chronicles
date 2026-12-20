@@ -236,19 +236,65 @@
       .pill { padding: 6px 10px; font-size: 11px; }
       button.hud-btn { min-height: 44px; padding: 0 9px; font-size: 12px; }
     }
+    .street .hud-top { display: block; }
+    .street #telemetry-pill {
+      max-width: 100%; width: fit-content; background: #182538; font-size: 15px;
+      border-left: 4px solid #ffcf76; padding: 9px 14px; line-height: 1.35;
+    }
+    .street #telemetry-pill.solved { border-color: #93f2cb; }
+    .street .solved strong { color: #93f2cb; }
+    .street #hud-controls {
+      position: fixed; bottom: max(10px, env(safe-area-inset-bottom));
+      left: max(8px, env(safe-area-inset-left)); right: max(8px, env(safe-area-inset-right));
+      justify-content: center; gap: 4px;
+    }
+    .street .hud-btn { background: #182538; font-size: 14px; padding: 0 10px; }
+    .street #touch-hint:not([hidden]) {
+      display:block; bottom: calc(50px + max(10px, env(safe-area-inset-bottom)));
+      font-size: 15px; max-width: 94vw; width: max-content; white-space: normal;
+      padding: 6px 10px; background: #182538;
+    }
+    .street.paused #hud-controls, .street.paused #street-markers { display: none; }
+    .world-label {
+      position: fixed; transform: translate(-50%,-50%); padding: 0 11px; min-height: 44px;
+      background: #125047; color: white; font-size: 15px; font-weight: 700; cursor: pointer;
+      border: 2px solid #fff7de; border-radius: 16px; box-shadow: 0 3px 8px #11243442;
+    }
+    .world-label:not(.beside)::after {
+      content:""; position:absolute; left:calc(50% - 7px); bottom:-9px;
+      border: 7px solid transparent; border-bottom: 0; border-top: 8px solid #fff7de;
+    }
+    .world-label + .world-label { background:#724009; }
+    .street .modal-card, #street-map { touch-action: pan-y; }
+    .street .doc-line, .street .clue-item, .street .modal-card p { font-size: 15px; }
+    #street-map { width: min(740px, 100%); padding: 14px; background:#182538; border-radius:16px; }
+    #street-map p { margin: 10px 0; font-size:15px; line-height:1.4; }
+    #street-map .map-row {display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap; align-items:center; }
+    #walk-map { width:100%; height:clamp(80px,17dvh,140px); cursor:crosshair; border-radius:8px; touch-action:none; }
+    #street-map details { overflow:auto; touch-action:pan-x pan-y; }
+    #street-map summary { min-height:44px; padding:12px 0; cursor:pointer; }
+    @media(max-width: 600px) {
+      .street #hud-controls .hud-btn { flex:1; font-size:13px; padding:0 4px; }
+  
+    }
+    @media(max-height: 480px) {
+      .street #telemetry-pill { padding:5px 10px; }
+      .street #touch-hint:not([hidden]) { font-size:14px; padding:4px 9px; }
+    }
   </style>
 </head>
 <body>
   <canvas id="viewport-canvas"></canvas>
   <div id="zone-fade" style="position:fixed;inset:0;background:#14111b;opacity:0;pointer-events:none;transition:opacity 0.22s ease;z-index:40;"></div>
 
+  <div id="street-markers"></div>
   <div class="hud-top">
     <div class="pill" id="telemetry-pill">
       <strong id="zone-title">Travers Park Chronicles</strong>
       <span id="telemetry-line">Loading game…</span>
     </div>
     <div class="controls-row" id="hud-controls">
-      <button class="hud-btn active" id="btn-guide" hidden></button>
+      <button class="hud-btn active" id="btn-map" hidden>Map</button>
       <button class="hud-btn" id="btn-zoom" aria-label="Cycle Zoom">Auto Crisp</button>
       <button class="hud-btn" id="btn-clues" aria-label="Open Clue Notebook">Clues (0)</button>
       <button class="hud-btn" id="btn-interact" aria-label="Inspect">Inspect</button>
@@ -260,8 +306,17 @@
 
   <div class="modal-backdrop" id="map-modal" role="dialog" aria-label="Street plan" hidden>
     <div id="street-map">
-      <button id="close-map" class="hud-btn">Back to street</button>
-      <img alt="Street plan and architectural estimates">
+      <div class="map-row">
+        <button id="close-map" class="hud-btn">Back</button>
+        <button class="hud-btn active" id="btn-guide" hidden></button>
+      </div>
+      <p>Tap anywhere on mint pavement or gold steps and stripes to walk there. Drag on the street to take over.</p>
+      <div class="map-row"><strong id="map-west"></strong><strong id="map-east"></strong></div>
+      <canvas id="walk-map" width="1056" height="228" aria-label="Walk to a point on the street"></canvas>
+      <p>White dot · You &nbsp; Gold dots · Missing pieces</p>
+      <details><summary>Street plan and building estimates</summary>
+        <img alt="Street plan and architectural estimates">
+      </details>
     </div>
   </div>
   <p id="game-notice" role="status" hidden></p>
@@ -298,6 +353,7 @@
       <p>Verified leads Jusselia & Spencer have uncovered so far.</p>
       <ul class="clue-list" id="clue-list"></ul>
       <div class="modal-actions">
+        <button class="hud-btn active" id="btn-record" hidden>Read restored file</button>
         <button class="hud-btn" id="btn-close-clues">Close</button>
       </div>
     </div>

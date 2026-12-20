@@ -4,6 +4,7 @@
  * fixed 1/60s World-Space simulation, Resident Evil Redacted Document Inspector, Clue Notebook,
  * 8-dir 360° HD sprites, and explicit disposeZone() memory unloading for iPhone Safari RAM safety.
  */
+import { StreetUI } from "./engine/streetUI.js";
 import { StreetLife } from "./engine/streetLife.js";
 import { IsoCamera25D } from "./engine/isoCamera.js";
 import { WorldPhysics } from "./engine/worldPhysics.js";
@@ -120,11 +121,12 @@ async function boot() {
   const episode = await readJson("./data/episode.json");
   const requested = urlParams.get("review");
   const review = requested && Object.hasOwn(episode.reviews || {}, requested) && episode.reviews[requested];
-  if (review) useReviewSlot(review);
+  if (review) useReviewSlot(episode.reviewSlots?.[requested] || review);
   const validZones = new Set(review ? [review] : episode.zones);
   const initialZone = review || episode.startZone;
   const guide = document.getElementById("btn-guide");
-  let street = null;
+  const mapButton = document.getElementById("btn-map");
+  let street = null, streetUI = null;
   let destination = 0;
   const previewExits = new Set(episode.previewExits);
 
@@ -175,6 +177,7 @@ async function boot() {
   let tapFeedback = null;
 
   fsm.onChange(() => {
+    document.body.classList.toggle("paused", !fsm.is(GAME_MODES.EXPLORE));
     keys.clear();
     player.path = [];
     player.pendingInteractable = null;
@@ -185,8 +188,8 @@ async function boot() {
 
   function updateClueBadge() {
     if (!saveState) return;
-    btnClues.setAttribute("aria-label",street?.data.plan ? "Street plan" : "Open Clue Notebook");
-    btnClues.textContent = street?.data.plan ? "Plan" : `Clues (${saveState.clues.length})`;
+    btnClues.textContent = street ? "Clues" : `Clues (${saveState.clues.length})`;
+    streetUI?.refresh();
   }
 
   async function fetchZoneBundle(zoneId) {
@@ -272,11 +275,10 @@ async function boot() {
       if (!fromSave) nextState = await writeSave(nextState);
 
       street = nextStreet;
-      guide.hidden = !street;
-      if (street) {
-        destination = 0;
-        guide.textContent = street.data.guide[0].label;
-      }
+      document.body.classList.toggle("street", !!street);
+      guide.hidden = mapButton.hidden = !street;
+      btnDebug.hidden = !!street || !qaEnabled;
+      streetUI = null;
       zoneMeta = meta;
       activeBundle = nextBundle;
       dialogues = dlgs;
@@ -287,6 +289,13 @@ async function boot() {
       activeExitBlockedId = null;
       Object.assign(player, nextState.party.jusselia);
       Object.assign(spencer, nextState.party.spencer);
+      if (street) {
+        streetUI = new StreetUI(street, player, saveState.flags, approach, (point) => {
+          closeMap();
+          walkTo(point);
+        });
+        updateGuide();
+      }
       companionAI.reset(player.u, player.v, player.z);
       if (window.__TPC_QA__) Object.assign(window.__TPC_QA__, { zoneMeta, camera, physics, street });
       updateClueBadge();
@@ -318,7 +327,7 @@ async function boot() {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.imageSmoothingEnabled = false;
     camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
-    btnZoom.textContent = camera.getZoomLabel();
+    btnZoom.textContent = street ? "Zoom" : camera.getZoomLabel();
   }
   window.addEventListener("resize", resize);
   new ResizeObserver(resize).observe(canvas);
@@ -356,6 +365,15 @@ async function boot() {
       }
     }
     if (changed) {
+      const task = street?.data.objective;
+      if (task && task.parts.every(key => saveState.flags[key])) {
+        const lead = documents[task.document].lines.find(line => line.clueId);
+        if (!saveState.clues.includes(lead.clueId)) {
+          saveState.clues.push(lead.clueId);
+          saveState.flags[lead.setsFlag] = true;
+          activeDialogue.nodes.push(...dialogues[task.finish].nodes);
+        }
+      }
       updateClueBadge();
       autosave();
     }
@@ -413,18 +431,23 @@ async function boot() {
   }
   document.getElementById("close-map").addEventListener("click",closeMap);
 
+  mapButton.addEventListener("click", () => {
+    if (!street || !fsm.is(GAME_MODES.EXPLORE)) return;
+    mapModal.querySelector("img").src = `./assets/zones/${zoneMeta.zoneId}/${street.data.plan}`;
+    mapModal.hidden = false;
+    streetUI.drawMap();
+    fsm.setMode(GAME_MODES.INVENTORY);
+    document.getElementById("close-map").focus();
+  });
+
   function openClueNotebook() {
-    if (street?.data.plan) {
-      mapModal.querySelector("img").src = `./assets/zones/${zoneMeta.zoneId}/${street.data.plan}`;
-      mapModal.hidden = false;
-      fsm.setMode(GAME_MODES.INVENTORY);
-      return;
-    }
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    document.getElementById("btn-record").hidden = streetUI?.stage !== 3;
     clueList.innerHTML = "";
     if (saveState.clues.length === 0) {
       const li = document.createElement("li");
       li.className = "clue-item";
-      li.textContent = "No clues logged yet. Inspect the parcel on the Post Office counter!";
+      li.textContent = street?.data.objective.empty || "No clues logged yet. Inspect the parcel on the Post Office counter!";
       clueList.appendChild(li);
     } else {
       for (const c of saveState.clues) {
@@ -438,10 +461,17 @@ async function boot() {
     fsm.setMode(GAME_MODES.INVENTORY);
   }
 
+  document.getElementById("btn-record").addEventListener("click", () => {
+    if (streetUI?.stage !== 3 || clueModal.hidden) return;
+    clueModal.hidden = true;
+    openDocumentById(street.data.objective.document);
+    docSubtitle.textContent = "Address restored and saved in Clues.";
+  });
+
   function openDialogueById(id) {
     const dlg = dialogues[id];
     if (!dlg || !dlg.nodes?.length) return;
-    activeDialogue = { nodes: dlg.nodes, index: 0, pendingDoc: null, dismissOnMove: dlg.dismissOnMove === true };
+    activeDialogue = { nodes: [...dlg.nodes], index: 0, pendingDoc: null, dismissOnMove: dlg.dismissOnMove === true };
     fsm.setMode(GAME_MODES.DIALOGUE);
     renderDialogueNode();
     audio.playBlip(540, 0.05);
@@ -484,7 +514,39 @@ async function boot() {
 
   function interactionTargets() {
     const n = street?.neighbor;
-    return n ? [...zoneMeta.interactables,n] : zoneMeta.interactables;
+    if (!street) return zoneMeta.interactables;
+    const available = street.items.filter(item => !saveState.flags[item.hideFlag]);
+    if (n) available.push(n);
+    return available;
+  }
+
+  function inspect(item) {
+    openDialogueById(item.repeatFlag && saveState.flags[item.repeatFlag] ? item.repeatDialogue : item.dialogueId);
+  }
+
+  function approach(hit) {
+    if (!fsm.is(GAME_MODES.EXPLORE)) return;
+    unlockOnce();
+    tapFeedback = null;
+    if (streetUI) streetUI.until = 0;
+    if (Math.hypot(player.u - hit.u, player.v - hit.v) <= hit.radiusMeters) {
+      inspect(hit);
+    } else {
+      player.path = physics.findPath(player.u, player.v, hit.approachU ?? hit.u, hit.approachV ?? hit.v, player.radius);
+      player.pendingInteractable = player.path.length ? hit : null;
+      if (!player.path.length) streetUI?.blocked(hit);
+    }
+  }
+
+  function walkTo(point, snapCells, target = camera.worldToScene(point.u,point.v,point.z)) {
+    player.pendingInteractable = null;
+    if (streetUI) {
+      streetUI.until = 0;
+      snapCells = 2;
+    }
+    player.path = physics.findPath(player.u, player.v, point.u, point.v, player.radius, snapCells);
+    if (!player.path.length) streetUI?.blocked(point);
+    tapFeedback = { ...target, blocked: !player.path.length, until: performance.now() + TAP_FEEDBACK_MS };
   }
 
   function handleAction() {
@@ -504,7 +566,10 @@ async function boot() {
       }
     }
     if (closest) {
-      openDialogueById(closest.dialogueId);
+      inspect(closest);
+    } else if (streetUI) {
+      streetUI.message = "Get closer or tap a name to interact.";
+      streetUI.until = performance.now() + 2100;
     }
   }
 
@@ -572,6 +637,10 @@ async function boot() {
       if (!clueModal.hidden) { clueModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
     }
     if (fsm.is(GAME_MODES.SAVE_MODAL) || fsm.is(GAME_MODES.DOCUMENT_INSPECT) || fsm.is(GAME_MODES.INVENTORY) || fsm.is(GAME_MODES.TRANSITION)) return;
+    if (fsm.is(GAME_MODES.EXPLORE) && street && k === "m") {
+      mapButton.click();
+      return;
+    }
     if (k === "i" || k === "tab") {
       e.preventDefault();
       openClueNotebook();
@@ -597,10 +666,10 @@ async function boot() {
     const defaultRadius = zoneMeta.sceneW >= 1600 ? 84 : zoneMeta.sceneW >= 1000 ? 56 : 28;
     for (const item of interactionTargets()) {
       const target = item.tapTarget
-        || camera.worldToScene(item.u, item.v, (item.z ?? physics.getElevation(item.approachU, item.approachV)) + 0.6);
+        || camera.worldToScene(item.u, item.v, (item.z ?? physics.getElevation(item.approachU, item.approachV)) + (item.marker ? 0 : 0.6));
       const distance = Math.hypot(sx - target.sx, sy - target.sy);
       const radius = item.tapTarget?.radiusPx ?? defaultRadius;
-      const hitRadius = e.pointerType === "touch" ? Math.min(radius, 24 / camera.scale) : radius;
+      const hitRadius = street ? 23 / camera.scale : e.pointerType === "touch" ? Math.min(radius, 24 / camera.scale) : radius;
       if (distance <= hitRadius && distance < nearest) {
         hit = item;
         nearest = distance;
@@ -615,22 +684,9 @@ async function boot() {
       closeDialogue();
     }
 
-    if (hit) {
-      tapFeedback = null;
-      if (Math.hypot(player.u - hit.u, player.v - hit.v) <= hit.radiusMeters) {
-        openDialogueById(hit.dialogueId);
-      } else {
-        player.path = physics.findPath(player.u, player.v, hit.approachU ?? hit.u, hit.approachV ?? hit.v, player.radius);
-        player.pendingInteractable = player.path.length ? hit : null;
-      }
-      return;
-    }
-
-    const worldPt = camera.sceneToWorldRay(sx, sy, physics);
-    player.pendingInteractable = null;
-    const snapCells = e.pointerType === "touch" ? 2 : undefined;
-    player.path = physics.findPath(player.u, player.v, worldPt.u, worldPt.v, player.radius, snapCells);
-    tapFeedback = { sx, sy, blocked: player.path.length === 0, until: performance.now() + TAP_FEEDBACK_MS };
+    if (hit) return approach(hit);
+    const point = camera.sceneToWorldRay(sx, sy, physics);
+    walkTo(point, e.pointerType === "touch" ? 2 : undefined, {sx, sy});
   }
 
   canvas.addEventListener("pointerdown", (e) => {
@@ -695,7 +751,7 @@ async function boot() {
   btnZoom.addEventListener("click", () => {
     camera.cycleZoom();
     camera.snapToTarget(player.u, player.v, player.z, viewW, viewH, dpr);
-    btnZoom.textContent = camera.getZoomLabel();
+    btnZoom.textContent = street ? "Zoom" : camera.getZoomLabel();
   });
   btnClues.addEventListener("click", () => {
     if (!fsm.is(GAME_MODES.EXPLORE)) return;
@@ -703,12 +759,17 @@ async function boot() {
     openClueNotebook();
   });
   btnDebug.addEventListener("click", cycleDebug);
+  function updateGuide() {
+    destination = player.u < street.signal.anchors[1].u ? 1 : 0;
+    const label = street.data.guide[destination].label;
+    if (guide.textContent !== label) guide.textContent = label;
+  }
   guide.addEventListener("click", () => {
+    if (!mapModal.hidden) closeMap();
     if (!street || !fsm.is(GAME_MODES.EXPLORE)) return;
     unlockOnce();
     const goal = street.data.guide[destination];
-    player.pendingInteractable = null;
-    player.path = physics.findPath(player.u,player.v,goal.u,goal.v,player.radius);
+    walkTo(goal);
   });
   btnInteract.addEventListener("click", handleAction);
   btnMute.addEventListener("click", () => {
@@ -819,6 +880,10 @@ async function boot() {
       const du = (duRaw / len) * speed * dt;
       const dv = (dvRaw / len) * speed * dt;
       const res = physics.moveCapsule(player.u, player.v, du, dv, player.radius);
+      if (streetUI && Math.hypot(res.u-player.u-du, res.v-player.v-dv) > 0.005) {
+        const lead = player.radius / Math.hypot(du,dv);
+        streetUI.blocked({u:player.u+du*lead, v:player.v+dv*lead});
+      }
       player.u = res.u;
       player.v = res.v;
       player.z = res.z;
@@ -827,7 +892,7 @@ async function boot() {
     } else if (player.pendingInteractable && player.pendingInteractable === street?.neighbor
       && street.neighbor.reacting) {
       player.moving = false;
-      openDialogueById(street.neighbor.dialogueId);
+      inspect(street.neighbor);
     } else if (player.path.length > 0 && !street?.waiting(player)) {
       const wp = player.path[0];
       const vu = wp.u - player.u;
@@ -840,7 +905,7 @@ async function boot() {
           const item = player.pendingInteractable;
           player.pendingInteractable = null;
           if (Math.hypot(player.u - item.u, player.v - item.v) <= item.radiusMeters) {
-            openDialogueById(item.dialogueId);
+            inspect(item);
           }
         }
       } else {
@@ -870,13 +935,7 @@ async function boot() {
     }
 
     if (street) {
-      const goal = street.data.guide[destination];
-      if (Math.hypot(goal.u-player.u,goal.v-player.v)<.45) {
-        destination = 1-destination;
-        guide.textContent = street.data.guide[destination].label;
-      }
-      const status = street.status(player);
-      if (telemetryLine.textContent !== status) telemetryLine.textContent = status;
+      updateGuide();
       return;
     }
     telemetryLine.textContent =
@@ -905,7 +964,10 @@ async function boot() {
       },
     ];
 
-    if (street) actors.push(...street.actors());
+    if (street) {
+      actors.push(...street.actors(saveState.flags));
+      streetUI.render(camera, viewW, viewH);
+    }
     renderer.render(
       ctx, viewW, viewH,
       camera, actors, tapTarget, physics,
