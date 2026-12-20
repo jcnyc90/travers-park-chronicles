@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 20, 2026 · Southeast walk rebuilt for both characters
+
+Josh asked for the two southeast walks at unchanged speed and likeness, followed by a side-by-side review. [Comparison](corner/se-walk-rebuild.mp4) shows the rejected test from 534fd5c on the left and the rebuild on the right. Both characters’ world positions and the camera window matched on all 597 simulation ticks. The same original sheets supply both versions. The new review save is separate. Story, normal corner, other directions and jog drawings are unchanged.
+
+- Release `09f3021cf2261446d9ee` passed the plain map, painted scenes, all seven gates, manifest verification and live Desk verification. The Mac and Wi-Fi review links loaded in Chrome. [Desktop](corner/se-walk-desktop.png), [portrait](corner/se-walk-portrait.png) and [landscape](corner/se-walk-landscape.png) show the same walking tick. Phone sizes are emulated.
+- The [walk test](CHARACTER_MOTION.md#resume-here) checks both shoes through heel and toe roll and all four paw plants, including overlap. See `.studio/qa-iNsFgs/motion.json`. Three separate targets remain per layout for idle motion, the original held drawing and the unmarked trot.
+- Watch the video before further work. Await Josh’s decision on the sense of weight, strides and likeness. No expansion, Step 4, exterior art or Zone 3. Physical iPhone play remains untested for this walk.
+
 ## December 20, 2026 · Southeast contact review after Josh rejected the revised walk
 
 Josh saw a robotic, horse-like or skating walk in the revision. We had measured only the flat middle of each step. [The frame review](SE_CONTACT_REVIEW.md) and [local viewer](corner/se-contact-review.html) cover the current southeast poses and the earlier 32 drawings. The current walking cycle has eight poses with neither foot supporting the body. The level left shoe moves 12 scene pixels right and 6 down from 20 to 35. The earlier Spencer walk switches paws at 5→6 under a single label.

@@ -14,6 +14,7 @@ import { Renderer25D } from "./engine/renderer25d.js";
 import { GAME_MODES, GameStateMachine } from "./engine/stateMachine.js";
 import { AudioBus } from "./engine/audioBus.js";
 import { buildStrideRig } from "./engine/strideRig.js";
+import { buildWalkStudy } from "./engine/groundedWalk.js";
 import { loadSpriteSheetSet } from "./engine/spriteFactory.js";
 
 async function boot() {
@@ -117,6 +118,7 @@ async function boot() {
   const initialMetaRaw = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
   const initialMeta = applyPilotSpawns(initialMetaRaw, pilot);
   if (walkRig) buildStrideRig(jusseliaSprites, walkRig, initialMeta.projection);
+  if (walkRig?.walkStudy) buildWalkStudy(jusseliaSprites, spencerSprites, walkRig, initialMeta.projection);
   state.saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));
   telemetryLine.textContent = "Downloading scene…";
   if (urlZone && validZones.has(urlZone)) {

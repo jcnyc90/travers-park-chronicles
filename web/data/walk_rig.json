@@ -1,5 +1,27 @@
 {
   "hip": 72, "legLength": 35, "armTop": 44, "shoulder": 13, "sway": 1.1, "track": 6, "shadowRadius": 20,
+  "walkStudy": {
+    "dir": "se",
+    "walker": {
+      "strideMeters": 1.84, "count": 64, "track":5, "groundOffset":-3, "stance": 0.546875,
+      "shoe": {"x":39,"y":105,"width":10,"height":12,"heel":[41,112],"toe":[47,115],"ankle":[43,106],"center":[44,114]},
+      "roll": [[0,-0.44],[0.09,0],[0.34,0],[0.55,0.85],[0.66,0.76],[0.83,0],[0.96,-0.45],[1,-0.44]],
+      "knee": [[0,9],[0.10,10],[0.23,5],[0.37,-1],[0.49,-5],[0.57,-4],[0.69,1],[0.81,10],[0.90,11],[1,9]],
+      "sleeve": {"dir":"se","col":1,"path":[[43,39,3],[50,37,4],[62,36,4],[72,37,3],[78,37,2],[80,37,1]]}
+    },
+    "companion": {
+      "strideMeters": 0.96, "count": 40, "stance": 0.55, "tail":[25,34],
+      "fore": {"dir":"se","col":1,"path":[[48,36,5],[55,35,4],[62,37,3],[66,39,3],[68,39,3]]},
+      "hind": {"dir":"se","col":1,"path":[[40,18,4],[46,17,4],[52,14,4],[56,11,2],[61,11,2]]},
+      "belly":[[13,45],[18,48],[24,49],[29,52],[32,53],[38,55],[43,55],[48,53],[51,49]],
+      "legs": [
+        {"foot":"right_front","start":0,"hip":[36,48],"plant":[37,67]},
+        {"foot":"left_rear","start":0.25,"hip":[26,41],"plant":[25,61],"rear":true,"far":true},
+        {"foot":"left_front","start":0.5,"hip":[46,48],"plant":[49,65],"far":true},
+        {"foot":"right_rear","start":0.75,"hip":[18,40],"plant":[18,64],"rear":true}
+      ]
+    }
+  },
   "gaits": {
     "walk": { "strideMeters": 1.92, "count": 40, "stance": 0.39, "roll": 0.129, "clearance": 5, "bounce": 1.2, "swing": 11 },
     "jog": { "strideMeters": 2.64, "count": 56, "stance": 0.30, "roll": 0.10, "clearance": 9, "bounce": 2, "swing": 14 }

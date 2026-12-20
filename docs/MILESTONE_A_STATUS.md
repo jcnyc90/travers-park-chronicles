@@ -8,7 +8,7 @@
 
 Use `main` in the single project folder. Read the [operating rules](../AGENTS.md), [collaboration log](DIRECTOR_COLLABORATION_LOG.md), [game design](../GAME_DESIGN.md) and [exterior build instructions](../ARCHITECTURE.md#exterior-world-build-instructions). Check the shared writer lock before editing.
 
-**Next · Southeast weight transfer.** Josh rejected the revised walk. Read the [frame review](SE_CONTACT_REVIEW.md) and [inspect the poses](corner/se-contact-review.html). Keep the original likenesses and travel speed. Resolve the shoe roll, knee bend and paw assignments before another southeast proof. No adoption, other directions, Step 4 or Zone 3.
+**Next · Review the southeast walk.** [Watch the side-by-side video](corner/se-walk-rebuild.mp4). The right side shows both rebuilt walks. [Try it on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) by holding the pad down-right at half tilt. See the [measurements and review questions](CHARACTER_MOTION.md#resume-here). Wait for Josh’s visual decision before other directions, adoption, Step 4 or Zone 3.
 
 **Latest playtest.** The Director reached 77th Street in the standalone Three.js graybox. On the corrected preview, they confirmed that the blockout worked and showed Jusselia and Spencer visible at the turn. The fixed camera, mapped route, and neighbor response have a playable proof. The colored blocks and outlines are placeholders. The graybox lives under [`tests/street_review/`](../tests/street_review/README.md). The current painted game is the separate Canvas2D build under `web/`.
 
@@ -20,7 +20,7 @@ Use `main` in the single project folder. Read the [operating rules](../AGENTS.md
 
 | System | Status and next tasks | Evidence required |
 | --- | --- | --- |
-| **Character motion** | [Step 3](CHARACTER_MOTION.md) needs revision. The sole slides through landing and release. Spencer’s hind contacts remain uncertain. | [Current walk](corner/se-current-contacts.png) and [earlier poses](corner/se-archive-contacts.png). Physical phone test pending. |
+| **Character motion** | [Step 3](CHARACTER_MOTION.md) southeast walk rebuilt in the review slot only. Jog and trot unchanged. | [Matched comparison](corner/se-walk-rebuild.mp4). Visual feedback and physical iPhone testing pending. |
 | **Continuous outdoor world** | **Canvas2D round trip passed in Chrome.** One continuous bundle, no exterior transition. Camera, walk path and Spencer’s breadcrumbs persist. Confirm on device before choosing longer street packaging. | A continuous, two-way walk through the corner in the shipping runtime on desktop and iPhone. |
 | **Geography, buildings, and collision** | **Source comparison and plain export complete.** Three.js geometry supplies the 0.25 m NavGrid and Depth16. Verify the estimated door, steps, actual grade, sign supports, blades and marking limits in the [source notes](corner/README.md). | A source-aligned plan and an in-game walk that agrees with the reviewed building scale, features, and walkable surfaces. |
 | **Street life** | **Shipping runtime behavior passed in both directions.** A scheduled neighbor walks, greets, talks and resumes. The simulated signal holds tap and guided routes on approach. Review the timing and visibility in person. | Observe movement while standing still, a response on approach, and a return to routine after walking away. |

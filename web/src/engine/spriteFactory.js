@@ -339,7 +339,8 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
   function pickClip(facing, gait) {
     const group = Object.hasOwn(clipsByDir, facing) ? clipsByDir[facing] : null;
     if (!group) return null;
-    return (gait && Object.hasOwn(group, gait) ? group[gait] : null) || group.walk || Object.values(group)[0] || null;
+    if (gait) return Object.hasOwn(group, gait) ? group[gait] : null;
+    return group.walk || Object.values(group)[0] || null;
   }
 
   return {
@@ -432,12 +433,18 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       actor.stridePhase = nextPhase;
 
       const nextSupport = this.resolveSupport(actor.facing, nextPhase, true, nextGait);
-      if (prevSupport && nextSupport && !prevSupport.airborne &&
-          (nextSupport.airborne || prevSupport.foot !== nextSupport.foot || deltaPhase >= prevSupport.liftPhase - prevSupport.startPhase)) {
+      // A new landing can precede the release of the other foot.
+      // Only count a lift when that specific contact leaves the ground.
+      const rolling = prevSupport?.plants && nextSupport?.plants;
+      const released = rolling
+        ? prevSupport.plants.find(p => !nextSupport.plants.some(q => q.foot === p.foot))
+        : prevSupport;
+      if (released && nextSupport && !released.airborne &&
+          (rolling || nextSupport.airborne || released.foot !== nextSupport.foot || deltaPhase >= released.liftPhase - released.startPhase)) {
         actor.liftCount = (actor.liftCount ?? 0) + 1;
         actor.lastLift = {
-          foot: prevSupport.foot,
-          liftPhase: prevSupport.liftPhase,
+          foot: released.foot,
+          liftPhase: released.liftPhase % 1 || 1,
           strideCount: actor.strideCount,
           u: actor.u,
           v: actor.v,

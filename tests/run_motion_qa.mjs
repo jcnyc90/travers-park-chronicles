@@ -386,7 +386,7 @@ function replaySE(pointerId, baseline) {
       clientY: r.y + r.height / 2 + dist / Math.sqrt(5),
     }));
     q.setKeys(gait === "jog" ? ["s", "d"] : []);
-    const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se?.[gait].frames);
+    const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se?.[gait]?.frames);
     if (baseline) for (const strip of clips) {
       if (strip.length !== 8 || strip.some(frame => frame.w !== 128 || frame.h !== 128))
         throw Error("Expected eight 128px " + gait + " drawings");
@@ -409,13 +409,20 @@ function replaySE(pointerId, baseline) {
       for (const [k, actor] of [player, spencer].entries()) {
         if (!actor.moving) continue;
         const frame = frames[k], { u, v, z, support } = actor;
-        if (!baseline && k === 1) {
+        if (!baseline && k === 1 && gait === "jog") {
           if (!spencerSprites.byDir.se.includes(frame)) throw Error("Spencer changed scale on turn");
           seen[k].add(frame);
           continue;
         }
         if (actor.facing !== "se" || actor.gait !== gait || frame !== clips[k][support?.col])
           throw Error("Unexpected pilot drawing for actor " + k + " at " + gait + " tick " + i);
+        if (!baseline && gait === "walk") {
+          for (const {x,y} of support.plants) {
+            if ((frame.u32[y*frame.w+x] >>> 24) < 128) throw Error("Plant missed the sprite");
+            if (frame.shadow.alpha[(y-frame.anchorY+frame.shadow.radius)*frame.w+x] < 50)
+              throw Error("Plant missed its shadow");
+          }
+        }
         seen[k].add(frame);
         samples[k].push({ u, v, z, support, anchorX: frame.anchorX, anchorY: frame.anchorY });
       }
@@ -458,7 +465,16 @@ async function withPad(chrome, touch, fn, ...args) {
 // Compare the rendered head to the corresponding source pose, accounting only for
 // integer weight shifts. Verify every sample, including the front-facing pass.
 function verifyWalkRig() {
-  const {jusseliaSprites: sheet} = window.__TPC_QA__;
+  const {jusseliaSprites: sheet, spencerSprites: dog} = window.__TPC_QA__;
+  const baseDog = dog.idle.se;
+  const top = f => f.u32.findIndex(p => p >>> 24 >= 128);
+  for (const frame of dog.clipsByDir.se.walk.frames) {
+    const delta = top(frame) - top(baseDog);
+    for (let y=12;y<=38;y++) for (let x=31;x<baseDog.w;x++) {
+      const j = y*baseDog.w+x;
+      if (baseDog.u32[j] !== frame.u32[j+delta]) throw Error("Companion face changed");
+    }
+  }
   let total = 0;
   for (const dir of sheet.dirs) for (const gait of ["walk", "jog"]) {
     const clip = sheet.clipsByDir[dir][gait], base = sheet.idle[dir];
@@ -481,6 +497,45 @@ function verifyWalkRig() {
   return total;
 }
 
+// Follow every simultaneous plant, including the one leaving at a transfer.
+// Both pivots share the same footprint. Remove their measured source offset
+// so that changing from heel to toe cannot conceal a forward jump.
+function verifyPlants(samples, camera, dog) {
+  const shoe = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname,
+    "../web/data/walk_rig.json"))).walkStudy.walker.shoe;
+  const expected = dog ? ["right_front","left_rear","left_front","right_rear"] : ["right","left"];
+  const active = new Map();
+  let maxPx = 0, overlap = 0;
+  for (const {u,v,z,anchorX,anchorY,support} of samples) {
+    const plants = support.plants;
+    assert(plants.length >= (dog ? 2 : 1), "Missing support in walk");
+    if (plants.length > (dog ? 2 : 1)) overlap++;
+    assert.equal(new Set(plants.map(p => p.foot)).size, plants.length);
+    const {sx,sy} = camera.worldToScene(u,v,z);
+    for (const foot of active.keys()) if (!plants.some(p => p.foot === foot)) active.delete(foot);
+    for (const p of plants) {
+      assert(expected.includes(p.foot));
+      const [dx,dy] = dog ? [0,0] : shoe[p.pivot];
+      const x = Math.round(sx) + p.x - anchorX - dx;
+      const y = Math.round(sy) + p.y - anchorY - dy;
+      if (!active.has(p.foot)) {
+        active.set(p.foot, [x,y]);
+      }
+      const [ox,oy] = active.get(p.foot);
+      maxPx = Math.max(maxPx, Math.hypot(x-ox,y-oy));
+    }
+  }
+  assert(overlap > 0, "No load transfer");
+  // At startup another paw may already be down from the previous cycle.
+  const order = samples.map(s => s.support.foot).filter((foot,i) =>
+    !i || foot !== samples[i-1].support.foot);
+  assert(order.length >= expected.length);
+  for (const [i,foot] of order.entries()) assert.equal(foot, expected[i%expected.length]);
+  const maxPlantDriftProdPx = maxPx * 32 * Math.SQRT2 / camera.proj.tileW;
+  assert(maxPlantDriftProdPx <= 2, "Walk slipped across a plant or roll");
+  return {maxPlantDriftProdPx, overlapTicks:overlap, order};
+}
+
 async function measurePilot(chrome, url, width, touch, baseline) {
   const query = "?qa=1&review=corner&pilot=se" + (baseline ? "&baseline" : "");
   await chrome.send("Page.navigate", { url: url + "/" + query });
@@ -493,7 +548,7 @@ async function measurePilot(chrome, url, width, touch, baseline) {
     assert(Math.abs(run.meters - (gait === "walk" ? 3.6 : 7.2)) < 1e-5);
     if (baseline) assert.deepEqual(run.unique, [8, 8]);
     else {
-      assert(run.unique[0] >= 32 && run.unique[1] === 4, "Stiff walk or dog changed sheets");
+      assert(run.unique[0] >= 32 && (gait === "walk" ? run.unique[1] >= 30 : run.unique[1] === 4), "Stiff walk or dog changed sheets");
       // Two seconds of travel, two footfalls per stride.
       run.stepsPerMinute = run.meters / run.stride * 2 * (60 / 2);
       assert(run.stepsPerMinute < (gait === "walk" ? 120 : 170), "Marching cadence");
@@ -503,9 +558,11 @@ async function measurePilot(chrome, url, width, touch, baseline) {
     assert.equal(run.overlaps, 0);
     assert(run.maxHoldPx <= 12, "SE held drawing traveled over 12 scene pixels");
     for (const [k, name] of ["jusselia", "spencer"].entries()) {
-      if (!baseline && k === 1) continue; // Original dog sheet has no annotated paws.
+      if (!baseline && k === 1 && gait === "jog") continue; // Original dog sheet has no annotated paws.
       const drift = measureContactDrift(run.samples[k], camera);
-      assert(drift.flatRuns >= 2 && drift.stagesSeen.length === 3, "Missing SE contact phases");
+      const pads = !baseline && gait === "walk" && k === 1;
+      assert(drift.flatRuns >= 2 && drift.stagesSeen.length === (pads ? 1 : 3), "Missing SE contact phases");
+      if (!baseline && gait === "walk") Object.assign(drift, verifyPlants(run.samples[k],camera,pads));
       if (!baseline) assert(drift.maxFlatDriftProdPx <= 2, "SE flat sole slipped during " + gait);
       run[name] = drift;
     }
@@ -515,7 +572,7 @@ async function measurePilot(chrome, url, width, touch, baseline) {
   }
   if (baseline) return result;
   result.poses = await chrome.evalJS(`(${verifyWalkRig})()`);
-  assert.equal(result.poses, 8 * (40 + 56));
+  assert.equal(result.poses, 7 * (40 + 56) + 64 + 56);
   // Change direction under live input, then return to the original test heading.
   await chrome.evalJS(`(() => {
     const q = window.__TPC_QA__;
@@ -527,7 +584,18 @@ async function measurePilot(chrome, url, width, touch, baseline) {
         throw Error("Style changed or stalled during turn to " + facing);
     }
   })()`);
-  await chrome.evalJS('window.__TPC_QA__.setKeys(["s","d"]); window.__TPC_QA__.stepFixed(8)');
+  await withPad(chrome, touch, pointerId => {
+    const q = window.__TPC_QA__, pad = document.getElementById("move-pad");
+    const r = pad.getBoundingClientRect(), d = (.14 + .86 * .5) * r.width * .31;
+    q.setKeys([]);
+    pad.dispatchEvent(new PointerEvent("pointermove", {
+      pointerId, clientX:r.x+r.width/2+d*2/Math.sqrt(5), clientY:r.y+r.height/2+d/Math.sqrt(5),
+    }));
+    q.stepFixed(18);
+    if (![q.player, q.spencer].every(actor => actor.facing === "se" && actor.gait === "walk" && actor.support?.plants))
+      throw Error("Walk capture missed the southeast study");
+    return true;
+  });
   const view = width === 1440 ? "desktop" : width === 390 ? "portrait" : "landscape";
   await chrome.screenshot(path.join(out, "se-" + view + ".png"));
   return result;

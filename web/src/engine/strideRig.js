@@ -10,7 +10,7 @@ function sample(curve, y) {
   const a = curve[i - 1], b = curve[i];
   return b.slice(1).map((v, k) => between(a[k+1], v, (y - a[0]) / (b[0] - a[0])));
 }
-function readPart(source, spec) {
+export function readPart(source, spec) {
   const frame = source[spec.dir][spec.col];
   const rows = [];
   for (let y = spec.path[0][0]; y <= spec.path.at(-1)[0]; y++) {
@@ -25,7 +25,7 @@ function readPart(source, spec) {
   return rows;
 }
 
-function drawLimb(put, rows, a, b, c, flip, far) {
+export function drawLimb(put, rows, a, b, c, flip, far) {
   // Scan the two bone spans from joint to joint, including the knee/elbow.
   const height = Math.round(c[1]) - Math.round(a[1]);
   const joint = Math.max(1, Math.min(height - 1, Math.round(b[1]) - Math.round(a[1])));
@@ -121,6 +121,7 @@ export function buildStrideRig(sprites, rig, projection) {
     const restContact = sprites.resolveSupport(dir, 0, false);
     const group = sprites.clipsByDir[dir] = {};
     for (const [name, gait] of Object.entries(rig.gaits)) {
+      if (rig.walkStudy?.dir === dir && name === "walk") continue;
       const frames = [], supports = [];
       for (let col = 0; col < gait.count; col++) {
         const phase = (col + .5) / gait.count;

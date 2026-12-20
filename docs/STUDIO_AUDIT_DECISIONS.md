@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 20 · Josh authorized the southeast walk rebuild for both characters, preserving likenesses and travel speed. Show a side-by-side video before any other direction. [Comparison](corner/se-walk-rebuild.mp4). Visual approval is pending.
+
 - December 20 · Josh says the revised motion looks worse. He describes robotic, horse-like legs and fast skating. He requested a southeast-only review of existing shoe and paw contacts on fixed pavement, preserving likenesses and speed. [Review findings](SE_CONTACT_REVIEW.md). The revision is rejected.
 
 - December 20 · Josh’s screenshots at 12:21:14 and 12:21:19 show Jusselia changing from her detailed appearance to a chunky pixelated one. He also reports rapid, military-looking steps and crossing legs outside sprint. Treat the southeast pilot as rejected. Compare ordinary walking, jogging and a change of direction at the same zoom. Preserve her recognizable face, proportions, clothing and normal travel pace. “Sprint” is interpreted here as the 3× control.

@@ -1,18 +1,32 @@
 # Character motion plan
 
-**Status** · Josh rejected the Step 3 revision. Both southeast tests need work.
+**Status** · The rebuilt southeast walk for both characters is ready for Josh’s review. Keep the other directions paused.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
 
-Read the [southeast contact review](SE_CONTACT_REVIEW.md) and [inspect the existing poses](corner/se-contact-review.html). The last check missed shoe sliding through landing and push-off, support gaps and overextended legs. Preserve the existing likenesses and pace. Keep work to southeast. Step 4 and expansion remain paused.
+[Watch the side-by-side walk](corner/se-walk-rebuild.mp4). Left is the previous test from 534fd5c. Right is the rebuild. The 60 fps video starts with the same rest pose, then shows 1.8 m/s and 1.2 m/s. The final 4.8 seconds play at quarter speed against stationary pavement. The gameplay crops use the same 2× enlargement. Both characters’ positions and the camera match at all 597 ticks.
+
+[Play the southeast walk](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Desk running. Drag the pad halfway down-right, two units right for one down, with 3× off. Full tilt and keyboard movement select the existing jog. The test uses its own save. Check whether Jusselia transfers weight without marching, whether Spencer walks without hopping, and whether both still look like themselves. Ignore the blockout colors, unfinished street and existing starts and stops. Wait for Josh’s visual review before another direction or adoption.
+
+[The walk builder](../web/src/engine/groundedWalk.js) and [settings](../web/data/walk_rig.json) use the existing sprite pixels. Jusselia now rolls her shoes from heel to toe with overlapping support, knee bend and opposite arm swing. The two-step cycle changed from 1.92 m to 1.84 m to reduce overreach. At 1.8 m/s this changes 113 to 117 steps per minute while preserving distance traveled. Spencer keeps a 0.96 m cycle with right rear, right front, left rear and left front touchdown order. Each paw stays down for 55% of the cycle. The original four-frame trot remains separate.
+
+| Southeast at 1.8 m/s | Jusselia | Spencer |
+| --- | ---: | ---: |
+| Cached poses reached | 64 | 40 |
+| Smallest number of supports | 1 | 2 |
+| Peak displacement of a marked footprint in production pixels | 1.41 | 0.94 |
+
+The [motion test](../tests/run_motion_qa.mjs) projects the actor’s rounded position and follows every contact through its full stance, including the outgoing limb. It subtracts the heel or toe point from the original shoe patch to compare a single footprint. The paw uses one pad point. The 2 px threshold passed on all three layouts. The checks also verify original facial pixels, opacity and shadows. The marks cannot prove visual weight or distinguish a paw hidden behind another leg. The current report lists nine other observations, three layouts each for the unchanged northwest held pose, idle variation and unverified trot.
+
+[Earlier diagnosis](SE_CONTACT_REVIEW.md) and [frame viewer](corner/se-contact-review.html) refer to the two prior experiments. Their frame numbers do not apply to the rebuild.
 
 ### Prior comparisons
 
 [Compare the turn in motion](corner/walk-turn-comparison.mp4). The left half shows the previous test. The right half uses the revised walk. At about 2.4 seconds Jusselia turns toward the camera. At 3.4 seconds she turns down-right. Both halves have the same inputs, world path and camera. The last four seconds replay a walk at quarter speed with the pavement held still.
 
-[Play the revised test on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Desk running. Steer down-right, briefly toward the camera, then down-right again. Half tilt walks, full tilt jogs. On a keyboard try **S + D**, **S**, then **S + D** again. The phone URL is the Desk’s Wi-Fi corner link with `&pilot=se` added. The revised test uses its own save. Story play and the regular corner link are unchanged.
+The previous pilot URL now opens the rebuild above. The older recordings remain available for comparison.
 
 Keep the previous strips out of normal play. Josh rejected the revised walk. Retain it only as a comparison. Review the face and glasses on turns, foot separation from the front and natural movement at normal speed. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
 

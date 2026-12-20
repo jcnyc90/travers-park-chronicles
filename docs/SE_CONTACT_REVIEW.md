@@ -1,5 +1,7 @@
 # Southeast shoe and paw review
 
+**Historical reference** · The “current” version in this document and viewer is the rejected test at 7efd06b. See the [new southeast comparison](CHARACTER_MOTION.md#resume-here) for the rebuilt walk.
+
 **December 20, 2026 · Visual result — needs revision.** Josh described the revised walk as robotic, horse-like and fast skating. This review uses the existing drawings and poses from `7efd06b`. Keep the original likenesses, steering and speed. No changes to game data, motion, artwork or other directions.
 
 [Open the frame viewer](corner/se-contact-review.html) locally in a browser with [its image](corner/se-review-poses.png) beside it. Choose the version, character and gait. Play at 1× first. Step through ticks to see how far a held drawing travels. The numbered buttons jump to individual poses, starting at 0. A pose with an asterisk exists in the cache but was skipped at this speed. The viewer samples its midpoint for inspection.
