@@ -48,8 +48,8 @@ async function boot() {
   const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
   const audio = new AudioBus();
   const [jusseliaClipImgs, spencerClipImgs] = await Promise.all([
-    loadSpriteClips(jusseliaMeta),
-    loadSpriteClips(spencerMeta),
+    loadSpriteClips(jusseliaMeta, pilot && requestedPilot),
+    loadSpriteClips(spencerMeta, pilot && requestedPilot),
   ]);
   const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta, jusseliaClipImgs);
   const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta, spencerClipImgs);

@@ -328,6 +328,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
         clipsByDir[dir] ||= {};
         clipsByDir[dir][gaitName] = {
           frames,
+          strideMeters: clip.strideMeters,
           idleFrame: frames[clip.idleCol ?? 0] ?? frames[0],
           contacts: clipContacts,
         };
@@ -353,7 +354,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       return strip[Math.floor(animT * fps) % strip.length];
     },
     strideLength(gait = "walk", facing = "s") {
-      return meta.gaitClips?.[facing]?.[gait]?.strideMeters
+      return clipsByDir[facing]?.[gait]?.strideMeters
         ?? meta.gaits?.[gait]?.strideMeters
         ?? meta.strideMeters
         ?? 1.36;

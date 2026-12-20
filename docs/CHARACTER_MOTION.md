@@ -1,12 +1,18 @@
 # Character motion plan
 
-**Status** · Steps 1 and 2 implemented and committed (`600fdba`, `e9f2d46`). Step 3 Southeast 8-frame walk/jog prototype implemented and verified on December 20, 2026 (`7/7` automated gates passed, `.studio/qa-upfi5U`). Paused here for Josh's visual read before expanding to the remaining 7 directions. Steps 4–7 remain pending.
+**Status** · Steps 1 and 2 are complete. Step 3 needs Josh’s review. The southeast test uses eight distinct drawings per cycle. Shoe and paw placement still needs work.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
 
-Steps 1 and 2 are committed on `main` (`600fdba`, `e9f2d46`: post-collision distance stride clock, walk/jog hysteresis, 8-direction rolling contacts, continuous companion speed match, clean U-turn pruning, open-sidewalk side-by-side offset, Spencer distance paw clock, and `3×` turnover scaling). **Step 3 Southeast pilot is ready for Josh's visual read** via `?review=corner&pilot=se` (8-frame alternating walk + jog for Jusselia, 8-frame 4-beat walk + diagonal trot for Spencer, legacy sheets kept intact for the other 7 directions and Gate 6 regressions). Do **not** expand to the remaining 7 directions until Josh approves the Southeast look and feel. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
+[Watch the 14-second side-by-side comparison](corner/motion-se-comparison.mp4). Both halves use the same sidewalk, path, camera and controls. The original four-frame version is on the left. The eight-frame pilot is on the right. At 8 seconds the pavement stays fixed for a quarter-speed walk and jog. Compare the planted shoe, Spencer’s front paws and the change in character size and detail.
+
+[Play the southeast test on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) with the Director Desk running. Hold **S + D** or steer along the sidewalk toward the lower right. Half tilt walks, full tilt jogs. For a phone on the same Wi-Fi, append `&pilot=se` to the Desk’s corner URL. The pilot uses a separate save. Standard story and corner sessions use their original drawings and stride lengths.
+
+Keep the work on southeast until Josh approves the look and movement. Verify which shoe or paw supports each pose against the fixed pavement before adjusting the art. Keep the other seven directions and Step 4 on hold. Follow [AGENTS.md](../AGENTS.md) including the writer lock.
+
+Earlier recordings follow.
 
 [Watch the original walk](corner/motion-before.mp4) · [Watch the shoes at quarter speed](corner/motion-before-slow.mp4) · [Watch the Southeast 8-frame pilot](corner/motion-se-after.mp4) · [Watch the Southeast pilot at quarter speed](corner/motion-se-after-slow.mp4) · [View the 8-frame contact sheet](corner/se-pilot-contact-sheet.png)
 
@@ -52,7 +58,20 @@ node tests/run_motion_qa.mjs --targets
 
 The regular test protects pace and first-step response, rejects frozen travel and guards against worsening the measured corner limits. It writes `motion.json` in the printed evidence folder. Pose runs use cached frame identities. The report also checks the color of the lowest opaque pixel against the composited buffer at both ends of a hold. That is a sliding diagnostic, not proof of a planted foot. Plain markers have identical artwork.
 
-**Current progress after steps 1–2 and step 3 Southeast pilot** · Legacy `--targets` dropped from `15 → 12 → 6` remaining observations across 3 corner viewports (only the legacy `NW` 4-frame `<= 12 px` frame hold and Step 5/6 settle/idle variation remain open; slow-follow starts `= 1`, U-turn backwards `= 0`, and overlaps `= 0` are now promoted into regular checks). On the opt-in Southeast 8-frame pilot (`?review=corner&pilot=se`, release `0e881321abcbf167fb0d`, `.studio/qa-upfi5U`), both Jusselia and Spencer visit all **8/8** moving frames in slow walk (`1.8 m/s`) and full-tilt jog/trot (`3.6 m/s`) with `starts: 1`, `backwards: 0`, `overlaps: 0`, and **`maxHoldPx: 10.30 px` (`<= 12 px`)**. Matched `512×320` gameplay and fixed-pavement `480×320` quarter-speed (`maxDiff = 0`) clips are saved in `docs/corner/`. Next step: wait for Josh's visual read on the Southeast pilot before generating the remaining 7 directions.
+### Southeast pilot measurements
+
+The replay opens the real pilot URL in Chrome at all three sizes. It checks the spawn, compares the pixel buffers for duplicate drawings, and matches each moving drawing to its contact record. Both characters use eight distinct frames at each pace. Spencer starts once per run with zero backward steps or overlaps. Jusselia travels at most 11.18 scene pixels in one walking pose and 10.30 in one jogging pose.
+
+The next check tracks the point labeled flat across **multiple** poses until the foot lifts. Peak displacement from the first sample, converted to the 32 px/m production scale, exceeded the proposed 2 px goal in all four cases.
+
+| Marked contact | Walk | Jog or trot |
+| --- | ---: | ---: |
+| Jusselia | 8.19 px | 6.12 px |
+| Spencer | 16.50 px | 4.26 px |
+
+These are displacements of the recorded points. A mislabeled paw can inflate the result. For example, Spencer’s walk assigns the same left front paw to columns 5 and 6 while its local x moves from 67 to 90 in the direction of travel. Some jog poses mark flat contact even with a positive lift. Review the labels and airborne frames before treating those numbers as visible sliding distances.
+
+The separate `--targets` run reports 18 open observations across three layouts. Each has four newly measured contact issues plus the existing northwest hold and idle variation issues. The regular suite guards controls, pace, follow behavior and frame selection. The two-pixel target remains open.
 
 After runtime or asset changes rebuild with `node pipeline/build_release_manifest.mjs`. Run `node tools/director/health.mjs` for the full suite, including the regular motion checks. Record the report, open targets and next action in the [collaboration log](DIRECTOR_COLLABORATION_LOG.md). Commit tested work and release only your own lease.
 

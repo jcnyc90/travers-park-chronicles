@@ -367,6 +367,118 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
   }
 }
 
+// Read the exact submitted frames and their authored support pixels before camera follow.
+// Run via the pilot URL, without substituting the pilot spawns in a normal corner session.
+function replaySE(pointerId) {
+  const q = window.__TPC_QA__;
+  const { player, spencer, jusseliaSprites, spencerSprites, renderer, camera } = q;
+  const pad = document.getElementById("move-pad"), r = pad.getBoundingClientRect();
+  const original = renderer.render;
+  let frames;
+  renderer.render = function(ctx, w, h, cam, actors, ...args) {
+    frames = actors.slice(0, 2).map(a => a.spriteFrame);
+    return original.call(this, ctx, w, h, cam, actors, ...args);
+  };
+  function run(gait) {
+    const dist = (gait === "walk" ? .14 + .86 * .5 : 0) * r.width * .31;
+    pad.dispatchEvent(new PointerEvent("pointermove", {
+      pointerId, clientX: r.x + r.width / 2 + dist * 2 / Math.sqrt(5),
+      clientY: r.y + r.height / 2 + dist / Math.sqrt(5),
+    }));
+    q.setKeys(gait === "jog" ? ["s", "d"] : []);
+    const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se[gait].frames);
+    for (const strip of clips) {
+      if (strip.length !== 8 || strip.some(frame => frame.w !== 128 || frame.h !== 128))
+        throw Error("Expected eight 128px " + gait + " drawings");
+      for (const [i, frame] of strip.entries()) {
+        const samePixels = other => frame.u32.every((pixel, j) => pixel === other.u32[j]);
+        if (strip.slice(0, i).some(samePixels)) throw Error("Duplicate " + gait + " drawing " + i);
+      }
+    }
+    const samples = [[], []], seen = [new Set(), new Set()];
+    let previous, ox, oy, maxHoldPx = 0, starts = 0, moving = false, backwards = 0, overlaps = 0;
+    const start = player.u;
+    for (let i = 0; i < 120; i++) {
+      const lastU = spencer.u;
+      q.stepFixed(1);
+      const du = spencer.u - lastU;
+      if (Math.abs(du) > 1e-7 && !moving) starts++;
+      moving = Math.abs(du) > 1e-7;
+      if (du < -1e-7) backwards++;
+      if (Math.hypot(player.u - spencer.u, player.v - spencer.v) < .46) overlaps++;
+      for (const [k, actor] of [player, spencer].entries()) {
+        if (!actor.moving) continue;
+        const frame = frames[k], { u, v, z, support } = actor;
+        if (actor.facing !== "se" || actor.gait !== gait || frame !== clips[k][support?.col])
+          throw Error("Unexpected pilot drawing for actor " + k + " at " + gait + " tick " + i);
+        seen[k].add(frame);
+        samples[k].push({ u, v, z, support, anchorX: frame.anchorX, anchorY: frame.anchorY });
+      }
+      const { sx, sy } = camera.worldToScene(player.u, player.v, player.z);
+      const x = Math.round(sx), y = Math.round(sy);
+      if (frames[0] !== previous) { previous = frames[0]; ox = x; oy = y; }
+      maxHoldPx = Math.max(maxHoldPx, Math.hypot(x - ox, y - oy));
+    }
+    return { meters: player.u - start, unique: seen.map(s => s.size), starts, backwards, overlaps, maxHoldPx, samples };
+  }
+  try {
+    const spawn = [player.u, player.v, spencer.u, spencer.v];
+    const walk = run("walk");
+    pad.dispatchEvent(new PointerEvent("pointermove", {pointerId, clientX:r.x+r.width/2, clientY:r.y+r.height/2}));
+    q.stepFixed(30);
+    const jog = run("jog");
+    return { spawn, projection: camera.proj, walk, jog };
+  } finally {
+    q.setKeys([]);
+    renderer.render = original;
+  }
+}
+
+async function withPad(chrome, touch, fn, ...args) {
+  const center = await chrome.evalJS(`(() => {
+    const pad = document.getElementById("move-pad"), r = pad.getBoundingClientRect();
+    pad.addEventListener("pointerdown", e => window.motionPointer = e.pointerId, {once:true});
+    return {x:r.x+r.width/2, y:r.y+r.height/2};
+  })()`);
+  if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[center]});
+  else await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
+  try {
+    return await chrome.evalJS(`(${fn})(window.motionPointer, ...${JSON.stringify(args)})`);
+  } finally {
+    if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]});
+    else await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
+  }
+}
+
+async function measurePilot(chrome, url, width, touch) {
+  await chrome.send("Page.navigate", { url: url + "/?qa=1&review=corner&pilot=se" });
+  await until(chrome, 'location.search.includes("pilot=se") && !!window.__TPC_QA__');
+  const result = await withPad(chrome, touch, replaySE);
+  assert.deepEqual(result.spawn, [96.5, 10.5, 95.95, 10.99], "Pilot must open on its own clean sidewalk save");
+  const camera = new IsoCamera25D({projection: result.projection});
+  for (const gait of ["walk", "jog"]) {
+    const run = result[gait];
+    assert(Math.abs(run.meters - (gait === "walk" ? 3.6 : 7.2)) < 1e-5);
+    assert.deepEqual(run.unique, [8, 8]);
+    assert.equal(run.starts, 1);
+    assert.equal(run.backwards, 0);
+    assert.equal(run.overlaps, 0);
+    assert(run.maxHoldPx <= 12, "SE held drawing traveled over 12 scene pixels");
+    for (const [k, name] of ["jusselia", "spencer"].entries()) {
+      const drift = measureContactDrift(run.samples[k], camera);
+      assert(drift.flatRuns >= 2 && drift.stagesSeen.length === 3, "Missing SE contact phases");
+      run[name] = drift;
+    }
+    delete run.samples;
+    console.log("SE", width, gait, "peak flat-contact drift (production px)",
+      run.jusselia.maxFlatDriftProdPx.toFixed(2), run.spencer.maxFlatDriftProdPx.toFixed(2));
+  }
+  await chrome.evalJS('window.__TPC_QA__.setKeys(["s","d"]); window.__TPC_QA__.stepFixed(8)');
+  const view = width === 1440 ? "desktop" : width === 390 ? "portrait" : "landscape";
+  await chrome.screenshot(path.join(out, "se-" + view + ".png"));
+  return result;
+}
+
 async function measure(web, zone, u, v, width = 1440, height = 900) {
   const corner = zone === "z2_corner", touch = width !== 1440;
   const app = await startStaticServer(web);
@@ -377,20 +489,13 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
     const query = corner ? "review=corner" : "zone=" + zone;
     await chrome.send("Page.navigate", { url: app.url + "/?qa=1&" + query });
     await until(chrome, "!!window.__TPC_QA__");
-    const center = await chrome.evalJS(`(() => {
-      const pad = document.getElementById("move-pad"), r = pad.getBoundingClientRect();
-      pad.addEventListener("pointerdown", e => window.motionPointer = e.pointerId, {once:true});
-      return {x:r.x+r.width/2, y:r.y+r.height/2};
-    })()`);
-    if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[center]});
-    else await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
-    const m = await chrome.evalJS(`(${replay})(window.motionPointer,${u},${v},${corner})`);
-    if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]});
-    else await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
+    assert(await chrome.evalJS(`[window.__TPC_QA__.jusseliaSprites, window.__TPC_QA__.spencerSprites].every(
+      s => !s.clipsByDir.se && ["walk", "jog"].every(gait => s.strideLength(gait, "se") === s.strideLength(gait, "nw"))
+    )`), "Review strips or stride lengths leaked outside the pilot");
+    const m = await withPad(chrome, touch, replay, u, v, corner);
 
     assert.equal(m.zone, zone);
     assert.equal(m.speed, corner ? 3.6 : 2.6, "Unexpected change to travel pace");
-    assert.deepEqual([...chrome.exceptions, ...chrome.consoleErrors, ...app.failed404s], []);
     for (const [key, factor] of Object.entries({slow:.5, full:1, idle:0, reverse:-1, boost:3})) {
       const s = m[key], step = m.speed * factor / 60;
       assert(Math.abs(s.firstStep - step) < 1e-6, zone + " input response " + key);
@@ -406,145 +511,12 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
     }
 
     if (width === 1440) {
-      await chrome.evalJS(`(() => {
-        const pad = document.getElementById("move-pad");
-        pad.addEventListener("pointerdown", e => window.motionPointer2 = e.pointerId, {once:true});
-        return true;
-      })()`);
-      await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
-      const proof = await chrome.evalJS(`(${verifyStrideClock})(window.motionPointer2,${u},${v},${corner},${JSON.stringify(STAIR_ROUTES[zone])})`);
-      await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
+      const proof = await withPad(chrome, touch, verifyStrideClock, u, v, corner, STAIR_ROUTES[zone]);
       console.log(zone, "stride/contact proof:", JSON.stringify(proof));
-      if (corner) {
-        const sePilot = await chrome.evalJS(`(() => {
-          const q = window.__TPC_QA__, { player, spencer, camera, renderer, jusseliaSprites, spencerSprites } = q;
-          const speedBtn = document.getElementById("btn-speed");
-          if (speedBtn.getAttribute("aria-pressed") === "true") speedBtn.click();
-          const original = renderer.render;
-          let lastPair = [];
-          renderer.render = function(ctx, w, h, cam, actors, ...args) {
-            lastPair = actors.slice(0, 2).map(a => a.spriteFrame);
-            return original.call(this, ctx, w, h, cam, actors, ...args);
-          };
-          const ok = (c, m) => { if (!c) throw Error(m); };
-          try {
-            player.path = [];
-            player.pendingInteractable = null;
-            player.stridePhase = spencer.stridePhase = 0;
-            player.strideCount = spencer.strideCount = 0;
-            player.distanceMeters = spencer.distanceMeters = 0;
-            player.gait = spencer.gait = "walk";
-            player.facing = spencer.facing = "se";
-            q.teleportForVisualQA(96.5, 10.5);
-            Object.assign(spencer, { u: 95.95, v: 10.99, z: q.physics.getElevation(95.95, 10.99), moving: false, facing: "se" });
-            q.companionAI.reset(96.5, 10.5, player.z);
-            const run = (keys, ticks, expectedGait) => {
-              q.setKeys(keys);
-              const humanFrames = new Set(), dogFrames = new Set();
-              let prevH = null, ox = 0, oy = 0, maxHoldPx = 0, starts = 0, wasMoving = false, backwards = 0, overlaps = 0;
-              let lastSU = spencer.u;
-              for (let i = 0; i < ticks; i++) {
-                q.stepFixed(1);
-                const [h, d] = lastPair;
-                ok(h?.u32 && d?.u32 && h.w === 128 && d.w === 128, "Expected 128x128 SE pilot clip frame");
-                if (player.moving) humanFrames.add(h.u32);
-                if (spencer.moving) dogFrames.add(d.u32);
-                const { sx, sy } = camera.worldToScene(player.u, player.v, player.z);
-                const x = Math.round(sx) - h.anchorX, y = Math.round(sy) - h.anchorY;
-                if (h.u32 !== prevH) { ox = x; oy = y; prevH = h.u32; }
-                maxHoldPx = Math.max(maxHoldPx, Math.hypot(x - ox, y - oy));
-                const du = spencer.u - lastSU;
-                const mv = Math.abs(du) > 1e-7;
-                if (mv && !wasMoving) starts++;
-                wasMoving = mv;
-                if (du < -1e-7) backwards++;
-                if (Math.hypot(player.u - spencer.u, player.v - spencer.v) < 0.46) overlaps++;
-                lastSU = spencer.u;
-              }
-              q.setKeys([]);
-              ok(player.facing === "se" && player.gait === expectedGait, "SE pilot gait mismatch: " + player.gait);
-              return { humanUnique: humanFrames.size, dogUnique: dogFrames.size, maxHoldPx, starts, backwards, overlaps };
-            };
-            const walk = run(["s", "d"], 120, "jog");
-            const jWalk = jusseliaSprites.clipsByDir.se.walk.frames;
-            const jJog = jusseliaSprites.clipsByDir.se.jog.frames;
-            const sWalk = spencerSprites.clipsByDir.se.walk.frames;
-            const sJog = spencerSprites.clipsByDir.se.jog.frames;
-            ok(jWalk.length === 8 && jJog.length === 8 && sWalk.length === 8 && sJog.length === 8, "Missing 8-frame SE clips");
-            ok(jWalk[0].u32 !== jWalk[4].u32 && jJog[0].u32 !== jJog[4].u32, "Duplicate opposite stride frame in SE clip");
-            return { walk, clipCounts: { jWalk: jWalk.length, jJog: jJog.length, sWalk: sWalk.length, sJog: sJog.length } };
-          } finally {
-            q.setKeys([]);
-            renderer.render = original;
-          }
-        })()`);
-        // Also test slow walk (0.5 pad Southeast -> +u)
-        await chrome.evalJS(`(() => {
-          const pad = document.getElementById("move-pad");
-          pad.addEventListener("pointerdown", e => window.motionPointerSE = e.pointerId, {once:true});
-          return true;
-        })()`);
-        await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
-        const seSlow = await chrome.evalJS(`(() => {
-          const q = window.__TPC_QA__, { player, spencer, renderer, jusseliaSprites, spencerSprites } = q;
-          const pad = document.getElementById("move-pad"), r = pad.getBoundingClientRect();
-          const original = renderer.render;
-          let lastPair = [];
-          renderer.render = function(ctx, w, h, cam, actors, ...args) {
-            lastPair = actors.slice(0, 2).map(a => a.spriteFrame);
-            return original.call(this, ctx, w, h, cam, actors, ...args);
-          };
-          const ok = (c, m) => { if (!c) throw Error(m); };
-          try {
-            player.path = [];
-            player.pendingInteractable = null;
-            player.stridePhase = spencer.stridePhase = 0;
-            player.strideCount = spencer.strideCount = 0;
-            player.distanceMeters = spencer.distanceMeters = 0;
-            player.gait = spencer.gait = "walk";
-            player.facing = spencer.facing = "se";
-            q.teleportForVisualQA(96.5, 10.5);
-            Object.assign(spencer, { u: 95.95, v: 10.99, z: q.physics.getElevation(95.95, 10.99), moving: false, facing: "se" });
-            q.companionAI.reset(96.5, 10.5, player.z);
-            const dist = (0.14 + 0.86 * 0.5) * r.width * 0.31;
-            pad.dispatchEvent(new PointerEvent("pointermove", {
-              pointerId: window.motionPointerSE,
-              clientX: r.x + r.width / 2 + dist * 2 / Math.sqrt(5),
-              clientY: r.y + r.height / 2 + dist / Math.sqrt(5),
-            }));
-            const hSet = new Set(), dSet = new Set();
-            let starts = 0, wasMoving = false, lastSU = spencer.u;
-            for (let i = 0; i < 120; i++) {
-              q.stepFixed(1);
-              const [h, d] = lastPair;
-              ok(h?.u32 && d?.u32 && h.w === 128 && d.w === 128, "Expected 128x128 SE pilot clip frame");
-              if (player.moving) hSet.add(h.u32);
-              if (spencer.moving) dSet.add(d.u32);
-              const mv = Math.abs(spencer.u - lastSU) > 1e-7;
-              if (mv && !wasMoving) starts++;
-              wasMoving = mv;
-              lastSU = spencer.u;
-            }
-            ok(player.facing === "se" && player.gait === "walk", "SE slow walk gait mismatch: " + player.gait);
-            ok(hSet.size === 8, "SE slow walk did not visit all 8 Jusselia frames: " + hSet.size);
-            ok(dSet.size === 8, "SE slow walk did not visit all 8 Spencer frames: " + dSet.size);
-            ok(starts === 1, "SE slow walk Spencer did not sustain 1 continuous follow: " + starts);
-            return { humanUnique: hSet.size, dogUnique: dSet.size, starts };
-          } finally {
-            renderer.render = original;
-          }
-        })()`);
-        await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
-        assert.equal(sePilot.walk.humanUnique, 8, "SE jog did not visit all 8 Jusselia frames");
-        assert.equal(sePilot.walk.dogUnique, 8, "SE jog did not visit all 8 Spencer frames");
-        assert.equal(sePilot.walk.starts, 1, "SE jog Spencer starts must be 1");
-        assert.equal(sePilot.walk.backwards, 0, "SE jog Spencer backwards must be 0");
-        assert.equal(sePilot.walk.overlaps, 0, "SE jog Spencer overlaps must be 0");
-        assert(sePilot.walk.maxHoldPx <= 12, `SE jog maxHoldPx ${sePilot.walk.maxHoldPx.toFixed(2)} exceeded 12`);
-        console.log("z2_corner SE 8-frame pilot proof:", JSON.stringify({ jog: sePilot.walk, slowWalk: seSlow }));
-      }
     }
 
+    if (corner) m.pilot = await measurePilot(chrome, app.url, width, touch);
+    assert.deepEqual([...chrome.exceptions, ...chrome.consoleErrors, ...app.failed404s], []);
     measurements.push({ width, height, ...m });
     console.log(zone, width, "slow/full pose runs", m.slow.poses.length, m.full.poses.length,
       "slow dog starts", m.slow.starts, "max full held-pose travel (px)", m.full.maxHoldPx.toFixed(1));
@@ -570,6 +542,9 @@ try {
     check(m.reverse.backwards === 0, "companion moved away on reversal");
     check(m.idle.poses.length > 1 && m.idle.dogPoses.length > 1, "missing settle or idle variation");
     check(m.full.maxHoldPx <= 12, "held drawing traveled over 12 scene pixels");
+    for (const gait of ["walk", "jog"]) for (const name of ["jusselia", "spencer"]) {
+      check(m.pilot[gait][name].maxFlatDriftProdPx <= 2, "SE " + gait + " " + name + " flat contact moved over 2 production pixels");
+    }
   }
   fs.mkdirSync(out, {recursive:true});
   const report = path.join(out, "motion.json");

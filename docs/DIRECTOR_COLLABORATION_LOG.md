@@ -1,5 +1,14 @@
 # Director collaboration log
 
+## December 20, 2026 · Southeast pilot isolation and foot placement review
+
+[Compare both versions](corner/motion-se-comparison.mp4) at gameplay size. The path and camera window matched on all 576 simulation ticks. The final 6.4 seconds show a walk and jog at quarter speed on fixed pavement. The larger Spencer and the change in face and clothing detail also merit review.
+
+- The previous pilot link selected a separate spawn and save, but the game loaded the new southeast drawings and strides everywhere. The pilot now uses them only on `?review=corner&pilot=se`. Normal story and corner sessions keep the original animation. Travel speed, steering and artwork are unchanged.
+- Release `befea878b42b6cb222d9` passed the plain map, all seven gates through `node tools/director/health.mjs` and the live Desk verification. Evidence is in `.studio/qa-0ohvTw` with [desktop](corner/se-desktop.png), [portrait](corner/se-portrait.png) and [landscape](corner/se-landscape.png) Chrome captures.
+- The replay now opens the pilot URL, checks all eight drawings by pixel content and measures marked contacts on each layout. The separate `--targets` check failed with [six open issues per layout](CHARACTER_MOTION.md#southeast-pilot-measurements), including four previously unmeasured contact problems. Investigate Spencer’s walk columns 5 and 6 and the lifted jog poses first.
+- Await Josh’s visual feedback before expanding directions or beginning Step 4. Physical iPhone testing and exterior approval are pending. Keep Zone 3 paused.
+
 ## December 20, 2026 · Character motion step 2 & step 3 Southeast 8-frame pilot
 
 Josh reported the old 4-frame walk still felt like the Flintstones spinning in place, approved updating Spencer's follow rules (`ARCHITECTURE.md` §3), and approved 4 cloud image calls to prototype **Southeast (`se`) first** for both Jusselia and Spencer before expanding to the remaining 7 directions.

@@ -1,5 +1,5 @@
 {
-  "buildVersion": "0e881321abcbf167fb0d",
+  "buildVersion": "befea878b42b6cb222d9",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -87,7 +87,7 @@
     "./data/npcs/morning_neighbor.json": "8e15455ceb083714b72e2535d4d954de7255236c91c83310999a1cc80e2da08a",
     "./index.html": "34b9738ca1b2546c2182b98a58ae3b36043321b0849dfac2d21fba4529b7d34b",
     "./manifest.json": "7ee481dec4899ee9dbd2c862f937825e89f3e069236af0dd39a51ba4ea6822e8",
-    "./src/app/assets.js": "16e364f9ea367ae1c55dcf5b2507c22b24f3684cc70f78c29d6050712d70e8b6",
+    "./src/app/assets.js": "8764b625387ccb3a27ab1aae5031a295bce6011b2b843a0f10f035f420e60e35",
     "./src/app/input.js": "7d98788a51a0938c49e7b93910676bb1bfc1413cf979f2a44a90beed95fe225e",
     "./src/app/interaction.js": "bd731996d64e6c9f5ef5fe592f2016fa82da82fe700052697e45b60110fcb2ad",
     "./src/app/loop.js": "fae450cd215fba0f0312460a9b72cc90985561cf88fbf86163ae55082ac83cad",
@@ -98,10 +98,10 @@
     "./src/engine/isoCamera.js": "cb1bce9e437aff6fdca7c3807ce63a20f18c951491a4ec538286e1f659c6d6c5",
     "./src/engine/renderer25d.js": "7c7ab5da7bff470f4851f6c0754fe2a4b529ce23680fb6aecf0eee23ac75e20f",
     "./src/engine/saveSystem.js": "dbad4806c3cbeaa5a3e6297be14407388527e3d3d96b7cc0a6ee4217abde0948",
-    "./src/engine/spriteFactory.js": "0a3eb48ade57286d9d8e04d2ef829ec0ac58c37652c9417104bbb95d50c183e3",
+    "./src/engine/spriteFactory.js": "839896c3cdd42e64e2dd29c7fc2ace7b163c1252ae2bbb5bac4b8bdcf26c5959",
     "./src/engine/stateMachine.js": "a96ccd6ab19233e5ad0ab2befdd33789afd4cb13af7a51aafe99c8a5e5bb1706",
     "./src/engine/worldPhysics.js": "489224975625ffca17a497b93317831dcaef13a435bb05381369305baf7681c1",
-    "./src/main.js": "1c7c520e9b380fe93cb8b0553560061b9e7bde6b89b4159b550562224f719140",
+    "./src/main.js": "2e76cdc03d71b421ef6e39ad0dc60a50f2cc248c4a84787b9962995882daa65c",
     "./src/review/markers.js": "20b26d37af24f4688fcd8ad04fe6a62b053c1ec9c4695f1df4f3a3ba18c9e3db",
     "./src/review/streetLife.js": "6d8f36f2e8a073a49453e52c0ed698f13aa3a821130950d4eab7b7a8f0ad6c23",
     "./src/ui/elements.js": "c130cd1ae9a6ceca14e4019f79e1f93f5e5ed7837011c78093767647e55acd6b",
