@@ -53,6 +53,20 @@ export async function loadPlate(blob) {
   }
 }
 
+export async function loadSpriteClips(meta) {
+  const files = new Set();
+  for (const gaits of Object.values(meta.gaitClips || {})) {
+    for (const clip of Object.values(gaits || {})) {
+      if (clip?.file) files.add(clip.file);
+    }
+  }
+  const entries = await Promise.all([...files].map(async (file) => [
+    file,
+    await fetchAsset(`./assets/sprites/${file}`).then((r) => r.blob()).then(loadPlate),
+  ]));
+  return Object.fromEntries(entries);
+}
+
 export const urlParams = new URLSearchParams(location.search);
 export const qaEnabled = urlParams.has("qa") && ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
 

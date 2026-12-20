@@ -183,12 +183,107 @@ export function measureContactDrift(samples, camera) {
   return { maxFlatDriftScenePx, maxFlatDriftProdPx, flatRuns, stagesSeen: [...stagesSeen] };
 }
 
+function sliceClip(img, clip) {
+  const { cellW, cellH, cols, anchorX, anchorY, frameLiftPx = [] } = clip;
+  const full = document.createElement("canvas");
+  full.width = img.naturalWidth || img.width;
+  full.height = img.naturalHeight || img.height;
+  const fctx = full.getContext("2d", { willReadFrequently: true });
+  fctx.imageSmoothingEnabled = false;
+  fctx.drawImage(img, 0, 0);
+  const frames = [];
+  for (let col = 0; col < cols; col++) {
+    const data = fctx.getImageData(col * cellW, 0, cellW, cellH).data;
+    const u32 = new Uint32Array(data.buffer);
+    const liftPx = frameLiftPx[col] ?? 0;
+    const shadow = groundFrame(u32, cellW, cellH, anchorX, anchorY, liftPx);
+    frames.push({ w: cellW, h: cellH, anchorX, anchorY, u32, shadow });
+  }
+  return frames;
+}
+
+function validateClipContacts(frames, clip, label) {
+  const { cellW, cellH, cols, idleCol = 0, restContact, contacts } = clip;
+  if (!Number.isInteger(idleCol) || idleCol < 0 || idleCol >= cols) {
+    throw new Error(`Invalid idleCol "${idleCol}" in clip ${label}`);
+  }
+  if (!restContact || typeof restContact.foot !== "string" || !restContact.foot.trim()) {
+    throw new Error(`Missing restContact foot in clip ${label}`);
+  }
+  isValidContactPoint(restContact, cellW, cellH, frames[idleCol], `${label} rest`);
+  const frozenRest = Object.freeze({
+    foot: restContact.foot,
+    stage: restContact.stage,
+    x: restContact.x,
+    y: restContact.y,
+    col: idleCol,
+    startPhase: 0,
+    liftPhase: 1,
+  });
+  if (!Array.isArray(contacts) || contacts.length === 0) {
+    throw new Error(`Missing or empty contacts in clip ${label}`);
+  }
+  let prevLift = 0;
+  const intervals = [];
+  for (let i = 0; i < contacts.length; i++) {
+    const entry = contacts[i];
+    const { foot, startPhase, liftPhase, poses } = entry || {};
+    if (typeof foot !== "string" || !foot.trim()) {
+      throw new Error(`Clip ${label} interval ${i} missing foot`);
+    }
+    if (!Number.isFinite(startPhase) || !Number.isFinite(liftPhase) || startPhase < 0 || liftPhase > 1 || !(startPhase < liftPhase)) {
+      throw new Error(`Clip ${label} interval ${i} invalid bounds [${startPhase}, ${liftPhase}]`);
+    }
+    if (startPhase < prevLift - 1e-9 || (i === 0 && startPhase > 1e-9)) {
+      throw new Error(`Clip ${label} interval ${i} misaligned phase bounds`);
+    }
+    prevLift = liftPhase;
+    if (!Array.isArray(poses) || poses.length === 0) {
+      throw new Error(`Clip ${label} interval ${i} missing poses`);
+    }
+    let prevUntil = startPhase;
+    const frozenPoses = [];
+    for (let j = 0; j < poses.length; j++) {
+      const pose = poses[j];
+      const pl = `${label} interval ${i} pose ${j}`;
+      if (!Number.isInteger(pose?.col) || pose.col < 0 || pose.col >= cols) {
+        throw new Error(`Invalid pose col "${pose?.col}": ${pl}`);
+      }
+      if (!Number.isFinite(pose.untilPhase) || !(pose.untilPhase > prevUntil) || pose.untilPhase > liftPhase + 1e-9) {
+        throw new Error(`Invalid pose untilPhase "${pose.untilPhase}": ${pl}`);
+      }
+      isValidContactPoint(pose, cellW, cellH, frames[pose.col], pl);
+      prevUntil = pose.untilPhase;
+      frozenPoses.push(Object.freeze({
+        foot,
+        stage: pose.stage,
+        x: pose.x,
+        y: pose.y,
+        col: pose.col,
+        startPhase,
+        liftPhase,
+        untilPhase: pose.untilPhase,
+      }));
+    }
+    if (Math.abs(prevUntil - liftPhase) > 1e-9) {
+      throw new Error(`Clip ${label} interval ${i} poses must end at ${liftPhase}`);
+    }
+    intervals.push(Object.freeze({ foot, startPhase, liftPhase, poses: Object.freeze(frozenPoses) }));
+  }
+  if (prevLift < 1 - 1e-9) {
+    throw new Error(`Clip ${label} contacts must cover phase 1`);
+  }
+  return Object.freeze({ restContact: frozenRest, intervals: Object.freeze(intervals) });
+}
+
 /**
  * Slices an 8-direction PNG sprite sheet + JSON metadata into cached Uint32Array frames.
+ * Optionally attaches higher-frame-count per-direction/gait clips via extraImages[clip.file].
  * @param {HTMLImageElement} img
- * @param {{ cellW: number, cellH: number, cols: number, rows: number, dirs: string[], anchorX: number, anchorY: number, idleFrames?: number[], fps?: number, strideMeters?: number, gaits?: object, restContacts?: object, contacts?: Array, frameLiftPx?: number[][] }} meta
+ * @param {{ cellW: number, cellH: number, cols: number, rows: number, dirs: string[], anchorX: number, anchorY: number, idleFrames?: number[], fps?: number, strideMeters?: number, boostStrideScale?: number, gaits?: object, restContacts?: object, contacts?: Array, frameLiftPx?: number[][], gaitClips?: object }} meta
+ * @param {Record<string, HTMLImageElement>} [extraImages]
  */
-export function loadSpriteSheetSet(img, meta) {
+export function loadSpriteSheetSet(img, meta, extraImages = {}) {
   const { cellW, cellH, cols, dirs, anchorX, anchorY, fps = 8 } = meta;
   const full = document.createElement("canvas");
   full.width = img.naturalWidth || img.width;
@@ -221,10 +316,36 @@ export function loadSpriteSheetSet(img, meta) {
     ? validateSpriteContacts(byDir, idle, meta)
     : null;
 
+  const clipsByDir = {};
+  if (meta.gaitClips && typeof meta.gaitClips === "object") {
+    for (const [dir, gaits] of Object.entries(meta.gaitClips)) {
+      if (!gaits || typeof gaits !== "object") continue;
+      for (const [gaitName, clip] of Object.entries(gaits)) {
+        const clipImg = extraImages[clip.file];
+        if (!clipImg) continue;
+        const frames = sliceClip(clipImg, clip);
+        const clipContacts = validateClipContacts(frames, clip, `${meta.id || "sprite"}:${dir}:${gaitName}`);
+        clipsByDir[dir] ||= {};
+        clipsByDir[dir][gaitName] = {
+          frames,
+          idleFrame: frames[clip.idleCol ?? 0] ?? frames[0],
+          contacts: clipContacts,
+        };
+      }
+    }
+  }
+
+  function pickClip(facing, gait) {
+    const group = Object.hasOwn(clipsByDir, facing) ? clipsByDir[facing] : null;
+    if (!group) return null;
+    return (gait && Object.hasOwn(group, gait) ? group[gait] : null) || group.walk || Object.values(group)[0] || null;
+  }
+
   return {
     dirs: [...dirs],
     byDir,
     idle,
+    clipsByDir,
     meta,
     getFrame(facing, animT, moving) {
       if (!moving) return idle[facing] || idle.s;
@@ -244,7 +365,25 @@ export function loadSpriteSheetSet(img, meta) {
       }
       return paceMetersPerSec >= (meta.gaits.jog?.enterAbove ?? 3.1) ? "jog" : "walk";
     },
-    resolveSupport(facing, phase = 0, moving = false) {
+    resolveSupport(facing, phase = 0, moving = false, gait = "walk") {
+      const clip = pickClip(facing, moving ? gait : "walk");
+      if (clip) {
+        if (!moving) return clip.contacts.restContact;
+        const p = ((phase % 1) + 1) % 1;
+        const { intervals } = clip.contacts;
+        let interval = intervals[0];
+        for (let i = 0; i < intervals.length; i++) {
+          if (p >= intervals[i].startPhase && p < intervals[i].liftPhase) {
+            interval = intervals[i];
+            break;
+          }
+        }
+        const list = interval.poses;
+        for (let i = 0; i < list.length; i++) {
+          if (p < list[i].untilPhase) return list[i];
+        }
+        return list[list.length - 1];
+      }
       if (!validatedContacts) return null;
       const dir = Object.hasOwn(byDir, facing) ? facing : "s";
       if (!moving) return validatedContacts.restByDir[dir];
@@ -266,7 +405,7 @@ export function loadSpriteSheetSet(img, meta) {
     syncActor(actor) {
       actor.gait = actor.gait || "walk";
       actor.strideMeters = this.strideLength(actor.gait, actor.facing);
-      actor.support = this.resolveSupport(actor.facing, actor.stridePhase ?? 0, Boolean(actor.moving));
+      actor.support = this.resolveSupport(actor.facing, actor.stridePhase ?? 0, Boolean(actor.moving), actor.gait);
     },
     advanceActor(actor, movedMeters, dt, boost = false) {
       if (!(movedMeters > 0)) {
@@ -275,7 +414,7 @@ export function loadSpriteSheetSet(img, meta) {
       }
       const pace = dt > 0 ? movedMeters / dt : 0;
       const prevPhase = (((actor.stridePhase ?? 0) % 1) + 1) % 1;
-      const prevSupport = actor.support ?? this.resolveSupport(actor.facing, prevPhase, true);
+      const prevSupport = actor.support ?? this.resolveSupport(actor.facing, prevPhase, true, actor.gait || "walk");
       const nextGait = this.resolveGait(actor.gait || "walk", pace);
       const baseCycle = this.strideLength(nextGait, actor.facing);
       const cycle = boost ? baseCycle * (meta.boostStrideScale ?? 2.2) : baseCycle;
@@ -290,7 +429,7 @@ export function loadSpriteSheetSet(img, meta) {
       actor.strideCount = (actor.strideCount ?? 0) + wraps;
       actor.stridePhase = nextPhase;
 
-      const nextSupport = this.resolveSupport(actor.facing, nextPhase, true);
+      const nextSupport = this.resolveSupport(actor.facing, nextPhase, true, nextGait);
       if (prevSupport && nextSupport && (prevSupport.foot !== nextSupport.foot || deltaPhase >= (prevSupport.liftPhase - prevSupport.startPhase))) {
         actor.liftCount = (actor.liftCount ?? 0) + 1;
         actor.lastLift = {
@@ -305,6 +444,15 @@ export function loadSpriteSheetSet(img, meta) {
       actor.support = nextSupport;
     },
     getFrameForActor(actor) {
+      const clip = pickClip(actor.facing, actor.moving ? actor.gait : "walk");
+      if (clip) {
+        if (!actor.moving) return clip.idleFrame;
+        if (actor.support && Number.isInteger(actor.support.col) && actor.support.col < clip.frames.length) {
+          return clip.frames[actor.support.col];
+        }
+        const p = (((actor.stridePhase ?? 0) % 1) + 1) % 1;
+        return clip.frames[Math.floor(p * clip.frames.length) % clip.frames.length];
+      }
       if (!actor.moving) return idle[actor.facing] || idle.s;
       const strip = byDir[actor.facing] || byDir.s;
       if (actor.support && Number.isInteger(actor.support.col)) {

@@ -1,4 +1,4 @@
-import { zoneController } from "./app/zones.js";
+import { zoneController, applyPilotSpawns } from "./app/zones.js";
 import { interactionController } from "./app/interaction.js";
 import { bindInput } from "./app/input.js";
 import { startLoop } from "./app/loop.js";
@@ -6,7 +6,7 @@ import { elements } from "./ui/elements.js";
 import { storyController } from "./ui/story.js";
 import { hudController } from "./ui/hud.js";
 import { saveController } from "./ui/saves.js";
-import { registerUpdates, urlParams, qaEnabled, readJson, fetchAsset, loadPlate } from "./app/assets.js";
+import { registerUpdates, urlParams, qaEnabled, readJson, fetchAsset, loadPlate, loadSpriteClips } from "./app/assets.js";
 import { loadSave } from "./app/progress.js";
 import { useReviewSlot, requestDurableStorage } from "./engine/saveSystem.js";
 import { CompanionAI } from "./engine/companionAI.js";
@@ -21,7 +21,11 @@ async function boot() {
   const episode = await readJson("./data/episode.json");
   const requested = urlParams.get("review");
   const review = requested && Object.hasOwn(episode.reviews || {}, requested) && episode.reviews[requested];
-  if (review) useReviewSlot(episode.reviewSlots?.[requested] || review);
+  const requestedPilot = review ? urlParams.get("pilot") : null;
+  const pilot = requestedPilot && Object.hasOwn(episode.reviewPilots || {}, requestedPilot)
+    ? episode.reviewPilots[requestedPilot]
+    : null;
+  if (review) useReviewSlot(pilot?.slot || episode.reviewSlots?.[requested] || review);
   const validZones = new Set(review ? [review] : episode.zones);
   const initialZone = review || episode.startZone;
   const previewExits = new Set(episode.previewExits);
@@ -43,8 +47,12 @@ async function boot() {
   const companionAI = new CompanionAI(0.20);
   const fsm = new GameStateMachine(GAME_MODES.EXPLORE);
   const audio = new AudioBus();
-  const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta);
-  const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta);
+  const [jusseliaClipImgs, spencerClipImgs] = await Promise.all([
+    loadSpriteClips(jusseliaMeta),
+    loadSpriteClips(spencerMeta),
+  ]);
+  const jusseliaSprites = loadSpriteSheetSet(jusseliaImg, jusseliaMeta, jusseliaClipImgs);
+  const spencerSprites = loadSpriteSheetSet(spencerImg, spencerMeta, spencerClipImgs);
 
   const player = {
     u: 0, v: 0, z: 0, facing: "nw",
@@ -82,7 +90,7 @@ async function boot() {
   const previewLight = review && Object.hasOwn(lighting, look) ? look : null;
   const actions = {};
   const game = {
-    ...ui, state, actions, lighting, previewLight, emptyNotebook: episode.emptyNotebook, renderer, companionAI, fsm, audio, player, spencer, keys,
+    ...ui, state, actions, lighting, previewLight, pilot, emptyNotebook: episode.emptyNotebook, renderer, companionAI, fsm, audio, player, spencer, keys,
     jusseliaSprites, spencerSprites, documents, initialZone, validZones, previewExits,
     jusseliaImg, jusseliaMeta, unlockOnce,
   };
@@ -101,7 +109,8 @@ async function boot() {
 
   // Determine initial zone (URL ?zone=... override > saved zone > Zone 1)
   const urlZone = qaEnabled ? urlParams.get("zone") : null;
-  const initialMeta = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
+  const initialMetaRaw = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
+  const initialMeta = applyPilotSpawns(initialMetaRaw, pilot);
   state.saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));
   telemetryLine.textContent = "Downloading scene…";
   if (urlZone && validZones.has(urlZone)) {

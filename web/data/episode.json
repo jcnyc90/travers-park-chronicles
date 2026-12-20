@@ -8,6 +8,13 @@
   },
   "emptyNotebook": "No clues logged yet. Inspect the parcel on the Post Office counter!",
   "reviews": {"corner":"z2_corner"},
+  "reviewPilots": {
+    "se": {
+      "slot": "corner_se_pilot",
+      "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
+      "spencer": { "u": 95.95, "v": 10.99, "facing": "se" }
+    }
+  },
   "zones": [
     "z1_post_office",
     "z2_78th_77th_walk"

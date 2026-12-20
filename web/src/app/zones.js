@@ -7,8 +7,16 @@ import { createDefaultSave, validateAndSanitizeSave } from "./progress.js";
 import { writeSave } from "../engine/saveSystem.js";
 import { fetchAsset, loadPlate, readJson, waitMs, qaEnabled } from "./assets.js";
 
+export function applyPilotSpawns(meta, pilot) {
+  if (!pilot) return meta;
+  return {
+    ...meta,
+    spawns: { ...meta.spawns, default: pilot.jusselia, spencer_default: pilot.spencer },
+  };
+}
+
 export function zoneController(game) {
-  const { state, actions, zoneFade, telemetryLine, zoneTitleEl, btnDebug, showNotice, guide, mapButton, renderer, companionAI, fsm, audio, player, spencer, previewExits, validZones, jusseliaSprites, spencerSprites, jusseliaImg, jusseliaMeta } = game;
+  const { state, actions, pilot, zoneFade, telemetryLine, zoneTitleEl, btnDebug, showNotice, guide, mapButton, renderer, companionAI, fsm, audio, player, spencer, previewExits, validZones, jusseliaSprites, spencerSprites, jusseliaImg, jusseliaMeta } = game;
 
   async function fetchZoneBundle(zoneId) {
     const zoneBase = `./assets/zones/${zoneId}`;
@@ -74,7 +82,10 @@ export function zoneController(game) {
         await waitMs(180);
       }
       const nextBundle = previousBundle?.meta.zoneId === zoneId ? previousBundle : await fetchZoneBundle(zoneId);
-      const { meta, dlgs } = nextBundle;
+      const meta = pilot && nextBundle.meta.zoneId === zoneId
+        ? applyPilotSpawns(nextBundle.meta, pilot)
+        : nextBundle.meta;
+      const { dlgs } = nextBundle;
       const nextPhysics = new WorldPhysics(meta);
       const nextCamera = new IsoCamera25D(meta);
       let nextState = imported || fromSave
