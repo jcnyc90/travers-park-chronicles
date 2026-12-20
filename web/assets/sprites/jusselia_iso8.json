@@ -17,5 +17,52 @@
   "anchorX": 48,
   "anchorY": 116,
   "idleFrames": [1, 1, 3, 1, 1, 1, 3, 1],
-  "fps": 8.0
+  "fps": 8.0,
+  "strideMeters": 1.2,
+  "gaits": {
+    "walk": { "strideMeters": 1.2, "enterBelow": 2.9 },
+    "jog": { "strideMeters": 1.38, "enterAbove": 3.1 }
+  },
+  "restContacts": {
+    "s":  { "foot": "right", "stage": "flat", "x": 42, "y": 116 },
+    "se": { "foot": "right", "stage": "flat", "x": 46, "y": 116 },
+    "e":  { "foot": "left",  "stage": "flat", "x": 49, "y": 116 },
+    "ne": { "foot": "right", "stage": "flat", "x": 51, "y": 116 },
+    "n":  { "foot": "right", "stage": "flat", "x": 54, "y": 116 },
+    "nw": { "foot": "right", "stage": "flat", "x": 44, "y": 116 },
+    "w":  { "foot": "left",  "stage": "flat", "x": 46, "y": 116 },
+    "sw": { "foot": "right", "stage": "flat", "x": 49, "y": 116 }
+  },
+  "contacts": [
+    {
+      "foot": "right",
+      "startPhase": 0.0,
+      "liftPhase": 0.5,
+      "poses": {
+        "s":  [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 42, "y": 115 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 42, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 44, "y": 115 }],
+        "se": [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 53, "y": 116 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 46, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 48, "y": 115 }],
+        "e":  [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 58, "y": 116 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 52, "y": 115 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 57, "y": 115 }],
+        "ne": [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 58, "y": 107 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 51, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 54, "y": 116 }],
+        "n":  [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 50, "y": 116 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 54, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 55, "y": 116 }],
+        "nw": [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 36, "y": 107 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 44, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 41, "y": 116 }],
+        "w":  [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 37, "y": 116 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 44, "y": 115 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 38, "y": 115 }],
+        "sw": [{ "col": 0, "stage": "heel", "untilPhase": 0.25, "x": 42, "y": 116 }, { "col": 1, "stage": "flat", "untilPhase": 0.4, "x": 49, "y": 116 }, { "col": 1, "stage": "toe", "untilPhase": 0.5, "x": 47, "y": 115 }]
+      }
+    },
+    {
+      "foot": "left",
+      "startPhase": 0.5,
+      "liftPhase": 1.0,
+      "poses": {
+        "s":  [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 52, "y": 115 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 53, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 51, "y": 115 }],
+        "se": [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 53, "y": 116 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 44, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 46, "y": 115 }],
+        "e":  [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 58, "y": 116 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 49, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 53, "y": 115 }],
+        "ne": [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 60, "y": 110 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 49, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 52, "y": 116 }],
+        "n":  [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 44, "y": 110 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 44, "y": 112 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 43, "y": 111 }],
+        "nw": [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 34, "y": 110 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 46, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 43, "y": 116 }],
+        "w":  [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 36, "y": 116 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 46, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 42, "y": 115 }],
+        "sw": [{ "col": 2, "stage": "heel", "untilPhase": 0.75, "x": 42, "y": 116 }, { "col": 3, "stage": "flat", "untilPhase": 0.9, "x": 51, "y": 116 }, { "col": 3, "stage": "toe", "untilPhase": 1.0, "x": 49, "y": 115 }]
+      }
+    }
+  ]
 }

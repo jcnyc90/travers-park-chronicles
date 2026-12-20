@@ -14,6 +14,7 @@ export function startLoop(game) {
     if (!state.zoneMeta || !fsm.is(GAME_MODES.EXPLORE)) {
       player.moving = false;
       spencer.moving = false;
+      jusseliaSprites.syncActor(player);
       return;
     }
 
@@ -28,6 +29,8 @@ export function startLoop(game) {
   }
 
   function moveParty(dt) {
+    const prevU = player.u;
+    const prevV = player.v;
     let sxIn = 0, syIn = 0;
     if (keys.has("w") || keys.has("arrowup")) syIn -= 1;
     if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
@@ -93,7 +96,9 @@ export function startLoop(game) {
       player.moving = false;
     }
 
-    if (player.moving) player.animT += dt;
+    const movedMeters = player.moving ? Math.hypot(player.u - prevU, player.v - prevV) : 0;
+    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, dt);
+    else jusseliaSprites.syncActor(player);
     companionAI.update(spencer, player, state.physics, dt);
     actions.checkExitTriggers();
   }
@@ -125,7 +130,7 @@ export function startLoop(game) {
     const actors = [
       {
         u: player.u, v: player.v, z: player.z,
-        spriteFrame: jusseliaSprites.getFrame(player.facing, player.animT, player.moving),
+        spriteFrame: jusseliaSprites.getFrameForActor(player),
       },
       {
         u: spencer.u, v: spencer.v, z: spencer.z,
@@ -145,7 +150,8 @@ export function startLoop(game) {
   }
 
   if (qaEnabled) window.__TPC_QA__ = {
-    zoneMeta: state.zoneMeta, camera: state.camera, physics: state.physics, street: state.street, renderer, companionAI, fsm, player, spencer,
+    zoneMeta: state.zoneMeta, camera: state.camera, physics: state.physics, street: state.street, renderer, companionAI, fsm, player, spencer, jusseliaSprites,
+    actions: { walkTo: actions.walkTo },
     loadZone: actions.loadZone,
     getSave: () => state.saveState,
     persistNow: actions.persistNow,
@@ -159,6 +165,8 @@ export function startLoop(game) {
     },
     teleportForVisualQA: (u, v) => {
       player.u = u; player.v = v; player.z = state.physics.getElevation(u, v);
+      player.moving = false;
+      jusseliaSprites.syncActor(player);
       state.camera.snapToTarget(player.u, player.v, player.z, state.viewW, state.viewH, state.dpr);
       renderFrame();
     },

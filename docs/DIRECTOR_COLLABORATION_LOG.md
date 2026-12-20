@@ -1,5 +1,14 @@
 # Director collaboration log
 
+## December 20, 2026 · Character motion step 1 — distance stride clock and foot contacts
+
+Implemented [step 1 of the motion plan](CHARACTER_MOTION.md#resume-here) using the existing character sheets. Jusselia's animation now advances from actual post-collision horizontal distance (including all three 3× boost substeps) with walk/jog hysteresis (`1.20 m` walk / `1.38 m` jog stride cycles), 8-direction rolling `heel → flat → toe` contact records, lift tracking, and excluded teleports, loads, and blocked wall pushes. Spencer and Rosa keep their existing timing until later steps.
+
+- **Verified** · Release `4bb2ddced29b30ea6cc4` passed `run_foundation_qa.mjs plain`, `run_motion_qa.mjs`, the full seven-gate suite via `node tools/director/health.mjs` (`.studio/qa-sxW7nJ`), and `node tools/director/verify.mjs` against the local Director Desk. Contact unit checks reject missing, empty, and shifted transparent contacts and verify zero drift on planted flat-foot/stair intervals while rejecting sliding samples. Equal-distance phase invariance, turn/gait continuity, wall-slide post-collision scaling, teleport/blocked exclusions, and stair foot-contact roll/lift checks passed across plain, lobby, Tree Walk, and corner (`5`–`11` lifts recorded per zone).
+- **Measured improvement** · Corner replay (`1440`, `390`, `844`) moved from `16 / 16` to `13 / 21` slow/full pose runs, promoting cadence scaling into regular regression checks. Max full-tilt held-pose travel dropped from `23.3` to `16.6` scene pixels on the corner and from `16.6` to `14.3–14.8` indoors.
+- **Still open** · `--targets` exited nonzero with `12` remaining observations (`4` targets × `3` corner viewports): Spencer slow-follow starts (`11`), U-turn wrong-way ticks (`4`), settle/idle variation, and `<= 12 px` frame hold on the 4-frame legacy sheet. Physical iPhone testing, visual approval, exterior painting, and Zone 3 remain open/paused.
+- **Resume** · [Step 2 · Spencer's follow](CHARACTER_MOTION.md#work-and-acceptance-order), pending Director sign-off on any change to the locked follow rules in `ARCHITECTURE.md` §3.
+
 ## December 20, 2026 · Animation checkpoint before implementation
 
 Josh approved pursuing the [full motion plan](CHARACTER_MOTION.md). This checkpoint adds tests, documentation and the two original recordings. Gameplay, character assets and sound are unchanged from `3e2722e`. The previous foot-placement check could pass while shoes slid along the ground. Future reviews must compare motion against a fixed patch of floor.

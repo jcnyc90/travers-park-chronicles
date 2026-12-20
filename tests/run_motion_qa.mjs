@@ -4,13 +4,75 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { IsoCamera25D } from "../web/src/engine/isoCamera.js";
+import { groundFrame, measureContactDrift, validateSpriteContacts } from "../web/src/engine/spriteFactory.js";
 import { buildPlainMap, plainRoute } from "./build_plain_map.mjs";
+import { decodePngRGBA } from "./png.mjs";
 import { startStaticServer, launchChromeCDP, until } from "./run_qa.mjs";
 
 const out = process.env.TPC_QA_OUT || fs.mkdtempSync(path.join(os.tmpdir(), "tpc-motion-"));
 const targets = process.argv.includes("--targets");
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), "tpc-motion-map-"));
 const measurements = [];
+
+const STAIR_ROUTES = {
+  fixture_workroom: { from: [7.1, 4], to: [9.25, 8] },
+  z1_post_office: { from: [5.8, 6.2], to: [3.6, 1] },
+  z2_78th_77th_walk: { from: [11.7, 11.2], to: [9.5, 5.4] },
+  z2_corner: { from: [129, 11], to: [131.375, 14.125] },
+};
+
+function verifyContactUnitContracts() {
+  const spriteDir = path.resolve(import.meta.dirname, "../web/assets/sprites");
+  const meta = JSON.parse(fs.readFileSync(path.join(spriteDir, "jusselia_iso8.json"), "utf8"));
+  const png = decodePngRGBA(path.join(spriteDir, "jusselia_iso8.png"));
+  const byDir = {}, idle = {};
+  for (let row = 0; row < meta.dirs.length; row++) {
+    const dir = meta.dirs[row];
+    byDir[dir] = [];
+    for (let col = 0; col < meta.cols; col++) {
+      const buf = new Uint8ClampedArray(meta.cellW * meta.cellH * 4);
+      for (let y = 0; y < meta.cellH; y++) {
+        const src = ((row * meta.cellH + y) * png.w + col * meta.cellW) * 4;
+        buf.set(png.rgba.subarray(src, src + meta.cellW * 4), y * meta.cellW * 4);
+      }
+      const u32 = new Uint32Array(buf.buffer);
+      groundFrame(u32, meta.cellW, meta.cellH, meta.anchorX, meta.anchorY);
+      byDir[dir].push({ w: meta.cellW, h: meta.cellH, anchorX: meta.anchorX, anchorY: meta.anchorY, u32 });
+    }
+    idle[dir] = byDir[dir][meta.idleFrames?.[row] ?? 0] ?? byDir[dir][0];
+  }
+  validateSpriteContacts(byDir, idle, meta);
+  assert.throws(() => validateSpriteContacts(byDir, idle, { ...meta, contacts: undefined }), /Missing or empty/);
+  assert.throws(() => validateSpriteContacts(byDir, idle, { ...meta, contacts: [] }), /Missing or empty/);
+  const shifted = structuredClone(meta);
+  shifted.contacts[0].poses.se[0].x = 0;
+  shifted.contacts[0].poses.se[0].y = 0;
+  assert.throws(() => validateSpriteContacts(byDir, idle, shifted), /transparent/);
+
+  const camera = new IsoCamera25D({
+    sceneW: 1920,
+    sceneH: 1080,
+    projection: { originX: 960, originY: 420, tileW: 96, tileH: 48, zScalePxPerMeter: 83.1384, camForwardZ: -0.5 },
+  });
+  const planted = measureContactDrift([
+    { u: 10, v: 10, z: 0, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 10, v: 10, z: 0.22, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 15, v: 10, z: 0.22, anchorX: 48, anchorY: 116, boost: true, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 10, v: 10, z: 0.44, anchorX: 48, anchorY: 116, recovery: true, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 10, v: 10, z: 0.44, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 10, v: 10, z: 0.66, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+  ], camera);
+  assert.equal(planted.maxFlatDriftProdPx, 0);
+  assert(planted.maxFlatDriftProdPx <= 2);
+
+  const sliding = measureContactDrift([
+    { u: 10, v: 10, z: 0, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+    { u: 10.24, v: 10, z: 0, anchorX: 48, anchorY: 116, support: { foot: "right", stage: "flat", x: 46, y: 116 } },
+  ], camera);
+  assert(sliding.maxFlatDriftProdPx > 2, "Drift evaluator failed to reject shifted flat-foot sample");
+  console.log("PASS sprite contact validation & drift evaluator unit checks");
+}
 
 // Run synchronously so the monitor refresh rate cannot add simulation steps.
 function replay(pointerId, u, v, corner) {
@@ -91,6 +153,202 @@ function replay(pointerId, u, v, corner) {
   }
 }
 
+function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
+  const q = window.__TPC_QA__, { player, spencer, physics, renderer, jusseliaSprites } = q;
+  const pad = document.getElementById("move-pad"), rect = pad.getBoundingClientRect();
+  const speedBtn = document.getElementById("btn-speed");
+  const original = renderer.render;
+  let lastHuman = null;
+  renderer.render = function(ctx, w, h, cam, actors, ...args) {
+    lastHuman = actors[0]?.spriteFrame ?? null;
+    return original.call(this, ctx, w, h, cam, actors, ...args);
+  };
+  const assertOk = (ok, msg) => { if (!ok) throw Error(msg); };
+  const padSteer = (tilt) => {
+    const distance = Math.sign(tilt) * (0.14 + 0.86 * Math.abs(tilt)) * rect.width * 0.31;
+    pad.dispatchEvent(new PointerEvent("pointermove", {
+      pointerId,
+      clientX: rect.x + rect.width / 2 - distance * 2 / Math.sqrt(5),
+      clientY: rect.y + rect.height / 2 - distance / Math.sqrt(5),
+    }));
+  };
+  const startU = Math.floor(u * 4) / 4 + 0.125;
+  const startV = Math.floor(v * 4) / 4 + 0.125;
+  const reset = (cu = startU, cv = startV, gait = corner ? "jog" : "walk") => {
+    if (speedBtn.getAttribute("aria-pressed") === "true") speedBtn.click();
+    q.setKeys([]);
+    player.path = [];
+    player.pendingInteractable = null;
+    player.moving = false;
+    player.stridePhase = 0;
+    player.strideCount = 0;
+    player.distanceMeters = 0;
+    player.gait = gait;
+    player.lastLift = null;
+    player.liftCount = 0;
+    q.teleportForVisualQA(cu, cv);
+    const sx = physics.canStandAt(cu + 0.74, cv, 0.20) ? cu + 0.74 : cu;
+    Object.assign(spencer, { u: sx, v: cv, z: physics.getElevation(sx, cv), moving: false });
+    q.companionAI.reset(cu, cv, player.z);
+  };
+  try {
+    // 1. Equal-distance phase invariance across pad, keyboard, and tap paths (pure -u vector)
+    const targetDist = 0.96;
+    const sameGaitRuns = [];
+    const runToDist = (label, expectedGait, stepFn) => {
+      reset(startU, startV, expectedGait);
+      for (let i = 0; i < 180 && player.distanceMeters < targetDist; i++) stepFn();
+      assertOk(player.distanceMeters >= targetDist, label + " did not reach " + targetDist + "m");
+      assertOk(player.gait === expectedGait, label + " unexpected gait " + player.gait + " (expected " + expectedGait + ")");
+      const totalPhase = player.strideCount + player.stridePhase;
+      const expectedPhase = player.distanceMeters / player.strideMeters;
+      assertOk(Math.abs(totalPhase - expectedPhase) < 1e-6, label + " phase mismatch " + totalPhase + " vs " + expectedPhase);
+      return { label, totalPhase, distanceMeters: player.distanceMeters, strideMeters: player.strideMeters };
+    };
+
+    if (!corner) {
+      sameGaitRuns.push(runToDist("pad-0.5", "walk", () => { padSteer(0.5); q.stepFixed(1); }));
+      padSteer(0);
+    } else {
+      const slowWalk = runToDist("corner-pad-0.5", "walk", () => { padSteer(0.5); q.stepFixed(1); });
+      assertOk(Math.abs(slowWalk.strideMeters - 1.2) < 1e-6, "corner slow pad did not use walk stride");
+      padSteer(0);
+    }
+    const mainGait = corner ? "jog" : "walk";
+    sameGaitRuns.push(runToDist("pad-1.0", mainGait, () => { padSteer(1.0); q.stepFixed(1); }));
+    padSteer(0);
+    sameGaitRuns.push(runToDist("keys-wa", mainGait, () => { q.setKeys(["w", "a"]); q.stepFixed(1); }));
+    q.setKeys([]);
+
+    reset(startU, startV, mainGait);
+    const goalU = startU - 1.25;
+    q.actions.walkTo({ u: goalU, v: startV, z: physics.getElevation(goalU, startV) });
+    assertOk(player.path.length > 0, "tap path failed to generate");
+    for (let i = 0; i < 180 && player.distanceMeters < targetDist; i++) q.stepFixed(1);
+    assertOk(player.distanceMeters >= targetDist, "tap path did not reach " + targetDist + "m");
+    assertOk(player.gait === mainGait, "tap path unexpected gait " + player.gait);
+    sameGaitRuns.push({
+      label: "tap-path",
+      totalPhase: player.strideCount + player.stridePhase,
+      distanceMeters: player.distanceMeters,
+      strideMeters: player.strideMeters,
+    });
+    const oneStepPhase = (player.speed / 60) / player.strideMeters + 1e-6;
+    for (let i = 0; i < sameGaitRuns.length; i++) {
+      for (let j = i + 1; j < sameGaitRuns.length; j++) {
+        const diff = Math.abs(sameGaitRuns[i].totalPhase - sameGaitRuns[j].totalPhase);
+        assertOk(diff <= oneStepPhase, `Phase invariance failed: ${sameGaitRuns[i].label} vs ${sameGaitRuns[j].label} diff=${diff}`);
+      }
+    }
+
+    // 2. Phase continuity across turns & gait changes + teleport exclusion
+    reset(startU, startV, mainGait);
+    let expectedTotal = 0;
+    const stepAndAccum = (label) => {
+      const pu = player.u, pv = player.v;
+      q.stepFixed(1);
+      const moved = player.moving ? Math.hypot(player.u - pu, player.v - pv) : 0;
+      expectedTotal += moved / player.strideMeters;
+      const actualTotal = player.strideCount + player.stridePhase;
+      assertOk(Math.abs(actualTotal - expectedTotal) < 1e-6, label + " continuity mismatch");
+    };
+    q.setKeys(["w", "a"]);
+    for (let i = 0; i < 8; i++) stepAndAccum("turn-wa");
+    const phaseAtTurn = player.stridePhase;
+    q.setKeys(["s", "d"]);
+    stepAndAccum("turn-sd-first");
+    assertOk(player.stridePhase !== 0 && player.stridePhase >= phaseAtTurn || player.strideCount > 0, "Phase reset on turn");
+    for (let i = 0; i < 7; i++) stepAndAccum("turn-sd");
+    q.setKeys([]);
+    const phaseBeforeGait = player.stridePhase;
+    padSteer(0.5);
+    stepAndAccum("gait-half-first");
+    assertOk(player.stridePhase !== 0 && (player.stridePhase >= phaseBeforeGait || player.strideCount > 0), "Phase reset on gait change");
+    for (let i = 0; i < 7; i++) stepAndAccum("gait-half");
+    padSteer(0);
+
+    const phaseBeforeTp = player.stridePhase;
+    const distBeforeTp = player.distanceMeters;
+    q.teleportForVisualQA(startU, startV);
+    assertOk(player.stridePhase === phaseBeforeTp && player.distanceMeters === distBeforeTp, "Teleport altered stride phase/distance");
+
+    // 3. Blocked motion exclusion & 1-axis wall-slide post-collision advancement
+    const fullStepDist = player.speed / 60;
+    const diagStep = fullStepDist * Math.SQRT1_2;
+    let slideCell = null;
+    for (let row = 2; row < physics.rows - 2 && !slideCell; row++) {
+      for (let col = 2; col < physics.cols - 2 && !slideCell; col++) {
+        const cell = physics.cellToWorld(col, row);
+        const pt = { u: cell.u + 0.08, v: cell.v };
+        const z = physics.getElevation(pt.u, pt.v);
+        if (!physics.canStandAt(pt.u, pt.v, player.radius) || Math.abs(z) > 1e-6) continue;
+        if (!physics.canStandAt(pt.u + diagStep, pt.v, player.radius, z)
+          && physics.canStandAt(pt.u, pt.v + diagStep, player.radius, z)
+          && !physics.moveCapsule(pt.u, pt.v, fullStepDist, 0, player.radius).moved) {
+          slideCell = pt;
+        }
+      }
+    }
+    assertOk(slideCell, "No wall-slide test cell found");
+
+    // Pure +u into blocked wall -> moving=false, phase unchanged (keys "s"+"d")
+    reset(slideCell.u, slideCell.v, "walk");
+    const blockedPhase = player.stridePhase;
+    q.setKeys(["s", "d"]);
+    q.stepFixed(1);
+    q.setKeys([]);
+    assertOk(!player.moving && player.stridePhase === blockedPhase, "Blocked wall step advanced stride phase");
+
+    // Diagonal (+u, +v) -> pure screen down ("s") slides along +v with reduced distance
+    reset(slideCell.u, slideCell.v, "walk");
+    const preSlideU = player.u, preSlideV = player.v, preSlidePhase = player.stridePhase;
+    q.setKeys(["s"]);
+    q.stepFixed(1);
+    q.setKeys([]);
+    const slideDist = Math.hypot(player.u - preSlideU, player.v - preSlideV);
+    assertOk(player.moving && slideDist > 0 && slideDist < fullStepDist * 0.9, `Wall slide distance unexpected: ${slideDist} vs ${fullStepDist}`);
+    const deltaPhase = (player.strideCount + player.stridePhase) - preSlidePhase;
+    assertOk(Math.abs(deltaPhase - slideDist / player.strideMeters) < 1e-9, "Wall slide did not advance phase by actual post-collision distance");
+
+    // 4. Stair climb & foot-contact roll/lift check
+    const exits = q.zoneMeta.exits;
+    const feetSeen = new Set();
+    const stagesSeen = new Set();
+    try {
+      q.zoneMeta.exits = [];
+      reset(stairRoute.from[0], stairRoute.from[1], "walk");
+      const startZ = player.z;
+      player.path = physics.findPath(player.u, player.v, stairRoute.to[0], stairRoute.to[1], player.radius);
+      assertOk(player.path.length > 0, "Stair route unreachable");
+      for (let i = 0; i < 450 && player.path.length > 0; i++) {
+        q.stepFixed(1);
+        const sup = player.support;
+        assertOk(sup && sup.foot && sup.stage, "Missing support descriptor during stair climb");
+        if (player.moving) {
+          feetSeen.add(sup.foot);
+          stagesSeen.add(sup.stage);
+        }
+        assertOk(lastHuman?.u32, "Missing rendered player frame during stair climb");
+        const px = lastHuman.u32[sup.y * lastHuman.w + sup.x];
+        assertOk((px >>> 24) >= 128, `Support contact (${sup.x},${sup.y}) transparent on rendered frame`);
+      }
+      assertOk(player.z - startZ > 0.18, `Stair climb elevation delta too small: ${player.z - startZ}`);
+      assertOk(feetSeen.has("right") && feetSeen.has("left"), "Stair climb did not alternate both feet");
+      assertOk(stagesSeen.has("heel") && stagesSeen.has("flat") && stagesSeen.has("toe"), "Stair climb missing heel/flat/toe stages");
+      assertOk(player.liftCount >= 2 && Boolean(player.lastLift?.foot), "Stair climb did not record foot lifts");
+      return { runs: sameGaitRuns.length, feet: [...feetSeen], stages: [...stagesSeen], liftCount: player.liftCount };
+    } finally {
+      q.zoneMeta.exits = exits;
+      reset(startU, startV, "walk");
+    }
+  } finally {
+    padSteer(0);
+    q.setKeys([]);
+    renderer.render = original;
+    void jusseliaSprites;
+  }
+}
+
 async function measure(web, zone, u, v, width = 1440, height = 900) {
   const corner = zone === "z2_corner", touch = width !== 1440;
   const app = await startStaticServer(web);
@@ -109,6 +367,9 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
     if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[center]});
     else await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
     const m = await chrome.evalJS(`(${replay})(window.motionPointer,${u},${v},${corner})`);
+    if (touch) await chrome.send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]});
+    else await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
+
     assert.equal(m.zone, zone);
     assert.equal(m.speed, corner ? 3.6 : 2.6, "Unexpected change to travel pace");
     assert.deepEqual([...chrome.exceptions, ...chrome.consoleErrors, ...app.failed404s], []);
@@ -118,11 +379,25 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
       assert(Math.abs(s.meters - step * s.ticks) < 1e-6, zone + " distance " + key);
       if (factor && key !== "boost") assert(s.poses.length > 1, zone + " frozen " + key);
     }
+    assert(m.full.poses.length >= m.slow.poses.length + 2, zone + " cadence did not scale with distance");
     if (corner) {
       assert(m.slow.starts > 0 && m.slow.starts <= 11, "Slow follow regressed");
       assert(m.reverse.backwards <= 4, "Reversal regressed");
       assert(m.full.maxHoldPx <= 24, "Held drawing traveled farther than baseline");
     }
+
+    if (width === 1440) {
+      await chrome.evalJS(`(() => {
+        const pad = document.getElementById("move-pad");
+        pad.addEventListener("pointerdown", e => window.motionPointer2 = e.pointerId, {once:true});
+        return true;
+      })()`);
+      await chrome.send("Input.dispatchMouseEvent", {type:"mousePressed", button:"left", buttons:1, ...center});
+      const proof = await chrome.evalJS(`(${verifyStrideClock})(window.motionPointer2,${u},${v},${corner},${JSON.stringify(STAIR_ROUTES[zone])})`);
+      await chrome.send("Input.dispatchMouseEvent", {type:"mouseReleased", button:"left", buttons:0, ...center});
+      console.log(zone, "stride/contact proof:", JSON.stringify(proof));
+    }
+
     measurements.push({ width, height, ...m });
     console.log(zone, width, "slow/full pose runs", m.slow.poses.length, m.full.poses.length,
       "slow dog starts", m.slow.starts, "max full held-pose travel (px)", m.full.maxHoldPx.toFixed(1));
@@ -133,6 +408,7 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
 }
 
 try {
+  verifyContactUnitContracts();
   await measure(buildPlainMap(path.join(temp, "web")), plainRoute.origin, 3.5, 4);
   const web = path.resolve(import.meta.dirname, "../web");
   await measure(web, "z1_post_office", 5.8, 6.2);

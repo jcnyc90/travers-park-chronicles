@@ -159,7 +159,38 @@ function drawMarkers(web) {
     }
     const folder = path.join(web, "assets/sprites");
     encodePngRGBA(path.join(folder, file + ".png"), w, h, pixels);
-    fs.writeFileSync(path.join(folder, file + ".json"), JSON.stringify({ id, cellW, cellH, cols, rows, dirs, anchorX, anchorY, fps: 8 }));
+    const meta = { id, cellW, cellH, cols, rows, dirs, anchorX, anchorY, fps: 8 };
+    if (id === "jusselia") {
+      meta.strideMeters = 1.2;
+      meta.gaits = {
+        walk: { strideMeters: 1.2, enterBelow: 2.9 },
+        jog: { strideMeters: 1.38, enterAbove: 3.1 },
+      };
+      meta.restContacts = Object.fromEntries(dirs.map((d) => [d, { foot: "right", stage: "flat", x: 43, y: 114 }]));
+      meta.contacts = [
+        {
+          foot: "right",
+          startPhase: 0.0,
+          liftPhase: 0.5,
+          poses: Object.fromEntries(dirs.map((d) => [d, [
+            { col: 0, stage: "heel", untilPhase: 0.25, x: 42, y: 114 },
+            { col: 1, stage: "flat", untilPhase: 0.4, x: 43, y: 114 },
+            { col: 1, stage: "toe", untilPhase: 0.5, x: 44, y: 114 },
+          ]])),
+        },
+        {
+          foot: "left",
+          startPhase: 0.5,
+          liftPhase: 1.0,
+          poses: Object.fromEntries(dirs.map((d) => [d, [
+            { col: 2, stage: "heel", untilPhase: 0.75, x: 52, y: 114 },
+            { col: 3, stage: "flat", untilPhase: 0.9, x: 53, y: 114 },
+            { col: 3, stage: "toe", untilPhase: 1.0, x: 54, y: 114 },
+          ]])),
+        },
+      ];
+    }
+    fs.writeFileSync(path.join(folder, file + ".json"), JSON.stringify(meta));
   }
 }
 

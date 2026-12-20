@@ -1,12 +1,12 @@
 # Character motion plan
 
-**Status** · Designed on December 20, 2026. Tests and baseline recordings exist. All gameplay, art and audio changes are pending.
+**Status** · Step 1 implemented and verified on December 20, 2026 (`7/7` automated gates passed, cadence target promoted). Steps 2–7 remain pending.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
 
-Start with **step 1 only** for the first tested commit. Follow [AGENTS.md](../AGENTS.md) including the writer lock. Read the [movement and rendering contracts](../ARCHITECTURE.md#3-physics-collision-elevation--companion-ai). Run the plain foundation first. Replay the baseline, then replace the player's elapsed-time walk clock with distance traveled after collision. Use the existing sheets until the first engine proof passes. Continue through the numbered steps in order, keeping the checkpoint current.
+Step 1 is committed on `main` (post-collision distance stride clock, walk/jog gait hysteresis, 8-direction rolling `heel → flat → toe` foot contacts, contact validation, and drift evaluator). Start next with **step 2 only** (`companionAI.js` smooth follow, U-turn pruning, and open-space side-stepping — awaiting Director sign-off on the follow-rule update before editing). Follow [AGENTS.md](../AGENTS.md) including the writer lock. Read the [movement and rendering contracts](../ARCHITECTURE.md#3-physics-collision-elevation--companion-ai). Keep the existing sheets until Step 3. Continue through the numbered steps in order, keeping the checkpoint current.
 
 [Watch the original walk](corner/motion-before.mp4) · [Watch the shoes at quarter speed](corner/motion-before-slow.mp4)
 
@@ -52,7 +52,7 @@ node tests/run_motion_qa.mjs --targets
 
 The regular test protects pace and first-step response, rejects frozen travel and guards against worsening the measured corner limits. It writes `motion.json` in the printed evidence folder. Pose runs use cached frame identities. The report also checks the color of the lowest opaque pixel against the composited buffer at both ends of a hold. That is a sliding diagnostic, not proof of a planted foot. Plain markers have identical artwork.
 
-**Expected today** · `--targets` exits nonzero with five open targets in each corner layout. It applies the proposed goals in addition to the regular checks. Promote each verified improvement into the regression checks as it lands. Replace the cadence and hold heuristics with phase and annotated-contact checks when available. A new frame allocation or a faster loop cannot prove good motion.
+**Current progress after step 1** · On the corner replay, slow/full pose runs shifted from `16 / 16` to `13 / 21` and max full-tilt held-pose travel dropped from `23.3` to `16.6` scene pixels (indoor `16.6 → 14.3–14.8`). Cadence scaling is now promoted into the regular checks. `--targets` exits nonzero with **4 remaining targets across 3 corner viewports (12 observations)**: slow follow, reversal, settle/idle, and `<= 12 px` frame hold on the 4-frame legacy sheet. Promote each verified improvement into the regression checks as it lands. Replace the hold heuristic with annotated-contact checks when new artwork arrives. A new frame allocation or a faster loop cannot prove good motion.
 
 After runtime or asset changes rebuild with `node pipeline/build_release_manifest.mjs`. Run `node tools/director/health.mjs` for the full suite, including the regular motion checks. Record the report, open targets and next action in the [collaboration log](DIRECTOR_COLLABORATION_LOG.md). Commit tested work and release only your own lease.
 
