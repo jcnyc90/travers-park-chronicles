@@ -66,6 +66,18 @@ export function hudController(game) {
     const goal = state.street.data.guide[state.destination];
     actions.walkTo(goal);
   });
+  document.getElementById("next-action").addEventListener("click", () => {
+    if (!state.streetUI || !fsm.is(GAME_MODES.EXPLORE)) return;
+    const { task, stage } = state.streetUI;
+    const target = task.targets[stage];
+    if (!target) {
+      actions.openClueNotebook();
+      document.getElementById("btn-record").click();
+      return;
+    }
+    const item = actions.interactionTargets().find(hit => (hit.hideFlag || hit.repeatFlag) === target);
+    if (item) actions.approach(item);
+  });
   btnInteract.addEventListener("click", actions.handleAction);
   btnMute.addEventListener("click", () => {
     unlockOnce();

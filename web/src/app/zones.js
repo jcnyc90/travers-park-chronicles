@@ -106,6 +106,7 @@ export function zoneController(game) {
       zoneTitleEl.textContent = meta.displayName;
       state.activeExitBlockedId = null;
       Object.assign(player, nextState.party.jusselia);
+      player.speed = meta.street?.walkSpeed ?? 2.6;
       Object.assign(spencer, nextState.party.spencer);
       if (state.street) {
         state.streetUI = new StreetUI(state.street, player, state.saveState.flags, actions.approach, (point) => {

@@ -67,7 +67,7 @@ async function boot() {
   const state = {
     street: null, streetUI: null, destination: 0, zoneMeta: null, activeBundle: null,
     camera: null, physics: null, dialogues: {}, saveState: null, activeExitBlockedId: null,
-    activeDialogue: null, viewW: 0, viewH: 0, dpr: 1, touch: null, tapFeedback: null,
+    boost: false, stick: null, activeDialogue: null, viewW: 0, viewH: 0, dpr: 1, touch: null, tapFeedback: null,
   };
   const lighting = episode.lighting || {};
   const look = urlParams.get("light");

@@ -281,6 +281,76 @@
       .street #telemetry-pill { padding:5px 10px; }
       .street #touch-hint:not([hidden]) { font-size:14px; padding:4px 9px; }
     }
+    :root {
+      --pad: clamp(104px, 15vmin, 142px);
+      --edge: max(18px, env(safe-area-inset-left));
+      --floor: max(18px, env(safe-area-inset-bottom));
+      --lift: 0px;
+    }
+    #move-pad, #btn-speed {
+      position:fixed; z-index:11; touch-action:none; -webkit-touch-callout:none;
+      user-select:none; -webkit-user-select:none; border-radius:50%;
+      box-shadow:0 4px 12px #10243542, inset 0 0 0 3px #18253855;
+      border:2px solid #fffae7; background:#102339c9; color:#fff8e4;
+    }
+    #move-pad {
+      width:var(--pad); height:var(--pad); left:var(--edge);
+      bottom:calc(var(--floor) + var(--lift)); cursor:grab;
+      display:grid; place-items:center;
+    }
+    #move-pad.held { cursor:grabbing; background:#102339eb; }
+    #move-pad>* { pointer-events:none; }
+    #move-pad svg { position:absolute; width:100%; height:100%; }
+    #move-pad .knob {
+      width:38%; aspect-ratio:1; border-radius:50%; background:#fff7de;
+      box-shadow:0 3px 5px #09142388, inset 0 -4px #bcb6a6; border:2px solid #fffdf6;
+    }
+    #move-pad.held .knob { background:#ffcf76; box-shadow:0 2px 5px #09142399; }
+    #btn-speed {
+      width:76px; height:76px; right:max(18px, env(safe-area-inset-right));
+      bottom:calc(var(--floor) + var(--lift) + var(--pad) / 2 - 38px);
+      display:grid; place-content:center; gap:2px;
+      font-weight:800; font-size:24px; line-height:1; cursor:pointer;
+    }
+    #btn-speed small { font-size:13px; }
+    #btn-speed[aria-pressed=true] { background:#ffce70; color:#132238; border-color:#132238; }
+    #btn-speed:active { transform:scale(.94); }
+    .paused #move-pad, .paused #btn-speed, #next-action { display:none; }
+    .street #telemetry-pill { padding:8px 10px; }
+    .street .world-label { top:max(var(--label-y), calc(env(safe-area-inset-top) + 137px)); }
+    .street #telemetry-line { font-size:13px; color:#e1e7f0; display:block; }
+    .street #next-action {
+      display:block; width:100%; pointer-events:auto; border:0; border-radius:7px;
+      margin-top:6px; min-height:44px; padding:5px 10px; background:#ffda8e; color:#152337;
+      font-size:15px; font-weight:700; cursor:pointer; text-align:left;
+    }
+    .street #next-action:active { background:#ffbe52; }
+    .street.paused #next-action { display:none; }
+    #touch-hint:not([hidden]) { text-align:center; overflow-wrap:anywhere; white-space:normal; }
+    @media (max-width: 760px) and (orientation: portrait), (max-width: 609px) {
+      .street { --lift:56px; }
+      #touch-hint:not([hidden]), .street #touch-hint:not([hidden]) {
+        max-width:calc(100vw - var(--pad) - 134px); width:max-content;
+        left:calc(50% + (var(--pad) - 76px) / 2);
+        bottom:calc(var(--floor) + var(--lift) + var(--pad) / 2);
+        transform:translate(-50%,50%); font-size:13px; padding:5px 6px;
+      }
+    }
+    @media (max-width: 609px) and (max-height: 360px) {
+      .street { --lift:50px; --pad:86px; }
+    }
+    @media (max-height:480px) {
+      :root { --pad:96px; --floor:max(10px, env(safe-area-inset-bottom)); }
+      .street #telemetry-pill { padding:5px 8px; font-size:14px; }
+      .street .world-label { top:max(var(--label-y), calc(env(safe-area-inset-top) + 137px)); }
+    .street #telemetry-line { font-size:12px; }
+      .street #next-action { margin-top:3px; font-size:14px; }
+    }
+    @media (max-height:480px) and (min-width:610px) {
+      .street { --lift:0px; }
+      .street #hud-controls { left:calc(var(--edge) + var(--pad) + 5px); right:calc(82px + max(18px, env(safe-area-inset-right))); }
+      .street #hud-controls .hud-btn { padding:0 5px; font-size:13px; }
+    }
   </style>
 </head>
 <body>
@@ -288,10 +358,19 @@
   <div id="zone-fade" style="position:fixed;inset:0;background:#14111b;opacity:0;pointer-events:none;transition:opacity 0.22s ease;z-index:40;"></div>
 
   <div id="street-markers"></div>
+  <div id="move-pad" role="group" aria-label="Drag to move in any direction, or use WASD or arrow keys">
+    <svg aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="50" cy="50" r="31" opacity=".3" stroke-width="1.5"/>
+      <path d="M44 13 50 7 56 13 M87 44 93 50 87 56 M44 87 50 93 56 87 M13 44 7 50 13 56"/>
+    </svg>
+    <span class="knob"></span>
+  </div>
+  <button id="btn-speed" type="button" aria-pressed="false" aria-keyshortcuts="Shift" aria-label="Triple movement speed" title="Toggle 3× speed (Shift)">3×<small>Speed</small></button>
   <div class="hud-top">
     <div class="pill" id="telemetry-pill">
       <strong id="zone-title">Travers Park Chronicles</strong>
       <span id="telemetry-line">Loading game…</span>
+      <button id="next-action" type="button"></button>
     </div>
     <div class="controls-row" id="hud-controls">
       <button class="hud-btn active" id="btn-map" hidden>Map</button>
@@ -310,7 +389,7 @@
         <button id="close-map" class="hud-btn">Back</button>
         <button class="hud-btn active" id="btn-guide" hidden></button>
       </div>
-      <p>Tap anywhere on mint pavement or gold steps and stripes to walk there. Drag on the street to take over.</p>
+      <p>Tap anywhere on mint pavement or gold steps and stripes to walk there. Drag the pad to steer. Tap 3× to speed up or slow down.</p>
       <div class="map-row"><strong id="map-west"></strong><strong id="map-east"></strong></div>
       <canvas id="walk-map" width="1056" height="228" aria-label="Walk to a point on the street"></canvas>
       <p>White dot · You &nbsp; Gold dots · Missing pieces</p>
@@ -324,7 +403,7 @@
     <p></p>
     <button id="retry-load" class="hud-btn">Retry</button>
   </div>
-  <p id="touch-hint" class="pill" hidden>Tap to walk · Drag to steer</p>
+  <p id="touch-hint" class="pill" hidden>Tap to walk or drag the pad</p>
   <button id="update-banner" hidden>Update ready — Tap to refresh</button>
 
   <div id="dialogue-box" role="dialog" aria-live="polite" hidden>

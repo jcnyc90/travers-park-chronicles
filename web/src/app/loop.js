@@ -17,16 +17,27 @@ export function startLoop(game) {
       return;
     }
 
-    state.street?.step(player,dt);
+    state.street?.step(player, dt);
+    // Boost only the party. Keep each collision, follower and trigger step
+    // at walking distance, and let the signal and NPCs keep real time.
+    const steps = state.boost ? 3 : 1;
+    for (let i = 0; i < steps && fsm.is(GAME_MODES.EXPLORE); i++) {
+      moveParty(dt);
+    }
+    updateView(dt);
+  }
+
+  function moveParty(dt) {
     let sxIn = 0, syIn = 0;
     if (keys.has("w") || keys.has("arrowup")) syIn -= 1;
     if (keys.has("s") || keys.has("arrowdown")) syIn += 1;
     if (keys.has("a") || keys.has("arrowleft")) sxIn -= 1;
     if (keys.has("d") || keys.has("arrowright")) sxIn += 1;
-    const steering = state.touch?.dragging && sxIn === 0 && syIn === 0;
+    const axis = state.stick ?? (state.touch?.dragging ? state.touch : null);
+    const steering = axis && sxIn === 0 && syIn === 0;
     if (steering) {
-      sxIn = state.touch.dx;
-      syIn = state.touch.dy;
+      sxIn = axis.dx;
+      syIn = axis.dy;
     }
 
     if (sxIn !== 0 || syIn !== 0) {
@@ -85,7 +96,9 @@ export function startLoop(game) {
     if (player.moving) player.animT += dt;
     companionAI.update(spencer, player, state.physics, dt);
     actions.checkExitTriggers();
+  }
 
+  function updateView(dt) {
     state.camera.follow(player.u, player.v, player.z, state.viewW, state.viewH, dt, state.dpr);
 
     saveTimer += dt;

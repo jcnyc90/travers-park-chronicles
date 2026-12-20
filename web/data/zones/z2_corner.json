@@ -64,7 +64,7 @@
       "cycle": [
         {
           "state": "stop",
-          "seconds": 4,
+          "seconds": 2,
           "label": "Wait"
         },
         {
@@ -74,13 +74,13 @@
         },
         {
           "state": "clear",
-          "seconds": 5,
+          "seconds": 2,
           "label": "Finish crossing"
         }
       ]
     },
-    "hint": "Tap mint pavement or drag to steer",
-    "frontage": "Post Office · Explore the mint sidewalk",
+    "hint": "Drag the pad to move",
+    "frontage": "Post Office steps",
     "crossing": "78th St",
     "objective": {
       "parts": [
@@ -91,20 +91,20 @@
       "finish": "match",
       "stages": [
         [
-          "Recover the torn address  ·  0/2",
-          "Ask Rosa or search by the school across 78th St."
+          "Find the torn address · 0/2",
+          "Talk to Rosa for the first piece →"
         ],
         [
-          "Find the torn address  ·  1/2",
-          "Find the page by P.S. 69. Tap Map to see it."
+          "Find the torn address · 1/2",
+          "Walk to the page by the school →"
         ],
         [
-          "Find the torn address  ·  1/2",
-          "Ask Rosa by the Post Office. Tap Map to find her."
+          "Find the torn address · 1/2",
+          "Walk back and ask Rosa →"
         ],
         [
-          "✓  Address found  ·  2/2",
-          "Open Clues to read the file or keep exploring."
+          "Address restored · 2/2",
+          "Read the restored file →"
         ]
       ],
       "empty": "Wind tore the address off your records. Rosa and the school sidewalk are good places to look.",
@@ -120,7 +120,15 @@
         "front": "Post Office closed. Try the steps or sidewalk.",
         "yard": "School grounds. Stay on the mint sidewalk.",
         "blocked": "Try a spot on the mint sidewalk."
-      }
-    }
+      },
+      "preview": "Test street · Buildings are placeholders",
+      "targets": [
+        "rosaMet",
+        "paperFound",
+        "rosaMet",
+        null
+      ]
+    },
+    "walkSpeed": 3.6
   }
 }

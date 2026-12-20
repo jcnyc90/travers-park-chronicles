@@ -9,7 +9,7 @@
 
 ## 1. Locked Tech, Camera & Physics Spec
 - **Engine & Delivery:** **Web (HTML5 / Canvas2D + JavaScript)** hosted free on **GitHub Pages**, packaged as an **Offline iOS PWA** (*Add to Home Screen* full-screen app, zero \$99 Apple Developer fee).
-- **Controls:** **Mac keyboard** (WASD/Arrows + E/Space) AND **iPhone touch** (tap-to-walk pathfinding + tap-to-inspect).
+- **Controls:** **Mac keyboard** (WASD/Arrows + E/Space) AND **iPhone touch** (tap to walk, tap to inspect or drag the 360° pad). Tap 3× or press Shift to toggle faster travel. The opening street test includes a gold button that guides the player to the next clue.
 - **Save System:** Automatic local browser saves (`localStorage` / `IndexedDB`) + **1-tap Export / Import Save (.json / save code)** for full protection across Safari clears or phone resets.
 - **Visual Style:** **2.5D Pre-Rendered 2:1 Isometric Pixel Art** (`1px` crisp outlines, warm painterly lighting).
 - **Camera Orientation (Locked):** **Fixed 2:1 Orthographic Isometric** (45° diagonal grid, zero vanishing point, smooth follow-panning, integer/nearest-neighbor pixel scaling—no free 3D camera rotation).

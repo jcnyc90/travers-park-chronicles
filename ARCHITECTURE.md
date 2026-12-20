@@ -153,6 +153,7 @@ Only the active mode receives input; transitions clear held movement keys and ac
 
 - **Integer Crisp Pixel Zoom:** Use integer scaling (`1×`, `2×`, `3×`, `4×`) calculated from `devicePixelRatio` so every pixel is razor-sharp with zero shimmering. Provide `Auto Crisp`, `Close`, and `Wide` presets.
 - **Responsive Portrait & Landscape:** Use `100dvh` (not `100vh`) and `env(safe-area-inset-*)` on all HUD panels so iPhone Dynamic Island, notch, home indicator, and macOS Dock never clip UI.
+- **Movement pad and speed** · A 360° pad maps a radial dead zone and proportional tilt through the inverse camera projection. Only sprite facing snaps to eight directions. Releasing or cancelling the pointer stops steering. Clear input on loss of focus and on mode changes. Tap 3× or press Shift to toggle three party movement steps per fixed tick. Check collisions, Spencer and exits at each step. Advance NPCs, signals, saves and camera once per tick. Speed mode is local to the current session. The street test uses 3.6 m/s normally and 10.8 m/s boosted. Other existing scenes use 2.6 and 7.8 m/s.
 - **Touch & Keyboard Parity:**
   - Touch: Single tap ground = A* walk with ground-ring feedback; single tap interactable/NPC = walk to approach point and auto-trigger interaction on arrival; all buttons `>= 44×44px` CSS touch targets; `touch-action: none`.
   - Keyboard: WASD/Arrows, `E`/`Space`/`Enter` (interact), `I`/`Tab` (Inventory & Clue Notebook), `Esc` (close), `L` (dev-only debug overlay, disabled in production).

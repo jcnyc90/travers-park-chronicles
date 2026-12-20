@@ -6,20 +6,20 @@
 
 **Pass or fail**
 
-1. Stand still. Rosa should patrol. Approach, tap them to talk, walk away, then come back. They should greet you again and resume walking after you leave.
+1. Tap the gold **Talk to Rosa** button. Read her clue and tap the dialogue to close it. Follow the next gold button to the school page, then open the restored file. The counter should go from 0/2 to 2/2.
 2. Tap **Map** and choose **Auto walk to school**. On red the guided walk should wait, keep its destination and continue on white. Watch the striped path and both actors. Pick up the page by the school, check **Clues** for the restored address and use **Map** to return to the Post Office.
-3. Try tap, drag and WASD. Approach the curb away from the crossing, the empty pits and the steps. The curb and pits should block you. Check that Spencer follows up and down the steps.
+3. Drag the lower-left pad in a circle, let go to stop and tap **3×** to toggle speed. Try Shift, tap, drag and WASD. Approach the curb away from the crossing, the empty pits and the steps. The curb and pits should block you. Check that Spencer follows up and down the steps.
 4. Open the Director Desk block map to compare the street and the front entrance with the map. Check the order, distances, sightlines and readability in both orientations. Report unclear or misplaced features separately from control issues.
 
 **Ignore** the block colors, recolored neighbor sprite, plan lettering and signal graphics for art approval. Their placement, the walking space and the characters' visibility still matter. The signal timing is fictional and the street grade is provisional.
 
 ## Open and reproduce
 
-Serve the milestone worktree's `web/` over localhost. For example, run `python3 -m http.server 7837 --bind 127.0.0.1 --directory web` and open [the review](http://127.0.0.1:7837/?review=corner) on the same Mac. The normal URL opens the painted game. The approved list of story zones and the original autosave are unchanged. The review has its own IndexedDB key and localStorage mirror. There is no story exit, guessed doorway trigger or new zone transition. Both variants use the same bootstrapper, simulation, renderer, service worker and preloaded release.
+Serve the unified checkout’s `web/` over localhost. For example, run `python3 -m http.server 7837 --bind 127.0.0.1 --directory web` and open [the review](http://127.0.0.1:7837/?review=corner) on the same Mac. The normal URL opens the painted game. The approved list of story zones and the original autosave are unchanged. The review has its own IndexedDB key and localStorage mirror. There is no story exit, guessed doorway trigger or new zone transition. Both variants use the same bootstrapper, simulation, renderer, service worker and preloaded release.
 
 - The [plan](../../web/assets/zones/z2_corner/plan.png) shows the actual 0.25 m grid, including the provisional stair extension. The playable limits are u 72–138, v 6–15.5. The rest of the frame gives camera context. The review ends on the west sidewalk. The earlier [Three.js proof](../../tests/street_review/README.md) is still the longer route to the turn at 77th Street.
 - Rebuild from the repo root with `PATH="/opt/homebrew/bin:$PATH"`. Install `npm install --prefix <temporary-prefix> three@0.165.0 @napi-rs/canvas@0.1.80`, then run `node pipeline/bake_corner.mjs <temporary-prefix>` on the Mac (Helvetica for labels). Run `node pipeline/build_release_manifest.mjs` and `TPC_QA_OUT=<evidence-directory> node tests/run_milestone_a_qa.mjs`. Both dependencies are offline build tools only.
-- The [scene input](../../web/data/zones/z2_corner.json) defines the two goals, cyclic signal and presentation. The [neighbor](../../web/data/npcs/morning_neighbor.json) uses the morning story phase. A 60 Hz simulation runs the patrol and response. Guided routes and ground taps wait on entry. Manual steering can override a wait. The two signal faces are annotations anchored to the ramp pair. There is no modeled pole.
+- The [scene input](../../web/data/zones/z2_corner.json) defines the two goals, cyclic signal and presentation. The [neighbor](../../web/data/npcs/morning_neighbor.json) uses the morning story phase. A 60 Hz simulation runs the patrol and response. Guided routes and ground taps wait on entry. Manual steering can override a wait. The test signal gives 2 seconds of stop, 7 seconds of walk and 2 seconds to finish. The two signal faces are annotations anchored to the ramp pair. There is no modeled pole.
 - The renderer decodes one plate at a time through a 128-row scratch canvas and copies a reusable viewport window each frame. The 4,928 × 2,976 base and Depth16 arrays use 117,325,824 bytes together. The logical output adds about 5 MiB at 1440 × 900 and 2.84 MiB at 3× phone size. These figures exclude browser surfaces, decoding peaks and other memory. Keep one bundle for the proof. Decide on longer street packaging after physical iPhone measurements.
 
 ## Source comparison • 19 December 2026
@@ -40,6 +40,6 @@ The independent depth audit projects the source rings and sweeps their side face
 
 ## Playback evidence
 
-The [current measurements](corner-results.json) for `b1d297996bbf618249d0` include the torn-address task in both orders. Play corner from the [Director Desk](../DIRECTOR_COLLABORATION_LOG.md) for this build.
+The [current measurements](corner-results.json) for `22e3d9f9ec51cf09e64b` include the torn-address task in both orders, the gold action button and the timed school walk at both speeds. The `objective` records count 60 ticks per second, including `waiting` ticks. Play corner from the [Director Desk](../DIRECTOR_COLLABORATION_LOG.md) for this build.
 
 On the earlier release `65493088201dde18811c`, a real-time Chrome run with the QA API disabled used the two touch buttons and changed viewport orientation during travel. It reached the west end in 26.75 s and returned in 27.48 s with no browser errors. A prior short test timed out after about 28 s on return. Four additional immediate-turnaround round trips completed with the fixed-step API, including one 28.57 s return. Allow the signal cycle to finish before diagnosing a stopped walk. The current automated checks use fixed stepping between checkpoints and live rendering during the frame sample.

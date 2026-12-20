@@ -38,7 +38,8 @@ export class StreetUI {
     this.stage = Number(!!this.flags[a]) + 2 * Number(!!this.flags[b]);
     const [title, hint] = this.task.stages[this.stage];
     document.getElementById("zone-title").textContent = title;
-    document.getElementById("telemetry-line").textContent = hint;
+    document.getElementById("next-action").textContent = hint;
+    document.getElementById("telemetry-line").textContent = this.task.preview;
     document
       .getElementById("telemetry-pill")
       .classList.toggle("solved", this.stage === 3);
@@ -141,7 +142,7 @@ export class StreetUI {
         : top - 30;
       badge.classList.toggle("beside", side);
       badge.style.left = Math.max(62, Math.min(width - 62, posX)) + "px";
-      badge.style.top = Math.max(90, Math.min(height - 122, posY)) + "px";
+      badge.style.setProperty("--label-y", Math.max(146, Math.min(height - (width < 610 ? 219 : 155), posY)) + "px");
     }
   }
 }

@@ -376,7 +376,7 @@ async function main() {
 
     const hudCheck = `(() => {
       const vw = window.innerWidth, vh = window.innerHeight;
-      const els = [document.getElementById("telemetry-pill"), ...document.querySelectorAll("#hud-controls button")];
+      const els = [document.getElementById("telemetry-pill"), ...document.querySelectorAll("#hud-controls button, #move-pad, #btn-speed")];
       const rects = els.filter((el) => !el.hidden).map((el) => ({ id: el.id, r: el.getBoundingClientRect() }));
       let oob = 0, overlaps = 0, small = 0;
       for (const item of rects) {

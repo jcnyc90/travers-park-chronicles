@@ -1,5 +1,12 @@
 # Director collaboration log
 
+## December 20, 2026 · First opening-walk controls pass
+
+Josh wanted clearer instructions, shorter walks, a 360° pad and 3× speed. The game now labels this street as a test, and the gold action button walks to the next clue. The lower-left pad steers continuously and the lower-right 3× button or Shift toggles speed in the corner and the painted game.
+
+The corner uses a brisker default pace and a shorter simulated wait. The real street layout, story saves and artwork remain unchanged. [Corner review and evidence](corner/README.md). Next check the pace and thumb placement in both orientations on a real iPhone. Exterior art, building visibility and the rest of the walk to 77th remain open. Keep Zone 3 paused.
+
+
 ## December 20, 2026 · Codex completed Phase 0 locally
 
 One permanent project home on this Mac, on `main`. Read [AGENTS.md](../AGENTS.md) first. The [five creative decisions](STUDIO_AUDIT_DECISIONS.md) remain locked. Share this log when changing editors. The lock coordinates agents that follow the rulebook on this Mac. It cannot stop an editor that ignores it or reach independent copies on other computers.

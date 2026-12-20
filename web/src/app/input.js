@@ -1,10 +1,14 @@
 import { GAME_MODES } from "../engine/stateMachine.js";
 
+import { bindMovement } from "../ui/movement.js";
+
 const TOUCH_DRAG_THRESHOLD = 12;
 const MOVEMENT_KEYS = new Set(["w", "a", "s", "d", "arrowup", "arrowleft", "arrowdown", "arrowright"]);
 
 export function bindInput(game) {
   const { state, actions, canvas, mapModal, docModal, clueModal, saveModal, mapButton, fsm, player, keys, unlockOnce } = game;
+
+  bindMovement(game);
 
   // Keyboard controls
   window.addEventListener("keydown", (e) => {
@@ -23,6 +27,10 @@ export function bindInput(game) {
       if (!clueModal.hidden) { clueModal.hidden = true; fsm.setMode(GAME_MODES.EXPLORE); return; }
     }
     if (fsm.is(GAME_MODES.SAVE_MODAL) || fsm.is(GAME_MODES.DOCUMENT_INSPECT) || fsm.is(GAME_MODES.INVENTORY) || fsm.is(GAME_MODES.TRANSITION)) return;
+    if (fsm.is(GAME_MODES.EXPLORE) && k === "shift") {
+      if (!e.repeat) document.getElementById("btn-speed").click();
+      return;
+    }
     if (fsm.is(GAME_MODES.EXPLORE) && state.street && k === "m") {
       mapButton.click();
       return;
@@ -76,7 +84,7 @@ export function bindInput(game) {
   }
 
   canvas.addEventListener("pointerdown", (e) => {
-    if (e.button !== 0) return;
+    if (state.stick || e.button !== 0) return;
     unlockOnce();
     if (e.pointerType !== "touch") {
       handleTap(e);
@@ -114,5 +122,4 @@ export function bindInput(game) {
   canvas.addEventListener("pointercancel", (e) => {
     if (state.touch?.id === e.pointerId) state.touch = null;
   });
-  window.addEventListener("blur", () => { state.touch = null; keys.clear(); });
 }

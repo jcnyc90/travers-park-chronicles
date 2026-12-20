@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
+import { verifyPad } from "./movement_pad.mjs";
 import { buildPlainMap, plainRoute } from "./build_plain_map.mjs";
 import { launchChromeCDP, paintedRoute, startStaticServer, testRecoveryAndOffline, until } from "./run_qa.mjs";
 
@@ -238,6 +239,7 @@ async function verifyScenes(web, cases, query = "") {
         ["desktop",1440,900,1], ["iphone_portrait",390,844,2], ["iphone_landscape",844,390,2],
       ]) {
         await chrome.setViewport(width, height, dpr, dpr > 1);
+        await verifyPad(chrome, test, dpr > 1);
         if (dpr > 1) await verifyMobileTouch(chrome, test);
         await chrome.screenshot(path.join(out, `${test.id}-foundation-${label}.png`));
       }
@@ -260,7 +262,7 @@ async function verifyScenes(web, cases, query = "") {
         return qa.player.u === saved.jusselia.u && qa.player.v === saved.jusselia.v && qa.player.z === saved.jusselia.z
           && qa.spencer.u === saved.spencer.u && qa.spencer.v === saved.spencer.v && qa.spencer.z === saved.spencer.z;
       })()`), `${test.id} runtime did not place both actors at their saved positions`);
-      console.log(`PASS ${test.id}: eight directions, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload`);
+      console.log(`PASS ${test.id}: 360° pad, 3× boost, eight keys, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload`);
       await chrome.setViewport(1440, 900, 1, false);
     }
     assert(!chrome.consoleErrors.length && !chrome.exceptions.length && !failed404s.length, "Unexpected browser errors");

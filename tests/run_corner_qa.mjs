@@ -25,7 +25,7 @@ function setup() {
   const distance = (a, b) => Math.hypot(a.u - b.u, a.v - b.v);
   const walk = document.getElementById("btn-guide");
   function hud() {
-    const els = [...document.querySelectorAll("#hud-controls button:not([hidden]), #telemetry-pill, #touch-hint:not([hidden]), .world-label:not([hidden])")];
+    const els = [...document.querySelectorAll("#move-pad, #btn-speed, #hud-controls button:not([hidden]), #telemetry-pill, #touch-hint:not([hidden]), .world-label:not([hidden])")];
     const boxes = els.map((el) => el.getBoundingClientRect());
     for (const [i, b] of boxes.entries()) {
       check(
@@ -137,7 +137,8 @@ function setup() {
         "Outdoor reset",
       );
       check(Math.abs(x - camera.x) < 5 && Math.abs(y - camera.y) < 5, "Camera discontinuity");
-      check(distance(p, prev) < 0.05 && distance(s, dog) < 0.05, "Actor jump");
+      const stride = p.speed / 60;
+      check(distance(p, prev) <= stride + 1e-6 && distance(s, dog) <= stride * 1.05 + 1e-6, "Actor jump");
       check(
         physics.canStandAt(p.u, p.v, 0.28) &&
           physics.canStandAt(s.u, s.v, 0.2) &&
@@ -194,6 +195,50 @@ function setup() {
   return pixels();
 }
 
+// Complete both pieces from the objective button at each pace. Count real
+// simulation ticks, including any red-light waits, without changing the clock.
+async function followObjective() {
+  const q = window.__TPC_QA__, el = id => document.getElementById(id);
+  const check = (ok, message) => { if (!ok) throw Error(message); };
+  const timings = [];
+  for (const fast of [false, true]) {
+    if (fast) el("btn-speed").click();
+    const {player, spencer, street, physics} = q;
+    check(player.speed === 3.6, "Wrong corner pace");
+    el("next-action").click();
+    q.stepFixed(120);
+    check(q.fsm.is("DIALOGUE") && el("zone-title").textContent.includes("1/2"), "Missed Rosa");
+    q.advanceDialogue();
+    street.index = street.tick = 0;
+    el("next-action").click();
+    let ticks = 0, waiting = 0;
+    while (q.fsm.is("EXPLORE") && ++ticks < 1400) {
+      const {u,v} = player;
+      const held = street.waiting(player);
+      q.stepFixed(1,false);
+      if (held && street.waiting(player)) {
+        check(player.u === u && player.v === v, "Bypassed red signal");
+        waiting++;
+      }
+      check(physics.canStandAt(player.u,player.v,player.radius) &&
+        physics.canStandAt(spencer.u,spencer.v,.2), "Left the route");
+      check(Math.hypot(player.u-spencer.u,player.v-spencer.v)<1.85, "Spencer fell behind");
+    }
+    check(q.fsm.is("DIALOGUE") && el("zone-title").textContent.includes("2/2"), "Missed school page");
+    timings.push({fast, ticks, waiting});
+    q.advanceDialogue();
+    q.advanceDialogue();
+    el("next-action").click();
+    check(q.fsm.is("DOCUMENT_INSPECT") && !el("document-modal").hidden, "File did not open");
+    el("btn-close-doc").click();
+    if (fast) el("btn-speed").click();
+    await q.loadZone(q.zoneMeta.zoneId,"default",{reset:true,useFade:false});
+  }
+  const moving = t => t.ticks-t.waiting;
+  check(Math.abs(moving(timings[0])/moving(timings[1])-3)<.05, "Boosted route pace");
+  return timings;
+}
+
 try {
   for (const [label, width, height, dpr] of [
     ["desktop", 1440, 900, 1],
@@ -211,6 +256,7 @@ try {
     await run('document.querySelector("#btn-close-modal").click();true');
     const snap = (name) => c.screenshot(path.join(out, "corner-" + label + "-" + name + ".png"));
     const report = (results[label] = {});
+    report.objective = await run("(" + followObjective.toString() + ")()");
     if (dpr > 1) {
       // Native touch at the visible neighbor, including the approach walk.
       const pt = await run(`(()=>{
@@ -247,16 +293,20 @@ try {
         if (!back && at === 105) report.profile = await run("profile()");
       }
     }
-    if (![...report.out, ...report.return].some((a) => a.held)) {
-      // If both trips caught green, check a departure against red.
-      assert(
-        await run(`(()=>{
-        const q=__TPC_QA__,a=q.street.signal.anchors[0];
-        q.teleportForVisualQA(a.u+1,a.v);q.street.index=0;q.street.tick=0;
-        begin();q.stepFixed(20);return q.street.waiting(q.player)&&q.player.u===a.u+1;
-      })()`),
-      );
-    }
+    // Check the speed toggle cannot bypass a red light or triple its clock.
+    // Reset afterward so the independent clue route starts at the Post Office.
+    assert(await run(`(async()=>{
+      const q=__TPC_QA__,a=q.street.signal.anchors[0],speed=document.getElementById("btn-speed");
+      q.teleportForVisualQA(a.u+1,a.v);
+      q.street.index=0;q.street.tick=0;
+      speed.click();begin();q.stepFixed(20);
+      const held=q.street.waiting(q.player)&&q.player.u===a.u+1&&q.street.tick===20;
+      q.stepFixed(120);
+      const released=q.player.u<a.u;
+      speed.click();
+      await q.loadZone(q.zoneMeta.zoneId,"default",{reset:true,useFade:false});
+      return held && released;
+    })()`), "Boosted crossing did not wait and resume");
     // Play in either order via the world labels and arbitrary map taps.
     // No teleports or auto walk for this part of the check.
     report.case = await run(`(()=>{
