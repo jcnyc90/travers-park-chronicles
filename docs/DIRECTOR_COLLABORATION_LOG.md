@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 20, 2026 · Motion review remains open
+
+Josh still saw floating after the shadow change. The previous check measured vertical contact in separate pictures. It missed whether the planted shoe stays over the same piece of pavement while her weight passes over it.
+
+In the corner review on 52150d4, a Chrome test held the movement pad northwest for 30 fixed ticks at full and half strength. Jusselia covered 1.8 m and 0.9 m respectively with essentially the same four-pose cycle. On release she stopped in one tick and held one pose. Facing switched from northwest to southeast in one tick when reversing from rest.
+
+For a fresh review, watch at gameplay size first. Compare stillness, slow steps, full pace, turns, stops, Spencer following, and 3×. Then inspect the planted foot against the pavement frame by frame. Suggested first proof is a short walk with weight transfer, a step rhythm tied to distance, and a natural settle into an animated idle. Keep input responsive. This is a diagnosis and proposal, with no gameplay changes or visual approval.
+
 ## December 20, 2026 · Foot placement
 
 Josh spotted floating characters after the controls pass. The old check proved visibility but missed the frozen mid-stride pose and shadows that stopped short of the paws. Compare the same starting position [before](corner/feet-before.png) and [after](corner/feet-after.png).
