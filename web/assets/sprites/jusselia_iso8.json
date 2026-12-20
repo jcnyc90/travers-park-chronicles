@@ -795,7 +795,7 @@
         "restContact": {
           "foot": "right",
           "stage": "flat",
-          "x": 73,
+          "x": 69,
           "y": 124
         },
         "contacts": [
@@ -815,21 +815,21 @@
                 "col": 1,
                 "stage": "flat",
                 "untilPhase": 0.25,
-                "x": 73,
+                "x": 69,
                 "y": 124
               },
               {
                 "col": 2,
                 "stage": "flat",
                 "untilPhase": 0.375,
-                "x": 53,
+                "x": 60,
                 "y": 124
               },
               {
                 "col": 3,
                 "stage": "toe",
                 "untilPhase": 0.5,
-                "x": 79,
+                "x": 48,
                 "y": 124
               }
             ]
@@ -843,28 +843,28 @@
                 "col": 4,
                 "stage": "heel",
                 "untilPhase": 0.625,
-                "x": 76,
+                "x": 80,
                 "y": 124
               },
               {
                 "col": 5,
                 "stage": "flat",
                 "untilPhase": 0.75,
-                "x": 74,
+                "x": 78,
                 "y": 124
               },
               {
                 "col": 6,
                 "stage": "flat",
                 "untilPhase": 0.875,
-                "x": 53,
+                "x": 69,
                 "y": 124
               },
               {
                 "col": 7,
                 "stage": "toe",
                 "untilPhase": 1,
-                "x": 80,
+                "x": 75,
                 "y": 124
               }
             ]

@@ -1,5 +1,5 @@
 {
-  "buildVersion": "3b54dea952070e7f01bb",
+  "buildVersion": "25b391e06627389a42f5",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -68,10 +68,10 @@
     "./assets/icons/apple-touch-icon-180.png": "c2960c5ccecd6c696b0da46aae76a20e8c5f9834f13ca2b0f9e2fa0b7ae26921",
     "./assets/icons/icon-192.png": "804dc8127a205a0c276c7983d60468ae04e6b053b8560dd2b6a73a13bf032a4a",
     "./assets/icons/icon-512.png": "62f3443ace971bd6fc5449d0ed69e7908823ff933e4573345248e96dfd4d9d54",
-    "./assets/sprites/jusselia_iso8.json": "00bcac8dd79485fb537ad2c7b03a2965448a0aefc63445c1b1ec407354917651",
+    "./assets/sprites/jusselia_iso8.json": "5f66e52f33bed0cebff2af931bebadbb9a5c6a38f56e5e7e9fca911a1333116f",
     "./assets/sprites/jusselia_iso8.png": "5e15ca0c48e6fe518f5745bfe28cce10e4a96005ff1b6fd8bb324c8e6221f335",
     "./assets/sprites/jusselia_se_jog.png": "10c496ea4516af574600f0cefd1ca41304f7c8d9090af66a215710119d5737aa",
-    "./assets/sprites/jusselia_se_patha_jog.png": "07da58f7ffcf589325e4feaab50ffc32a81d15ec8dd52c4b24a59743ad9a57ee",
+    "./assets/sprites/jusselia_se_patha_jog.png": "777ea254c1557bcccfb9d2a02e499514c4df6688034bdb927b74c61fdb02deb5",
     "./assets/sprites/jusselia_se_patha_walk.png": "825956bc4d1b715675745517e52932c8feaf3f8a7b93734698586b81ee923478",
     "./assets/sprites/jusselia_se_walk.png": "77f43ffd4279176196ed5de8ec6f7dbb5f47cc17d9ffd30d3e0eb5ce71382ce8",
     "./assets/sprites/spencer_quad_iso8.json": "dea5b2109726f5fee83ed56cac54e5550c10e1670c740c59a6cc86ae4e977029",
