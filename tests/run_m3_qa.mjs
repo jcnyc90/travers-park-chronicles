@@ -186,7 +186,7 @@ function drift(samples, n) {
                 ? "hold"
                 : "handoff";
         const group = clip + "-" + label;
-        const [x0, y0] = label === "toeRoll" ? first.toe : [first.x, first.y];
+        const [x0, y0] = first.stage === "flat" && stage === "toe" ? first.toe : [first.x, first.y];
         const d = (Math.hypot(x - x0, gy - y0) * 32 * Math.SQRT2) / 96;
         const s = (stats[group] ??= { count: 0, maxPx: 0 });
         s.count++;
@@ -243,6 +243,10 @@ try {
       bad[12][0].plants[0][2] += 16;
       assert(drift(bad, 0)["idle-hold"].maxPx > 7, "sliding control missed");
       for (const [n, model] of models.entries()) {
+        // Fixed replay regression guard, including the first and last steps.
+        // Two pixels at 32 px/m is a diagnostic, not a visual acceptance rule.
+        for (const [event, stats] of Object.entries(report.drift[n]))
+          assert(stats.maxPx <= 2 + 1e-8, model.id + " " + event + " drift " + stats.maxPx);
         const series = rows.map((row) => row[n]);
         const seen = new Set(series.map((f) => f.key));
         console.log(model.id, [...seen]);

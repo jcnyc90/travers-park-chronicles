@@ -1,7 +1,7 @@
 [
   {
     "id": "jusselia",
-    "revision": "M3-SE-1",
+    "revision": "M3-SE-2",
     "status": "review",
     "heading": "se",
     "axis": [
@@ -125,6 +125,10 @@
               53,
               149
             ],
+            "toe": [
+              64,
+              163
+            ],
             "liftPx": 0,
             "plants": [
               {
@@ -132,6 +136,41 @@
                 "stage": "flat",
                 "x": 58,
                 "y": 163
+              }
+            ]
+          },
+          {
+            "key": "first-step",
+            "opens": "left-contact",
+            "pelvis": [
+              65,
+              101
+            ],
+            "crown": [
+              66,
+              27
+            ],
+            "knee": [
+              52,
+              126
+            ],
+            "ankle": [
+              39,
+              147
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "left",
+                "stage": "heel",
+                "x": 86,
+                "y": 165
+              },
+              {
+                "foot": "right",
+                "stage": "toe",
+                "x": 48,
+                "y": 162
               }
             ]
           }
@@ -194,20 +233,20 @@
           {
             "key": "left-contact",
             "pelvis": [
-              64,
-              101
+              67,
+              100
             ],
             "crown": [
-              64,
+              71,
               27
             ],
             "knee": [
-              51,
-              126
+              63,
+              117
             ],
             "ankle": [
-              37,
-              148
+              51,
+              134
             ],
             "liftPx": 0,
             "plants": [
@@ -215,13 +254,13 @@
                 "foot": "left",
                 "stage": "heel",
                 "x": 85,
-                "y": 165
+                "y": 166
               },
               {
                 "foot": "right",
                 "stage": "toe",
-                "x": 44,
-                "y": 163
+                "x": 56,
+                "y": 149
               }
             ]
           },
@@ -252,24 +291,24 @@
               {
                 "foot": "left",
                 "stage": "flat",
-                "x": 66,
-                "y": 155
+                "x": 65,
+                "y": 154
               }
             ]
           },
           {
             "key": "right-contact",
             "pelvis": [
-              66,
+              69,
               100
             ],
             "crown": [
-              68,
+              75,
               27
             ],
             "knee": [
-              70,
-              127
+              72,
+              126
             ],
             "ankle": [
               80,
@@ -280,14 +319,14 @@
               {
                 "foot": "right",
                 "stage": "heel",
-                "x": 81,
+                "x": 82,
                 "y": 165
               },
               {
                 "foot": "left",
                 "stage": "toe",
-                "x": 47,
-                "y": 161
+                "x": 57,
+                "y": 149
               }
             ]
           },
@@ -310,8 +349,8 @@
               146
             ],
             "toe": [
-              76,
-              157
+              75,
+              158
             ],
             "liftPx": 0,
             "plants": [
@@ -454,7 +493,7 @@
   },
   {
     "id": "spencer",
-    "revision": "M3-SE-1",
+    "revision": "M3-SE-2",
     "status": "review",
     "heading": "se",
     "axis": [
@@ -629,8 +668,37 @@
         "strideMeters": null,
         "frames": [
           {
+            "key": "brake",
+            "ticks": 5,
+            "pelvis": [
+              47,
+              46
+            ],
+            "crown": [
+              75,
+              38
+            ],
+            "wrist": [
+              57,
+              74
+            ],
+            "shoulder": [
+              59,
+              56
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 60,
+                "y": 84
+              }
+            ]
+          },
+          {
             "key": "sniff",
-            "ticks": 22,
+            "ticks": 17,
             "pelvis": [
               42,
               48

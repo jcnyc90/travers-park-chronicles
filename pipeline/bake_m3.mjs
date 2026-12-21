@@ -6,9 +6,12 @@ import { human, dog } from "../references/characters/m3-se/poses.mjs";
 
 const src = "references/characters/m3-se/ink/";
 const dest = "web/assets/sprites/m3/";
+fs.mkdirSync(".studio/m3/", { recursive: true });
+fs.mkdirSync(dest, { recursive: true });
 const cache = new Map();
 const plates = {
   ji: 137.18 / 815,
+  jc: 0.17,
   jw: 0.17,
   jp: 0.112,
   jr: 0.196,
@@ -91,7 +94,7 @@ function source(pose) {
 function bake(id, spec, heightMeters, w, h, walk, jog) {
   const model = {
     id,
-    revision: "M3-SE-1",
+    revision: "M3-SE-2",
     status: "review",
     heading: "se",
     axis: [1, 0],
@@ -176,7 +179,7 @@ function bake(id, spec, heightMeters, w, h, walk, jog) {
           .filter((key) => p[key])
           .map((key) => [key, at(p[key])]),
       );
-      frames.push({ key: p.key, ticks: p.ticks, ...landmarks, liftPx: p.lift ?? 0, plants });
+      frames.push({ key: p.key, ticks: p.ticks, opens: p.opens, ...landmarks, liftPx: p.lift ?? 0, plants });
     }
     model.clips[gait] = { file, w, h, anchorX, anchorY, fps, strideMeters, frames };
     encodePngRGBA("web/assets/sprites/" + file, w * cols, h, pixels);

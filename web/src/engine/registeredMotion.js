@@ -79,7 +79,18 @@ export function registeredMotion(model, images, projection) {
     const clip = model.clips[name];
     if (name === "walk" || name === "jog") {
       if (!(clip.strideMeters > 0 && clip.fps > 0)) throw Error("Missing travel timing");
-    } else if (clip.frames.some((f) => !Number.isInteger(f.ticks) || f.ticks < 1)) throw Error("Invalid pose duration");
+    } else
+      for (const [i, f] of clip.frames.entries()) {
+        if (f.opens) {
+          if (
+            name !== "start" ||
+            !i ||
+            i !== clip.frames.length - 1 ||
+            !model.clips.walk.frames.some((p) => p.key === f.opens)
+          )
+            throw Error("Invalid first step");
+        } else if (!Number.isInteger(f.ticks) || f.ticks < 1) throw Error("Invalid pose duration");
+      }
     clips[name] = prepare(clip, images[clip.file]);
   }
   const states = new WeakMap();
@@ -97,6 +108,7 @@ export function registeredMotion(model, images, projection) {
     }
     const moving = distance > 0;
     if (moving !== state.moving) {
+      state.opening = null;
       state.index = 0;
       state.ticks = 0;
       state.startMeters = 0;
@@ -114,7 +126,7 @@ export function registeredMotion(model, images, projection) {
       actor.distanceMeters += distance;
     }
 
-    const name = state.transition || (moving ? gait : "idle");
+    let name = state.transition || (moving ? gait : "idle");
     let cel,
       frac = 0;
     if (state.transition || !moving) {
@@ -125,6 +137,10 @@ export function registeredMotion(model, images, projection) {
       if (state.ticks >= cel.pose.ticks - 1e-8 || (name === "start" && state.startMeters >= model.pushMeters)) {
         state.ticks = 0;
         state.index = ((state.index ?? 0) + 1) % cels.length;
+        if (cels[state.index].pose.opens) {
+          state.opening = cels[state.index];
+          state.index = 0;
+        }
         if (state.index === 0) state.transition = null;
       }
     } else {
@@ -136,9 +152,17 @@ export function registeredMotion(model, images, projection) {
     // on the ground plane. Terrain still follows the real capsule at 60 Hz.
     // Free flight travels with the body, never with the shadow of a foot.
     const travel = moving && name === gait;
+    // Use the authored first step only for its matching beat. No added
+    // ticks or reset of the distance clock on a restart or speed change.
+    if (state.opening) {
+      if (travel && cel.pose.key === state.opening.pose.opens) {
+        cel = state.opening;
+        name = "start";
+      } else if (travel) state.opening = null;
+    }
     const airborne = cel.support.airborne;
     const hold = travel ? clip.strideMeters / clip.cels.length : 0;
-    const lead = name === "start" ? -state.startMeters : airborne ? 0 : (0.5 - frac) * hold;
+    const lead = !travel && name === "start" ? -state.startMeters : airborne ? 0 : (0.5 - frac) * hold;
     const x = Math.round(originX + ((actor.u - actor.v) * tileW) / 2);
     const y = Math.round(originY + ((actor.u + actor.v) * tileH) / 2);
     let dx = Math.round(lead * travelX),
@@ -147,13 +171,23 @@ export function registeredMotion(model, images, projection) {
     const frame = state.frame;
     // Retain the planted pad or heel when the next drawing carries it.
     // Never chase a distant point after an interrupted stride or a turn.
+    // At a speed change a pad can already be loaded before the centre
+    // of the new, longer beat. Keep that contact for the rest of this
+    // drawing only, within half a beat. Retain the original gait phase.
+    const carry = travel && clips[frame.clip]?.strideMeters > 0 && frame.clip !== name;
+    if (frame.support !== cel.support) state.carry = false;
     if (!airborne && frame.support) {
       for (const point of cel.support.plants) {
         const old = frame.support.plants.find((p) => p.foot === point.foot);
         if (!old || old.stage === "toe" || point.stage === "toe") continue;
         const tx = state.x + old.x - point.x - x;
         const ty = state.y + old.y - point.y - y;
-        if (Math.hypot(tx - dx, ty - dy) <= model.lockRadiusPx) {
+        const radius =
+          carry || state.carry
+            ? Math.max(model.lockRadiusPx, (hold * Math.hypot(travelX, travelY)) / 2)
+            : model.lockRadiusPx;
+        if (Math.hypot(tx - dx, ty - dy) <= radius) {
+          if (carry) state.carry = true;
           dx = tx;
           dy = ty;
           break;
