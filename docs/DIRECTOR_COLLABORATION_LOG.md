@@ -115,3 +115,13 @@ The launcher starts a local login-session service. The Desk, checks, selected ph
 ## December 20, 2026 · ChatGPT — character foundation decision handoff
 
 Director explicitly approved D01–D14 for drafting into canon only, prohibiting runtime and artwork changes. Starting revision 8c800a6, clean main. ChatGPT inspected eight Path A walking strips, southeast jog, original sheet and Spencer southeast walk; seven other jog definitions reuse walking artwork. Current dynamic playback, measured drift, full fresh QA and physical iPhone assessment remain pending. Updated existing design, architecture, visual glue, motion plan, agent rules, decision record and milestone checkpoint. Preserve prior assets and evidence; no visual approval inferred. Next: await separate implementation authorization, then canonical model and southeast hybrid proof before expansion. Documentation review only; no runtime QA claim.
+
+## December 20, 2026 · M1 master art approval and external southeast study
+
+The Creative Director answered “i approve” when asked about Jusselia’s curls, expressions and turnaround, Spencer’s muzzle, coat and anatomical proportions, and both characters’ appearances in all eight directions. Pages 1–5 of the [M1 master reference sheets](../references/characters/m1-2026-12-20/M1-character-references.pdf) are the approved visual references. PDF SHA-256 `12d649df40684622c50bc26dab4cfcc766c457a7a81a8da1f792acb3f668c4a4`. Preserve the complete book for context. The later decision supersedes the review-pending wording on page 8 for those drawings.
+
+The Director separately chose camera B and the recalibrated pair on page 7. World references are 1.65 m for Jusselia, 0.62 m to Spencer’s crown, a 1.25 m mailbox and a 2.15 m door. CUNY goes only on Jusselia’s anatomical right outer leg. The screen heights in the book are reference silhouettes and include pose depth.
+
+ChatGPT (Codex) used the studio writer lease on main, starting at 8c800a6. Commit e01cafc checkpoints the eight existing D01–D14 documentation changes. This entry and the archived PDF form the separate M1 reference checkpoint. Git authorship is independent of the reviewer and approval. The earlier untracked studio audit is preserved. Verification covers documentation scope, whitespace and the PDF checksum.
+
+The Director authorized an external southeast-only idle, walk, start and stop study for both characters, with fixed pavement, 1× and 0.25× review. Motion approval, live integration, jog, seven other animated directions, device checks and release remain pending. No game files changed or game QA results claimed by this checkpoint.
