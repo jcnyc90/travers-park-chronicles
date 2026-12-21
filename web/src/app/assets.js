@@ -77,14 +77,24 @@ export function waitMs(ms) {
 }
 
 export async function loadMotionStudy(file, projection, sets) {
-  const { registeredMotion } = await import("../engine/registeredMotion.js");
+  const { registeredMotion, createMultiHeadingMotion } = await import("../engine/registeredMotion.js");
   const models = await readJson(`./assets/sprites/${file}`);
-  if (models.length !== Object.keys(sets).length ||
-      !Object.keys(sets).every(id => models.some(model => model.id === id))) {
-    throw Error("Motion study needs one model per actor");
+  const byActor = {};
+  for (const model of models) {
+    if (!Object.hasOwn(sets, model.id)) throw Error(`Unknown actor in motion study: ${model.id}`);
+    (byActor[model.id] ||= []).push(model);
   }
-  await Promise.all(models.map(async model => {
-    const images = await loadSpriteClips({gaitClips:{[model.heading]:model.clips}}, model.heading);
-    sets[model.id].motion = registeredMotion(model, images, projection);
+  if (!Object.keys(sets).every(id => byActor[id]?.length)) {
+    throw Error("Motion study needs at least one heading model per actor");
+  }
+  await Promise.all(Object.entries(byActor).map(async ([id, list]) => {
+    const built = {};
+    for (const model of list) {
+      const images = await loadSpriteClips({ gaitClips: { [model.heading]: model.clips } }, model.heading);
+      built[model.heading] = registeredMotion(model, images, projection);
+    }
+    sets[id].motion = list.length === 1
+      ? built[list[0].heading]
+      : createMultiHeadingMotion(built);
   }));
 }
