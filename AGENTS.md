@@ -22,7 +22,9 @@ Use the single permanent home `/Users/computer/Projects/travers-park-chronicles`
 - **World-Space First:** All physics, collision, A* pathfinding, Spencer AI, triggers, and saves MUST run in **World Space `(u, v, z)` meters** — NEVER in 2D screen pixels.
 - **Depth16 Lock:** Use **V6.2 `uint16` Depth16 (`D = R * 256 + B`)** everywhere. Never use the retired 511px V2.0 depth encoding.
 - **Zero Hand-Guessed Boxes:** Never hand-guess rough rectangular `depth16` or `navGrid` boxes over a 2D image. Either export mathematically from a 3D Three.js graybox (`IoU >= 0.99`) OR extract pixel-accurate silhouettes directly from the painted image and pass the full-room Ghost-Occlusion QA sweep.
-- **Vertical Scale Lock:** Lock `30.0°` Three.js orthographic projection (`32.0 ortho-px/m` horizontal, exact camera `z` projection exported in `zone_meta.json`) as the single math contract between graybox and runtime.
+- **Vertical Scale Lock:** Lock `30.0°` orthographic projection exported in each zone's `zone_meta.json` as the single math contract. Use one explicit unit per zone/test (report scene pixels and world meters directly; legacy `32.0 ortho-px/m` baselines apply only to legacy rooms, not newer `96×48` corner/street scenes).
+- **Hand-Inked Smooth Rendering Lock:** Hand-inked storybook art (Jusselia C1 + Spencer S5 per M2) MUST use smooth anti-aliased rendering (`imageSmoothingEnabled = true`, high quality) across desktop and phone scaling. Do NOT force `image-rendering: pixelated` or nearest-neighbor blitting on storybook characters.
+- **Walk / Run / Fast-Travel Rule:** Keep normal movement speed distinct from running/jogging. Any `3×` speed toggle is an optional fast-travel convenience button, NOT a realistic gait target.
 - **Engine vs. Content Wall:** `web/src/engine/` MUST remain 100% generic and reusable. NEVER hardcode zone names, dialogue text, clues, or story flags inside `web/src/engine/`. All content belongs in `web/data/*.json`.
 - **Episode 1 Clock Scope:** Use story-triggered lighting/time phases (`sunny_morning` → `under_7_train` → `moody_grey` → `dim_interior`) for Episode 1 while preserving schedule-ready JSON schemas for Episode 2+.
 - **Strict Phase Gate:** Run the plain-map engine checks first, then run the same checks and the seven scene gates on existing zones. Obtain Director visual approval before advancing content. Zones 1 and 2 must pass this sequence before further art work or Zone 3. For later zones, retain the engine checks and regressions across all prior zones. See `ARCHITECTURE.md` §11.
@@ -33,8 +35,8 @@ Use the single permanent home `/Users/computer/Projects/travers-park-chronicles`
 ## 2. Active Skills (`.agents/skills/`)
 Always check and follow the relevant `SKILL.md` before building scenes, characters, or layers:
 - `nb3-pixel-scene-craft` — 3D orthographic graybox → `2:1` isometric painted pixel scene (`uint16` Depth16, cool-grey ground albedo `R - B <= 18`, Route A empty tree pits).
-- `nb3-pixel-character-craft` — 8-direction isometric sprite sheets (Jusselia `iso8`, Spencer `quad_iso8`).
 - `pixel-water-and-25d-layers` — Stepped `7 FPS` pixel water and layered canopies (**use Web Canvas2D, the §1 soft fade and V6.2 Depth16 per `ARCHITECTURE.md`**).
+- **Retired / Do Not Use for Characters:** `nb3-pixel-character-craft` (enforces 2.7-head chibi pixel art, no mouths, 1px black pixel outlines, and blind auto-mirroring — directly contradicts `docs/VISUAL_GLUE.md` and approved M2 storybook characters). Use `docs/VISUAL_GLUE.md`, M1 masters, and the approved M2 showroom (`C1 + S5`) instead.
 *(Legacy Godot 4.7 skills have been archived in `.agents/skills_archived_godot/` — do not use them.)*
 
 ---
@@ -56,7 +58,7 @@ Always check and follow the relevant `SKILL.md` before building scenes, characte
 ## 4. Mandatory Pre-Handoff Verification, Git Discipline & Review Format
 - **Git Rollback Rule:** Always commit a clean snapshot before starting a new phase or zone, and NEVER force-push. Every agent working in the repo must leave `git status` clean once a milestone passes QA.
 - **Local Toolchain:** Prepend `/opt/homebrew/bin` to `PATH` when invoking `node` / QA runners in non-login shells.
-- **7-Gate QA Requirement:** **Never hand a build to the Game Director until ALL 7 automated QA gates in `ARCHITECTURE.md` §11 pass** (schema integrity, spawn validity, floor/stair graph reachability, fixed-timestep 8-dir wall-sliding & elevation stress test, Spencer anti-snag test, Depth16 visual occlusion check, save/reload roundtrip + 0 console errors + 0 HUD overlaps in desktop, iPhone portrait, and iPhone landscape).
+- **7-Gate QA Requirement (Technical Safety Only):** **Never hand a build to the Game Director until ALL 7 automated QA gates in `ARCHITECTURE.md` §11 pass** (schema integrity, spawn validity, floor/stair graph reachability, fixed-timestep 8-dir wall-sliding & elevation stress test, Spencer anti-snag test, Depth16 visual occlusion check, save/reload roundtrip + 0 console errors + 0 HUD overlaps in desktop, iPhone portrait, and iPhone landscape). **Important:** `7/7 PASS` proves technical stability only — it NEVER establishes acceptable movement feel, visual spacing, or animation quality. Visual review of normal-speed + slow-motion gameplay clips is always required.
 
 Every review handoff to the Game Director MUST lead with:
 1. **Goal / Objective:** One plain-English sentence stating what this milestone proves.

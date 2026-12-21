@@ -192,7 +192,9 @@ export class Renderer25D {
     viewportCtx.fillRect(0, 0, viewW, viewH);
 
     const topLeft = camera.sceneToScreen(this.left, this.top, viewW, viewH);
-    viewportCtx.imageSmoothingEnabled = false;
+    // Smooth anti-aliased scaling for hand-inked storybook art across desktop and phone DPR.
+    viewportCtx.imageSmoothingEnabled = true;
+    viewportCtx.imageSmoothingQuality = "high";
     const transform = viewportCtx.getTransform();
     viewportCtx.drawImage(
       this.frameCanvas,

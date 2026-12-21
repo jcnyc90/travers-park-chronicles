@@ -157,8 +157,9 @@ function replay() {
     const stairOrigin = player.u;
     q.setKeys(["s", "d"]);
     q.stepFixed(3);
-    const stairTravel = player.u > stairOrigin && player.z === raised && player.moving;
-    return { started, released, resumed, turn, returned, blocked, elevated, projected, stairTravel };
+    // Smoke check on a flat raised landing (does NOT verify walking up/down a full staircase).
+    const raisedLandingTravel = player.u > stairOrigin && player.z === raised && player.moving;
+    return { started, released, resumed, turn, returned, blocked, elevated, projected, raisedLandingTravel };
   }
   window.tickM3 = advance;
   window.interruptM3 = interrupt;
@@ -238,6 +239,27 @@ try {
     if (view === "desktop") {
       fs.writeFileSync(path.join(out, "m3-trace.json"), JSON.stringify(rows));
       report.drift = models.map((m, n) => drift(rows, n));
+      // Character-to-character separation diagnostic (checks whether Spencer collapses into Jusselia's legs).
+      let minWorldSep = Infinity;
+      let minScreenSep = Infinity;
+      let minMovingWorldSep = Infinity;
+      for (const row of rows) {
+        const [j, s] = row;
+        const worldSep = Math.hypot(j.u - s.u, j.v - s.v);
+        const screenSep = Math.hypot((j.x + 64) - (s.x + 56), (j.y + 160) - (s.y + 80));
+        if (worldSep < minWorldSep) minWorldSep = worldSep;
+        if (screenSep < minScreenSep) minScreenSep = screenSep;
+        if (j.clip === "walk" || j.clip === "jog") {
+          if (worldSep < minMovingWorldSep) minMovingWorldSep = worldSep;
+        }
+      }
+      report.partySeparation = {
+        minWorldMeters: Number(minWorldSep.toFixed(3)),
+        minMovingWorldMeters: Number(minMovingWorldSep.toFixed(3)),
+        minScreenPx: Number(minScreenSep.toFixed(1)),
+        note: "Diagnostic only: automated checks do not certify visual quality or acceptable movement feel.",
+      };
+      console.log("partySeparation", report.partySeparation);
       console.log(report.drift);
       const bad = structuredClone(rows);
       bad[12][0].plants[0][2] += 16;

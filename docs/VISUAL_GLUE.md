@@ -25,6 +25,9 @@ Every character, dog, street prop (trees, hydrants, DOT signs, benches, mailboxe
    - Every shoe, paw, tree trunk, bench leg, and hydrant must sit directly on a soft contact shadow with zero floating and zero white background halo.
    - Generate sprint/jog, idle, and turnaround sheets directly from the locked character reference sheet so faces, glasses, outfits, logos, and heights never transform when speeding up or turning.
 
+6. **Smooth Anti-Aliased Rendering (No Pixel-Art Jaggy Scaling)**
+   - Render hand-inked storybook scenes and characters with smooth anti-aliased scaling (`imageSmoothingEnabled = true`, high quality) across desktop and phone screen sizes. Do not force nearest-neighbor `pixelated` CSS or canvas blitting on storybook art, especially when scaling down on phones.
+
 ## Character construction standard
 
 One Director-approved canonical model sheet per recurring character: front, rear, side and three-quarter views, eight-heading projection proof, anatomical landmarks and proportions, silhouette, palette, costume details and asymmetry. Preserve Jusselia's likeness, curls, glasses, graphic hoodie, lettered pants, olive backpack and sneakers; compare original and Path A artwork before choosing the master. Keep existing 1.65 m and 0.62 m scale references. Human NPCs share the realistic-cozy proportion language without becoming identical bodies; Spencer has his own quadruped construction.

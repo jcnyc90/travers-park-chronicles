@@ -10,10 +10,10 @@ export class CompanionAI {
     this.stuckTimer = 0;
     this.hardStuckTimer = 0;
     this.breadcrumbSpacing = 0.25; // meters
-    this.leashStart = 0.85;        // meters
-    this.leashStop = 0.70;         // meters
+    this.leashStart = 1.05;        // meters
+    this.leashStop = 0.88;         // meters
     this.maxSeparation = 6.0;      // meters
-    this.sideOffset = 0.49;        // meters lateral sidewalk offset in wide space
+    this.sideOffset = 0.72;        // meters lateral sidewalk offset in wide space (keeps clear of legs)
     this.sideSign = 1;
     this.lastLeaderU = null;
     this.lastLeaderV = null;
@@ -118,8 +118,8 @@ export class CompanionAI {
       const perpV = fu;
       const relSide = (companion.u - leader.u) * perpU + (companion.v - leader.v) * perpV;
       if (Math.abs(relSide) > 0.08) this.sideSign = relSide >= 0 ? 1 : -1;
-      const su = leader.u - fu * 0.55 + perpU * this.sideSign * this.sideOffset;
-      const sv = leader.v - fv * 0.55 + perpV * this.sideSign * this.sideOffset;
+      const su = leader.u - fu * 0.78 + perpU * this.sideSign * this.sideOffset;
+      const sv = leader.v - fv * 0.78 + perpV * this.sideSign * this.sideOffset;
       if (physics.canStandAt(su, sv, 0.52) && physics.hasLineOfSight(companion.u, companion.v, su, sv, this.radius)) {
         target = { u: su, v: sv };
         usingSide = true;
