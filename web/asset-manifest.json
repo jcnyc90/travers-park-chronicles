@@ -1,5 +1,5 @@
 {
-  "buildVersion": "c2a4185e464b5d0154d9",
+  "buildVersion": "cdce4429d37220b40746",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -132,7 +132,7 @@
     "./data/dialogue/z2_78th_77th_walk.json": "2c16e61c5306616286eb1a2d991769308b3b31f3c9f6e233d1ae92eeda6e29d8",
     "./data/dialogue/z2_corner.json": "516ec044c7826c5f8787dc891e40aa81064f3e31de56708e1d99ed5753d5c96b",
     "./data/documents/z1_redacted_records.json": "a22420f792e7b70bc3d6d9b05539f0956e1528b5d585d86f62d34ea75988bb22",
-    "./data/episode.json": "a27746795ccb7e6787ebd4315051ae9bad381c7333bd31fc973a4650003653a8",
+    "./data/episode.json": "aeea8ca41eb440d484be0fa0fb3f708b6ca68a11f203d66663356b24506a2769",
     "./data/npcs/morning_neighbor.json": "8e15455ceb083714b72e2535d4d954de7255236c91c83310999a1cc80e2da08a",
     "./data/walk_rig.json": "97ab33bb0520de61bdf028dc74716e216c5b9b7e5e5b74b970422a21d82be332",
     "./index.html": "7816d68fa6db0b755bba969e743a0e78f4e037ebc8961a6c2ab80d829dc1458b",
