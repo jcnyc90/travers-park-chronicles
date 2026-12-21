@@ -117,7 +117,9 @@ export function zoneController(game) {
       zoneTitleEl.textContent = meta.displayName;
       state.activeExitBlockedId = null;
       Object.assign(player, nextState.party.jusselia);
-      player.speed = meta.street?.walkSpeed ?? 2.6;
+      player.walkSpeed = meta.street?.walkSpeed ?? 2.6;
+      player.runSpeed = meta.street?.runSpeed ?? player.walkSpeed;
+      player.speed = player.walkSpeed;
       player.moving = false;
       player.path = [];
       player.pendingInteractable = null;

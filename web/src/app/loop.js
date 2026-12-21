@@ -20,11 +20,17 @@ export function startLoop(game) {
     }
 
     state.street?.step(player, dt);
-    // Boost only the party. Keep each collision, follower and trigger step
-    // at walking distance, and let the signal and NPCs keep real time.
-    const steps = state.boost ? 3 : 1;
-    for (let i = 0; i < steps && fsm.is(GAME_MODES.EXPLORE); i++) {
+    // Separate cozy Walk from natural Run when the zone defines runSpeed;
+    // avoid triple-stepping the street into a 24 mph teleport-sprint.
+    const hasRunSpeed = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed);
+    if (hasRunSpeed) {
+      player.speed = state.boost ? player.runSpeed : player.walkSpeed;
       moveParty(dt);
+    } else {
+      const steps = state.boost ? 3 : 1;
+      for (let i = 0; i < steps && fsm.is(GAME_MODES.EXPLORE); i++) {
+        moveParty(dt);
+      }
     }
     updateView(dt);
   }
@@ -98,11 +104,13 @@ export function startLoop(game) {
     }
 
     const movedMeters = player.moving ? Math.hypot(player.u - prevU, player.v - prevV) : 0;
-    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, dt, state.boost);
-    else jusseliaSprites.syncActor(player, dt / (state.boost ? 3 : 1));
+    const animDt = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed) ? dt : dt / (state.boost ? 3 : 1);
+    const motionBoost = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed) ? false : state.boost;
+    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, animDt, state.boost);
+    else jusseliaSprites.syncActor(player, animDt);
     companionAI.update(spencer, player, state.physics, dt);
-    if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, dt, state.boost);
-    else spencerSprites.syncActor(spencer, dt / (state.boost ? 3 : 1));
+    if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, animDt, state.boost);
+    else spencerSprites.syncActor(spencer, animDt);
     actions.checkExitTriggers();
   }
 

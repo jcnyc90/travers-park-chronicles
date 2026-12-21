@@ -66,6 +66,11 @@ Every review handoff to the Game Director MUST lead with:
 3. **Pass / Fail Review Checklist:** 3–5 concrete things to test and look for.
 4. **What to Ignore:** Explicit list of temporary placeholders (e.g., graybox colors) so the Director knows exactly what is being approved.
 
+### Ending Every Chat & Milestone Push Prompts
+- **Every chat ends with 3 choices:** (1) your recommended next step, (2) another parallel or acceptable task/step to continue, and (3) a blank option for the Director to write their own response.
+- **For decision-only chats** (not necessarily a task or project): (1) your recommendation with pros & cons, (2) a second alternative with pros & cons, and (3) a blank option for the Director to write their own response.
+- **Whenever a milestone is completed:** Always prompt to push the approved work to GitHub.
+
 ## Character coordination and evidence discipline
 
 Record actual agent identity separately from Git author, starting revision, scope, changed files, evidence and unresolved issues. Verify previous claims independently. Distinguish proposed, prototype, implemented, technically verified, visually verified, device verified, Director approved and production ready. No implied approval from commits, silence or automated checks. Record explicit Director approval with exact build and scope. QA must match the actual pilot, source and assets; stale evidence is not a pass. Disclose substitutions and placeholders; investigate recurring symptoms at root cause before another patch. Reuse existing systems, resolve conflicting instructions, preserve approved decisions and historical assets. On interruption record unfinished work and release only your own lease. Do not expand directions before southeast approval or advance unrelated content past existing phase gates. Apply these rules to every agent including Codex, Antigravity, Claude and ChatGPT.
