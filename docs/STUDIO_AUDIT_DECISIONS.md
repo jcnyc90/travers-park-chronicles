@@ -116,6 +116,8 @@
 
 - All items captured during the 2026-12-20 `/grill-me` session (Mac + iPhone continuity, cross-LLM quota handoff, Multi-AI Traffic Light, "Anchor + Capture + Return" working style, "Golden Slice Feel & Cohesion First" gate, and Codex's Git-worktree safety rule) have been promoted into **§0–§5** above.
 
+- December 21, 2026 · Josh authorized M3 on main from `668ebfc1` for southeast only. Use M1 masters to produce independent C1 and S5 clips, implement D05 while keeping legacy sheets working, record fixed-pavement playback at 1× and 0.25×, and report C1–C10 and the seven scene gates. Keep M2 prototype pixels and rejected vector rigs out of the game. [The M3 review](m3-se/README.md) still needs an explicit Director decision before expanding to M4.
+
 ## 7. Director-approved character foundation decisions — December 20, 2026
 
 Approved by the Director in ChatGPT; documentation authorization only. Implementation, artwork and runtime changes are not authorized by this approval. No character prototype or current build is visually approved by this record.

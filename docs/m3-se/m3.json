@@ -1,0 +1,470 @@
+{
+  "release": "51c0d6542c0332652527",
+  "route": "/?qa=1&review=corner&pilot=m3",
+  "hz": 60,
+  "sources": {
+    "assets/sprites/m3/cast.json": "7c4a34ce1d0c3ebdbb98a2d755bca994f1abd8701aead6d562c5c9dacde9a51c",
+    "assets/sprites/m3/jusselia_idle.png": "f1231455806d9f832029176cd541e4f972b81d5ea51c82a8e08695632df9aab2",
+    "assets/sprites/m3/jusselia_start.png": "f77f79933c071024c24fd9e9a4fd650e75da1ef74af3a4a607add94f91003cdb",
+    "assets/sprites/m3/jusselia_stop.png": "097c22dd7f2c6d87ddd7e679097d3ae003df2b700daec53bd6be4827d9a8091b",
+    "assets/sprites/m3/jusselia_walk.png": "755088e5401c52933100de719cd4b17dfe2601d6f55931e88284845d50d529b5",
+    "assets/sprites/m3/jusselia_jog.png": "f198dcb932f22c7b61b1f8146a4231832ed98f940bf65ff57cce17ff9c9d71c8",
+    "assets/sprites/m3/spencer_idle.png": "5463c65b55eb2db8a81d8a2d581f2adb7f363d1b7e42fb9e9ff50be7159b8f2b",
+    "assets/sprites/m3/spencer_start.png": "a5bf63431895afbcb6e104e540d65593edef44b86ab0b83b483b97b9f5d6f272",
+    "assets/sprites/m3/spencer_stop.png": "ed229042f7d936b12e99c7fc1e928fa32b080a3c564bd34da8013f10713f7937",
+    "assets/sprites/m3/spencer_walk.png": "01a6b3fc15ad12acfaa7cde8f4f031627cb1df689bc313d2959ad9f9cff572c9",
+    "assets/sprites/m3/spencer_jog.png": "26599b06a1f3be8c0d7b542e81396c930bdd4c710d9c02ee867f9cb2112a8fdd"
+  },
+  "views": [
+    {
+      "view": "desktop",
+      "w": 1440,
+      "h": 900,
+      "dpr": 1,
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "scale": 1,
+      "roles": [
+        "jusselia",
+        "spencer"
+      ],
+      "trace": "83d8060df9d3fa47248ba080e060130ad8883c082beca0639f04d2e9e9e0c20d",
+      "interrupt": {
+        "started": true,
+        "released": true,
+        "resumed": true,
+        "turn": true,
+        "returned": true,
+        "blocked": true,
+        "elevated": true,
+        "projected": true,
+        "stairTravel": true
+      }
+    },
+    {
+      "view": "portrait",
+      "w": 390,
+      "h": 844,
+      "dpr": 3,
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "scale": 0.6666666666666666,
+      "roles": [
+        "jusselia",
+        "spencer"
+      ],
+      "trace": "83d8060df9d3fa47248ba080e060130ad8883c082beca0639f04d2e9e9e0c20d",
+      "interrupt": {
+        "started": true,
+        "released": true,
+        "resumed": true,
+        "turn": true,
+        "returned": true,
+        "blocked": true,
+        "elevated": true,
+        "projected": true,
+        "stairTravel": true
+      }
+    },
+    {
+      "view": "landscape",
+      "w": 844,
+      "h": 390,
+      "dpr": 3,
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "scale": 0.6666666666666666,
+      "roles": [
+        "jusselia",
+        "spencer"
+      ],
+      "trace": "83d8060df9d3fa47248ba080e060130ad8883c082beca0639f04d2e9e9e0c20d",
+      "interrupt": {
+        "started": true,
+        "released": true,
+        "resumed": true,
+        "turn": true,
+        "returned": true,
+        "blocked": true,
+        "elevated": true,
+        "projected": true,
+        "stairTravel": true
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "jusselia",
+      "measures": {
+        "watch": {
+          "crown": 138,
+          "pelvis": 65,
+          "segments": [
+            28.6,
+            25.5
+          ]
+        },
+        "blink": {
+          "crown": 137,
+          "pelvis": 65,
+          "segments": [
+            28.6,
+            25.5
+          ]
+        },
+        "push": {
+          "crown": 137,
+          "pelvis": 65,
+          "segments": [
+            23.3,
+            31.8
+          ]
+        },
+        "first-step": {
+          "crown": 133,
+          "pelvis": 59,
+          "segments": [
+            28.2,
+            24.7
+          ]
+        },
+        "settle": {
+          "crown": 134,
+          "pelvis": 64,
+          "segments": [
+            23.3,
+            30.5
+          ]
+        },
+        "left-contact": {
+          "crown": 133,
+          "pelvis": 60,
+          "segments": [
+            17.5,
+            20.8
+          ]
+        },
+        "left-pass": {
+          "crown": 138,
+          "pelvis": 67,
+          "segments": [
+            19.4,
+            23.3
+          ]
+        },
+        "right-contact": {
+          "crown": 133,
+          "pelvis": 60,
+          "segments": [
+            26.2,
+            24.4
+          ]
+        },
+        "right-pass": {
+          "crown": 138,
+          "pelvis": 67,
+          "segments": [
+            23,
+            30
+          ]
+        },
+        "right-load": {
+          "crown": 131,
+          "pelvis": 65,
+          "lean": 11.689369175439191,
+          "segments": [
+            26,
+            27.3
+          ]
+        },
+        "left-flight": {
+          "crown": 130,
+          "pelvis": 65,
+          "lean": 11.689369175439191,
+          "segments": [
+            24.7,
+            25.5
+          ]
+        },
+        "left-load": {
+          "crown": 131,
+          "pelvis": 64,
+          "lean": 11.689369175439191,
+          "segments": [
+            26.7,
+            19.3
+          ]
+        },
+        "right-flight": {
+          "crown": 129,
+          "pelvis": 64,
+          "lean": 12.094757077012103,
+          "segments": [
+            25,
+            22.5
+          ]
+        }
+      },
+      "walk": {
+        "fps": 8.500000000000318,
+        "peakLift": 0
+      },
+      "jog": {
+        "fps": 12.000000000000442,
+        "peakLift": 7
+      }
+    },
+    {
+      "id": "spencer",
+      "measures": {
+        "look-up": {
+          "crown": 52,
+          "pelvis": 30,
+          "segments": [
+            22.8,
+            17.1
+          ]
+        },
+        "wag": {
+          "crown": 51,
+          "pelvis": 30,
+          "segments": [
+            22.8,
+            17.1
+          ]
+        },
+        "ready": {
+          "crown": 52,
+          "pelvis": 27,
+          "segments": [
+            21.4,
+            19.2
+          ]
+        },
+        "brake": {
+          "crown": 42,
+          "pelvis": 34,
+          "segments": [
+            15.6,
+            18.1
+          ]
+        },
+        "sniff": {
+          "crown": 28,
+          "pelvis": 32,
+          "segments": [
+            22.8,
+            16.3
+          ]
+        },
+        "reach": {
+          "crown": 52,
+          "pelvis": 26,
+          "segments": [
+            19.9,
+            15
+          ]
+        },
+        "left-catch": {
+          "crown": 49,
+          "pelvis": 32,
+          "segments": [
+            23.7,
+            20.8
+          ]
+        },
+        "coil": {
+          "crown": 46,
+          "pelvis": 25,
+          "segments": [
+            14.9,
+            9.2
+          ]
+        },
+        "opposite": {
+          "crown": 51,
+          "pelvis": 28,
+          "segments": [
+            25,
+            15.5
+          ]
+        },
+        "right-catch": {
+          "crown": 47,
+          "pelvis": 25,
+          "segments": [
+            21.9,
+            17.8
+          ]
+        },
+        "transfer": {
+          "crown": 49,
+          "pelvis": 28,
+          "segments": [
+            25,
+            9.2
+          ]
+        },
+        "gather": {
+          "crown": 49,
+          "pelvis": 18,
+          "segments": [
+            17.3,
+            7
+          ]
+        },
+        "bound": {
+          "crown": 44,
+          "pelvis": 19,
+          "segments": [
+            28,
+            14.3
+          ]
+        },
+        "landing": {
+          "crown": 43,
+          "pelvis": 33,
+          "segments": [
+            27.5,
+            16.3
+          ]
+        },
+        "brace": {
+          "crown": 39,
+          "pelvis": 35,
+          "segments": [
+            14.9,
+            18
+          ]
+        }
+      },
+      "walk": {
+        "fps": 12.150000000000455,
+        "peakLift": 3
+      },
+      "jog": {
+        "fps": 13.0000000000005,
+        "peakLift": 11
+      }
+    }
+  ],
+  "drift": [
+    {
+      "idle-hold": {
+        "count": 374,
+        "maxPx": 0
+      },
+      "idle-handoff": {
+        "count": 4,
+        "maxPx": 0
+      },
+      "start-transition": {
+        "count": 1,
+        "maxPx": 0
+      },
+      "start-hold": {
+        "count": 8,
+        "maxPx": 0
+      },
+      "start-toeRoll": {
+        "count": 1,
+        "maxPx": 2.0000000000000004,
+        "foot": "right",
+        "from": "push",
+        "to": "first-step"
+      },
+      "walk-transition": {
+        "count": 1,
+        "maxPx": 0
+      },
+      "walk-hold": {
+        "count": 159,
+        "maxPx": 0
+      },
+      "walk-toeRoll": {
+        "count": 9,
+        "maxPx": 1.6996731711975952,
+        "foot": "left",
+        "from": "left-pass",
+        "to": "right-contact"
+      },
+      "walk-handoff": {
+        "count": 9,
+        "maxPx": 0
+      },
+      "jog-hold": {
+        "count": 20,
+        "maxPx": 0
+      },
+      "stop-transition": {
+        "count": 1,
+        "maxPx": 0
+      },
+      "stop-hold": {
+        "count": 24,
+        "maxPx": 0
+      },
+      "idle-transition": {
+        "count": 2,
+        "maxPx": 1.4142135623730951,
+        "foot": "left",
+        "from": "settle",
+        "to": "watch"
+      }
+    },
+    {
+      "idle-hold": {
+        "count": 720,
+        "maxPx": 0
+      },
+      "idle-handoff": {
+        "count": 8,
+        "maxPx": 0
+      },
+      "start-transition": {
+        "count": 2,
+        "maxPx": 2.0000000000000004,
+        "foot": "LF",
+        "from": "look-up",
+        "to": "ready"
+      },
+      "start-hold": {
+        "count": 4,
+        "maxPx": 0
+      },
+      "walk-handoff": {
+        "count": 9,
+        "maxPx": 0
+      },
+      "walk-hold": {
+        "count": 164,
+        "maxPx": 0
+      },
+      "jog-transition": {
+        "count": 1,
+        "maxPx": 0
+      },
+      "jog-hold": {
+        "count": 42,
+        "maxPx": 0
+      },
+      "stop-hold": {
+        "count": 68,
+        "maxPx": 0
+      },
+      "stop-handoff": {
+        "count": 1,
+        "maxPx": 0
+      },
+      "idle-transition": {
+        "count": 4,
+        "maxPx": 1.885618083164127,
+        "foot": "LF",
+        "from": "sniff",
+        "to": "look-up"
+      }
+    }
+  ],
+  "controls": {
+    "negativeDrift": true,
+    "baselineIsolated": true,
+    "errors": 0
+  }
+}

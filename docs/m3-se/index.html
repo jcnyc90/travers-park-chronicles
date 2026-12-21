@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southeast motion review · Travers Park Chronicles</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f4eb;color:#193e39;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1190px;margin:auto;padding:2.5vw 3vw}header,nav,.bar,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,footer{justify-content:space-between}header{padding-bottom:12px;border-bottom:1px solid #b4c2b8;letter-spacing:.13em}
+small,output,header,.kicker{font:600 12px/1.5 ui-monospace,monospace}header span:last-child{font-weight:400;letter-spacing:0}
+h1{font:normal clamp(30px,4vw,53px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:.52em 0}
+.stage{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(220px,1fr);gap:20px}
+video{display:block;width:100%;background:#566673;aspect-ratio:3/2;border-radius:10px}
+.bar{margin:12px 0}input[type=range]{width:100%;accent-color:#016556;margin:0;height:30px}
+button{font:600 14px system-ui;color:#164d44;background:transparent;border:1px solid #a6b6ad;border-radius:7px;padding:0 13px;min-height:44px;cursor:pointer}
+button:hover{background:#dce8dc}button:focus-visible{outline:3px solid #cf652c}
+button[aria-pressed=true],#play{background:#115949;border-color:#115949;color:white}
+output{margin-left:auto;letter-spacing:.02em}
+aside{display:flex;flex-direction:column;background:#e9e7d7;border-radius:10px;text-align:center;justify-content:space-between;padding:14px 12px;gap:6px}
+.kicker{letter-spacing:.12em;text-transform:uppercase}figure{margin:0}
+#j,#s{display:block;position:relative;background-repeat:no-repeat;margin:auto}
+#j{width:100%;max-width:242px;aspect-ratio:128/180}#s{width:100%;max-width:219px;aspect-ratio:112/100}
+figcaption{font-size:14px}figure small{display:block;color:#41655c;font-weight:400}
+p{margin:8px 0;font-size:14px}a{color:#116453;text-underline-offset:3px}footer{border-top:1px solid #b4c2b8;margin-top:20px;padding:12px 0;font-size:14px}footer a{margin-right:13px}
+@media(max-width:760px){.stage{display:block}main{padding:16px}header{gap:1px}aside{display:grid;grid-template-columns:1fr 1fr;align-items:end;padding:9px 2px;margin-top:14px}.kicker{grid-column:span 2}#j{width:100%;max-width:161px}#s{width:100%;max-width:154px}nav{display:grid;grid-template-columns:repeat(3,1fr)}button{padding:0 9px}.bar,nav{gap:5px}output{font-size:11px}figcaption{font-size:13px}}
+</style>
+<main>
+<header><span>TRAVERS PARK CHRONICLES</span><span>M3 &nbsp; / &nbsp; SE ONLY &nbsp; / &nbsp; 51c0d6542c0332652527</span></header>
+<h1>Jusselia &amp; Spencer on 37th Avenue</h1>
+<div class="stage">
+<section>
+<video id="film" muted playsinline preload="auto" aria-label="Fixed pavement, 60 frames per second" src="southeast-1x.mp4"></video>
+<div class="bar">
+<button id="play">Play</button>
+<button id="normal" aria-pressed="true">1×</button><button id="slow" aria-pressed="false">0.25×</button>
+<button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button>
+<output id="counter">1 / 390</output>
+</div>
+<input type="range" min="0" max="389" value="0" id="seek" aria-label="Frame">
+<nav aria-label="Jump to a pose">
+<button data-t="80">Idle</button><button data-t="120">Start</button><button data-t="148">Toe roll</button>
+<button data-t="240">3× start</button><button data-t="262">Flight</button><button data-t="306">Stop</button>
+</nav>
+<p>Use the arrow keys to step through the recording. Watch the trailing sneaker as the other heel lands. Check the rear paws as Spencer speeds up and stops.</p>
+</section>
+<aside>
+<div class="kicker">Enlarged ink drawings</div>
+<figure><div id="j"></div><figcaption>Jusselia · <b id="jkey"></b><small id="jfeet"></small></figcaption></figure>
+<figure><div id="s"></div><figcaption>Spencer · <b id="skey"></b><small id="sfeet"></small></figcaption></figure>
+<p>F means front and H means hind. The labels show intended support. Check the actual contact in the video.</p>
+</aside>
+</div>
+<footer>
+<div><a href="desktop.png">Desktop</a><a href="portrait.png">Portrait</a><a href="landscape.png">Landscape</a></div>
+<div><a href="southeast-1x.mp4">Normal video</a><a href="southeast-0.25x.mp4">Slow video</a></div>
+</footer>
+</main>
+<script src="beats.js"></script>
+<script>
+const byId=id=>document.getElementById(id), film=byId('film'), play=byId('play'), seek=byId('seek');
+let last=-1;
+function show(i){
+  if(i===last)return;
+  last=i;
+  seek.value=i;
+  byId('counter').textContent=(i+1)+' / 390';
+  const pair=beats.findLast(b=>b[0]<=i);
+  for(const [actor,id,n] of [['jusselia','j',1],['spencer','s',2]]){
+    const [clip,col,count,name,feet]=pair[n];
+    const box=byId(id);
+    box.style.backgroundImage='url(keys/'+actor+'_'+clip+'.png)';
+    box.style.backgroundSize=(count*100)+'% 100%';
+    box.style.backgroundPosition=(count===1?0:col/(count-1)*100)+'% 0';
+    byId(id+'key').textContent=name.replace('-',' ');
+    byId(id+'feet').textContent=feet.length?'Support · '+feet.join(' / '):'Airborne';
+  }
+}
+function go(i){
+  film.pause();
+  const tick=Math.max(0,Math.min(i,389));
+  film.currentTime=(tick+.25)/60;
+  show(tick);
+}
+function sync(){
+  if(!film.paused) show(Math.min(389,Math.floor(film.currentTime*60)));
+  requestAnimationFrame(sync);
+}
+play.onclick=()=>{if(film.paused)film.play();else film.pause()};
+film.onclick=play.onclick;
+film.onplay=()=>play.textContent='Pause';
+film.onpause=()=>play.textContent='Play';
+film.onended=()=>show(389);
+seek.oninput=()=>go(Number(seek.value));
+byId('back').onclick=()=>go(last-1);
+byId('next').onclick=()=>go(last+1);
+for(const b of document.querySelectorAll('[data-t]')) b.onclick=()=>go(+b.dataset.t);
+for(const id of ['normal','slow']) byId(id).onclick=()=>{
+  film.playbackRate=id==='slow' ? 0.25 : 1;
+  for(const label of ['slow','normal'])byId(label).setAttribute('aria-pressed',String(label===id));
+};
+document.onkeydown=e=>{
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(last+(e.key==='ArrowRight'?1:-1))}
+};
+show(0);sync();
+</script>
+</html>

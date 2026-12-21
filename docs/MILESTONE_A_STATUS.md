@@ -1,6 +1,6 @@
 # Milestone A status
 
-> **Latest checkpoint (December 21, M2 locked — ready for M3 in ChatGPT/Codex):** Director approved **Jusselia `C1` (Storybook “On Twos”)** and **Spencer `S5` (Disney/Ghibli Fluid Stride)** after rejecting the external `SE 01`/`SE 02` procedural vector-IK studies. See [TPC-Studio-Handoff-v1.15.md](../references/characters/m2-2026-12-21/TPC-Studio-Handoff-v1.15.md) and [M2-C1-S5-Approved-Showroom.html](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html). Next step (`M3`): clean production Southeast `C1` + `S5` hand-inked strips from M1 masters, `D05` anatomical grounding, and Southeast `C1–C10` QA before `M4` 8-direction expansion or physical iPhone 14 checks. `web/` runtime untouched; earlier links below are historical.
+> **December 21, 2026 · M3 southeast review** · [Watch the motion](m3-se/index.html) and [check the results](m3-se/README.md). M2 styles C1 and S5 remain approved. M3 adds a separate corner pilot with 28 drawings and D05 registration. Keep M4 paused until Josh explicitly approves the exact southeast build. Physical iPhone QA remains open.
 
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 
@@ -10,7 +10,9 @@
 
 Use `main` in the single project folder. Read the [operating rules](../AGENTS.md), [collaboration log](DIRECTOR_COLLABORATION_LOG.md), [game design](../GAME_DESIGN.md) and [exterior build instructions](../ARCHITECTURE.md#exterior-world-build-instructions). Check the shared writer lock before editing.
 
-**Next · Review the southeast walk.** [Watch the side-by-side video](corner/se-walk-rebuild.mp4). The right side shows both rebuilt walks. [Try it on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=se) by holding the pad down-right at half tilt. See the [measurements and review questions](CHARACTER_MOTION.md#resume-here). Wait for Josh’s visual decision before other directions, adoption, Step 4 or Zone 3.
+**Next · Review M3.** [Watch at normal speed](m3-se/southeast-1x.mp4) and [quarter speed](m3-se/southeast-0.25x.mp4). [Try the pilot on this Mac](http://127.0.0.1:8796/play/?review=corner&pilot=m3) with **S + D**, then **3×**. Record feedback against build `51c0d6542c0332652527`. See [the current handoff](../references/characters/m3-se/TPC-Studio-Handoff-v1.16.md) for scope, device checks and remaining work.
+
+### Earlier exterior and game checkpoints
 
 **Latest playtest.** The Director reached 77th Street in the standalone Three.js graybox. On the corrected preview, they confirmed that the blockout worked and showed Jusselia and Spencer visible at the turn. The fixed camera, mapped route, and neighbor response have a playable proof. The colored blocks and outlines are placeholders. The graybox lives under [`tests/street_review/`](../tests/street_review/README.md). The current painted game is the separate Canvas2D build under `web/`.
 

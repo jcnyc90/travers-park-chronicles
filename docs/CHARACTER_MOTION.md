@@ -1,12 +1,16 @@
 # Character motion plan
 
-> **Current checkpoint — M2 locomotion styles locked (December 21): Jusselia `C1` (Storybook “On Twos”) + Spencer `S5` (Disney/Ghibli Fluid Stride).** See [TPC-Studio-Handoff-v1.15.md](../references/characters/m2-2026-12-21/TPC-Studio-Handoff-v1.15.md) and [M2-C1-S5-Approved-Showroom.html](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html). External `SE 01`/`SE 02` procedural vector-IK studies were rejected as robotic. `M2` style direction is approved; clean production Southeast sprite strips (`M3`), `D05` anatomical grounding, `C1–C10` exact-build QA, the other 7 directions (`M4`), and physical iPhone 14 checks remain pending. Earlier links and results below are historical.
-
-**Status** · The rebuilt southeast walk for both characters is ready for Josh’s review. Keep the other directions paused.
+> **December 21, 2026 · M3 southeast review** · [Watch the pilot](m3-se/index.html) or [read the C1–C10 results](m3-se/README.md). Build `51c0d6542c0332652527` uses M1-based full-body drawings and D05 registration. [M2](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html) remains the approved style reference for Jusselia C1 and Spencer S5. The Director rejected the SE 01 and SE 02 vector rigs. M3 visual approval, physical iPhone verification and M4 remain open.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
 
 ## Resume here
+
+Open [the viewer](m3-se/index.html) for fixed pavement at 1×, 0.25× or one frame at a time. For live play, open [the M3 corner](http://127.0.0.1:8796/play/?review=corner&pilot=m3) in the running Director Desk. Hold **S + D**, toggle **3×**, then release. This pilot only changes the southeast drawing set. Compare the trailing shoe, paw contacts, takeoff and braking with the [gate report](m3-se/README.md). Ask Josh to judge these exact clips. Keep the standard game, other seven headings and new environment work on hold.
+
+### Historical walk tests before M1 and M2
+
+The following recordings, pilot names, measurements and proposed next steps concern earlier experiments. Use the M3 evidence above for decisions about the current southeast pass.
 
 [Watch the side-by-side walk](corner/se-walk-rebuild.mp4). Left is the previous test from 534fd5c. Right is the rebuild. The 60 fps video starts with the same rest pose, then shows 1.8 m/s and 1.2 m/s. The final 4.8 seconds play at quarter speed against stationary pavement. The gameplay crops use the same 2× enlargement. Both characters’ positions and the camera match at all 597 ticks.
 
