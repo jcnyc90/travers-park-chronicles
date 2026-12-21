@@ -1,5 +1,5 @@
 {
-  "buildVersion": "52d2bb74d256be979775",
+  "buildVersion": "06e96e600346930b1be3",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -135,7 +135,7 @@
     "./data/episode.json": "aeea8ca41eb440d484be0fa0fb3f708b6ca68a11f203d66663356b24506a2769",
     "./data/npcs/morning_neighbor.json": "8e15455ceb083714b72e2535d4d954de7255236c91c83310999a1cc80e2da08a",
     "./data/walk_rig.json": "97ab33bb0520de61bdf028dc74716e216c5b9b7e5e5b74b970422a21d82be332",
-    "./index.html": "7816d68fa6db0b755bba969e743a0e78f4e037ebc8961a6c2ab80d829dc1458b",
+    "./index.html": "546118657d939b41e96554b9eeeab9da6b0f97311914f8a44de1ffa696ec4a1d",
     "./manifest.json": "7ee481dec4899ee9dbd2c862f937825e89f3e069236af0dd39a51ba4ea6822e8",
     "./src/app/assets.js": "6c892a1f073167f8edef22a835c1fea0499d885218e46113d3497369f382a2e2",
     "./src/app/input.js": "7d98788a51a0938c49e7b93910676bb1bfc1413cf979f2a44a90beed95fe225e",
