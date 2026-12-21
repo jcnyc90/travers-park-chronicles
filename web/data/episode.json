@@ -13,6 +13,12 @@
     "corner": "z2_corner"
   },
   "reviewPilots": {
+    "m3": {
+      "slot": "corner_m3_se_v1",
+      "registration": "m3/cast.json",
+      "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
+      "spencer": { "u": 95.95, "v": 10.99, "facing": "se" }
+    },
     "se": {
       "slot": "corner_grounded_walk",
       "walkRig": "walk_rig.json",

@@ -117,7 +117,7 @@ export class Renderer25D {
       const frame = actor.spriteFrame;
       if (actor.noShadow || !frame?.shadow) continue;
       const { sx, sy } = camera.worldToScene(actor.u, actor.v, actor.z);
-      this._blitShadow(Math.round(sx) - frame.anchorX, Math.round(sy), frame,
+      this._blitShadow(Math.round(sx) - frame.anchorX, Math.round(sy) + (frame.shadowOffsetY ?? 0), frame,
         Renderer25D.actorDepth16(actor.u, actor.v));
     }
 

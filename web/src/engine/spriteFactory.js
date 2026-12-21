@@ -355,6 +355,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       return strip[Math.floor(animT * fps) % strip.length];
     },
     strideLength(gait = "walk", facing = "s") {
+      if (this.motion?.model.heading === facing) return this.motion.clips[gait].strideMeters;
       return clipsByDir[facing]?.[gait]?.strideMeters
         ?? meta.gaits?.[gait]?.strideMeters
         ?? meta.strideMeters
@@ -368,6 +369,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       return paceMetersPerSec >= (meta.gaits.jog?.enterAbove ?? 3.1) ? "jog" : "walk";
     },
     resolveSupport(facing, phase = 0, moving = false, gait = "walk") {
+      if (this.motion?.model.heading === facing) return this.motion.support(phase, moving, gait);
       const clip = pickClip(facing, moving ? gait : "walk");
       if (clip) {
         if (!moving) return clip.contacts.restContact;
@@ -405,12 +407,16 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       }
       return list[list.length - 1];
     },
-    syncActor(actor) {
+    syncActor(actor, dt = 0) {
+      if (this.motion?.applies(actor)) return this.motion.sample(actor, 0, dt, false);
+      this.motion?.reset(actor);
       actor.gait = actor.gait || "walk";
       actor.strideMeters = this.strideLength(actor.gait, actor.facing);
       actor.support = this.resolveSupport(actor.facing, actor.stridePhase ?? 0, Boolean(actor.moving), actor.gait);
     },
     advanceActor(actor, movedMeters, dt, boost = false) {
+      if (this.motion?.applies(actor)) return this.motion.sample(actor, movedMeters, dt / (boost ? 3 : 1), boost);
+      this.motion?.reset(actor);
       if (!(movedMeters > 0)) {
         this.syncActor(actor);
         return;
@@ -454,6 +460,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       actor.support = nextSupport;
     },
     getFrameForActor(actor) {
+      if (this.motion?.applies(actor)) return this.motion.frame(actor);
       const clip = pickClip(actor.facing, actor.moving ? actor.gait : "walk");
       if (clip) {
         if (!actor.moving) return clip.idleFrame;

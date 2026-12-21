@@ -6,7 +6,7 @@ import { elements } from "./ui/elements.js";
 import { storyController } from "./ui/story.js";
 import { hudController } from "./ui/hud.js";
 import { saveController } from "./ui/saves.js";
-import { registerUpdates, urlParams, qaEnabled, readJson, fetchAsset, loadPlate, loadSpriteClips } from "./app/assets.js";
+import { registerUpdates, urlParams, qaEnabled, readJson, fetchAsset, loadPlate, loadSpriteClips, loadMotionStudy } from "./app/assets.js";
 import { loadSave } from "./app/progress.js";
 import { useReviewSlot, requestDurableStorage } from "./engine/saveSystem.js";
 import { CompanionAI } from "./engine/companionAI.js";
@@ -122,6 +122,7 @@ async function boot() {
   const urlZone = qaEnabled ? urlParams.get("zone") : null;
   const initialMetaRaw = await readJson(`./assets/zones/${initialZone}/zone_meta.json`);
   const initialMeta = applyPilotSpawns(initialMetaRaw, pilot);
+  if (pilot?.registration && !baseline) await loadMotionStudy(pilot.registration, initialMeta.projection, { jusselia: jusseliaSprites, spencer: spencerSprites });
   if (walkRig) buildStrideRig(jusseliaSprites, walkRig, initialMeta.projection);
   if (walkRig?.walkStudy) buildWalkStudy(jusseliaSprites, spencerSprites, walkRig, initialMeta.projection);
   state.saveState = await loadSave(initialMeta, null, (zoneId) => validZones.has(zoneId));

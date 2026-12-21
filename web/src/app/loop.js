@@ -99,10 +99,10 @@ export function startLoop(game) {
 
     const movedMeters = player.moving ? Math.hypot(player.u - prevU, player.v - prevV) : 0;
     if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, dt, state.boost);
-    else jusseliaSprites.syncActor(player);
+    else jusseliaSprites.syncActor(player, dt / (state.boost ? 3 : 1));
     companionAI.update(spencer, player, state.physics, dt);
     if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, dt, state.boost);
-    else spencerSprites.syncActor(spencer);
+    else spencerSprites.syncActor(spencer, dt / (state.boost ? 3 : 1));
     actions.checkExitTriggers();
   }
 

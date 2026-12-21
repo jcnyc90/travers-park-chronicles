@@ -75,3 +75,16 @@ export const qaEnabled = urlParams.has("qa") && ["localhost", "127.0.0.1", "[::1
 export function waitMs(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
+
+export async function loadMotionStudy(file, projection, sets) {
+  const { registeredMotion } = await import("../engine/registeredMotion.js");
+  const models = await readJson(`./assets/sprites/${file}`);
+  if (models.length !== Object.keys(sets).length ||
+      !Object.keys(sets).every(id => models.some(model => model.id === id))) {
+    throw Error("Motion study needs one model per actor");
+  }
+  await Promise.all(models.map(async model => {
+    const images = await loadSpriteClips({gaitClips:{[model.heading]:model.clips}}, model.heading);
+    sets[model.id].motion = registeredMotion(model, images, projection);
+  }));
+}

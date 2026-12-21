@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "jusselia",
+    "revision": "M3-SE-1",
+    "status": "review",
+    "heading": "se",
+    "axis": [
+      1,
+      0
+    ],
+    "pushMeters": 0.18,
+    "lockRadiusPx": 5,
+    "heightMeters": 1.65,
+    "projection": {
+      "tileW": 96,
+      "tileH": 48,
+      "zScalePxPerMeter": 83.1384
+    },
+    "surface": "localFloorZ",
+    "clips": {
+      "idle": {
+        "file": "m3/jusselia_idle.png",
+        "w": 128,
+        "h": 180,
+        "anchorX": 64,
+        "anchorY": 160,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "watch",
+            "ticks": 104,
+            "pelvis": [
+              64,
+              95
+            ],
+            "crown": [
+              67,
+              22
+            ],
+            "knee": [
+              58,
+              123
+            ],
+            "ankle": [
+              53,
+              148
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 56,
+                "y": 164
+              },
+              {
+                "foot": "left",
+                "stage": "flat",
+                "x": 65,
+                "y": 155
+              }
+            ]
+          },
+          {
+            "key": "blink",
+            "ticks": 7,
+            "pelvis": [
+              64,
+              95
+            ],
+            "crown": [
+              68,
+              23
+            ],
+            "knee": [
+              58,
+              123
+            ],
+            "ankle": [
+              53,
+              148
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 56,
+                "y": 164
+              },
+              {
+                "foot": "left",
+                "stage": "flat",
+                "x": 65,
+                "y": 155
+              }
+            ]
+          }
+        ]
+      },
+      "start": {
+        "file": "m3/jusselia_start.png",
+        "w": 128,
+        "h": 180,
+        "anchorX": 64,
+        "anchorY": 160,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "push",
+            "ticks": 3,
+            "pelvis": [
+              64,
+              95
+            ],
+            "crown": [
+              69,
+              23
+            ],
+            "knee": [
+              60,
+              118
+            ],
+            "ankle": [
+              53,
+              149
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 58,
+                "y": 163
+              }
+            ]
+          }
+        ]
+      },
+      "stop": {
+        "file": "m3/jusselia_stop.png",
+        "w": 128,
+        "h": 180,
+        "anchorX": 64,
+        "anchorY": 160,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "settle",
+            "ticks": 13,
+            "pelvis": [
+              62,
+              96
+            ],
+            "crown": [
+              68,
+              26
+            ],
+            "knee": [
+              66,
+              119
+            ],
+            "ankle": [
+              54,
+              147
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 58,
+                "y": 164
+              },
+              {
+                "foot": "left",
+                "stage": "flat",
+                "x": 64,
+                "y": 155
+              }
+            ]
+          }
+        ]
+      },
+      "walk": {
+        "file": "m3/jusselia_walk.png",
+        "w": 128,
+        "h": 180,
+        "anchorX": 64,
+        "anchorY": 160,
+        "fps": 8.5,
+        "strideMeters": 1.6941176470588235,
+        "frames": [
+          {
+            "key": "left-contact",
+            "pelvis": [
+              64,
+              101
+            ],
+            "crown": [
+              64,
+              27
+            ],
+            "knee": [
+              51,
+              126
+            ],
+            "ankle": [
+              37,
+              148
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "left",
+                "stage": "heel",
+                "x": 85,
+                "y": 165
+              },
+              {
+                "foot": "right",
+                "stage": "toe",
+                "x": 44,
+                "y": 163
+              }
+            ]
+          },
+          {
+            "key": "left-pass",
+            "pelvis": [
+              67,
+              93
+            ],
+            "crown": [
+              67,
+              22
+            ],
+            "knee": [
+              71,
+              112
+            ],
+            "ankle": [
+              54,
+              128
+            ],
+            "toe": [
+              79,
+              157
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "left",
+                "stage": "flat",
+                "x": 66,
+                "y": 155
+              }
+            ]
+          },
+          {
+            "key": "right-contact",
+            "pelvis": [
+              66,
+              100
+            ],
+            "crown": [
+              68,
+              27
+            ],
+            "knee": [
+              70,
+              127
+            ],
+            "ankle": [
+              80,
+              149
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "heel",
+                "x": 81,
+                "y": 165
+              },
+              {
+                "foot": "left",
+                "stage": "toe",
+                "x": 47,
+                "y": 161
+              }
+            ]
+          },
+          {
+            "key": "right-pass",
+            "pelvis": [
+              64,
+              93
+            ],
+            "crown": [
+              63,
+              22
+            ],
+            "knee": [
+              64,
+              116
+            ],
+            "ankle": [
+              63,
+              146
+            ],
+            "toe": [
+              76,
+              157
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 61,
+                "y": 155
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "m3/jusselia_jog.png",
+        "w": 128,
+        "h": 180,
+        "anchorX": 64,
+        "anchorY": 160,
+        "fps": 12,
+        "strideMeters": 3.6,
+        "frames": [
+          {
+            "key": "right-load",
+            "pelvis": [
+              57,
+              95
+            ],
+            "crown": [
+              66,
+              29
+            ],
+            "knee": [
+              67,
+              119
+            ],
+            "ankle": [
+              63,
+              146
+            ],
+            "shoulder": [
+              63,
+              66
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "right",
+                "stage": "flat",
+                "x": 67,
+                "y": 159
+              }
+            ]
+          },
+          {
+            "key": "left-flight",
+            "pelvis": [
+              58,
+              95
+            ],
+            "crown": [
+              66,
+              30
+            ],
+            "knee": [
+              49,
+              118
+            ],
+            "ankle": [
+              30,
+              135
+            ],
+            "shoulder": [
+              64,
+              66
+            ],
+            "liftPx": 7,
+            "plants": []
+          },
+          {
+            "key": "left-load",
+            "pelvis": [
+              61,
+              96
+            ],
+            "crown": [
+              76,
+              29
+            ],
+            "knee": [
+              55,
+              122
+            ],
+            "ankle": [
+              37,
+              115
+            ],
+            "shoulder": [
+              67,
+              67
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "left",
+                "stage": "flat",
+                "x": 70,
+                "y": 160
+              }
+            ]
+          },
+          {
+            "key": "right-flight",
+            "pelvis": [
+              65,
+              96
+            ],
+            "crown": [
+              80,
+              31
+            ],
+            "knee": [
+              90,
+              97
+            ],
+            "ankle": [
+              82,
+              118
+            ],
+            "shoulder": [
+              71,
+              68
+            ],
+            "liftPx": 7,
+            "plants": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "spencer",
+    "revision": "M3-SE-1",
+    "status": "review",
+    "heading": "se",
+    "axis": [
+      1,
+      0
+    ],
+    "pushMeters": 0.18,
+    "lockRadiusPx": 5,
+    "heightMeters": 0.62,
+    "projection": {
+      "tileW": 96,
+      "tileH": 48,
+      "zScalePxPerMeter": 83.1384
+    },
+    "surface": "localFloorZ",
+    "clips": {
+      "idle": {
+        "file": "m3/spencer_idle.png",
+        "w": 112,
+        "h": 100,
+        "anchorX": 56,
+        "anchorY": 80,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "look-up",
+            "ticks": 78,
+            "pelvis": [
+              43,
+              50
+            ],
+            "crown": [
+              73,
+              28
+            ],
+            "wrist": [
+              61,
+              78
+            ],
+            "shoulder": [
+              63,
+              61
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 36,
+                "y": 77
+              },
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 50,
+                "y": 74
+              },
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 64,
+                "y": 85
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 80,
+                "y": 81
+              }
+            ]
+          },
+          {
+            "key": "wag",
+            "ticks": 11,
+            "pelvis": [
+              43,
+              50
+            ],
+            "crown": [
+              70,
+              29
+            ],
+            "wrist": [
+              61,
+              78
+            ],
+            "shoulder": [
+              63,
+              61
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 36,
+                "y": 77
+              },
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 50,
+                "y": 74
+              },
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 64,
+                "y": 85
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 80,
+                "y": 81
+              }
+            ]
+          }
+        ]
+      },
+      "start": {
+        "file": "m3/spencer_start.png",
+        "w": 112,
+        "h": 100,
+        "anchorX": 56,
+        "anchorY": 80,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "ready",
+            "ticks": 3,
+            "pelvis": [
+              45,
+              53
+            ],
+            "crown": [
+              77,
+              28
+            ],
+            "wrist": [
+              78,
+              72
+            ],
+            "shoulder": [
+              66,
+              57
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 34,
+                "y": 78
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 81,
+                "y": 79
+              }
+            ]
+          }
+        ]
+      },
+      "stop": {
+        "file": "m3/spencer_stop.png",
+        "w": 112,
+        "h": 100,
+        "anchorX": 56,
+        "anchorY": 80,
+        "strideMeters": null,
+        "frames": [
+          {
+            "key": "sniff",
+            "ticks": 22,
+            "pelvis": [
+              42,
+              48
+            ],
+            "crown": [
+              73,
+              52
+            ],
+            "wrist": [
+              57,
+              78
+            ],
+            "shoulder": [
+              60,
+              62
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 34,
+                "y": 79
+              },
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 47,
+                "y": 76
+              },
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 60,
+                "y": 85
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 82,
+                "y": 83
+              }
+            ]
+          }
+        ]
+      },
+      "walk": {
+        "file": "m3/spencer_walk.png",
+        "w": 112,
+        "h": 100,
+        "anchorX": 56,
+        "anchorY": 80,
+        "fps": 12,
+        "strideMeters": 1.8,
+        "frames": [
+          {
+            "key": "reach",
+            "pelvis": [
+              46,
+              54
+            ],
+            "crown": [
+              78,
+              28
+            ],
+            "wrist": [
+              65,
+              75
+            ],
+            "shoulder": [
+              65,
+              60
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 55,
+                "y": 79
+              },
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 67,
+                "y": 83
+              }
+            ]
+          },
+          {
+            "key": "left-catch",
+            "pelvis": [
+              46,
+              48
+            ],
+            "crown": [
+              82,
+              31
+            ],
+            "wrist": [
+              84,
+              71
+            ],
+            "shoulder": [
+              67,
+              59
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 42,
+                "y": 75
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 87,
+                "y": 78
+              }
+            ]
+          },
+          {
+            "key": "coil",
+            "pelvis": [
+              47,
+              55
+            ],
+            "crown": [
+              71,
+              34
+            ],
+            "wrist": [
+              59,
+              69
+            ],
+            "shoulder": [
+              61,
+              60
+            ],
+            "liftPx": 3,
+            "plants": []
+          },
+          {
+            "key": "opposite",
+            "pelvis": [
+              45,
+              52
+            ],
+            "crown": [
+              74,
+              29
+            ],
+            "wrist": [
+              65,
+              74
+            ],
+            "shoulder": [
+              69,
+              59
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 34,
+                "y": 77
+              },
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 46,
+                "y": 77
+              },
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 64,
+                "y": 83
+              }
+            ]
+          },
+          {
+            "key": "right-catch",
+            "pelvis": [
+              38,
+              55
+            ],
+            "crown": [
+              69,
+              33
+            ],
+            "wrist": [
+              72,
+              75
+            ],
+            "shoulder": [
+              58,
+              64
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 50,
+                "y": 79
+              },
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 80,
+                "y": 83
+              }
+            ]
+          },
+          {
+            "key": "transfer",
+            "pelvis": [
+              41,
+              52
+            ],
+            "crown": [
+              77,
+              31
+            ],
+            "wrist": [
+              67,
+              68
+            ],
+            "shoulder": [
+              65,
+              59
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 29,
+                "y": 77
+              }
+            ]
+          }
+        ]
+      },
+      "jog": {
+        "file": "m3/spencer_jog.png",
+        "w": 112,
+        "h": 100,
+        "anchorX": 56,
+        "anchorY": 80,
+        "fps": 13,
+        "strideMeters": 3.3230769230769233,
+        "frames": [
+          {
+            "key": "gather",
+            "pelvis": [
+              47,
+              62
+            ],
+            "crown": [
+              69,
+              31
+            ],
+            "wrist": [
+              64,
+              66
+            ],
+            "shoulder": [
+              64,
+              59
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LH",
+                "stage": "flat",
+                "x": 58,
+                "y": 80
+              },
+              {
+                "foot": "RH",
+                "stage": "flat",
+                "x": 53,
+                "y": 81
+              }
+            ]
+          },
+          {
+            "key": "bound",
+            "pelvis": [
+              38,
+              61
+            ],
+            "crown": [
+              75,
+              36
+            ],
+            "wrist": [
+              79,
+              68
+            ],
+            "shoulder": [
+              66,
+              62
+            ],
+            "liftPx": 11,
+            "plants": []
+          },
+          {
+            "key": "landing",
+            "pelvis": [
+              39,
+              47
+            ],
+            "crown": [
+              74,
+              37
+            ],
+            "wrist": [
+              73,
+              74
+            ],
+            "shoulder": [
+              62,
+              62
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "LF",
+                "stage": "flat",
+                "x": 78,
+                "y": 84
+              }
+            ]
+          },
+          {
+            "key": "brace",
+            "pelvis": [
+              49,
+              45
+            ],
+            "crown": [
+              76,
+              41
+            ],
+            "wrist": [
+              59,
+              74
+            ],
+            "shoulder": [
+              59,
+              56
+            ],
+            "liftPx": 0,
+            "plants": [
+              {
+                "foot": "RF",
+                "stage": "flat",
+                "x": 62,
+                "y": 83
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]
