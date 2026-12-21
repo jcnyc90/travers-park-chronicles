@@ -1,6 +1,6 @@
 # Milestone A status
 
-> **Latest checkpoint (December 20, D01–D14):** Director approved character foundation decisions for documentation only. Earlier southeast links and 7/7 evidence are historical; current Path A motion is not approved. Freeze expansion and runtime/art changes. Next, after separate authorization, establish canonical model and southeast hybrid proof, then exact-build C1–C10 and existing QA with explicit visual/device approval. See CHARACTER_MOTION.md. Static asset review complete; dynamic motion, drift, fresh regression and device evidence pending.
+> **Latest checkpoint (December 21, M2 locked — ready for M3 in ChatGPT/Codex):** Director approved **Jusselia `C1` (Storybook “On Twos”)** and **Spencer `S5` (Disney/Ghibli Fluid Stride)** after rejecting the external `SE 01`/`SE 02` procedural vector-IK studies. See [TPC-Studio-Handoff-v1.15.md](../references/characters/m2-2026-12-21/TPC-Studio-Handoff-v1.15.md) and [M2-C1-S5-Approved-Showroom.html](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html). Next step (`M3`): clean production Southeast `C1` + `S5` hand-inked strips from M1 masters, `D05` anatomical grounding, and Southeast `C1–C10` QA before `M4` 8-direction expansion or physical iPhone 14 checks. `web/` runtime untouched; earlier links below are historical.
 
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 

@@ -1,6 +1,6 @@
 # Character motion plan
 
-> **Current checkpoint — Director approved D01–D14, documentation only.** Earlier resume links and test results below are historical, not current approval. Path A has eight walk strips but only southeast dedicated jog; the other seven jog definitions reuse walk art. Static artwork was inspected, but live current-build motion, measured drift, fresh regression and physical iPhone checks remain pending. Freeze further expansion. Next authorized work requires separate implementation permission; first establish master construction and southeast hybrid proof. Preserve current controls, pace and historical assets.
+> **Current checkpoint — M2 locomotion styles locked (December 21): Jusselia `C1` (Storybook “On Twos”) + Spencer `S5` (Disney/Ghibli Fluid Stride).** See [TPC-Studio-Handoff-v1.15.md](../references/characters/m2-2026-12-21/TPC-Studio-Handoff-v1.15.md) and [M2-C1-S5-Approved-Showroom.html](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html). External `SE 01`/`SE 02` procedural vector-IK studies were rejected as robotic. `M2` style direction is approved; clean production Southeast sprite strips (`M3`), `D05` anatomical grounding, `C1–C10` exact-build QA, the other 7 directions (`M4`), and physical iPhone 14 checks remain pending. Earlier links and results below are historical.
 
 **Status** · The rebuilt southeast walk for both characters is ready for Josh’s review. Keep the other directions paused.
 

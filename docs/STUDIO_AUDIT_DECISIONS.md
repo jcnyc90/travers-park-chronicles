@@ -96,6 +96,8 @@
 
 ## 6. Captured Director Insights / Parking Lot
 
+- December 21 · Stylized animation breakthrough (`M2` locked). Josh rejected ChatGPT's external SE 01/02 procedural vector-IK walk because both characters still walked robotically, noting that clinical human/dog biomechanics feel stiff in a cozy game. After comparing 4 character styles and 9 pet styles across indie, Nintendo, Pixar, AAA, and feature animation on a fixed Camera B Jackson Heights sidewalk, Josh explicitly approved and locked **Jusselia `C1` (Storybook "On Twos" — 8.5 FPS stepped walk / 12 FPS leaning run)** and **Spencer `S5` (Disney/Ghibli Feature-Film Fluid Stride — 12 FPS 6-pose spine-wave walk with coiled gather & chest-dip catch / 13 FPS rotary gallop)**.
+
 - December 20 · Josh authorized the southeast walk rebuild for both characters, preserving likenesses and travel speed. Show a side-by-side video before any other direction. [Comparison](corner/se-walk-rebuild.mp4). Visual approval is pending.
 
 - December 20 · Josh says the revised motion looks worse. He describes robotic, horse-like legs and fast skating. He requested a southeast-only review of existing shoe and paw contacts on fixed pavement, preserving likenesses and speed. [Review findings](SE_CONTACT_REVIEW.md). The revision is rejected.
@@ -134,3 +136,12 @@ Approved by the Director in ChatGPT; documentation authorization only. Implement
 - D14 — Preserve historical assets for comparison and rollback.
 
 These decisions supersede conflicting character-production instructions, not the existing story, camera, scale, controls or release scope. Detailed contracts: [motion](CHARACTER_MOTION.md), [visual glue](VISUAL_GLUE.md), [architecture](../ARCHITECTURE.md), [agent rules](../AGENTS.md). Numerical tolerances, rig tooling and final master artwork remain subject to calibration and approval.
+
+## 8. Director-approved M2 locomotion style direction — December 21, 2026
+
+Approved by the Director in Gemini Antigravity after rejecting the external `SE 01` / `SE 02` procedural vector-limb + pasted-head studies (*“they still walk robotic”*). Visual reference: [M2-C1-S5-Approved-Showroom.html](../references/characters/m2-2026-12-21/M2-C1-S5-Approved-Showroom.html). Complete continuity record: [TPC-Studio-Handoff-v1.15.md](../references/characters/m2-2026-12-21/TPC-Studio-Handoff-v1.15.md).
+
+- **Jusselia (`C1 · Storybook “On Twos”`):** Full-body hand-inked storybook frames (zero procedural vector limbs or pasted cutout heads), stepped at **`~8.5 FPS` walk** (`Left-Contact → Left-Pass → Right-Contact → Right-Pass`) and **`12 FPS` 3× sprint** (`~10–12°` lean, `~7 px` airborne arc) over smooth `60 FPS` world-space travel, with fixed `D05` anatomical sole/pelvis grounding (no lowest-pixel `groundFrame()` auto-shift). `CUNY` stays strictly on her anatomical right outer leg and `ESA` on her left.
+- **Spencer (`S5 · Disney / Ghibli Feature-Film Fluid Stride`):** Full-body hand-inked storybook frames (zero 4-leg procedural spider-IK tubes), running a **`12 FPS` 6-pose hand-drawn walk loop** (`reach → front-catch chest dip → coiled mid-stride gather → opposite extension → front-catch chest dip → weight transfer`) with visible S-curve spine wave (`+2.5°` chest dip absorbing weight as tail curves high, `-2°` rise on reach, `~3 px` coiled gather suspension) and **`13 FPS` 4-phase rotary gallop on 3× sprint** at `0.62 m` neutral crown scale (`37.6%` of Jusselia's `1.65 m`).
+
+**Scope boundary:** This locks **M2 locomotion style direction only**. Raw feel-test images in the showroom must not ship directly into `web/` (Jusselia's temporary sprint poses showed minor `CDNY` / `WSA` leg-text drift and a repeated arm swing on `sprint_L`). Production `M3` Southeast sprite sheets, `D05` runtime grounding registration, `C1–C10` Southeast QA, `M4` 8-direction expansion, and `C9` physical iPhone 14 checks remain pending.
