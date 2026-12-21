@@ -355,7 +355,9 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       return strip[Math.floor(animT * fps) % strip.length];
     },
     strideLength(gait = "walk", facing = "s") {
-      if (this.motion?.model.heading === facing) return this.motion.clips[gait].strideMeters;
+      if (this.motion?.hasHeading?.(facing) ?? (this.motion?.model.heading === facing)) {
+        return (this.motion.clipsFor?.(facing) ?? this.motion.clips)[gait].strideMeters;
+      }
       return clipsByDir[facing]?.[gait]?.strideMeters
         ?? meta.gaits?.[gait]?.strideMeters
         ?? meta.strideMeters
@@ -369,7 +371,9 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       return paceMetersPerSec >= (meta.gaits.jog?.enterAbove ?? 3.1) ? "jog" : "walk";
     },
     resolveSupport(facing, phase = 0, moving = false, gait = "walk") {
-      if (this.motion?.model.heading === facing) return this.motion.support(phase, moving, gait);
+      if (this.motion?.hasHeading?.(facing) ?? (this.motion?.model.heading === facing)) {
+        return this.motion.support(phase, moving, gait, facing);
+      }
       const clip = pickClip(facing, moving ? gait : "walk");
       if (clip) {
         if (!moving) return clip.contacts.restContact;

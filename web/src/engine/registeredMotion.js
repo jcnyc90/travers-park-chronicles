@@ -225,10 +225,47 @@ export function registeredMotion(model, images, projection) {
   return {
     model,
     clips,
+    hasHeading: (heading) => heading === model.heading,
+    clipsFor: () => clips,
     applies,
     sample,
     support,
     reset: (actor) => states.delete(actor),
     frame: (actor) => states.get(actor)?.frame,
+  };
+}
+
+/**
+ * Multi-heading wrapper so SE, NW, E, W, N, S, NE, and SW plug straight into
+ * the same engine API without rewriting callers or discarding single-heading pilots.
+ */
+export function createMultiHeadingMotion(motionsByHeading) {
+  const entries = Object.entries(motionsByHeading).filter(([, m]) => Boolean(m));
+  if (!entries.length) throw Error("createMultiHeadingMotion requires at least one heading");
+  const active = new WeakMap();
+  const byHeading = Object.fromEntries(entries);
+  const pick = (heading) => Object.hasOwn(byHeading, heading) ? byHeading[heading] : null;
+  const first = entries[0][1];
+  return {
+    model: first.model,
+    clips: first.clips,
+    headings: Object.keys(byHeading),
+    hasHeading: (heading) => Boolean(pick(heading)),
+    clipsFor: (heading) => pick(heading)?.clips ?? null,
+    applies: (actor) => Boolean(pick(actor.facing)),
+    sample(actor, distance, seconds, boost) {
+      const m = pick(actor.facing);
+      if (!m) return;
+      const prev = active.get(actor);
+      if (prev && prev !== m) prev.reset(actor);
+      active.set(actor, m);
+      return m.sample(actor, distance, seconds, boost);
+    },
+    support: (phase, moving, gait, heading) => (pick(heading) ?? first).support(phase, moving, gait),
+    reset(actor) {
+      active.delete(actor);
+      for (const [, m] of entries) m.reset(actor);
+    },
+    frame: (actor) => (active.get(actor) ?? pick(actor.facing))?.frame(actor),
   };
 }
