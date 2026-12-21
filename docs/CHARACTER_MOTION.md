@@ -1,5 +1,7 @@
 # Character motion plan
 
+> **Current checkpoint — Director approved D01–D14, documentation only.** Earlier resume links and test results below are historical, not current approval. Path A has eight walk strips but only southeast dedicated jog; the other seven jog definitions reuse walk art. Static artwork was inspected, but live current-build motion, measured drift, fresh regression and physical iPhone checks remain pending. Freeze further expansion. Next authorized work requires separate implementation permission; first establish master construction and southeast hybrid proof. Preserve current controls, pace and historical assets.
+
 **Status** · The rebuilt southeast walk for both characters is ready for Josh’s review. Keep the other directions paused.
 
 Jusselia should look like she is walking through her neighborhood and Spencer should look like he wants to be beside her. Keep the current pace, immediate steering, tap paths and 3× travel. Josh requested the full motion pass before further exterior work. The [five studio decisions](STUDIO_AUDIT_DECISIONS.md#4-the-5-locked-grill-me-decisions-canonical-record) still apply.
@@ -116,3 +118,24 @@ After technical checks pass, show matched before and after recordings with Jusse
 - [ ] Both phone orientations remain readable and responsive on a physical iPhone, including the crossing, steps, dialogue and sound.
 
 The visual decision, installed offline test and existing exterior approval remain separate. Keep final exterior painting and Zone 3 paused.
+
+## Approved character foundation and acceptance
+
+Prototype a consistent anatomical pose source feeding hand-inked 2D artwork; compare at gameplay size before selecting tools or replacing assets. Walking requires alternating support, weight transfer, knee compression, passing, rise and push-off; jogging requires distinct posture, cadence and appropriate flight. Preserve counterrotation, controlled body bounce and subtle secondary motion. Spencer requires species-appropriate paw sequence and loading. Independent idle, responsive starts/stops/turns and gait transitions are required; frame count follows quality rather than an arbitrary eight-frame target.
+
+### Ten character QA gates
+
+| Gate | Evidence required |
+| --- | --- |
+| C1 Identity | Master comparison across poses and headings; face, costume and accessories consistent. |
+| C2 Anatomy | Landmark and limb-length checks; no unintended deformation. |
+| C3 Direction | Eight-heading projection and distinct adjacent views; prototype scope explicitly limited to southeast. |
+| C4 Contact | Track named support points against fixed pavement, heel/sole/toe or paw pads; include elevation and deliberate failing control. |
+| C5 Gait | Normal-speed and slow-motion walk/jog or quadruped gait, correct support/flight and weight transfer. |
+| C6 Transitions | Starts, stops, turns, speed changes, blocked input and responsive release. |
+| C7 Completeness | Required independent clips present; no undisclosed substitutions or placeholders. |
+| C8 Integration | Actual gameplay size, scale, shadows, lighting, depth and environment fit. |
+| C9 Performance | Physical iPhone portrait and landscape frame-time/memory and controls; desktop regression. |
+| C10 Director | Explicit approval of identified build, clips and scope; no inference from commits or silence. |
+
+For southeast prototype, mark out-of-scope directions pending, not passed. Full production requires all eight headings and all applicable gates. Capture normal-speed, quarter-speed, frame-by-frame fixed-ground replay and transitions with matched inputs/camera. Bind evidence to exact source/asset revision, pilot and device. Existing seven scene gates remain mandatory. The earlier two-pixel drift tolerance and suggested one-pixel target, 3% limb and 2% scale variation are calibration candidates only; agree on units and thresholds before claiming pass. No current dynamic or device certification.

@@ -1,5 +1,7 @@
 # AGENTS.md — Travers Park Chronicles Operating Rules
 
+> **Mandatory character decisions D01–D14:** Read the [approved record](docs/STUDIO_AUDIT_DECISIONS.md#7-director-approved-character-foundation-decisions--december-20-2026), [character motion gates](docs/CHARACTER_MOTION.md#ten-character-qa-gates) and [architecture contract](ARCHITECTURE.md#character-animation-contract-d01d14) before character work. These override conflicting legacy character skill instructions. Current authorization is documentation only; freeze further animation expansion and obtain separate implementation permission.
+
 **Read `GAME_DESIGN.md` AND `ARCHITECTURE.md` before writing any code or generating any assets.**  
 Every coding agent (Gemini Desktop, OpenCode, local Qwen via LM Studio, or Google Colab) working in this repository MUST obey these rules.
 
@@ -61,3 +63,7 @@ Every review handoff to the Game Director MUST lead with:
 2. **Automated QA Status:** `7/7 PASS` + real rendered verification screenshots (desktop & iPhone).
 3. **Pass / Fail Review Checklist:** 3–5 concrete things to test and look for.
 4. **What to Ignore:** Explicit list of temporary placeholders (e.g., graybox colors) so the Director knows exactly what is being approved.
+
+## Character coordination and evidence discipline
+
+Record actual agent identity separately from Git author, starting revision, scope, changed files, evidence and unresolved issues. Verify previous claims independently. Distinguish proposed, prototype, implemented, technically verified, visually verified, device verified, Director approved and production ready. No implied approval from commits, silence or automated checks. Record explicit Director approval with exact build and scope. QA must match the actual pilot, source and assets; stale evidence is not a pass. Disclose substitutions and placeholders; investigate recurring symptoms at root cause before another patch. Reuse existing systems, resolve conflicting instructions, preserve approved decisions and historical assets. On interruption record unfinished work and release only your own lease. Do not expand directions before southeast approval or advance unrelated content past existing phase gates. Apply these rules to every agent including Codex, Antigravity, Claude and ChatGPT.

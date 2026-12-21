@@ -113,3 +113,24 @@
 - December 20 street test. Josh found the temporary scenery and objective confusing and the blocks felt long. Put the next action in the game, make the test art explicit, support continuous thumb steering and provide a 3× speed toggle. Review the new pace on a phone before changing any mapped distances.
 
 - All items captured during the 2026-12-20 `/grill-me` session (Mac + iPhone continuity, cross-LLM quota handoff, Multi-AI Traffic Light, "Anchor + Capture + Return" working style, "Golden Slice Feel & Cohesion First" gate, and Codex's Git-worktree safety rule) have been promoted into **§0–§5** above.
+
+## 7. Director-approved character foundation decisions — December 20, 2026
+
+Approved by the Director in ChatGPT; documentation authorization only. Implementation, artwork and runtime changes are not authorized by this approval. No character prototype or current build is visually approved by this record.
+
+- D01 — Preserve Jusselia's identity and storybook aesthetic.
+- D02 — Reconstruct her anatomical and animation foundation.
+- D03 — Prototype a hybrid pose-guided animation pipeline.
+- D04 — Establish a canonical character model sheet.
+- D05 — Replace lowest-pixel-only grounding with explicit anatomical registration.
+- D06 — Require independent idle, walk and jog animations.
+- D07 — Require anatomically correct support and flight phases.
+- D08 — Freeze animation expansion until one direction passes visual review.
+- D09 — Introduce ten dedicated character QA gates.
+- D10 — Require exact-build QA evidence and explicit Director approval.
+- D11 — Strengthen shared AI coordination and attribution rules.
+- D12 — Apply the new character standards to future NPCs and Spencer.
+- D13 — Retain the existing Canvas2D engine and world-space architecture.
+- D14 — Preserve historical assets for comparison and rollback.
+
+These decisions supersede conflicting character-production instructions, not the existing story, camera, scale, controls or release scope. Detailed contracts: [motion](CHARACTER_MOTION.md), [visual glue](VISUAL_GLUE.md), [architecture](../ARCHITECTURE.md), [agent rules](../AGENTS.md). Numerical tolerances, rig tooling and final master artwork remain subject to calibration and approval.

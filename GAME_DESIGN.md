@@ -1,5 +1,7 @@
 # Travers Park Chronicles — Game Design & Blueprint (Canon)
 
+> **Character canon update (D01–D14, December 20):** Preserve Jusselia's recognizable face, curls, glasses, clothing, lettering, backpack and sneakers in the hand-inked storybook aesthetic. Reconstruct the anatomical and motion foundation, not her identity. Establish an approved canonical turnaround and prototype pose-guided artwork before expanding animation directions. Apply the same identity and construction discipline to NPCs and species-appropriate standards to Spencer. Retain the existing Canvas2D game, world scale, camera, controls and story scope. Character production approval requires the ten character gates and explicit Director sign-off in addition to existing release gates. See [approved decisions](docs/STUDIO_AUDIT_DECISIONS.md#7-director-approved-character-foundation-decisions--december-20-2026) and [motion contract](docs/CHARACTER_MOTION.md). Earlier character plans are historical where they conflict. No runtime or art change authorized yet.
+
 **Project Folder:** `/Users/computer/Projects/travers-park-chronicles`  
 **Genre:** 2.5D Pre-Rendered Isometric Exploration, Cozy Routine & Mystery RPG  
 **Protagonists:** Jusselia Molina (2L CUNY School of Law student) & Spencer (her poodle/doodle companion)  

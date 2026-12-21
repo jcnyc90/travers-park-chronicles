@@ -1,5 +1,7 @@
 # Milestone A status
 
+> **Latest checkpoint (December 20, D01–D14):** Director approved character foundation decisions for documentation only. Earlier southeast links and 7/7 evidence are historical; current Path A motion is not approved. Freeze expansion and runtime/art changes. Next, after separate authorization, establish canonical model and southeast hybrid proof, then exact-build C1–C10 and existing QA with explicit visual/device approval. See CHARACTER_MOTION.md. Static asset review complete; dynamic motion, drift, fresh regression and device evidence pending.
+
 **Goal** · Prove that the Post Office and Tree Walk can be played, saved, and reopened offline as one reliable foundation.
 
 **Status** · 7/7 automated gates passed for the plain-to-painted regressions and the new Zone 2 Canvas2D corner review on December 20, 2026. The Director confirmed the corrected 37th Avenue graybox worked on an iPhone. The production exterior still needs review, and installed offline testing on an iPhone remains pending.

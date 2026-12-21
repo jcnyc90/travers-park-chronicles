@@ -1,5 +1,7 @@
 # ARCHITECTURE.md — Travers Park Chronicles Technical Canon
 
+> **Approved character architecture addendum (D01–D14):** The following [character contract](#character-animation-contract-d01d14) supersedes conflicting older sprite grounding and character acceptance instructions. Implementation is pending separate authorization; existing runtime is not certified compliant.
+
 **Status:** Updated for the [Director decisions of December 20, 2026](docs/STUDIO_AUDIT_DECISIONS.md)
 **Companion Docs:** `GAME_DESIGN.md` (story & Episode 1 scope), `AGENTS.md` (agent operating rules)  
 **Rule:** Every agent (Gemini, OpenCode, local Qwen, Colab) MUST follow these contracts verbatim. No Phase 1A engine code may deviate from this specification without explicit Director sign-off.
@@ -293,3 +295,14 @@ Before any build is handed to the Director for review, `tests/` MUST pass all **
 5. **Companion Follow & Anti-Snag Test:** Spencer follows Jusselia around counters, up stairs, and through doorways without snagging.
 6. **Depth16, Zero Ghost-Occlusion & Silhouette Audit:** Sweeps **every walkable NavGrid cell** to assert **0 ghost-occlusion pixels** sit over open floor tiles, verifies every foreground prop silhouette is blocked in `navGrid`, verifies solid counter/table occlusion and 42% soft fade behind glass/canopies with zero floor-leak foot clipping, and renders a multi-position visual proof PNG.
 7. **Save/Reload & Zero Runtime Errors:** Save → reload restores exact `(u, v, z)` and clues; Export/Import roundtrips cleanly; **0 console errors, 0 uncaught exceptions, 0 404s**, and **0 HUD overlaps** at desktop (`1440×900`) and iPhone (`390×844` portrait + `844×390` landscape).
+
+## Character animation contract (D01–D14)
+
+- Retain Canvas2D, world-space meters, fixed projection, collision, navigation, saves and responsive controls. Physics owns actual post-collision displacement; animation never silently changes travel speed. Preserve distance-driven phase, excluding loads, teleports and recovery snaps.
+- Each character has a versioned master model and editable pose source. Hybrid pose-guided production is the approved prototype direction, not a mandate to migrate the runtime or adopt a specific rig tool. Keep historical assets and metadata recoverable.
+- Each clip declares character/model revision, heading, gait, frame timing, stride distance where applicable, registration origin, support surface, named limb contact intervals and points, authored lift, and approval status. Validate artwork and metadata together. Idle, walk and jog are independent; Spencer uses species-appropriate stand, walk and trot/run. No silent walk-as-jog substitution in accepted builds.
+- Replace lowest-opaque-pixel-only registration with explicit anatomical body and ground origins, independently tracked supporting limbs, and authored vertical displacement distinct from terrain elevation. Shadows remain grounded; lifted feet/paws do not imply support. Preserve heel/toe roll and natural flight phases. Any correction must be bounded and must not move the collision capsule.
+- Preserve phase across turns and gait changes where compatible; use interruptible transitions and independent idle. Measure stride against actual projection and support displacement; calibrate speed/cadence including 3× without silently changing controls.
+- Keep generic animation logic in engine and character-specific choices in data. Preserve camera/scale compatibility and offline device budgets. Do not promote experimental assets to production before approval.
+- Add C1–C10 from CHARACTER_MOTION.md to character acceptance, in addition to the existing seven gates. Record exact commit, dirty state, asset/manifest revision, pilot/config, test results, captures and device evidence. A previous pilot pass cannot certify a newer one. Missing evidence is pending, not pass.
+- Freeze expansion/adoption until southeast proof passes Director visual review. Existing expanded Path A strips are unapproved comparison material, not a precedent. No runtime implementation or asset generation under the documentation-only approval.

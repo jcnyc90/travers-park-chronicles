@@ -1,5 +1,7 @@
 # Visual Glue Rules — Travers Park Chronicles
 
+> **D01–D14 update:** The character-specific standards below supersede any literal requirement that every shoe or paw always touch a shadow. Supporting limbs contact the surface; swinging limbs and flight phases may lift. The storybook aesthetic, shared projection, scale and lighting remain locked. No artwork is approved by this update.
+
 **Locked Style:** Crisp, hand-inked cozy storybook illustration (matching `references/style_lock/foundation_scale_bible.jpg` and `references/style_lock/master_style_swatch_c0.png`).
 
 Every character, dog, street prop (trees, hydrants, DOT signs, benches, mailboxes), and painted Jackson Heights block must follow these five rules so everything feels like one unified world:
@@ -22,3 +24,9 @@ Every character, dog, street prop (trees, hydrants, DOT signs, benches, mailboxe
 5. **One Ground-Contact Rule & Zero Shape-Shifting**
    - Every shoe, paw, tree trunk, bench leg, and hydrant must sit directly on a soft contact shadow with zero floating and zero white background halo.
    - Generate sprint/jog, idle, and turnaround sheets directly from the locked character reference sheet so faces, glasses, outfits, logos, and heights never transform when speeding up or turning.
+
+## Character construction standard
+
+One Director-approved canonical model sheet per recurring character: front, rear, side and three-quarter views, eight-heading projection proof, anatomical landmarks and proportions, silhouette, palette, costume details and asymmetry. Preserve Jusselia's likeness, curls, glasses, graphic hoodie, lettered pants, olive backpack and sneakers; compare original and Path A artwork before choosing the master. Keep existing 1.65 m and 0.62 m scale references. Human NPCs share the realistic-cozy proportion language without becoming identical bodies; Spencer has his own quadruped construction.
+
+Use consistent pose-guided underdrawings and editable sources before finished hand-inked exports. Maintain limb lengths, joint placement, identity, lettering and accessory orientation. No blind mirroring, independent character reinvention or mixed rendering styles. Resolve conflicts with older pixel-character skills in favor of this canon; retain crisp rendering and existing projection contracts. Review at actual gameplay size and against environment lighting/depth. Archive rejected and historical versions for comparison.
