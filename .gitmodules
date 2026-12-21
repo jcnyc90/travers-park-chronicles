@@ -1,5 +1,5 @@
 [submodule ".agents/skills/nb3-pixel-character-craft"]
-	path = .agents/skills/nb3-pixel-character-craft
+	path = .agents/skills_archived_pixel_character/nb3-pixel-character-craft
 	url = https://github.com/cayden970207/nb3-pixel-character-craft.git
 [submodule ".agents/skills/nb3-pixel-scene-craft"]
 	path = .agents/skills/nb3-pixel-scene-craft

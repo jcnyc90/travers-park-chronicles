@@ -36,7 +36,7 @@ Use the single permanent home `/Users/computer/Projects/travers-park-chronicles`
 Always check and follow the relevant `SKILL.md` before building scenes, characters, or layers:
 - `nb3-pixel-scene-craft` — 3D orthographic graybox → `2:1` isometric painted pixel scene (`uint16` Depth16, cool-grey ground albedo `R - B <= 18`, Route A empty tree pits).
 - `pixel-water-and-25d-layers` — Stepped `7 FPS` pixel water and layered canopies (**use Web Canvas2D, the §1 soft fade and V6.2 Depth16 per `ARCHITECTURE.md`**).
-- **Retired / Do Not Use for Characters:** `nb3-pixel-character-craft` (enforces 2.7-head chibi pixel art, no mouths, 1px black pixel outlines, and blind auto-mirroring — directly contradicts `docs/VISUAL_GLUE.md` and approved M2 storybook characters). Use `docs/VISUAL_GLUE.md`, M1 masters, and the approved M2 showroom (`C1 + S5`) instead.
+- **Archived / Do Not Use for Characters:** `nb3-pixel-character-craft` has been moved to `.agents/skills_archived_pixel_character/nb3-pixel-character-craft` (enforces 2.7-head chibi pixel art, no mouths, 1px black pixel outlines, and blind auto-mirroring — directly contradicts `docs/VISUAL_GLUE.md` and approved M2 storybook characters). Use `docs/VISUAL_GLUE.md`, M1 masters, and the approved M2 showroom (`C1 + S5`) instead.
 *(Legacy Godot 4.7 skills have been archived in `.agents/skills_archived_godot/` — do not use them.)*
 
 ---
