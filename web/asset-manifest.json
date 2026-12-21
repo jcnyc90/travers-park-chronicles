@@ -1,5 +1,5 @@
 {
-  "buildVersion": "6a1df0493b548d56c3a4",
+  "buildVersion": "c2a4185e464b5d0154d9",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -144,7 +144,7 @@
     "./src/app/progress.js": "43b5aba5edf2a7120fcf53deef6a409ff972a73a94c474664c530b483fd31417",
     "./src/app/zones.js": "7d06681ec3d3f378780e08bda02b9f15873e4f18fba5b28a3e0ee11b33ad8df9",
     "./src/engine/audioBus.js": "00a4cd9008a83f5d52367300a6efd8fb4fafbdae000c2d814f27b9c8ae647694",
-    "./src/engine/companionAI.js": "c9c16cbe17f5ba8521e15e71d75ead08c52a117e7de7a0660d90253accb72bb7",
+    "./src/engine/companionAI.js": "8563805d3916f73c1366a7d75c0a2badadd2444adc1d6a4625b3ef48b0b09b40",
     "./src/engine/groundedWalk.js": "b79c7dc8d718125c5c734f03b2902c27998fddf2c26af6b5594add4819f45fd4",
     "./src/engine/isoCamera.js": "cb1bce9e437aff6fdca7c3807ce63a20f18c951491a4ec538286e1f659c6d6c5",
     "./src/engine/registeredMotion.js": "b7440f95347741774c32d5d55d399fdc5224beed30df2ff38fd93144484cd4f6",

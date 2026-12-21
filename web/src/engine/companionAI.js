@@ -193,7 +193,12 @@ export class CompanionAI {
       this.stuckTimer = 0;
       this.hardStuckTimer = 0;
       if (progress > 1e-6) {
-        companion.facing = vectorToIsoFacing(vu, vv);
+        // When drifting laterally into the open side lane while moving forward,
+        // keep facing the leader's travel heading instead of flickering sideways.
+        const keepLeaderFacing = usingSide && hasHeading && (vu * this.lastHeadingU + vv * this.lastHeadingV) > 0;
+        companion.facing = keepLeaderFacing
+          ? vectorToIsoFacing(this.lastHeadingU, this.lastHeadingV)
+          : vectorToIsoFacing(vu, vv);
         companion.lastStepMeters = progress;
         companion.animT += dt;
       }
