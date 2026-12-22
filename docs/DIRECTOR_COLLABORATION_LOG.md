@@ -169,3 +169,11 @@ Director reviewed the 10-pose checkerboard contact sheet (`.studio/nw_v2_contact
 - **Jusselia NW v2:** Only `jusselia_nw_idle.png` nailed the true rear-3/4 NW angle (keep as angle reference only). `walk_1` turned slightly toward the camera; `walk_2` and `walk_4` dropped her glasses (pure side profile, `walk_4` also added an unapproved white pant stripe); `walk_3` shrank ~14% (`670 px` vs. `754–775 px`).
 - **Spencer NW v2:** Only `spencer_nw_idle.png` nailed the true rear NW angle (keep as angle reference only). `walk_1`–`walk_4` all turned **toward** the camera (SW / front-left) with 4 mismatched fur textures.
 - **Root cause & fix:** Updated `pipeline/run_nw_v2.py` to anchor walk frames on the approved rear-3/4 `idle` poses instead of side/front sheets, with explicit anti-front-face, glasses, and fur-style lock guardrails.
+
+## December 22, 2026 · NW v3 visual verdict — Jusselia APPROVED & height-normalized
+
+Director inspected `.studio/nw_v3_contact_sheet.png` (Colab `tpc_nw_v3` run anchored on the locked rear-3/4 idle poses). Recorded status in `references/characters/m3-nw/v3/REVIEW_STATUS.md`.
+
+- **Jusselia NW v3 — APPROVED:** All 5 poses (`idle`, `walk_1`–`walk_4`) locked the rear-3/4 NW angle, olive backpack, curly hair, solid black hoodie/sweatpants (no white stripes), and `#181216` hand-inked linework. Normalized all 5 to an exact `750 px` height (`foot_y=900`, centered on `1024×1024` RGBA) under `references/characters/m3-nw/approved/` plus a 4-frame `jusselia_nw_walk_strip.png` (`1024×256`).
+- **Spencer NW v3 — Partial pass:** Golden-tan curly fur and purple collar are now consistent across all 5 frames. Kept `idle` and `walk_3` (`approved/*_keeper.png`); `walk_4` is borderline (true angle, slightly upright); rejected `walk_1` (bipedal starfish/teddy-bear pose) and `walk_2` (sideways face/eye/snout, bipedal).
+- **Next:** Re-roll just `spencer_nw_walk_1` and `walk_2` on all four paws before wiring both NW strips into `web/`. Commit/push `references/characters/m3-nw/v3/`, `references/characters/m3-nw/approved/`, and this log entry to `origin/main`.
