@@ -147,3 +147,17 @@ Josh authorized “Next authorized step — Milestone M3 (Southeast only, before
 - **7/7 PASS** via `node tools/director/health.mjs` after the final bake and manifest rebuild. Plain map first, painted and corner checks next. Local evidence in `.studio/qa-poIAm4/checks.log`. The check of the 80-asset manifest and Director Desk verification passed. Also opened the Mac pilot with QA disabled and verified the cast and ten strips loaded without console errors. The older motion suite still lists nine observations on earlier pilots.
 - [Exact-build C1–C10 evidence](m3-se/README.md) includes both [normal](m3-se/southeast-1x.mp4) and [slow](m3-se/southeast-0.25x.mp4) fixed-pavement recordings, the [viewer](m3-se/index.html), three Chrome layouts, source hashes and the 390-tick input replay. Suite and capture reports and traces matched byte for byte. The largest marked displacement on the route was 2.00 px at 32 px/m. Jusselia’s walk toe roll dropped from 9.55 to 1.70 and the shared paw at boost from 8.43 to zero. This is a bounded replay measurement.
 - **Open** · Josh to judge both actors in this exact southeast build. Check perceived weight, 3× stepping, muzzle overlap and lettering at game size. Other headings, full terrain and lighting coverage, physical iPhone performance and controls, and adoption remain open. No device was available. Keep M4 paused. Follow normal lease release on exit and check the live light before resuming.
+
+## December 22, 2026 · Log catch-up (NW v2 pipeline, iPhone HUD fix, `.studio` cleanup)
+
+Housekeeping and documentation sync on `main` (all commits already pushed to `origin/main`). Pre-existing untracked `docs/studio-audit/` preserved untouched.
+
+- **Commits caught up since the December 21 M3 log entry:**
+  - `5e829c0` — fixed iPhone portrait HUD button and hint clipping (`web/index.html`, manifest/release version).
+  - `2f3e9ae` — added multi-heading motion wrapper for the remaining 7 compass directions (`web/src/engine/registeredMotion.js`, `spriteFactory.js`).
+  - `10c5d49` — wired multi-heading loader (`web/src/app/assets.js`), added `tests/run_multiheading_smoke.mjs`, and staged NW prompt pack (`references/characters/m3-nw/prompts.json`).
+  - `f2d249d` — added Colab `FLUX.1-Kontext-dev` notebook (`pipeline/tpc_nw_flux_kontext_colab.ipynb`).
+  - `b0d29e0` — added standalone NW v2 GPU script (`pipeline/run_nw_v2.py`).
+  - `18fc8d8` — added 20 Colab NW v2 candidate pose images under `references/characters/m3-nw/v2/` for visual audit.
+- **`.studio/` cleanup:** Deleted 18 superseded `qa-*` capture directories (preserving `.studio/qa-poIAm4/`), reducing `.studio/` from **999 MB → 297 MB** (**~702 MB freed**).
+- **Status:** `origin/main` is up to date for all commits above; `docs/DIRECTOR_COLLABORATION_LOG.md` now has this local catch-up entry ready to commit/push when convenient. M3 Southeast approval, physical iPhone QA, and NW v2 visual audit remain open.
