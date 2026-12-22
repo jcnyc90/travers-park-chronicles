@@ -161,3 +161,11 @@ Housekeeping and documentation sync on `main` (all commits already pushed to `or
   - `18fc8d8` — added 20 Colab NW v2 candidate pose images under `references/characters/m3-nw/v2/` for visual audit.
 - **`.studio/` cleanup:** Deleted 18 superseded `qa-*` capture directories (preserving `.studio/qa-poIAm4/`), reducing `.studio/` from **999 MB → 297 MB** (**~702 MB freed**).
 - **Status:** `origin/main` is up to date for all commits above; `docs/DIRECTOR_COLLABORATION_LOG.md` now has this local catch-up entry ready to commit/push when convenient. M3 Southeast approval, physical iPhone QA, and NW v2 visual audit remain open.
+
+## December 22, 2026 · NW v2 candidate poses visually REJECTED
+
+Director reviewed the 10-pose checkerboard contact sheet (`.studio/nw_v2_contact_sheet.png`) for `references/characters/m3-nw/v2/`. Added `references/characters/m3-nw/v2/REJECTED.md` so no future agent imports `v2` into `web/`.
+
+- **Jusselia NW v2:** Only `jusselia_nw_idle.png` nailed the true rear-3/4 NW angle (keep as angle reference only). `walk_1` turned slightly toward the camera; `walk_2` and `walk_4` dropped her glasses (pure side profile, `walk_4` also added an unapproved white pant stripe); `walk_3` shrank ~14% (`670 px` vs. `754–775 px`).
+- **Spencer NW v2:** Only `spencer_nw_idle.png` nailed the true rear NW angle (keep as angle reference only). `walk_1`–`walk_4` all turned **toward** the camera (SW / front-left) with 4 mismatched fur textures.
+- **Root cause & fix:** Updated `pipeline/run_nw_v2.py` to anchor walk frames on the approved rear-3/4 `idle` poses instead of side/front sheets, with explicit anti-front-face, glasses, and fur-style lock guardrails.
