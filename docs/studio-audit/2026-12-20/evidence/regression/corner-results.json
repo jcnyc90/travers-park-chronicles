@@ -1,0 +1,527 @@
+{
+  "desktop": {
+    "objective": [
+      {
+        "fast": false,
+        "ticks": 1042,
+        "waiting": 166
+      },
+      {
+        "fast": true,
+        "ticks": 292,
+        "waiting": 0
+      }
+    ],
+    "startPixels": 1599,
+    "out": [
+      {
+        "steps": 67,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1579,
+        "u": 124.9808601281496
+      },
+      {
+        "steps": 394,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1569,
+        "u": 104.94514793116403
+      },
+      {
+        "steps": 413,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 92.94771547787926
+      },
+      {
+        "steps": 580,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1586,
+        "u": 84.96942289644488
+      },
+      {
+        "steps": 690,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 77.95092491127329
+      },
+      {
+        "steps": 755,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1599,
+        "u": 74.21539761647136
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.700000000000273,
+      "plateBytes": 117325824,
+      "frameBytes": 5202736,
+      "canvasPixels": 1296000
+    },
+    "return": [
+      {
+        "steps": 179,
+        "peak": 0.916299388220798,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
+        "minimumPixels": 1517,
+        "u": 85.00967331027664
+      },
+      {
+        "steps": 479,
+        "peak": 0.9554897040256445,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 784,
+        "u": 103.00349524567157
+      },
+      {
+        "steps": 846,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 821,
+        "u": 125.01686082781964
+      },
+      {
+        "steps": 913,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 732,
+        "u": 129.03564963981967
+      }
+    ],
+    "case": {
+      "reversed": false,
+      "clues": [
+        "Rosa’s scrap  ·  Upstairs near 79-17 …",
+        "Spencer’s scrap  ·  … Roosevelt Ave (Solange’s)",
+        "Redacted Records -> Upstairs near 79-17 Roosevelt Ave"
+      ],
+      "flags": {
+        "rosaMet": true,
+        "paperFound": true,
+        "inspectedRedactedMail": true
+      }
+    }
+  },
+  "portrait": {
+    "objective": [
+      {
+        "fast": false,
+        "ticks": 1042,
+        "waiting": 166
+      },
+      {
+        "fast": true,
+        "ticks": 292,
+        "waiting": 0
+      }
+    ],
+    "startPixels": 1599,
+    "out": [
+      {
+        "steps": 66,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1579,
+        "u": 124.9808601281496
+      },
+      {
+        "steps": 394,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1569,
+        "u": 104.94514793116403
+      },
+      {
+        "steps": 412,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 92.94771547787926
+      },
+      {
+        "steps": 580,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1586,
+        "u": 84.96942289644488
+      },
+      {
+        "steps": 689,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 77.95092491127329
+      },
+      {
+        "steps": 754,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1599,
+        "u": 74.21539761647136
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.700000000000273,
+      "plateBytes": 117325824,
+      "frameBytes": 2977264,
+      "canvasPixels": 2962440
+    },
+    "return": [
+      {
+        "steps": 179,
+        "peak": 0.916299388220798,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
+        "minimumPixels": 1517,
+        "u": 85.00967331027664
+      },
+      {
+        "steps": 480,
+        "peak": 0.9554897040256445,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 784,
+        "u": 103.00349524567157
+      },
+      {
+        "steps": 846,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 821,
+        "u": 125.01686082781964
+      },
+      {
+        "steps": 913,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 732,
+        "u": 129.03564963981967
+      }
+    ],
+    "case": {
+      "reversed": false,
+      "clues": [
+        "Rosa’s scrap  ·  Upstairs near 79-17 …",
+        "Spencer’s scrap  ·  … Roosevelt Ave (Solange’s)",
+        "Redacted Records -> Upstairs near 79-17 Roosevelt Ave"
+      ],
+      "flags": {
+        "rosaMet": true,
+        "paperFound": true,
+        "inspectedRedactedMail": true
+      }
+    }
+  },
+  "landscape": {
+    "objective": [
+      {
+        "fast": false,
+        "ticks": 1042,
+        "waiting": 166
+      },
+      {
+        "fast": true,
+        "ticks": 292,
+        "waiting": 0
+      }
+    ],
+    "startPixels": 1599,
+    "out": [
+      {
+        "steps": 66,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1579,
+        "u": 124.9808601281496
+      },
+      {
+        "steps": 394,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk"
+        ],
+        "minimumPixels": 1569,
+        "u": 104.94514793116403
+      },
+      {
+        "steps": 412,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 92.94771547787926
+      },
+      {
+        "steps": 580,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1586,
+        "u": 84.96942289644488
+      },
+      {
+        "steps": 689,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1579,
+        "u": 77.95092491127329
+      },
+      {
+        "steps": 753,
+        "peak": 0.9963502114713566,
+        "reacted": true,
+        "resumed": true,
+        "held": true,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 1599,
+        "u": 74.21539761647136
+      }
+    ],
+    "profile": {
+      "frames": 180,
+      "p50ms": 16.699999999999818,
+      "p95ms": 16.799999999999955,
+      "plateBytes": 117325824,
+      "frameBytes": 2977264,
+      "canvasPixels": 2962440
+    },
+    "return": [
+      {
+        "steps": 179,
+        "peak": 0.916299388220798,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear"
+        ],
+        "minimumPixels": 1517,
+        "u": 85.00967331027664
+      },
+      {
+        "steps": 480,
+        "peak": 0.9554897040256445,
+        "reacted": false,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 784,
+        "u": 103.00349524567157
+      },
+      {
+        "steps": 846,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": false,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 821,
+        "u": 125.01686082781964
+      },
+      {
+        "steps": 913,
+        "peak": 0.9554897040256445,
+        "reacted": true,
+        "resumed": true,
+        "held": false,
+        "signalStates": [
+          "walk",
+          "clear",
+          "stop"
+        ],
+        "minimumPixels": 732,
+        "u": 129.03564963981967
+      }
+    ],
+    "case": {
+      "reversed": true,
+      "clues": [
+        "Spencer’s scrap  ·  … Roosevelt Ave (Solange’s)",
+        "Rosa’s scrap  ·  Upstairs near 79-17 …",
+        "Redacted Records -> Upstairs near 79-17 Roosevelt Ave"
+      ],
+      "flags": {
+        "paperFound": true,
+        "rosaMet": true,
+        "inspectedRedactedMail": true
+      }
+    }
+  }
+}

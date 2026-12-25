@@ -1,0 +1,1594 @@
+{
+  "measurements": [
+    {
+      "width": 1440,
+      "height": 900,
+      "zone": "fixture_workroom",
+      "speed": 2.6,
+      "slow": {
+        "ticks": 30,
+        "firstStep": 0.0216666666666665,
+        "meters": 0.649999999999995,
+        "poses": [
+          0,
+          15
+        ],
+        "dogPoses": [
+          0,
+          5,
+          11,
+          18,
+          23,
+          26
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8754673602347868,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.1245154965971
+      },
+      "full": {
+        "ticks": 30,
+        "firstStep": 0.043333333333333446,
+        "meters": 1.300000000000001,
+        "poses": [
+          0,
+          8,
+          16,
+          24
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          13,
+          19,
+          24,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8719261190926115,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.55294535724685
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0,
+          2
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7987410647336377,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 30,
+        "firstStep": -0.043333333333333224,
+        "meters": -1.300000000000001,
+        "poses": [
+          0,
+          2,
+          9,
+          17,
+          25
+        ],
+        "dogPoses": [
+          0,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8311669000249333,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.55294535724685
+      },
+      "boost": {
+        "ticks": 5,
+        "firstStep": 0.13000000000000034,
+        "meters": 0.6500000000000017,
+        "poses": [
+          0,
+          2
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.6640702148473312,
+        "maxHoldPx": 13.416407864998739,
+        "maxVisiblePx": 13.416407864998739
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "zone": "z1_post_office",
+      "speed": 2.6,
+      "slow": {
+        "ticks": 30,
+        "firstStep": 0.0216666666666665,
+        "meters": 0.649999999999995,
+        "poses": [
+          0,
+          15
+        ],
+        "dogPoses": [
+          0,
+          5,
+          11,
+          18,
+          23,
+          26
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8754673602347876,
+        "maxHoldPx": 17,
+        "maxVisiblePx": 17
+      },
+      "full": {
+        "ticks": 30,
+        "firstStep": 0.043333333333333,
+        "meters": 1.2999999999999918,
+        "poses": [
+          0,
+          8,
+          16,
+          24
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          13,
+          19,
+          24,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8719261190926093,
+        "maxHoldPx": 17,
+        "maxVisiblePx": 17
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.798741064733629,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 30,
+        "firstStep": -0.043333333333333446,
+        "meters": -1.2999999999999918,
+        "poses": [
+          0,
+          2,
+          9,
+          17,
+          25
+        ],
+        "dogPoses": [
+          0,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8311669000249351,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.55294535724685
+      },
+      "boost": {
+        "ticks": 5,
+        "firstStep": 0.129999999999999,
+        "meters": 0.649999999999995,
+        "poses": [
+          0,
+          2
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.6640702148473336,
+        "maxHoldPx": 13.416407864998739,
+        "maxVisiblePx": 13.416407864998739
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "zone": "z2_78th_77th_walk",
+      "speed": 2.6,
+      "slow": {
+        "ticks": 30,
+        "firstStep": 0.0216666666666665,
+        "meters": 0.649999999999995,
+        "poses": [
+          0,
+          15
+        ],
+        "dogPoses": [
+          0,
+          5,
+          11,
+          18,
+          23,
+          26
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8754673602347903,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.55294535724685
+      },
+      "full": {
+        "ticks": 30,
+        "firstStep": 0.043333333333333,
+        "meters": 1.29999999999999,
+        "poses": [
+          0,
+          8,
+          16,
+          24
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          13,
+          19,
+          24,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8719261190926122,
+        "maxHoldPx": 17,
+        "maxVisiblePx": 17
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7987410647336317,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 30,
+        "firstStep": -0.043333333333333,
+        "meters": -1.29999999999999,
+        "poses": [
+          0,
+          2,
+          9,
+          17,
+          25
+        ],
+        "dogPoses": [
+          0,
+          29
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.8311669000249315,
+        "maxHoldPx": 16.55294535724685,
+        "maxVisiblePx": 16.55294535724685
+      },
+      "boost": {
+        "ticks": 5,
+        "firstStep": 0.129999999999999,
+        "meters": 0.649999999999995,
+        "poses": [
+          0,
+          2
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.6640702148473313,
+        "maxHoldPx": 14.317821063276352,
+        "maxVisiblePx": 14.317821063276352
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "zone": "z2_corner",
+      "speed": 3.6,
+      "slow": {
+        "ticks": 120,
+        "firstStep": 0.030000000000001137,
+        "meters": 3.6000000000001364,
+        "poses": [
+          0,
+          11,
+          22,
+          33,
+          45,
+          56,
+          67,
+          79,
+          90,
+          101,
+          113
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          14,
+          17,
+          20,
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          69,
+          76,
+          84,
+          92,
+          100,
+          108,
+          116
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.889914253463369,
+        "maxHoldPx": 17.88854381999832,
+        "maxVisiblePx": 17.88854381999832
+      },
+      "full": {
+        "ticks": 120,
+        "firstStep": 0.060000000000002274,
+        "meters": 7.200000000000273,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116
+        ],
+        "dogPoses": [
+          0,
+          2,
+          7,
+          12,
+          17,
+          21,
+          26,
+          31,
+          36,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          79,
+          84,
+          89,
+          94,
+          99,
+          104,
+          108,
+          113,
+          118
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 135,
+        "firstStep": -0.060000000000002274,
+        "meters": -8.100000000000307,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116,
+          122,
+          129
+        ],
+        "dogPoses": [
+          0,
+          20,
+          23,
+          27,
+          32,
+          37,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          74,
+          79,
+          84,
+          89,
+          94,
+          99,
+          103,
+          108,
+          113,
+          118,
+          123,
+          128,
+          132
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.814001878180827,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "boost": {
+        "ticks": 60,
+        "firstStep": 0.18000000000000682,
+        "meters": 10.80000000000041,
+        "poses": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          39,
+          44,
+          49,
+          54,
+          59
+        ],
+        "dogPoses": [
+          0,
+          6,
+          8,
+          11,
+          15,
+          18,
+          22,
+          25,
+          29,
+          32,
+          36,
+          39,
+          43,
+          47,
+          50,
+          54,
+          57
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.81160831543509,
+        "maxHoldPx": 38.91015291668744,
+        "maxVisiblePx": 38.91015291668744
+      },
+      "baseline": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.76,
+          "meters": 3.6000000000001364,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 11.180339887498949,
+          "jusselia": {
+            "maxFlatDriftScenePx": 17.381369336160756,
+            "maxFlatDriftProdPx": 8.193656082604795,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 34.99725703537397,
+            "maxFlatDriftProdPx": 16.49786518176103,
+            "flatRuns": 7,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 1.88,
+          "meters": 7.200000000000273,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 10.295630140987,
+          "jusselia": {
+            "maxFlatDriftScenePx": 12.981217200248276,
+            "maxFlatDriftProdPx": 6.119404473567337,
+            "flatRuns": 8,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 9.04433524367587,
+            "maxFlatDriftProdPx": 4.263540521418463,
+            "flatRuns": 11,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        }
+      },
+      "pilot": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.84,
+          "meters": 3.6000000000001364,
+          "unique": [
+            64,
+            40
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 117.39130434783053,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.6124515496608942,
+            "maxFlatDriftProdPx": 0.7601169500666504,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ],
+            "maxPlantDriftProdPx": 1.4142135623730951,
+            "overlapTicks": 11,
+            "order": [
+              "right",
+              "left",
+              "right",
+              "left"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 1.329661611088224,
+            "maxFlatDriftProdPx": 0.6268084945892755,
+            "flatRuns": 16,
+            "stagesSeen": [
+              "flat"
+            ],
+            "maxPlantDriftProdPx": 0.9428090415820635,
+            "overlapTicks": 25,
+            "order": [
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 2.64,
+          "meters": 7.200000000000273,
+          "unique": [
+            44,
+            4
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 163.63636363636982,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.3971399357255572,
+            "maxFlatDriftProdPx": 0.6586180818787192,
+            "flatRuns": 6,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "poses": 792
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "zone": "z2_corner",
+      "speed": 3.6,
+      "slow": {
+        "ticks": 120,
+        "firstStep": 0.030000000000001137,
+        "meters": 3.6000000000001364,
+        "poses": [
+          0,
+          11,
+          22,
+          33,
+          45,
+          56,
+          67,
+          79,
+          90,
+          101,
+          113
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          14,
+          17,
+          20,
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          69,
+          76,
+          84,
+          92,
+          100,
+          108,
+          116
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.889914253463369,
+        "maxHoldPx": 17.88854381999832,
+        "maxVisiblePx": 17.88854381999832
+      },
+      "full": {
+        "ticks": 120,
+        "firstStep": 0.060000000000002274,
+        "meters": 7.200000000000273,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116
+        ],
+        "dogPoses": [
+          0,
+          2,
+          7,
+          12,
+          17,
+          21,
+          26,
+          31,
+          36,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          79,
+          84,
+          89,
+          94,
+          99,
+          104,
+          108,
+          113,
+          118
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 135,
+        "firstStep": -0.060000000000002274,
+        "meters": -8.100000000000307,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116,
+          122,
+          129
+        ],
+        "dogPoses": [
+          0,
+          20,
+          23,
+          27,
+          32,
+          37,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          74,
+          79,
+          84,
+          89,
+          94,
+          99,
+          103,
+          108,
+          113,
+          118,
+          123,
+          128,
+          132
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.814001878180827,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "boost": {
+        "ticks": 60,
+        "firstStep": 0.18000000000000682,
+        "meters": 10.80000000000041,
+        "poses": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          39,
+          44,
+          49,
+          54,
+          59
+        ],
+        "dogPoses": [
+          0,
+          6,
+          8,
+          11,
+          15,
+          18,
+          22,
+          25,
+          29,
+          32,
+          36,
+          39,
+          43,
+          47,
+          50,
+          54,
+          57
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.81160831543509,
+        "maxHoldPx": 38.91015291668744,
+        "maxVisiblePx": 38.91015291668744
+      },
+      "baseline": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.76,
+          "meters": 3.6000000000001364,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 11.180339887498949,
+          "jusselia": {
+            "maxFlatDriftScenePx": 17.381369336160756,
+            "maxFlatDriftProdPx": 8.193656082604795,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 34.99725703537397,
+            "maxFlatDriftProdPx": 16.49786518176103,
+            "flatRuns": 7,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 1.88,
+          "meters": 7.200000000000273,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 10.295630140987,
+          "jusselia": {
+            "maxFlatDriftScenePx": 12.981217200248276,
+            "maxFlatDriftProdPx": 6.119404473567337,
+            "flatRuns": 8,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 9.04433524367587,
+            "maxFlatDriftProdPx": 4.263540521418463,
+            "flatRuns": 11,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        }
+      },
+      "pilot": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.84,
+          "meters": 3.6000000000001364,
+          "unique": [
+            64,
+            40
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 117.39130434783053,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.6124515496608942,
+            "maxFlatDriftProdPx": 0.7601169500666504,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ],
+            "maxPlantDriftProdPx": 1.4142135623730951,
+            "overlapTicks": 11,
+            "order": [
+              "right",
+              "left",
+              "right",
+              "left"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 1.329661611088224,
+            "maxFlatDriftProdPx": 0.6268084945892755,
+            "flatRuns": 16,
+            "stagesSeen": [
+              "flat"
+            ],
+            "maxPlantDriftProdPx": 0.9428090415820635,
+            "overlapTicks": 25,
+            "order": [
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 2.64,
+          "meters": 7.200000000000273,
+          "unique": [
+            44,
+            4
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 163.63636363636982,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.3971399357255572,
+            "maxFlatDriftProdPx": 0.6586180818787192,
+            "flatRuns": 6,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "poses": 792
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "zone": "z2_corner",
+      "speed": 3.6,
+      "slow": {
+        "ticks": 120,
+        "firstStep": 0.030000000000001137,
+        "meters": 3.6000000000001364,
+        "poses": [
+          0,
+          11,
+          22,
+          33,
+          45,
+          56,
+          67,
+          79,
+          90,
+          101,
+          113
+        ],
+        "dogPoses": [
+          0,
+          3,
+          8,
+          14,
+          17,
+          20,
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          69,
+          76,
+          84,
+          92,
+          100,
+          108,
+          116
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.889914253463369,
+        "maxHoldPx": 17.88854381999832,
+        "maxVisiblePx": 17.88854381999832
+      },
+      "full": {
+        "ticks": 120,
+        "firstStep": 0.060000000000002274,
+        "meters": 7.200000000000273,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116
+        ],
+        "dogPoses": [
+          0,
+          2,
+          7,
+          12,
+          17,
+          21,
+          26,
+          31,
+          36,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          79,
+          84,
+          89,
+          94,
+          99,
+          104,
+          108,
+          113,
+          118
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "idle": {
+        "ticks": 180,
+        "firstStep": 0,
+        "meters": 0,
+        "poses": [
+          0
+        ],
+        "dogPoses": [
+          0
+        ],
+        "starts": 0,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.7366132347995439,
+        "maxHoldPx": 0,
+        "maxVisiblePx": 0
+      },
+      "reverse": {
+        "ticks": 135,
+        "firstStep": -0.060000000000002274,
+        "meters": -8.100000000000307,
+        "poses": [
+          0,
+          2,
+          9,
+          16,
+          22,
+          29,
+          36,
+          42,
+          49,
+          56,
+          62,
+          69,
+          76,
+          82,
+          89,
+          96,
+          102,
+          109,
+          116,
+          122,
+          129
+        ],
+        "dogPoses": [
+          0,
+          20,
+          23,
+          27,
+          32,
+          37,
+          41,
+          46,
+          50,
+          55,
+          60,
+          65,
+          70,
+          74,
+          79,
+          84,
+          89,
+          94,
+          99,
+          103,
+          108,
+          113,
+          118,
+          123,
+          128,
+          132
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.814001878180827,
+        "maxHoldPx": 20.12461179749811,
+        "maxVisiblePx": 20.12461179749811
+      },
+      "boost": {
+        "ticks": 60,
+        "firstStep": 0.18000000000000682,
+        "meters": 10.80000000000041,
+        "poses": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          39,
+          44,
+          49,
+          54,
+          59
+        ],
+        "dogPoses": [
+          0,
+          6,
+          8,
+          11,
+          15,
+          18,
+          22,
+          25,
+          29,
+          32,
+          36,
+          39,
+          43,
+          47,
+          50,
+          54,
+          57
+        ],
+        "starts": 1,
+        "backwards": 0,
+        "overlaps": 0,
+        "peakSeparation": 0.81160831543509,
+        "maxHoldPx": 38.91015291668744,
+        "maxVisiblePx": 38.91015291668744
+      },
+      "baseline": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.76,
+          "meters": 3.6000000000001364,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 11.180339887498949,
+          "jusselia": {
+            "maxFlatDriftScenePx": 17.381369336160756,
+            "maxFlatDriftProdPx": 8.193656082604795,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 34.99725703537397,
+            "maxFlatDriftProdPx": 16.49786518176103,
+            "flatRuns": 7,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 1.88,
+          "meters": 7.200000000000273,
+          "unique": [
+            8,
+            8
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 10.295630140987,
+          "jusselia": {
+            "maxFlatDriftScenePx": 12.981217200248276,
+            "maxFlatDriftProdPx": 6.119404473567337,
+            "flatRuns": 8,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 9.04433524367587,
+            "maxFlatDriftProdPx": 4.263540521418463,
+            "flatRuns": 11,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        }
+      },
+      "pilot": {
+        "spawn": [
+          96.5,
+          10.5,
+          95.95,
+          10.99
+        ],
+        "projection": {
+          "originX": -2112,
+          "originY": -1136,
+          "tileW": 96,
+          "tileH": 48,
+          "zScalePxPerMeter": 83.1384,
+          "camForwardZ": -0.5
+        },
+        "walk": {
+          "stride": 1.84,
+          "meters": 3.6000000000001364,
+          "unique": [
+            64,
+            40
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 117.39130434783053,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.6124515496608942,
+            "maxFlatDriftProdPx": 0.7601169500666504,
+            "flatRuns": 4,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ],
+            "maxPlantDriftProdPx": 1.4142135623730951,
+            "overlapTicks": 11,
+            "order": [
+              "right",
+              "left",
+              "right",
+              "left"
+            ]
+          },
+          "spencer": {
+            "maxFlatDriftScenePx": 1.329661611088224,
+            "maxFlatDriftProdPx": 0.6268084945892755,
+            "flatRuns": 16,
+            "stagesSeen": [
+              "flat"
+            ],
+            "maxPlantDriftProdPx": 0.9428090415820635,
+            "overlapTicks": 25,
+            "order": [
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear",
+              "right_front",
+              "left_rear",
+              "left_front",
+              "right_rear"
+            ]
+          }
+        },
+        "jog": {
+          "stride": 2.64,
+          "meters": 7.200000000000273,
+          "unique": [
+            44,
+            4
+          ],
+          "starts": 1,
+          "backwards": 0,
+          "overlaps": 0,
+          "maxHoldPx": 0,
+          "stepsPerMinute": 163.63636363636982,
+          "jusselia": {
+            "maxFlatDriftScenePx": 1.3971399357255572,
+            "maxFlatDriftProdPx": 0.6586180818787192,
+            "flatRuns": 6,
+            "stagesSeen": [
+              "heel",
+              "flat",
+              "toe"
+            ]
+          }
+        },
+        "poses": 792
+      }
+    }
+  ],
+  "issues": [
+    "1440 missing settle or idle variation",
+    "1440 held drawing traveled over 12 scene pixels",
+    "1440 jog spencer lacks verified paw contacts",
+    "390 missing settle or idle variation",
+    "390 held drawing traveled over 12 scene pixels",
+    "390 jog spencer lacks verified paw contacts",
+    "844 missing settle or idle variation",
+    "844 held drawing traveled over 12 scene pixels",
+    "844 jog spencer lacks verified paw contacts"
+  ]
+}

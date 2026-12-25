@@ -1,0 +1,601 @@
+{
+  "rows": [
+    {
+      "dir": "n",
+      "gait": "walk",
+      "travel": 3.5999999999997514,
+      "held": 6.109402589451747,
+      "counts": [
+        {
+          "n/walk": 120
+        },
+        {
+          "e/walk": 3,
+          "ne/walk": 5,
+          "n/walk": 93
+        }
+      ],
+      "unique": [
+        8,
+        7
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 14.97395071448898,
+          "maxFlatDriftProdPx": 7.058788060912205,
+          "flatRuns": 5,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "n",
+      "gait": "jog",
+      "travel": 5.20758221250463,
+      "held": 9.107359661283947,
+      "counts": [
+        {
+          "n/jog": 70,
+          "n/walk": 50
+        },
+        {
+          "e/jog": 2,
+          "ne/jog": 4,
+          "n/jog": 57,
+          "n/walk": 3,
+          "nw/walk": 15
+        }
+      ],
+      "unique": [
+        16,
+        10
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 26.935086945410195,
+          "maxFlatDriftProdPx": 12.697321753965868,
+          "flatRuns": 6,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "ne",
+      "gait": "walk",
+      "travel": 2.969999999999951,
+      "held": 9.659813662800476,
+      "counts": [
+        {
+          "ne/walk": 99
+        },
+        {
+          "e/walk": 1,
+          "ne/walk": 93
+        }
+      ],
+      "unique": [
+        8,
+        5
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 20.04015968000182,
+          "maxFlatDriftProdPx": 9.447021870527013,
+          "flatRuns": 4,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "ne",
+      "gait": "jog",
+      "travel": 2.9400000000000173,
+      "held": 12.879751550399277,
+      "counts": [
+        {
+          "ne/jog": 49
+        },
+        {
+          "e/jog": 1,
+          "ne/jog": 46
+        }
+      ],
+      "unique": [
+        8,
+        5
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 21.649757504415447,
+          "maxFlatDriftProdPx": 10.205793561611006,
+          "flatRuns": 3,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "e",
+      "gait": "walk",
+      "travel": 3.5999999999997514,
+      "held": 12.218805178903494,
+      "counts": [
+        {
+          "e/walk": 120
+        },
+        {
+          "ne/walk": 15,
+          "e/walk": 102
+        }
+      ],
+      "unique": [
+        8,
+        6
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 14.474077887623935,
+          "maxFlatDriftProdPx": 6.82314575050743,
+          "flatRuns": 5,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "e",
+      "gait": "jog",
+      "travel": 5.8940648113158955,
+      "held": 16.291740238537386,
+      "counts": [
+        {
+          "e/jog": 70,
+          "e/walk": 50
+        },
+        {
+          "ne/jog": 8,
+          "e/jog": 56,
+          "se/jog": 16,
+          "s/jog": 4,
+          "se/walk": 35
+        }
+      ],
+      "unique": [
+        16,
+        21
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 20.583480477073863,
+          "maxFlatDriftProdPx": 9.703145750506561,
+          "flatRuns": 7,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "se",
+      "gait": "walk",
+      "travel": 3.6000000000001364,
+      "held": 9.659813662800476,
+      "counts": [
+        {
+          "se/walk": 120
+        },
+        {
+          "se/walk": 116
+        }
+      ],
+      "unique": [
+        8,
+        8
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 10.969412017060177,
+          "maxFlatDriftProdPx": 5.1710304152616375,
+          "flatRuns": 5,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "maxFlatDriftScenePx": 17.407880973855594,
+          "maxFlatDriftProdPx": 8.206153788467715,
+          "flatRuns": 8,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        }
+      ]
+    },
+    {
+      "dir": "se",
+      "gait": "jog",
+      "travel": 7.200000000000273,
+      "held": 12.879751550399277,
+      "counts": [
+        {
+          "se/jog": 120
+        },
+        {
+          "se/jog": 118
+        }
+      ],
+      "unique": [
+        8,
+        8
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 18.16127748810734,
+          "maxFlatDriftProdPx": 8.561308311234194,
+          "flatRuns": 7,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "maxFlatDriftScenePx": 19.90241426439405,
+          "maxFlatDriftProdPx": 9.382088058891272,
+          "flatRuns": 12,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        }
+      ]
+    },
+    {
+      "dir": "s",
+      "gait": "walk",
+      "travel": 2.818164296132868,
+      "held": 10.245779618944594,
+      "counts": [
+        {
+          "s/walk": 120
+        },
+        {
+          "e/walk": 14,
+          "se/walk": 66,
+          "s/walk": 24
+        }
+      ],
+      "unique": [
+        8,
+        15
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 16.58973176395589,
+          "maxFlatDriftProdPx": 7.820474552239383,
+          "flatRuns": 4,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "s",
+      "gait": "jog",
+      "travel": 5.2279250185893185,
+      "held": 9.107359661283542,
+      "counts": [
+        {
+          "s/jog": 28,
+          "s/walk": 92
+        },
+        {
+          "e/jog": 8,
+          "se/jog": 12,
+          "s/jog": 12,
+          "se/walk": 80
+        }
+      ],
+      "unique": [
+        15,
+        18
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 16.858612042513958,
+          "maxFlatDriftProdPx": 7.947225931103209,
+          "flatRuns": 7,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "sw",
+      "gait": "walk",
+      "travel": 1.1999999999999744,
+      "held": 9.659813662799458,
+      "counts": [
+        {
+          "sw/walk": 40
+        },
+        {
+          "s/walk": 2,
+          "sw/walk": 2
+        }
+      ],
+      "unique": [
+        6,
+        2
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 9.747204727509848,
+          "maxFlatDriftProdPx": 4.594876373623859,
+          "flatRuns": 2,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "sw",
+      "gait": "jog",
+      "travel": 1.20000000000001,
+      "held": 12.879751550399277,
+      "counts": [
+        {
+          "sw/jog": 20
+        },
+        {
+          "s/jog": 1,
+          "sw/jog": 1
+        }
+      ],
+      "unique": [
+        5,
+        2
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 10.904677895288842,
+          "maxFlatDriftProdPx": 5.140514457609193,
+          "flatRuns": 1,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "w",
+      "gait": "walk",
+      "travel": 2.818164296132868,
+      "held": 12.21880517890304,
+      "counts": [
+        {
+          "w/walk": 120
+        },
+        {
+          "nw/walk": 56,
+          "sw/walk": 4,
+          "w/walk": 6
+        }
+      ],
+      "unique": [
+        8,
+        7
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 15.474077887622116,
+          "maxFlatDriftProdPx": 7.294550271297604,
+          "flatRuns": 4,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "w",
+      "gait": "jog",
+      "travel": 6.074249953697317,
+      "held": 16.291740238537386,
+      "counts": [
+        {
+          "w/jog": 77,
+          "w/walk": 43
+        },
+        {
+          "nw/jog": 16,
+          "sw/jog": 1,
+          "sw/walk": 1,
+          "w/walk": 3,
+          "nw/walk": 38,
+          "w/jog": 35
+        }
+      ],
+      "unique": [
+        16,
+        9
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 21.583480477073863,
+          "maxFlatDriftProdPx": 10.174550271297592,
+          "flatRuns": 7,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "nw",
+      "gait": "walk",
+      "travel": 3.6000000000001364,
+      "held": 9.659813662800476,
+      "counts": [
+        {
+          "nw/walk": 120
+        },
+        {
+          "nw/walk": 79
+        }
+      ],
+      "unique": [
+        8,
+        4
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 29.25761439352285,
+          "maxFlatDriftProdPx": 13.79217169266743,
+          "flatRuns": 5,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    },
+    {
+      "dir": "nw",
+      "gait": "jog",
+      "travel": 7.140141805314783,
+      "held": 12.879751550399277,
+      "counts": [
+        {
+          "nw/jog": 119,
+          "nw/walk": 1
+        },
+        {
+          "nw/jog": 93,
+          "n/walk": 1,
+          "n/jog": 4,
+          "e/jog": 1,
+          "ne/jog": 1
+        }
+      ],
+      "unique": [
+        9,
+        9
+      ],
+      "stopped": true,
+      "drift": [
+        {
+          "maxFlatDriftScenePx": 34.04808364651476,
+          "maxFlatDriftProdPx": 16.050420555238254,
+          "flatRuns": 7,
+          "stagesSeen": [
+            "heel",
+            "flat",
+            "toe"
+          ]
+        },
+        {
+          "unmeasurable": "Sample 0 missing support foot"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "missing": []
+}

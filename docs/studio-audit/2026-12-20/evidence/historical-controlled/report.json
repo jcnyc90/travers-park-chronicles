@@ -1,0 +1,402 @@
+{
+  "rows": [
+    {
+      "name": "Jusselia",
+      "dir": "n",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 14.973950714490837,
+        "maxFlatDriftProdPx": 7.05878806091308,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "n",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 17.73191473022585,
+        "maxFlatDriftProdPx": 8.358904766109553,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "ne",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 20.04015968000253,
+        "maxFlatDriftProdPx": 9.44702187052735,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "ne",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 24.869097289608202,
+        "maxFlatDriftProdPx": 11.7234048903133,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "e",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 14.47407788762439,
+        "maxFlatDriftProdPx": 6.823145750507644,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "e",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 20.583480477076364,
+        "maxFlatDriftProdPx": 9.70314575050774,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "se",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 10.9694120170591,
+        "maxFlatDriftProdPx": 5.1710304152611295,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "se",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 18.161277488106354,
+        "maxFlatDriftProdPx": 8.561308311233727,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "s",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 16.589731763955697,
+        "maxFlatDriftProdPx": 7.820474552239293,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "s",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 19.11598284159107,
+        "maxFlatDriftProdPx": 9.011360730889823,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "sw",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 11.522499728791386,
+        "maxFlatDriftProdPx": 5.431758462965696,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "sw",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 15.955939333050836,
+        "maxFlatDriftProdPx": 7.521701935067603,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "w",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 15.47407788762439,
+        "maxFlatDriftProdPx": 7.294550271298676,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "w",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 21.583480477076137,
+        "maxFlatDriftProdPx": 10.174550271298665,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "nw",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 29.25761439352184,
+        "maxFlatDriftProdPx": 13.792171692666956,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Jusselia",
+      "dir": "nw",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 34.04808364651325,
+        "maxFlatDriftProdPx": 16.05042055523754,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Spencer",
+      "dir": "n",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "n",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "ne",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "ne",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "e",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "e",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "se",
+      "gait": "walk",
+      "unique": 8,
+      "actualGait": "walk",
+      "drift": {
+        "maxFlatDriftScenePx": 16.8513500942802,
+        "maxFlatDriftProdPx": 7.943802615876065,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Spencer",
+      "dir": "se",
+      "gait": "jog",
+      "unique": 8,
+      "actualGait": "jog",
+      "drift": {
+        "maxFlatDriftScenePx": 19.758542456365568,
+        "maxFlatDriftProdPx": 9.314266238172266,
+        "flatRuns": 6,
+        "stagesSeen": [
+          "heel",
+          "flat",
+          "toe"
+        ]
+      }
+    },
+    {
+      "name": "Spencer",
+      "dir": "s",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "s",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "sw",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "sw",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "w",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "w",
+      "gait": "jog",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "nw",
+      "gait": "walk",
+      "missing": true
+    },
+    {
+      "name": "Spencer",
+      "dir": "nw",
+      "gait": "jog",
+      "missing": true
+    }
+  ],
+  "projection": {
+    "originX": -2112,
+    "originY": -1136,
+    "tileW": 96,
+    "tileH": 48,
+    "zScalePxPerMeter": 83.1384,
+    "camForwardZ": -0.5
+  }
+}

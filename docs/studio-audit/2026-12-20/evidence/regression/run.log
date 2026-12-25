@@ -1,0 +1,179 @@
+Evidence directory: /tmp/tpc-final-regression.TSU0M0
+PASS fixture_workroom: 360° pad, 3× boost, eight keys, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload
+PASS: locked portal, failed transition recovery, incomplete update isolation, and cold offline round trip
+Plain-map foundation passed
+PASS z1_post_office: 360° pad, 3× boost, eight keys, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload
+PASS z2_78th_77th_walk: 360° pad, 3× boost, eight keys, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload
+PASS: locked portal, failed transition recovery, incomplete update isolation, and cold offline round trip
+Painted-scene foundation regressions passed
+
+Release manifest
+Release 917459d644a0f741b867: 68 assets
+
+Gates 1–3 · catalog and reachability
+Gates 1–3 PASS: z1_post_office catalog, projection, spawns and entry-to-anchor routes
+Gates 1–3 PASS: z2_78th_77th_walk catalog, projection, spawns and entry-to-anchor routes
+Gates 1–3 PASS: z2_corner catalog, projection, spawns and entry-to-anchor routes
+
+Zone 1 engine
+
+=== TRAVERS PARK CHRONICLES — LOCKED ZONE 1 QA REPORT ===
+  [OK] Gate 1 (Locked Zone 1 Assets, Real 8-Dir Sprite Sheets, Dialogue & Schema Integrity): PASS
+  [OK] Gate 2 (Spawn & Anchor Validity): PASS
+  [OK] Gate 3 (Graph Reachability & 2-Step Marble Elevation): PASS
+  [OK] Gate 4 (8-Dir Wall-Sliding, 360° Facing & Elevation Stress): PASS
+  [OK] Gate 5 (Spencer Anti-Snag Climb onto 2-Step Marble Platform): PASS
+  [OK] Gate 6 ground contact across 64 walking frames and idle selections: PASS
+  [OK] Gate 6 smoke cases (Depth16 samples and sprite proof): PASS
+  [OK] Gate 7 (Save/Import Checksum, Wall-Safety & Viewport Scaling): PASS
+Zone 1 engine assertions passed. Full coverage is evaluated by run_milestone_a_qa.mjs.
+
+
+Zone 2 engine
+
+=== TRAVERS PARK CHRONICLES — FULL-SCALE ZONE 2 QA REPORT ===
+  [OK] Gate 1 (Full-Scale Zone 2 Assets, Universal Scale Lock & Portal Integrity): PASS
+  [OK] Gate 2 (Zone 2 Spawn, Interactable & Exit Anchor Validity): PASS
+  [OK] Gate 3 (Full-Scale Block Reachability & Post Office Step Elevation): PASS
+  [OK] Gate 4 (8-Dir Wall-Sliding, 360° Facing & Elevation Stress): PASS
+  [OK] Gate 5 (Spencer Anti-Snag Follow Around Corner & Up Post Office Steps): PASS
+  [OK] Gate 6 smoke cases (Depth16 canopy, trunk and intersection samples): PASS
+  [OK] Gate 7 (Zone 2 Save/Import Roundtrip & Viewport Scaling): PASS
+Zone 2 engine assertions passed. Full coverage is evaluated by run_milestone_a_qa.mjs.
+
+
+Painted browser route, controls, saves and HUD
+
+=== TRAVERS PARK CHRONICLES — LIVE HEADLESS CHROME QA REPORT ===
+  [OK] Gate 1 (Live Zone 1 Boot & Assets): PASS
+  [OK] Gate 2 & 3 (Spawns, Table Block & 2-Step Marble Reachability): PASS
+  [OK] Gate 4 & 5 (Fixed-Timestep Movement & Spencer Marble Climb): PASS
+  [OK] Gate 6 (Live Desktop Open Floor & Vestibule Screenshots): PASS
+  [OK] Gate 7 (Live Redacted Doc, IndexedDB Reload, 0 Errors & Desktop/iPhone HUD): PASS
+Live browser assertions passed for the two-zone route.
+
+
+Gate 6 · all walkable cells
+Gate 6 PASS: z1_post_office
+z1_post_office: checked 1853 walkable cells, 74 solid overlaps at the feet, 283 soft overlaps at the feet.
+Gate 6 PASS: z2_78th_77th_walk
+z2_78th_77th_walk: checked 4722 walkable cells, 104 solid overlaps at the feet, 42 soft overlaps at the feet.
+Depth16 diagnostics: /tmp/tpc-final-regression.TSU0M0
+
+Corner common engine checks
+Evidence directory: /tmp/tpc-final-regression.TSU0M0
+PASS z2_corner: 360° pad, 3× boost, eight keys, wall slide, touch, stairs, companion, dialogue, Depth16 isolation and save/reload
+
+Movement regressions and motion diagnostics
+PASS sprite contact validation & drift evaluator unit checks
+fixture_workroom stride/contact proof: {"runs":4,"feet":["right","left"],"stages":["heel","flat","toe"],"liftCount":5}
+fixture_workroom 1440 slow/full pose runs 2 4 slow dog starts 1 max full held-pose travel (px) 16.6
+z1_post_office stride/contact proof: {"runs":4,"feet":["right","left"],"stages":["heel","flat","toe"],"liftCount":7}
+z1_post_office 1440 slow/full pose runs 2 4 slow dog starts 1 max full held-pose travel (px) 17.0
+z2_78th_77th_walk stride/contact proof: {"runs":4,"feet":["right","left"],"stages":["heel","flat","toe"],"liftCount":9}
+z2_78th_77th_walk 1440 slow/full pose runs 2 4 slow dog starts 1 max full held-pose travel (px) 17.0
+z2_corner stride/contact proof: {"runs":3,"feet":["right","left"],"stages":["heel","flat","toe"],"liftCount":4}
+Retired SE 1440 walk [ 8, 8 ] peak flat-contact drift (production px) 8.19 16.50
+Retired SE 1440 jog [ 8, 8 ] peak flat-contact drift (production px) 6.12 4.26
+Walk review 1440 walk [ 64, 40 ] peak flat-contact drift (production px) 0.76 0.63
+Walk review 1440 jog [ 44, 4 ] peak flat-contact drift (production px) 0.66 unmarked
+z2_corner 1440 slow/full pose runs 11 19 slow dog starts 1 max full held-pose travel (px) 20.1
+Retired SE 390 walk [ 8, 8 ] peak flat-contact drift (production px) 8.19 16.50
+Retired SE 390 jog [ 8, 8 ] peak flat-contact drift (production px) 6.12 4.26
+Walk review 390 walk [ 64, 40 ] peak flat-contact drift (production px) 0.76 0.63
+Walk review 390 jog [ 44, 4 ] peak flat-contact drift (production px) 0.66 unmarked
+z2_corner 390 slow/full pose runs 11 19 slow dog starts 1 max full held-pose travel (px) 20.1
+Retired SE 844 walk [ 8, 8 ] peak flat-contact drift (production px) 8.19 16.50
+Retired SE 844 jog [ 8, 8 ] peak flat-contact drift (production px) 6.12 4.26
+Walk review 844 walk [ 64, 40 ] peak flat-contact drift (production px) 0.76 0.63
+Walk review 844 jog [ 44, 4 ] peak flat-contact drift (production px) 0.66 unmarked
+z2_corner 844 slow/full pose runs 11 19 slow dog starts 1 max full held-pose travel (px) 20.1
+Movement controls passed. Open motion targets: 9 /tmp/tpc-final-regression.TSU0M0/motion.json
+
+Corner sources, routes and Depth16 sweep
+Gates 1–3 PASS: corner content, actor capsules, signal, route endpoints, both approaches
+Gate 6 PASS: {"cells":4911,"probes":103131,"overlaps":158,"footContacts":20,"IoU":1}
+
+Corner browser walk, signal, neighbor and persistence
+Corner evidence /tmp/tpc-final-regression.TSU0M0
+desktop {
+  steps: 755,
+  peak: 0.9963502114713566,
+  reacted: true,
+  resumed: true,
+  held: true,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 1599,
+  u: 74.21539761647136
+} {
+  steps: 913,
+  peak: 0.9554897040256445,
+  reacted: true,
+  resumed: true,
+  held: false,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 732,
+  u: 129.03564963981967
+} {
+  frames: 180,
+  p50ms: 16.699999999999818,
+  p95ms: 16.700000000000273,
+  plateBytes: 117325824,
+  frameBytes: 5202736,
+  canvasPixels: 1296000
+}
+portrait {
+  steps: 754,
+  peak: 0.9963502114713566,
+  reacted: true,
+  resumed: true,
+  held: true,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 1599,
+  u: 74.21539761647136
+} {
+  steps: 913,
+  peak: 0.9554897040256445,
+  reacted: true,
+  resumed: true,
+  held: false,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 732,
+  u: 129.03564963981967
+} {
+  frames: 180,
+  p50ms: 16.699999999999818,
+  p95ms: 16.700000000000273,
+  plateBytes: 117325824,
+  frameBytes: 2977264,
+  canvasPixels: 2962440
+}
+landscape {
+  steps: 753,
+  peak: 0.9963502114713566,
+  reacted: true,
+  resumed: true,
+  held: true,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 1599,
+  u: 74.21539761647136
+} {
+  steps: 913,
+  peak: 0.9554897040256445,
+  reacted: true,
+  resumed: true,
+  held: false,
+  signalStates: [ 'walk', 'clear', 'stop' ],
+  minimumPixels: 732,
+  u: 129.03564963981967
+} {
+  frames: 180,
+  p50ms: 16.699999999999818,
+  p95ms: 16.799999999999955,
+  plateBytes: 117325824,
+  frameBytes: 2977264,
+  canvasPixels: 2962440
+}
+Gates 4–5, 7 PASS: continuous round trips, visible actors, signal, response, HUD, saves and offline reload
+
+Evidence: /tmp/tpc-final-regression.TSU0M0
