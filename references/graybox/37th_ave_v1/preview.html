@@ -36,6 +36,7 @@
       <button id="m-peel" class="active">Interactive Roof-Peel Halo</button>
       <button id="m-full">Full-Height Both Curbs</button>
       <button id="m-under">Under-Peel Base Only</button>
+      <button id="m-overlay">Top Overlay RGBA</button>
       <button id="m-depth">Depth16 Occlusion</button>
       <button id="m-plan">Plan + Landmark Buffers</button>
     </div>
@@ -121,8 +122,20 @@ function updateStatus() {
   coordsEl.textContent = `cursor: (${cx}, ${cy})`;
 }
 
+function drawCheckerboard(w, h) {
+  const s = 24;
+  ctx.fillStyle = "#1f242a";
+  ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = "#2b323b";
+  for (let y = 0; y < h; y += s) {
+    for (let x = ((y / s) % 2) * s; x < w; x += s * 2) {
+      ctx.fillRect(x, y, s, s);
+    }
+  }
+}
+
 function draw() {
-  if (!imgs.gFull || !imgs.pFull) return;
+  if (!imgs.gFull || !imgs.pFull || !imgs.pTop) return;
 
   if (mode === "plan") {
     syncCanvasSize(imgs.plan.width, imgs.plan.height);
@@ -139,11 +152,15 @@ function draw() {
 
   const fullImg = source === "painted" ? imgs.pFull : imgs.gFull;
   const underImg = source === "painted" ? imgs.pUnder : imgs.gUnder;
+  const topImg = source === "painted" ? imgs.pTop : imgs.gTop;
 
   if (mode === "full") {
     ctx.drawImage(fullImg, 0, 0, W, H);
   } else if (mode === "under") {
     ctx.drawImage(underImg, 0, 0, W, H);
+  } else if (mode === "overlay") {
+    drawCheckerboard(W, H);
+    ctx.drawImage(topImg, 0, 0, W, H);
   } else if (mode === "depth") {
     drawGrayboxAligned(imgs.depth, 1);
   } else {
@@ -163,14 +180,10 @@ function draw() {
     ctx.lineWidth = 3 * scale;
     ctx.stroke();
 
-    // Punch soft radial peel halo out of upper-facade/full-height overlay
+    // Punch soft radial peel halo out of transparent upper-facade/roof top overlay
     octx.clearRect(0, 0, W, H);
     octx.globalCompositeOperation = "source-over";
-    if (source === "painted") {
-      octx.drawImage(imgs.pFull, 0, 0, W, H);
-    } else {
-      octx.drawImage(imgs.gTop, 0, 0, W, H);
-    }
+    octx.drawImage(topImg, 0, 0, W, H);
 
     octx.globalCompositeOperation = "destination-out";
     const haloY = cy - 36 * scale;
@@ -207,10 +220,10 @@ for (const [id, s] of [["s-painted", "painted"], ["s-graybox", "graybox"]]) {
   };
 }
 
-for (const [id, m] of [["m-peel", "peel"], ["m-full", "full"], ["m-under", "under"], ["m-depth", "depth"], ["m-plan", "plan"]]) {
+for (const [id, m] of [["m-peel", "peel"], ["m-full", "full"], ["m-under", "under"], ["m-overlay", "overlay"], ["m-depth", "depth"], ["m-plan", "plan"]]) {
   document.getElementById(id).onclick = () => {
     mode = m;
-    document.querySelectorAll("#m-peel,#m-full,#m-under,#m-depth,#m-plan").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll("#m-peel,#m-full,#m-under,#m-overlay,#m-depth,#m-plan").forEach(b => b.classList.remove("active"));
     document.getElementById(id).classList.add("active");
     draw();
   };
@@ -239,6 +252,7 @@ canvas.addEventListener("pointerdown", updateCursor);
 Promise.all([
   load("pFull", "painted_full_height_v1.jpg"),
   load("pUnder", "painted_under_peel_v1.png"),
+  load("pTop", "painted_top_overlay_rgba_v1.png"),
   load("gFull", "base_full_height.png"),
   load("gUnder", "base_under_peel.png"),
   load("gTop", "04_top_overlay_rgba.png"),
