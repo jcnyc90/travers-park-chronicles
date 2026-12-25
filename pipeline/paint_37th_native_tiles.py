@@ -17,7 +17,7 @@ import subprocess
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 GUIDE = ROOT / "references" / "graybox" / "37th_ave_v1" / "native_4928"
@@ -718,6 +718,106 @@ def composite_street_poles(dest_rgba: Image.Image, track_mask: np.ndarray) -> tu
     return total, stats
 
 
+def draw_nyc_hydrant(
+    dest_rgba: Image.Image,
+    base_x: int,
+    base_y: int,
+    track_mask: np.ndarray,
+    bollards: bool = False,
+) -> int:
+    """Draw a 2x-supersampled hand-inked NYC cast-iron fire hydrant onto dest_rgba."""
+    dw, dh = dest_rgba.size
+    lx0 = max(0, base_x - 38)
+    ly0 = max(0, base_y - 68)
+    lx1 = min(dw, base_x + 48)
+    ly1 = min(dh, base_y + 20)
+    bw, bh = lx1 - lx0, ly1 - ly0
+    s = 2
+    hi = Image.new("RGBA", (bw * s, bh * s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(hi)
+    bx, by = (base_x - lx0) * s, (base_y - ly0) * s
+
+    # Soft cast shadow down-right
+    d.polygon([(bx - 6 * s, by), (bx + 8 * s, by - 2 * s), (bx + 22 * s, by + 6 * s), (bx + 8 * s, by + 8 * s)], fill=(24, 22, 28, 92))
+
+    # Optional flanking steel curb bollards aligned to 78th St curb slope (-0.5)
+    def _draw_bollard(ox: int, oy: int) -> None:
+        px, py = bx + ox * s, by + oy * s
+        d.polygon([(px - 2 * s, py), (px + 4 * s, py), (px + 10 * s, py + 4 * s), (px + 4 * s, py + 5 * s)], fill=(24, 22, 28, 80))
+        d.rectangle([px - 4 * s, py - 24 * s, px + 4 * s, py], fill=(24, 18, 22, 255))
+        d.rectangle([px - 3 * s, py - 23 * s, px - 1 * s, py - 1 * s], fill=(176, 184, 190, 255))
+        d.rectangle([px, py - 23 * s, px + 1 * s, py - 1 * s], fill=(124, 132, 138, 255))
+        d.rectangle([px + 2 * s, py - 23 * s, px + 3 * s, py - 1 * s], fill=(84, 90, 96, 255))
+        d.ellipse([px - 4 * s, py - 26 * s, px + 4 * s, py - 22 * s], fill=(156, 164, 172, 255), outline=(24, 18, 22, 255), width=2)
+
+    if bollards:
+        _draw_bollard(18, -9)
+
+    # Hydrant base flange
+    d.ellipse([bx - 10 * s, by - 5 * s, bx + 10 * s, by + 3 * s], fill=(24, 18, 22, 255))
+    d.ellipse([bx - 8 * s, by - 4 * s, bx + 8 * s, by + 1 * s], fill=(64, 70, 78, 255))
+
+    # Main charcoal-black barrel
+    d.rectangle([bx - 8 * s, by - 34 * s, bx + 8 * s, by - 2 * s], fill=(24, 18, 22, 255))
+    d.rectangle([bx - 7 * s, by - 33 * s, bx - 2 * s, by - 3 * s], fill=(98, 106, 116, 255))   # sunlit steel left
+    d.rectangle([bx - 1 * s, by - 33 * s, bx + 2 * s, by - 3 * s], fill=(42, 45, 51, 255))     # charcoal mid
+    d.rectangle([bx + 3 * s, by - 33 * s, bx + 7 * s, by - 3 * s], fill=(28, 30, 35, 255))     # dark right shade
+
+    # Upper collar ring
+    d.rectangle([bx - 9 * s, by - 36 * s, bx + 9 * s, by - 31 * s], fill=(24, 18, 22, 255))
+    d.rectangle([bx - 8 * s, by - 35 * s, bx + 8 * s, by - 32 * s], fill=(112, 120, 130, 255))
+
+    # Domed bonnet + pentagon operating nut
+    d.pieslice([bx - 9 * s, by - 44 * s, bx + 9 * s, by - 28 * s], start=180, end=360, fill=(24, 18, 22, 255))
+    d.pieslice([bx - 8 * s, by - 43 * s, bx + 8 * s, by - 29 * s], start=180, end=360, fill=(182, 190, 198, 255))
+    d.pieslice([bx - 8 * s, by - 43 * s, bx + 8 * s, by - 29 * s], start=270, end=360, fill=(120, 128, 136, 255))
+    d.rectangle([bx - 3 * s, by - 47 * s, bx + 3 * s, by - 42 * s], fill=(204, 211, 218, 255), outline=(24, 18, 22, 255), width=2)
+
+    # Side silver steamer/hose nozzle caps
+    d.ellipse([bx - 13 * s, by - 28 * s, bx - 6 * s, by - 19 * s], fill=(204, 211, 218, 255), outline=(24, 18, 22, 255), width=2)
+    d.ellipse([bx + 6 * s, by - 28 * s, bx + 13 * s, by - 19 * s], fill=(148, 156, 166, 255), outline=(24, 18, 22, 255), width=2)
+    # Front main silver nozzle cap
+    d.ellipse([bx - 5 * s, by - 25 * s, bx + 5 * s, by - 15 * s], fill=(214, 220, 228, 255), outline=(24, 18, 22, 255), width=2)
+    d.ellipse([bx - 2 * s, by - 22 * s, bx + 2 * s, by - 18 * s], fill=(128, 136, 146, 255))
+
+    if bollards:
+        _draw_bollard(-18, 9)
+
+    # Premultiplied Lanczos downsample to 1x
+    arr = np.asarray(hi, dtype=np.float32)
+    a = arr[:, :, 3:4] / 255.0
+    rgb_pm = np.clip(arr[:, :, :3] * a, 0, 255).astype(np.uint8)
+    rgb_lo = np.asarray(Image.fromarray(rgb_pm, "RGB").resize((bw, bh), Image.Resampling.LANCZOS), dtype=np.float32)
+    a_lo = np.asarray(Image.fromarray(arr[:, :, 3].astype(np.uint8), "L").resize((bw, bh), Image.Resampling.LANCZOS), dtype=np.float32)
+    a_norm = a_lo[:, :, None] / 255.0
+    unpremul = np.zeros_like(rgb_lo)
+    nz = a_norm > (0.5 / 255.0)
+    np.divide(rgb_lo, np.where(nz, a_norm, 1.0), out=unpremul, where=nz)
+    lo_arr = np.dstack([np.clip(np.rint(unpremul), 0, 255).astype(np.uint8), np.clip(np.rint(a_lo), 0, 255).astype(np.uint8)])
+
+    solid = lo_arr[:, :, 3] > 24
+    track_mask[ly0:ly1, lx0:lx1] |= lo_arr[:, :, 3] > 0
+    sub_dst = dest_rgba.crop((lx0, ly0, lx1, ly1)).convert("RGBA")
+    dest_rgba.paste(Image.alpha_composite(sub_dst, Image.fromarray(lo_arr, "RGBA")), (lx0, ly0))
+    return int(np.count_nonzero(solid))
+
+
+NYC_HYDRANTS = [
+    {"id": "nyc_hydrant_H434752", "base_x": 4060, "base_y": 1692, "bollards": False},
+    {"id": "nyc_hydrant_H434767", "base_x": 720, "base_y": 1320, "bollards": True},
+]
+
+
+def composite_nyc_hydrants(dest_rgba: Image.Image, track_mask: np.ndarray) -> tuple[int, dict[str, int]]:
+    stats: dict[str, int] = {}
+    total = 0
+    for hspec in NYC_HYDRANTS:
+        px = draw_nyc_hydrant(dest_rgba, hspec["base_x"], hspec["base_y"], track_mask, bollards=hspec["bollards"])
+        stats[hspec["id"]] = px
+        total += px
+    return total, stats
+
+
 def load_source_plates(base_arg: str | None, top_arg: str | None) -> tuple[Image.Image, Image.Image]:
     if base_arg:
         base_img = Image.open(base_arg).convert("RGB")
@@ -771,6 +871,7 @@ def main() -> None:
     # 2. Composite verified NYC DOT corner poles & perpendicular street blades onto base.png
     street_sign_mask = np.zeros((h, w), dtype=bool)
     street_sign_px, street_sign_stats = composite_street_poles(work_base, street_sign_mask)
+    hydrant_px, hydrant_stats = composite_nyc_hydrants(work_base, street_sign_mask)
 
     # 3. Composite carved limestone Post Office lettering onto 04_top_overlay_rgba.png
     po_panel_hi = render_post_office_inscription(490, 42, pad=4)
@@ -841,9 +942,11 @@ def main() -> None:
         "signageByStore": sign_stats,
         "streetSignPixelsDrawn": street_sign_px,
         "streetSignsByCorner": street_sign_stats,
+        "hydrantPixelsDrawn": hydrant_px,
+        "hydrantsById": hydrant_stats,
         "postOfficeLetteringPixels": po_px,
         "roofPixels": int(np.count_nonzero(top_rgba[:, :, 3] >= 128)),
-        "pass": "storybook-signed-blades",
+        "pass": "storybook-signed-blades-anchors",
     }
     (GUIDE / "paint_report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))

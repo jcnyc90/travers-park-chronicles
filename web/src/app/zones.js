@@ -30,7 +30,14 @@ export function zoneController(game) {
     const signImg = meta.signLayer ? await fetchAsset(`${zoneBase}/${meta.signLayer.file}`).then((r) => r.blob()) : null;
     const topOverlayImg = meta.topOverlay?.file ? await fetchAsset(`${zoneBase}/${meta.topOverlay.file}`).then((r) => r.blob()) : null;
     const npc = meta.street ? await readJson(`./data/npcs/${meta.street.npc}.json`) : null;
-    return { meta, baseImg, depthImg, signImg, topOverlayImg, dlgs, npc };
+    const propBlobs = {};
+    if (Array.isArray(meta.worldProps) && meta.worldProps.length) {
+      const uniqueFiles = [...new Set(meta.worldProps.map((p) => p?.file).filter(Boolean))];
+      await Promise.all(uniqueFiles.map(async (file) => {
+        propBlobs[file] = await fetchAsset(`./${file}`).then((r) => r.blob());
+      }));
+    }
+    return { meta, baseImg, depthImg, signImg, topOverlayImg, propBlobs, dlgs, npc };
   }
 
   function stateAtSpawn(state, meta, nextPhysics, spawnId) {

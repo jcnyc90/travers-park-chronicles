@@ -31,11 +31,16 @@ for (const id of [...episode.zones, ...Object.values(episode.reviews || {})]) {
   for (const file of ["base.png", "depth16.png", "zone_meta.json"]) {
     files.add(`assets/zones/${id}/${file}`);
   }
-  const { signLayer, topOverlay, street } = json(`assets/zones/${id}/zone_meta.json`);
+  const { signLayer, topOverlay, street, worldProps } = json(`assets/zones/${id}/zone_meta.json`);
   if (street?.plan) files.add(`assets/zones/${id}/${street.plan}`);
   if (street?.npc) files.add(`data/npcs/${street.npc}.json`);
   if (signLayer) files.add(`assets/zones/${id}/${signLayer.file}`);
   if (topOverlay?.file) files.add(`assets/zones/${id}/${topOverlay.file}`);
+  if (Array.isArray(worldProps)) {
+    for (const prop of worldProps) {
+      if (prop?.file) files.add(prop.file);
+    }
+  }
   files.add(`data/dialogue/${id}.json`);
 }
 const checksums = Object.fromEntries([...files].sort().map((file) => [`./${file}`, digest(bytes(file))]));

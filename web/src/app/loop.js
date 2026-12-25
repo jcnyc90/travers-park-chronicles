@@ -9,6 +9,7 @@ export function startLoop(game) {
   const { state, actions, lighting, previewLight, ctx, telemetryLine, renderer, companionAI, fsm, player, spencer, keys, jusseliaSprites, spencerSprites } = game;
 
   let saveTimer = 0;
+  let simTime = 0;
   // Fixed 1/60s Simulation Step
   function stepSimulation(dt) {
     if (!state.zoneMeta || !fsm.is(GAME_MODES.EXPLORE)) {
@@ -19,6 +20,7 @@ export function startLoop(game) {
       return;
     }
 
+    simTime += dt;
     state.street?.step(player, dt);
     // Separate cozy Walk from natural Run when the zone defines runSpeed;
     // avoid triple-stepping the street into a 24 mph teleport-sprint.
@@ -157,7 +159,8 @@ export function startLoop(game) {
     renderer.render(
       ctx, state.viewW, state.viewH,
       state.camera, actors, tapTarget, state.physics,
-      lighting[previewLight ?? state.saveState.clock.phase]
+      lighting[previewLight ?? state.saveState.clock.phase],
+      simTime
     );
   }
 

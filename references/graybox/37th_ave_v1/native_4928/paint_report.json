@@ -55,7 +55,12 @@
     "nw_corner_77_17": 5237,
     "ne_corner_78_01": 7337
   },
+  "hydrantPixelsDrawn": 2587,
+  "hydrantsById": {
+    "nyc_hydrant_H434752": 1022,
+    "nyc_hydrant_H434767": 1565
+  },
   "postOfficeLetteringPixels": 2396,
   "roofPixels": 4885352,
-  "pass": "storybook-signed-blades"
+  "pass": "storybook-signed-blades-anchors"
 }

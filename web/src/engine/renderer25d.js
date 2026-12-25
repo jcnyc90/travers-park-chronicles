@@ -12,6 +12,7 @@ export class Renderer25D {
     this.baseU32 = null;
     this.depthBytes = null;
     this.topOverlayImg = null;
+    this.worldProps = [];
     this.peelCanvas = document.createElement("canvas");
     this.peelCtx = this.peelCanvas.getContext("2d", { willReadFrequently: false });
     this.frameCanvas = document.createElement("canvas");
@@ -52,6 +53,47 @@ export class Renderer25D {
       this.baseU32 = new Uint32Array((await read(bundle.baseImg, sign)).buffer);
       this.depthBytes = await read(bundle.depthImg);
       this.topOverlayImg = bundle.topOverlayImg ? await decode(bundle.topOverlayImg) : null;
+      this.worldProps = [];
+      if (Array.isArray(zoneMeta.worldProps) && bundle.propBlobs) {
+        const decoded = new Map();
+        const pt = document.createElement("canvas");
+        const pctx = pt.getContext("2d", { willReadFrequently: true });
+        try {
+          for (const prop of zoneMeta.worldProps) {
+            if (!prop?.file || !bundle.propBlobs[prop.file]) continue;
+            if (!decoded.has(prop.file)) {
+              const pimg = await decode(bundle.propBlobs[prop.file]);
+              try {
+                pt.width = pimg.width;
+                pt.height = pimg.height;
+                pctx.clearRect(0, 0, pimg.width, pimg.height);
+                pctx.drawImage(pimg, 0, 0);
+                const bytes = pctx.getImageData(0, 0, pimg.width, pimg.height).data;
+                decoded.set(prop.file, { w: pimg.width, h: pimg.height, u32: new Uint32Array(bytes.buffer.slice(0)) });
+              } finally {
+                pimg.close?.();
+              }
+            }
+            const tex = decoded.get(prop.file);
+            this.worldProps.push({
+              u: prop.u,
+              v: prop.v,
+              z: prop.z ?? 0,
+              anchorX: prop.anchorX ?? Math.round(tex.w / 2),
+              anchorY: prop.anchorY ?? tex.h - 4,
+              canopyY: prop.canopyY ?? 0,
+              swayPx: prop.swayPx ?? 0,
+              swayHz: prop.swayHz ?? 1.3,
+              phase: prop.phase ?? 0,
+              w: tex.w,
+              h: tex.h,
+              u32: tex.u32,
+            });
+          }
+        } finally {
+          pt.width = pt.height = 0;
+        }
+      }
     } finally {
       sign?.close?.();
       tmp.width = tmp.height = 0;
@@ -86,6 +128,7 @@ export class Renderer25D {
     this.peelCanvas.height = 0;
     this.topOverlayImg?.close?.();
     this.topOverlayImg = null;
+    this.worldProps = [];
     this.zone = null;
     this.baseU32 = null;
     this.depthBytes = null;
@@ -112,16 +155,16 @@ export class Renderer25D {
   }
 
   /** Render complete logical 2.5D frame and blit with crisp integer pixel scaling onto viewport */
-  render(viewportCtx, viewW, viewH, camera, actors, tapTarget, physics, tint = null) {
+  render(viewportCtx, viewW, viewH, camera, actors, tapTarget, physics, tint = null, simTime = 0) {
     if (!this.baseU32 || !this.depthBytes) return;
     this._prepareFrame(camera, viewW, viewH);
 
-    // 2. Sort actors back-to-front by World (u + v)
+    // 2. Sort actors & Route A world props back-to-front by World (u + v)
     const outlineSoft = this.zone.softOcclusionOutline === true;
-    const sorted = [...actors].sort((a, b) => (a.u + a.v) - (b.u + b.v));
+    const sortedActors = [...actors].sort((a, b) => (a.u + a.v) - (b.u + b.v));
 
     // Lay all shadows on the floor before drawing any nearby actor.
-    for (const actor of sorted) {
+    for (const actor of sortedActors) {
       const frame = actor.spriteFrame;
       if (actor.noShadow || !frame?.shadow) continue;
       const { sx, sy } = camera.worldToScene(actor.u, actor.v, actor.z);
@@ -129,52 +172,125 @@ export class Renderer25D {
         Renderer25D.actorDepth16(actor.u, actor.v));
     }
 
-    for (const actor of sorted) {
-      const proj = camera.worldToScene(actor.u, actor.v, actor.z);
-      const footX = Math.round(proj.sx);
-      const footY = Math.round(proj.sy);
-      const actorD = Renderer25D.actorDepth16(actor.u, actor.v);
+    const drawList = [
+      ...sortedActors.map((item) => ({ kind: "actor", depth: item.u + item.v, item })),
+      ...(this.worldProps || []).map((item) => ({ kind: "prop", depth: item.u + item.v, item })),
+    ].sort((a, b) => (a.depth - b.depth) || (a.kind === "prop" ? -1 : 1));
 
-      const frame = actor.spriteFrame;
-      if (!frame) continue;
-      const drawX = footX - frame.anchorX;
-      const drawY = footY - frame.anchorY;
-      const srcU32 = frame.u32;
-      const sw = frame.w;
-      const sh = frame.h;
+    const drawnActors = [];
+    for (const entry of drawList) {
+      if (entry.kind === "actor") {
+        const actor = entry.item;
+        const proj = camera.worldToScene(actor.u, actor.v, actor.z);
+        const footX = Math.round(proj.sx);
+        const footY = Math.round(proj.sy);
+        const actorD = Renderer25D.actorDepth16(actor.u, actor.v);
 
-      for (let sy = 0; sy < sh; sy++) {
-        const wy = drawY + sy;
-        if (wy < this.top || wy >= this.bottom) continue;
-        const rowOff = (wy - this.top) * this.stride - this.left;
-        const sRowOff = sy * sw;
-        for (let sx = 0; sx < sw; sx++) {
-          const wx = drawX + sx;
-          if (wx < this.left || wx >= this.left + this.stride) continue;
-          const px = srcU32[sRowOff + sx];
-          const a = px >>> 24;
-          const edge = outlineSoft && a < 96
-            && ((sx > 0 && (srcU32[sRowOff + sx - 1] >>> 24) >= 96)
-              || (sx < sw - 1 && (srcU32[sRowOff + sx + 1] >>> 24) >= 96)
-              || (sy > 0 && (srcU32[sRowOff + sx - sw] >>> 24) >= 96)
-              || (sy < sh - 1 && (srcU32[sRowOff + sx + sw] >>> 24) >= 96));
-          if (a === 0 && !edge) continue;
+        const frame = actor.spriteFrame;
+        if (!frame) continue;
+        const drawX = footX - frame.anchorX;
+        const drawY = footY - frame.anchorY;
+        const srcU32 = frame.u32;
+        const sw = frame.w;
+        const sh = frame.h;
 
-          const occ = this.sampleDepthOcclusion(wx, wy, actorD);
-          if (occ === 1) continue;
-          const rim = occ === 2 && edge;
-          const color = rim ? 0xffcfe6ff : px;
-          const effA = rim ? 208 : occ === 2 ? Math.round(a * 0.42) : a;
-          if (effA === 0) continue;
-          if (effA === 255) {
-            this.frameU32[rowOff + wx] = px;
-          } else {
-            const dst = this.frameU32[rowOff + wx];
-            const invA = 255 - effA;
-            const r = (((color & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
-            const g = ((((color >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
-            const b = ((((color >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
-            this.frameU32[rowOff + wx] = 0xff000000 | (b << 16) | (g << 8) | r;
+        for (let sy = 0; sy < sh; sy++) {
+          const wy = drawY + sy;
+          if (wy < this.top || wy >= this.bottom) continue;
+          const rowOff = (wy - this.top) * this.stride - this.left;
+          const sRowOff = sy * sw;
+          for (let sx = 0; sx < sw; sx++) {
+            const wx = drawX + sx;
+            if (wx < this.left || wx >= this.left + this.stride) continue;
+            const px = srcU32[sRowOff + sx];
+            const a = px >>> 24;
+            const edge = outlineSoft && a < 96
+              && ((sx > 0 && (srcU32[sRowOff + sx - 1] >>> 24) >= 96)
+                || (sx < sw - 1 && (srcU32[sRowOff + sx + 1] >>> 24) >= 96)
+                || (sy > 0 && (srcU32[sRowOff + sx - sw] >>> 24) >= 96)
+                || (sy < sh - 1 && (srcU32[sRowOff + sx + sw] >>> 24) >= 96));
+            if (a === 0 && !edge) continue;
+
+            const occ = this.sampleDepthOcclusion(wx, wy, actorD);
+            if (occ === 1) continue;
+            const rim = occ === 2 && edge;
+            const color = rim ? 0xffcfe6ff : px;
+            const effA = rim ? 208 : occ === 2 ? Math.round(a * 0.42) : a;
+            if (effA === 0) continue;
+            if (effA === 255) {
+              this.frameU32[rowOff + wx] = px;
+            } else {
+              const dst = this.frameU32[rowOff + wx];
+              const invA = 255 - effA;
+              const r = (((color & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
+              const g = ((((color >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
+              const b = ((((color >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
+              this.frameU32[rowOff + wx] = 0xff000000 | (b << 16) | (g << 8) | r;
+            }
+          }
+        }
+        drawnActors.push({ drawX, drawY, sw, sh, u32: srcU32 });
+      } else {
+        const prop = entry.item;
+        const proj = camera.worldToScene(prop.u, prop.v, prop.z);
+        const footX = Math.round(proj.sx);
+        const footY = Math.round(proj.sy);
+        const drawX = footX - prop.anchorX;
+        const drawY = footY - prop.anchorY;
+        const sw = prop.w;
+        const sh = prop.h;
+        const swayX = prop.swayPx ? Math.round(Math.sin(simTime * prop.swayHz + prop.phase) * prop.swayPx) : 0;
+        const swayAbs = Math.abs(swayX);
+        if (drawX + sw + swayAbs <= this.left || drawX - swayAbs >= this.left + this.stride || drawY + sh <= this.top || drawY >= this.bottom) {
+          continue;
+        }
+        const midSway = swayX > 0 ? Math.floor(swayX / 2) : Math.ceil(swayX / 2);
+        const canopyY = prop.canopyY;
+        const halfCanopy = canopyY >> 1;
+        const propD = Renderer25D.actorDepth16(prop.u, prop.v);
+        const srcU32 = prop.u32;
+        const behindActors = canopyY > 0
+          ? drawnActors.filter((ba) =>
+            ba.drawX < drawX + sw + swayAbs && ba.drawX + ba.sw > drawX - swayAbs &&
+            ba.drawY < drawY + canopyY && ba.drawY + ba.sh > drawY)
+          : [];
+
+        for (let sy = 0; sy < sh; sy++) {
+          const wy = drawY + sy;
+          if (wy < this.top || wy >= this.bottom) continue;
+          const isCanopy = sy < canopyY;
+          const rowSway = !isCanopy ? 0 : sy < halfCanopy ? swayX : midSway;
+          const rowOff = (wy - this.top) * this.stride - this.left;
+          const sRowOff = sy * sw;
+          for (let sx = 0; sx < sw; sx++) {
+            const px = srcU32[sRowOff + sx];
+            const a = px >>> 24;
+            if (a === 0) continue;
+            const wx = drawX + sx + rowSway;
+            if (wx < this.left || wx >= this.left + this.stride) continue;
+            if (this.sampleDepthOcclusion(wx, wy, propD) === 1) continue;
+            let effA = a;
+            if (isCanopy && behindActors.length) {
+              for (let k = 0; k < behindActors.length; k++) {
+                const ba = behindActors[k];
+                const ax = wx - ba.drawX;
+                const ay = wy - ba.drawY;
+                if (ax >= 0 && ax < ba.sw && ay >= 0 && ay < ba.sh && (ba.u32[ay * ba.sw + ax] >>> 24) >= 96) {
+                  effA = Math.round(a * 0.58); // 42% character visibility through foliage
+                  break;
+                }
+              }
+            }
+            if (effA === 255) {
+              this.frameU32[rowOff + wx] = px;
+            } else if (effA > 0) {
+              const dst = this.frameU32[rowOff + wx];
+              const invA = 255 - effA;
+              const r = (((px & 255) * effA + (dst & 255) * invA) * 257 + 32768) >>> 16;
+              const g = ((((px >>> 8) & 255) * effA + ((dst >>> 8) & 255) * invA) * 257 + 32768) >>> 16;
+              const b = ((((px >>> 16) & 255) * effA + ((dst >>> 16) & 255) * invA) * 257 + 32768) >>> 16;
+              this.frameU32[rowOff + wx] = 0xff000000 | (b << 16) | (g << 8) | r;
+            }
           }
         }
       }

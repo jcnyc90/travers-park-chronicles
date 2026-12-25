@@ -1,1 +1,1 @@
-self.TPC_RELEASE = "54d53a528fbc36e88f59";
+self.TPC_RELEASE = "5a82a9b8e1abd1a01856";
