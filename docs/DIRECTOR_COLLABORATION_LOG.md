@@ -1,5 +1,20 @@
 # Director collaboration log
 
+## December 25, 2026 · Isolated playable `?review=37th` Roof-Peel + Dead-Zone preview & full 7/7 studio QA restoration
+
+- **Agent & revision** · Gemini (`Gemini Neon High`), starting revision `7486bc1` on `main`. Default story play (`z1_post_office`, `z2_78th_77th_walk`), `?review=corner`, and `?review=corner&pilot=m3` remain untouched.
+- **Task #2 — Root-cause fixes restoring `7/7 PASS` (fixing pre-existing `3b95d5b` failures):**
+  - `web/src/engine/spriteFactory.js` + `web/src/app/loop.js` — Fixed a stride-stretching bug from `702a9c3` where `loop.js` computed `motionBoost` but passed `state.boost` to `advanceActor()`, stretching stride length `2.2×` during `3.6 m/s` Run on `hasRunSpeed` zones. Added `scaleStride = boost` so `hasRunSpeed` zones only scale stride on `3×` fast-travel.
+  - `web/src/engine/registeredMotion.js` — Fixed stationary `stop`/`idle` foot-lock reference (`refDx = !moving ? state.x - x : dx`) so a 1 px drawing difference (`brake` → `sniff` on Spencer) no longer breaks an active foot lock.
+  - `web/data/episode.json` — Aligned `reviewPilots.m3.spencer` and `reviewPilots.se.spencer` to `{ u: 95.76, v: 11.22 }` (`1.032 m < leashStart 1.05 m`, matching `CompanionAI.sideOffset = 0.72` from `d92fff24`), eliminating Spencer's tick-0 East step in `run_m3_qa.mjs` and lateral paw slip in `run_motion_qa.mjs`.
+  - `tests/movement_pad.mjs`, `tests/run_corner_qa.mjs`, `tests/run_motion_qa.mjs` — Aligned `z2_corner` pace assertions with `walkSpeed: 1.8 / runSpeed: 3.6` (`2×` ratio), permitted `worldPhysics.js`'s `0.75 * |du|` corner-assist nudge at `1.8 m/s`, and reset `btn-speed` in `replaySE` cleanup.
+- **Task #1 — Isolated playable `?review=37th` preview (`z2_37th_preview`, save slot `review_37th_graybox`):**
+  - `web/src/engine/isoCamera.js` — Added generic opt-in `cameraDeadzone` (`{ x: 0.10, y: 0.10 }` = `40%–60%` viewport hold box); `null` on all existing zones (zero behavior change elsewhere).
+  - `web/src/engine/renderer25d.js` + `web/src/app/zones.js` + `pipeline/build_release_manifest.mjs` — Added generic opt-in `topOverlay` Roof-Peel halo compositing (soft radial `destination-out` around Jusselia & Spencer on `frameCtx` before integer blit, cleanly disposed on zone unload) and offline asset bundling.
+  - `pipeline/graybox/iso_rasterizer.mjs` + `pipeline/bake_37th_playable.mjs` — Baked `web/assets/zones/z2_37th_preview/` (`4928×2976` at exact shipping `96×48 / 83.1384` projection so `jusselia_iso8`, `spencer_quad_iso8`, and `?review=37th&pilot=m3` match 1:1) with `skipTopOverlayDepth16` so peeled roofs never occlude characters in `depth16.png`, plus `web/data/dialogue/z2_37th_preview.json`.
+  - `tests/verify_37th_preview.mjs` — Added headless Chrome verification across desktop (`1440×900`), iPhone portrait (`390×844` @ 3×), and iPhone landscape (`844×390` @ 3×) capturing `references/graybox/37th_ave_v1/live-{desktop,portrait,landscape}.png`.
+- **Evidence & status** · Release `99ff6788378a96089d04` (`86` assets) passed the complete 7-gate studio health check via `node tools/director/health.mjs` (`status: "passed"`, `.studio/qa-BQGDXA`), `node tests/run_m3_qa.mjs` (`0.00 px` hold/handoff drift across all 3 viewports), `node tests/run_motion_qa.mjs`, `node tests/verify_37th_preview.mjs` (`microShift: 0` inside deadzone, `118–198 px` follow outside, `0` console/page/404 errors), and `node tests/graybox_37th_ave.mjs`. Live Chrome screenshots visually inspected. Status: **technically verified & Chrome-visually verified; physical iPhone Safari test and Director approval pending**.
+
 ## December 24, 2026 · Isolated 37th Ave full-height modular facade & fence graybox prototype (`references/graybox/37th_ave_v1/`)
 
 - **Agent & revision** · Gemini (`Gemini Neon High`), starting revision `3b95d5b` on `main`. Zero edits to `web/`, default story play, or `M3` Southeast character review.

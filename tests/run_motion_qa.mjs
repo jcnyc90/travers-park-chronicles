@@ -150,7 +150,13 @@ function replay(pointerId, u, v, corner) {
     segment(0, 45);
     document.getElementById("btn-speed").click();
     const boost = segment(1, corner ? 60 : 5);
-    return { zone: q.zoneMeta.zoneId, speed: player.speed, slow, full, idle, reverse, boost };
+    return {
+      zone: q.zoneMeta.zoneId,
+      speed: player.walkSpeed ?? player.speed,
+      walkSpeed: player.walkSpeed ?? player.speed,
+      runSpeed: player.runSpeed ?? player.walkSpeed ?? player.speed,
+      slow, full, idle, reverse, boost,
+    };
   } finally {
     renderer.render = original;
   }
@@ -177,7 +183,7 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
   };
   const startU = Math.floor(u * 4) / 4 + 0.125;
   const startV = Math.floor(v * 4) / 4 + 0.125;
-  const reset = (cu = startU, cv = startV, gait = corner ? "jog" : "walk") => {
+  const reset = (cu = startU, cv = startV, gait = "walk") => {
     if (speedBtn.getAttribute("aria-pressed") === "true") speedBtn.click();
     q.setKeys([]);
     player.path = [];
@@ -217,7 +223,8 @@ function verifyStrideClock(pointerId, u, v, corner, stairRoute) {
       assertOk(Math.abs(slowWalk.strideMeters - jusseliaSprites.strideLength("walk", player.facing)) < 1e-6, "corner slow pad did not use walk stride");
       padSteer(0);
     }
-    const mainGait = corner ? "jog" : "walk";
+    const hasRunSpeed = (player.runSpeed ?? player.walkSpeed) > player.walkSpeed;
+    const mainGait = corner && !hasRunSpeed ? "jog" : "walk";
     sameGaitRuns.push(runToDist("pad-1.0", mainGait, () => { padSteer(1.0); q.stepFixed(1); }));
     padSteer(0);
     sameGaitRuns.push(runToDist("keys-wa", mainGait, () => { q.setKeys(["w", "a"]); q.stepFixed(1); }));
@@ -380,12 +387,17 @@ function replaySE(pointerId, baseline) {
     return original.call(this, ctx, w, h, cam, actors, ...args);
   };
   function run(gait) {
-    const dist = (gait === "walk" ? .14 + .86 * .5 : 0) * r.width * .31;
+    const speedBtn = document.getElementById("btn-speed");
+    const hasRun = (player.runSpeed ?? player.walkSpeed) > player.walkSpeed;
+    const wantBoost = hasRun && gait === "jog";
+    if ((speedBtn.getAttribute("aria-pressed") === "true") !== wantBoost) speedBtn.click();
+    const usePadWalk = !hasRun && gait === "walk";
+    const dist = (usePadWalk ? .14 + .86 * .5 : 0) * r.width * .31;
     pad.dispatchEvent(new PointerEvent("pointermove", {
       pointerId, clientX: r.x + r.width / 2 + dist * 2 / Math.sqrt(5),
       clientY: r.y + r.height / 2 + dist / Math.sqrt(5),
     }));
-    q.setKeys(gait === "jog" ? ["s", "d"] : []);
+    q.setKeys(usePadWalk ? [] : ["s", "d"]);
     const clips = [jusseliaSprites, spencerSprites].map(s => s.clipsByDir.se?.[gait]?.frames);
     if (baseline) for (const strip of clips) {
       if (strip.length !== 8 || strip.some(frame => frame.w !== 128 || frame.h !== 128))
@@ -441,6 +453,8 @@ function replaySE(pointerId, baseline) {
     const jog = run("jog");
     return { spawn, projection: camera.proj, walk, jog };
   } finally {
+    const speedBtn = document.getElementById("btn-speed");
+    if (speedBtn.getAttribute("aria-pressed") === "true") speedBtn.click();
     q.setKeys([]);
     renderer.render = original;
   }
@@ -541,7 +555,7 @@ async function measurePilot(chrome, url, width, touch, baseline) {
   await chrome.send("Page.navigate", { url: url + "/" + query });
   await until(chrome, `location.search === "${query}" && !!window.__TPC_QA__`);
   const result = await withPad(chrome, touch, replaySE, baseline);
-  assert.deepEqual(result.spawn, [96.5, 10.5, 95.95, 10.99], "Pilot must open on its own clean sidewalk save");
+  assert.deepEqual(result.spawn, [96.5, 10.5, 95.76, 11.22], "Pilot must open on its own clean sidewalk save");
   const camera = new IsoCamera25D({projection: result.projection});
   for (const gait of ["walk", "jog"]) {
     const run = result[gait];
@@ -617,9 +631,11 @@ async function measure(web, zone, u, v, width = 1440, height = 900) {
     const m = await withPad(chrome, touch, replay, u, v, corner);
 
     assert.equal(m.zone, zone);
-    assert.equal(m.speed, corner ? 3.6 : 2.6, "Unexpected change to travel pace");
-    for (const [key, factor] of Object.entries({slow:.5, full:1, idle:0, reverse:-1, boost:3})) {
-      const s = m[key], step = m.speed * factor / 60;
+    const hasRun = m.runSpeed > m.walkSpeed;
+    assert.equal(m.walkSpeed, corner ? 1.8 : 2.6, "Unexpected change to travel pace");
+    const boostFactor = hasRun ? m.runSpeed / m.walkSpeed : 3;
+    for (const [key, factor] of Object.entries({slow:.5, full:1, idle:0, reverse:-1, boost:boostFactor})) {
+      const s = m[key], step = m.walkSpeed * factor / 60;
       assert(Math.abs(s.firstStep - step) < 1e-6, zone + " input response " + key);
       assert(Math.abs(s.meters - step * s.ticks) < 1e-6, zone + " distance " + key);
       if (factor && key !== "boost") assert(s.poses.length > 1, zone + " frozen " + key);

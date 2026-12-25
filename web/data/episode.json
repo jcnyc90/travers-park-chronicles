@@ -1,7 +1,8 @@
 {
   "startZone": "z1_post_office",
   "reviewSlots": {
-    "corner": "corner_records"
+    "corner": "corner_records",
+    "37th": "review_37th_graybox"
   },
   "lighting": {
     "sunny_morning": null,
@@ -10,14 +11,15 @@
   },
   "emptyNotebook": "No clues logged yet. Inspect the parcel on the Post Office counter!",
   "reviews": {
-    "corner": "z2_corner"
+    "corner": "z2_corner",
+    "37th": "z2_37th_preview"
   },
   "reviewPilots": {
     "m3": {
       "slot": "corner_m3_se_v1",
       "registration": "m3/cast.json",
       "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
-      "spencer": { "u": 95.72, "v": 11.22, "facing": "se" }
+      "spencer": { "u": 95.76, "v": 11.22, "facing": "se" }
     },
     "se": {
       "slot": "corner_grounded_walk",
@@ -28,8 +30,8 @@
         "facing": "se"
       },
       "spencer": {
-        "u": 95.95,
-        "v": 10.99,
+        "u": 95.76,
+        "v": 11.22,
         "facing": "se"
       }
     },

@@ -15,6 +15,7 @@ export class IsoCamera25D {
 
   setZone(zoneMeta) {
     this.mobileAutoScale = zoneMeta.mobileAutoScale;
+    this.deadzone = zoneMeta.cameraDeadzone || null;
     this.sceneW = zoneMeta.sceneW;
     this.sceneH = zoneMeta.sceneH;
     this.proj = { ...zoneMeta.projection };
@@ -136,9 +137,21 @@ export class IsoCamera25D {
   follow(u, v, z, viewW, viewH, dt, dpr = 1) {
     this.scale = this.computeIntegerScale(viewW, viewH, dpr);
     const pt = this.worldToScene(u, v, z);
+    const focusY = this._focusY(pt.sy, viewH);
+    let targetX = pt.sx;
+    let targetY = focusY;
+    // Optional viewport-fraction dead-zone (raysan5/raylib pattern: e.g. x:0.10, y:0.10 -> 40%-60% box)
+    if (this.deadzone) {
+      const dzX = (viewW / this.scale) * (this.deadzone.x ?? 0.1);
+      const dzY = (viewH / this.scale) * (this.deadzone.y ?? 0.1);
+      const dx = pt.sx - this.x;
+      const dy = focusY - this.y;
+      targetX = Math.abs(dx) <= dzX ? this.x : pt.sx - Math.sign(dx) * dzX;
+      targetY = Math.abs(dy) <= dzY ? this.y : focusY - Math.sign(dy) * dzY;
+    }
     const lerp = 1 - Math.exp(-9.0 * dt);
-    this.x += (pt.sx - this.x) * lerp;
-    this.y += (this._focusY(pt.sy, viewH) - this.y) * lerp;
+    this.x += (targetX - this.x) * lerp;
+    this.y += (targetY - this.y) * lerp;
     this._clamp(viewW, viewH);
   }
 

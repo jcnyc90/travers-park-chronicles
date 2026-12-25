@@ -11,6 +11,9 @@ export class Renderer25D {
     this.h = 0;
     this.baseU32 = null;
     this.depthBytes = null;
+    this.topOverlayImg = null;
+    this.peelCanvas = document.createElement("canvas");
+    this.peelCtx = this.peelCanvas.getContext("2d", { willReadFrequently: false });
     this.frameCanvas = document.createElement("canvas");
     this.frameCtx = this.frameCanvas.getContext("2d", { willReadFrequently: false });
     this.frameImg = null;
@@ -48,6 +51,7 @@ export class Renderer25D {
     try {
       this.baseU32 = new Uint32Array((await read(bundle.baseImg, sign)).buffer);
       this.depthBytes = await read(bundle.depthImg);
+      this.topOverlayImg = bundle.topOverlayImg ? await decode(bundle.topOverlayImg) : null;
     } finally {
       sign?.close?.();
       tmp.width = tmp.height = 0;
@@ -78,6 +82,10 @@ export class Renderer25D {
   disposeZone() {
     this.frameCanvas.width = 0;
     this.frameCanvas.height = 0;
+    this.peelCanvas.width = 0;
+    this.peelCanvas.height = 0;
+    this.topOverlayImg?.close?.();
+    this.topOverlayImg = null;
     this.zone = null;
     this.baseU32 = null;
     this.depthBytes = null;
@@ -174,6 +182,44 @@ export class Renderer25D {
 
     // Commit Uint32Array frame into offscreen logical canvas
     this.frameCtx.putImageData(this.frameImg, 0, 0);
+
+    // Optional Local Roof-Peel overlay (STUDIO_AUDIT_DECISIONS.md Locked Decision #2)
+    if (this.topOverlayImg) {
+      const cfg = this.zone?.topOverlay || {};
+      const w = this.frameCanvas.width;
+      const h = this.frameCanvas.height;
+      if (this.peelCanvas.width !== w || this.peelCanvas.height !== h) {
+        this.peelCanvas.width = w;
+        this.peelCanvas.height = h;
+      }
+      const pctx = this.peelCtx;
+      pctx.globalCompositeOperation = "source-over";
+      pctx.clearRect(0, 0, w, h);
+      pctx.drawImage(this.topOverlayImg, this.left, this.top, w, h, 0, 0, w, h);
+      pctx.globalCompositeOperation = "destination-out";
+      const radius = cfg.radiusPx ?? 240;
+      const inner = cfg.innerPx ?? Math.round(radius * 0.34);
+      const offsetY = cfg.offsetY ?? -72;
+      // Peel softly around lead party members (player + companion)
+      for (let i = 0; i < Math.min(2, actors.length); i++) {
+        const a = actors[i];
+        const pt = camera.worldToScene(a.u, a.v, a.z);
+        const cx = pt.sx - this.left;
+        const cy = pt.sy - this.top + offsetY;
+        const r = i === 0 ? radius : radius * 0.72;
+        const rIn = i === 0 ? inner : inner * 0.72;
+        const grad = pctx.createRadialGradient(cx, cy, rIn, cx, cy, r);
+        grad.addColorStop(0, "rgba(0,0,0,0.95)");
+        grad.addColorStop(0.62, "rgba(0,0,0,0.72)");
+        grad.addColorStop(1, "rgba(0,0,0,0)");
+        pctx.fillStyle = grad;
+        pctx.beginPath();
+        pctx.arc(cx, cy, r, 0, Math.PI * 2);
+        pctx.fill();
+      }
+      pctx.globalCompositeOperation = "source-over";
+      this.frameCtx.drawImage(this.peelCanvas, 0, 0);
+    }
 
     if (tint) {
       this.frameCtx.fillStyle = tint;

@@ -186,7 +186,9 @@ export function registeredMotion(model, images, projection) {
           carry || state.carry
             ? Math.max(model.lockRadiusPx, (hold * Math.hypot(travelX, travelY)) / 2)
             : model.lockRadiusPx;
-        if (Math.hypot(tx - dx, ty - dy) <= radius) {
+        const refDx = !moving ? state.x - x : dx;
+        const refDy = !moving ? state.y - y : dy;
+        if (Math.hypot(tx - refDx, ty - refDy) <= radius) {
           if (carry) state.carry = true;
           dx = tx;
           dy = ty;

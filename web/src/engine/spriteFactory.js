@@ -418,8 +418,8 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       actor.strideMeters = this.strideLength(actor.gait, actor.facing);
       actor.support = this.resolveSupport(actor.facing, actor.stridePhase ?? 0, Boolean(actor.moving), actor.gait);
     },
-    advanceActor(actor, movedMeters, dt, boost = false) {
-      if (this.motion?.applies(actor)) return this.motion.sample(actor, movedMeters, dt / (boost ? 3 : 1), boost);
+    advanceActor(actor, movedMeters, dt, boost = false, scaleStride = boost) {
+      if (this.motion?.applies(actor)) return this.motion.sample(actor, movedMeters, scaleStride ? dt / 3 : dt, boost);
       this.motion?.reset(actor);
       if (!(movedMeters > 0)) {
         this.syncActor(actor);
@@ -430,7 +430,7 @@ export function loadSpriteSheetSet(img, meta, extraImages = {}) {
       const prevSupport = actor.support ?? this.resolveSupport(actor.facing, prevPhase, true, actor.gait || "walk");
       const nextGait = boost ? "jog" : this.resolveGait(actor.gait || "walk", pace);
       const baseCycle = this.strideLength(nextGait, actor.facing);
-      const cycle = boost ? baseCycle * (meta.boostStrideScale ?? 2.2) : baseCycle;
+      const cycle = scaleStride ? baseCycle * (meta.boostStrideScale ?? 2.2) : baseCycle;
       const deltaPhase = movedMeters / cycle;
       const rawNext = prevPhase + deltaPhase;
       const wraps = Math.floor(rawNext);

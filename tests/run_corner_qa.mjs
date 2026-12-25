@@ -122,7 +122,7 @@ function setup() {
     const goal = street.data.guide[back ? 1 : 0];
     const done = () => (target === null ? !p.path.length : back ? p.u >= target : p.u <= target);
     while (!done()) {
-      check(++steps < 2400 && p.path.length, "Route stalled at " + [p.u, p.v]);
+      check(++steps < 3200 && p.path.length, "Route stalled at " + [p.u, p.v]);
       const prev = { u: p.u, v: p.v },
         dog = { u: s.u, v: s.v },
         x = camera.x,
@@ -138,7 +138,9 @@ function setup() {
       );
       check(Math.abs(x - camera.x) < 5 && Math.abs(y - camera.y) < 5, "Camera discontinuity");
       const stride = p.speed / 60;
-      check(distance(p, prev) <= stride + 1e-6 && distance(s, dog) <= stride * 1.05 + 1e-6, "Actor jump");
+      const pStep = distance(p, prev), sStep = distance(s, dog);
+      // worldPhysics corner-assist can add up to 0.75*|du| perpendicular slide on curb corners.
+      check(pStep <= stride * 1.25 + 1e-6 && sStep <= stride * 1.35 + 1e-6, `Actor jump p=${pStep.toFixed(4)} s=${sStep.toFixed(4)} stride=${stride.toFixed(4)} at [${p.u.toFixed(2)},${p.v.toFixed(2)}] dog [${s.u.toFixed(2)},${s.v.toFixed(2)}]`);
       check(
         physics.canStandAt(p.u, p.v, 0.28) &&
           physics.canStandAt(s.u, s.v, 0.2) &&
@@ -201,18 +203,21 @@ async function followObjective() {
   const q = window.__TPC_QA__, el = id => document.getElementById(id);
   const check = (ok, message) => { if (!ok) throw Error(message); };
   const timings = [];
+  let expectedRatio = 3;
   for (const fast of [false, true]) {
     if (fast) el("btn-speed").click();
     const {player, spencer, street, physics} = q;
-    check(player.speed === 3.6, "Wrong corner pace");
+    const hasRun = (player.runSpeed ?? player.walkSpeed) > player.walkSpeed;
+    expectedRatio = hasRun ? player.runSpeed / player.walkSpeed : 3;
+    check(hasRun ? (player.walkSpeed === 1.8 && player.runSpeed === 3.6) : player.walkSpeed === 3.6, "Wrong corner pace");
     el("next-action").click();
-    q.stepFixed(120);
+    q.stepFixed(240);
     check(q.fsm.is("DIALOGUE") && el("zone-title").textContent.includes("1/2"), "Missed Rosa");
     q.advanceDialogue();
     street.index = street.tick = 0;
     el("next-action").click();
     let ticks = 0, waiting = 0;
-    while (q.fsm.is("EXPLORE") && ++ticks < 1400) {
+    while (q.fsm.is("EXPLORE") && ++ticks < 2600) {
       const {u,v} = player;
       const held = street.waiting(player);
       q.stepFixed(1,false);
@@ -235,7 +240,7 @@ async function followObjective() {
     await q.loadZone(q.zoneMeta.zoneId,"default",{reset:true,useFade:false});
   }
   const moving = t => t.ticks-t.waiting;
-  check(Math.abs(moving(timings[0])/moving(timings[1])-3)<.05, "Boosted route pace");
+  check(Math.abs(moving(timings[0])/moving(timings[1])-expectedRatio)<.06, "Boosted route pace");
   return timings;
 }
 

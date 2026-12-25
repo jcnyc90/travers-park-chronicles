@@ -124,7 +124,7 @@ export class IsoSceneBuffer {
   }
 
   /** Rasterize one 3D triangle into base.png, depth16.png, and optional 04_top_overlay_rgba.png */
-  drawTriangle3D(tri, objectId = 1, writeDepth16 = true) {
+  drawTriangle3D(tri, objectId = 1, writeDepth16 = true, skipTopOverlayDepth16 = false) {
     const [ax, ay] = projectUVZ(tri.p0[0], tri.p0[1], tri.p0[2], this.proj);
     const [bx, by] = projectUVZ(tri.p1[0], tri.p1[1], tri.p1[2], this.proj);
     const [cx, cy] = projectUVZ(tri.p2[0], tri.p2[1], tri.p2[2], this.proj);
@@ -177,8 +177,9 @@ export class IsoSceneBuffer {
           this.color[o + 3] = 255;
         }
 
-        // 2. Depth16 occluder buffer (only vertical occluders above floor z > 0.02m)
-        if (writeDepth16 && maxZ > 0.02) {
+        // 2. Depth16 occluder buffer (only vertical occluders above floor z > 0.02m;
+        //    optionally skip topOverlay roofs so Roof-Peel halo reveals characters underneath!)
+        if (writeDepth16 && maxZ > 0.02 && !(skipTopOverlayDepth16 && isTop)) {
           const d16 = actorDepth16(w0 * uva + w1 * uvb + w2 * uvc);
           const prevD = this.depth16[o + 3] >= 128 ? (this.depth16[o] << 8) | this.depth16[o + 2] : -1;
           if (d16 >= prevD) {

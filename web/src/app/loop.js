@@ -104,12 +104,13 @@ export function startLoop(game) {
     }
 
     const movedMeters = player.moving ? Math.hypot(player.u - prevU, player.v - prevV) : 0;
-    const animDt = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed) ? dt : dt / (state.boost ? 3 : 1);
-    const motionBoost = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed) ? false : state.boost;
-    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, animDt, state.boost);
+    const hasRunSpeed = (player.runSpeed ?? player.speed) > (player.walkSpeed ?? player.speed);
+    const animDt = hasRunSpeed ? dt : dt / (state.boost ? 3 : 1);
+    const scaleStride = hasRunSpeed ? false : state.boost;
+    if (movedMeters > 0) jusseliaSprites.advanceActor(player, movedMeters, animDt, state.boost, scaleStride);
     else jusseliaSprites.syncActor(player, animDt);
     companionAI.update(spencer, player, state.physics, dt);
-    if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, animDt, state.boost);
+    if (spencer.lastStepMeters > 0) spencerSprites.advanceActor(spencer, spencer.lastStepMeters, animDt, state.boost, scaleStride);
     else spencerSprites.syncActor(spencer, animDt);
     actions.checkExitTriggers();
   }

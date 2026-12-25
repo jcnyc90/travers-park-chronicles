@@ -45,12 +45,13 @@ export async function verifyPad(chrome, test, touch) {
     const fast=measure();
     const enabled=button.getAttribute("aria-pressed");
     window.dispatchEvent(new KeyboardEvent("keydown",{key:"Shift"}));
-    return {normal,fast,enabled,off:button.getAttribute("aria-pressed"),speed:p.speed};
+    return {normal,fast,enabled,off:button.getAttribute("aria-pressed"),walkSpeed:p.walkSpeed??p.speed,runSpeed:p.runSpeed??p.speed};
   })()`);
   assert.equal(sample.enabled,"true");
   assert.equal(sample.off,"false");
-  assert(Math.abs(sample.normal.speed-sample.speed)<1e-6,JSON.stringify(sample));
-  assert(Math.abs(sample.fast.speed/sample.normal.speed-3)<1e-6,JSON.stringify(sample));
+  const expectedRatio = sample.runSpeed > sample.walkSpeed ? sample.runSpeed / sample.walkSpeed : 3;
+  assert(Math.abs(sample.normal.speed-sample.walkSpeed)<1e-6,JSON.stringify(sample));
+  assert(Math.abs(sample.fast.speed/sample.normal.speed-expectedRatio)<1e-6,JSON.stringify(sample));
   assert(Math.abs(sample.fast.slope+1/3)<.025,"Pad snapped to an octant");
   await dispatch("End",outside);
   if (touch) {

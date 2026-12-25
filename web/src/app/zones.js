@@ -28,8 +28,9 @@ export function zoneController(game) {
     ]);
     if (meta.zoneId !== zoneId) throw new Error("Zone metadata does not match the requested zone");
     const signImg = meta.signLayer ? await fetchAsset(`${zoneBase}/${meta.signLayer.file}`).then((r) => r.blob()) : null;
+    const topOverlayImg = meta.topOverlay?.file ? await fetchAsset(`${zoneBase}/${meta.topOverlay.file}`).then((r) => r.blob()) : null;
     const npc = meta.street ? await readJson(`./data/npcs/${meta.street.npc}.json`) : null;
-    return { meta, baseImg, depthImg, signImg, dlgs, npc };
+    return { meta, baseImg, depthImg, signImg, topOverlayImg, dlgs, npc };
   }
 
   function stateAtSpawn(state, meta, nextPhysics, spawnId) {
