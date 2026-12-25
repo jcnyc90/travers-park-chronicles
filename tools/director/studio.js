@@ -24,9 +24,10 @@ function update() {
   el("reason").textContent = !ready ? "Testing is reserved for the active editor." :
     ok ? "Physical iPhone review is still pending." : "";
   const extra = light === "sunny_morning" ? "" : "&light=" + light;
-  setLink("play", ok && "/play/?review=corner"+extra);
+  setLink("play", ok && "/play/?review=37th"+extra);
   setLink("story", ok && "/play/");
-  setLink("scene", ok && "/"+el("view").value+".png?v="+encodeURIComponent(health.date));
+  setLink("legacy", ok && "/play/?review=corner"+extra);
+  setLink("scene", ok && "/painted-"+el("view").value+".png?v="+encodeURIComponent(health.date));
   el("still").hidden = !ok;
   el("empty").hidden = ok;
   el("empty").textContent = "Capture available after all checks pass.";
@@ -34,7 +35,7 @@ function update() {
   el("scene").style.setProperty("--tint",ok && lighting[light] || "transparent");
   el("wifi").textContent = !ok ? "The link opens after all checks pass." :
     !phone ? "Connect the Mac to Wi-Fi and restart the Desk." :
-    "Use the same Wi-Fi as this Mac. " + (qr ? "Scan to play the corner." : "Open the link on your phone.");
+    "Use the same Wi-Fi as this Mac. " + (qr ? "Scan to play painted 37th Ave." : "Open the link on your phone.");
   el("qr").hidden = !ok || !phone || !qr;
   el("link").hidden = !ok || !phone;
   if (ok && phone) {

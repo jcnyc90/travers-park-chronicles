@@ -21,6 +21,7 @@ const assets = {
   "/school.jpg": path.join(root,"references/photos/77-02_37th_Ave_ps69_78th_corner_julio_rivera_2016.jpg"),
   "/plan.png": path.join(web,"assets/zones/z2_corner/plan.png"),
   ...Object.fromEntries(["desktop","portrait","landscape"].map(v => ["/"+v+".png", proof(v)])),
+  ...Object.fromEntries(["desktop","portrait","landscape"].map(v => ["/painted-"+v+".png", path.join(root,"references/graybox/37th_ave_v1/live-"+v+".png")])),
 };
 const mime = {".js":"text/javascript", ".css":"text/css", ".html":"text/html", ".png":"image/png",
   ".jpg":"image/jpeg", ".json":"application/json", ".svg":"image/svg+xml"};
@@ -94,7 +95,7 @@ function listen(host) {
     console.warn("Wi-Fi unavailable", err.message);
   });
   server.listen(port, host, () => {
-    if (!mac) phone = origin + "/play/?review=corner";
+    if (!mac) phone = origin + "/play/?review=37th";
     else if (wifi) listen(wifi);
     console.log(mac ? origin + "/studio.html" : phone);
   });

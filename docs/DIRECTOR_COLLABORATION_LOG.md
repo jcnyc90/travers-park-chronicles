@@ -1,5 +1,12 @@
 # Director collaboration log
 
+## December 25, 2026 · Director Desk updated to painted `?review=37th` primary + live Chrome verification recorded
+
+- **Agent & revision** · Gemini (`Gemini Desktop`), starting revision `193fb0f` on `main`.
+- **Evidence recorded from Josh's Mac Terminal:** `node tests/verify_37th_preview.mjs` passed across desktop (`1440×900`, `microShift: 0`, `walkShift: 118.3`), portrait (`390×844 @3x`, `microShift: 0`, `walkShift: 197.6`), and landscape (`844×390 @3x`, `microShift: 0`, `walkShift: 147`) with `0` errors; background `7/7` health check (`.studio/qa-eS1bMI`) passed at `2026-12-25T08:36:32.351Z` (`status: "passed"`). Visually inspected all three live screenshots.
+- **Director Desk fix (`tools/director/`):** Repointed primary button **`▶ Play painted 37th Ave`**, iPhone Wi-Fi QR link, and Scene comparison captures (`/painted-{desktop,portrait,landscape}.png`) to the painted `?review=37th` Roof-Peel preview. Tucked the old brown/mint placeholder corner (`?review=corner`) into a secondary **`Old test corner ↗`** link so it is no longer the default entry point.
+- **Restart note:** Restart Director Desk (`launchctl remove local.traverspark.director` then double-click `Director Desk.command`) so the updated `server.mjs` routes take effect.
+
 ## December 25, 2026 · Painted v1 3-layer Roof-Peel art wired into isolated `?review=37th` playable preview
 
 - **Agent & revision** · Gemini (`Gemini Desktop`), starting revision `412dc24` on `main`. Default story play (`z1_post_office`, `z2_78th_77th_walk`), `?review=corner`, `?review=corner&pilot=m3`, and `pipeline/bake_37th_playable.mjs` remain completely untouched.
