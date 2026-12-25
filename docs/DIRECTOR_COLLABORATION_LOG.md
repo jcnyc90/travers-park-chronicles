@@ -1,5 +1,16 @@
 # Director collaboration log
 
+## December 25, 2026 · Painted v1 3-layer Roof-Peel art wired into isolated `?review=37th` playable preview
+
+- **Agent & revision** · Gemini (`Gemini Desktop`), starting revision `412dc24` on `main`. Default story play (`z1_post_office`, `z2_78th_77th_walk`), `?review=corner`, `?review=corner&pilot=m3`, and `pipeline/bake_37th_playable.mjs` remain completely untouched.
+- **What changed:**
+  - Added standalone `pipeline/bake_37th_painted.py` (re-runs `pipeline/bake_37th_playable.mjs` first so `depth16.png`, `navGrid`, `plan.png`, dialogue, and the bottom-edge `y=2590..2976` continuation stay locked at exact `4928×2976` `96×48 / 83.1384`, then projects `references/graybox/37th_ave_v1/painted_under_peel_v1.png` and `painted_top_overlay_rgba_v1.png` (`2720×1530`) via exact sub-pixel premultiplied-alpha Lanczos + gentle unsharp mask (`2.647×` X / `2.651×` Y, `0 px` drift) onto `web/assets/zones/z2_37th_preview/base.png` and `04_top_overlay_rgba.png` with a 10 px soft seam blend at `y=2580..2590`).
+  - Updated `web/assets/zones/z2_37th_preview/zone_meta.json` display/preview labels to Painted v1 while keeping `projection`, `navGrid`, `cameraDeadzone`, and `topOverlay` locked.
+  - Rebuilt `web/asset-manifest.json` and `web/release-version.js` (`Release 1933df3c8317361f8119`, `86` assets).
+- **Evidence & sandbox boundary:**
+  - **Verified offline & visually inspected at 1:1 desktop (`1440×900`):** `node pipeline/build_release_manifest.mjs --check` PASS; `node tests/graybox_37th_ave.mjs` PASS; all 3 plates verified `4928×2976 RGBA`; `04_top_overlay_rgba.png` `33.3%` opaque / `66.5%` transparent; walkable painted ground across all `4,911` NavGrid cells measured `median R-B = 1.0`, `p95 R-B = 5.0` (`<= 18` albedo lock). Visual inspection of 1:1 `1440×900` Roof-Peel and 78th St crossing crops confirmed crisp hand-inked linework, zero dark halos, and clean Roof-Peel transparency—sharp enough for `?review=37th` playable proof (native-res tiled paint pass remains optional for final shipping production).
+  - **Pending outside Seatbelt sandbox:** Spawning `/Applications/Google Chrome.app` from this sandboxed terminal returned `spawn EPERM`, so live headless Chrome runs of `node tests/verify_37th_preview.mjs` (updating `live-{desktop,portrait,landscape}.png`) and `node tools/director/health.mjs` (`7/7 PASS` refresh) were NOT executed in this session and remain pending via Director Desk (**Run all 7 checks**) or an unsandboxed Mac Terminal. Status: **implemented & offline-visually verified; live Chrome QA (`verify_37th_preview.mjs` + `health.mjs`), physical iPhone Safari test, and Director approval pending**.
+
 ## December 25, 2026 · Isolated playable `?review=37th` Roof-Peel + Dead-Zone preview & full 7/7 studio QA restoration
 
 - **Agent & revision** · Gemini (`Gemini Neon High`), starting revision `7486bc1` on `main`. Default story play (`z1_post_office`, `z2_78th_77th_walk`), `?review=corner`, and `?review=corner&pilot=m3` remain untouched.
