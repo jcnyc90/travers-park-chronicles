@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>37th Ave Full-Height Modular Graybox Preview (Isolated)</title>
+<style>
+  :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  body { margin: 0; background: #161a1e; color: #e8ecef; display: flex; flex-direction: column; min-height: 100dvh; }
+  header { padding: 12px 18px; background: #1e242b; border-bottom: 1px solid #2e3742; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  h1 { font-size: 16px; margin: 0; font-weight: 600; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button { background: #2c3540; color: #eef2f5; border: 1px solid #445160; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  button.active { background: #2d8672; border-color: #4ec4a9; }
+  main { flex: 1; display: grid; place-items: center; padding: 12px; overflow: auto; }
+  canvas { max-width: 100%; height: auto; border: 1px solid #303a45; border-radius: 6px; cursor: crosshair; background: #222; }
+  .bar { padding: 8px 18px; font-size: 12px; color: #b5c0c9; background: #1b2026; border-top: 1px solid #2a323c; }
+</style>
+</head>
+<body>
+<header>
+  <h1>37th Ave &amp; 78th St · Isolated Full-Height Modular Facade + Fence Graybox (32 px/m)</h1>
+  <div class="controls">
+    <button id="m-peel" class="active">Interactive Roof-Peel Halo</button>
+    <button id="m-full">Full-Height Both Curbs</button>
+    <button id="m-under">Under-Peel Base Only</button>
+    <button id="m-depth">Depth16 Occlusion</button>
+    <button id="m-plan">Plan + Landmark Buffers</button>
+  </div>
+</header>
+<main><canvas id="view" width="2400" height="1440"></canvas></main>
+<div class="bar" id="status">Move cursor or tap anywhere along the south sidewalk (Post Office / P.S. 69Q) to test local Roof-Peel halo · 9 real NYC GIS buildings · 8 background filler lots (24 rejected by 3.0 m landmark buffer) · 196 fence pickets (0 violations)</div>
+<script>
+const canvas = document.getElementById("view");
+const ctx = canvas.getContext("2d");
+const off = document.createElement("canvas");
+off.width = canvas.width; off.height = canvas.height;
+const octx = off.getContext("2d");
+const imgs = {};
+let mode = "peel";
+let cursor = { x: 1360, y: 1040 }; // Default on Post Office sidewalk
+
+function load(key, src) {
+  return new Promise((res, rej) => {
+    const im = new Image();
+    im.onload = () => { imgs[key] = im; res(); };
+    im.onerror = rej;
+    im.src = src;
+  });
+}
+
+function draw() {
+  if (!imgs.full) return;
+  if (mode === "plan") {
+    canvas.width = imgs.plan.width; canvas.height = imgs.plan.height;
+    ctx.drawImage(imgs.plan, 0, 0);
+    return;
+  }
+  if (canvas.width !== 2400) { canvas.width = 2400; canvas.height = 1440; }
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (mode === "full") { ctx.drawImage(imgs.full, 0, 0); return; }
+  if (mode === "under") { ctx.drawImage(imgs.under, 0, 0); return; }
+  if (mode === "depth") { ctx.drawImage(imgs.depth, 0, 0); return; }
+
+  // Interactive Local Roof-Peel Halo (STUDIO_AUDIT_DECISIONS.md Locked Decision #2)
+  ctx.drawImage(imgs.under, 0, 0);
+  // Draw Jusselia stand-in marker at cursor
+  ctx.fillStyle = "#ffe066";
+  ctx.beginPath(); ctx.arc(cursor.x, cursor.y, 12, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = "#241d22"; ctx.lineWidth = 3; ctx.stroke();
+
+  octx.clearRect(0, 0, off.width, off.height);
+  octx.globalCompositeOperation = "source-over";
+  octx.drawImage(imgs.top, 0, 0);
+  octx.globalCompositeOperation = "destination-out";
+  const grad = octx.createRadialGradient(cursor.x, cursor.y - 36, 48, cursor.x, cursor.y - 36, 210);
+  grad.addColorStop(0, "rgba(0,0,0,0.94)");
+  grad.addColorStop(0.62, "rgba(0,0,0,0.72)");
+  grad.addColorStop(1, "rgba(0,0,0,0)");
+  octx.fillStyle = grad;
+  octx.beginPath(); octx.arc(cursor.x, cursor.y - 36, 210, 0, Math.PI * 2); octx.fill();
+  octx.globalCompositeOperation = "source-over";
+  ctx.drawImage(off, 0, 0);
+}
+
+for (const [id, m] of [["m-peel","peel"],["m-full","full"],["m-under","under"],["m-depth","depth"],["m-plan","plan"]]) {
+  document.getElementById(id).onclick = () => {
+    mode = m;
+    document.querySelectorAll("button").forEach(b => b.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+    draw();
+  };
+}
+canvas.addEventListener("pointermove", (e) => {
+  if (mode !== "peel") return;
+  const r = canvas.getBoundingClientRect();
+  cursor.x = (e.clientX - r.left) * (canvas.width / r.width);
+  cursor.y = (e.clientY - r.top) * (canvas.height / r.height);
+  draw();
+});
+Promise.all([
+  load("full", "base_full_height.png"),
+  load("under", "base_under_peel.png"),
+  load("top", "04_top_overlay_rgba.png"),
+  load("depth", "depth16.png"),
+  load("plan", "plan_audit.png"),
+]).then(draw);
+</script>
+</body>
+</html>

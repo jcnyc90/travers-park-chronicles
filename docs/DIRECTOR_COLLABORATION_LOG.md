@@ -1,5 +1,15 @@
 # Director collaboration log
 
+## December 24, 2026 · Isolated 37th Ave full-height modular facade & fence graybox prototype (`references/graybox/37th_ave_v1/`)
+
+- **Agent & revision** · Gemini (`Gemini Neon High`), starting revision `3b95d5b` on `main`. Zero edits to `web/`, default story play, or `M3` Southeast character review.
+- **Scope & ported Blueprint Bin patterns** · Built an isolated, zero-dependency pure-Node offline `32.0 ortho-px/m` (`2400×1440`, `13.18 MiB` RGBA) 37th Ave & 78th St graybox baker combining three audited Blueprint Bin patterns on real NYC GIS footprints (`tests/street_review/geometry.json`) and block dossiers (`1277`, `1278`, `1288`, `1289`):
+  - `pipeline/graybox/facade_builder.mjs` (`Syomus/ProceduralToolkit`, MIT) — full-height north & south curb modular facades (`4029915` Post Office `6.20 m` + pediment, `4029892` P.S. 69Q `23.20 m` 5F, north retail `4029588` `4.24 m`, `4029655` `4.79 m`, `4029654` `8.39 m` with recessed glazing, doors, and `G = 128` soft-fade awnings).
+  - `pipeline/graybox/fence_builder.mjs` (`maxliebscher/KonstruktJS`, MIT) — `P.S. 69Q` schoolyard perimeter iron fence (`46.5 m`, `22` posts, `196` pickets, `3.2 m` gate, `0` ground violations) + Post Office side railing (`22.5 m`, `97` pickets, `0` violations).
+  - `pipeline/graybox/lot_filler.mjs` (`bridge-mind/leonida`, MIT) — orthogonal background Queens apartment lots north of 37th Ave (`8` accepted lots) with strict `+3.0 m` landmark exclusion buffers protecting all 25 real NYC GIS footprints and open civic yards (`24` overlapping candidate lots rejected; `0` breaches).
+  - `pipeline/graybox/iso_rasterizer.mjs` + `pipeline/bake_37th_ave_graybox.mjs` — emits `base_full_height.png`, `base_under_peel.png` (`0.66 m` south-curb plinth cut so south sidewalk stays 100% open under Roof-Peel), `04_top_overlay_rgba.png` (`805,123` roof-peel pixels), `depth16.png` (`42,026` soft-fade awning pixels, `0` open-sidewalk ghost hits), `plan_audit.png`, `report.json`, and interactive local Roof-Peel viewer `references/graybox/37th_ave_v1/preview.html`.
+- **Evidence & open items** · New prototype QA (`node tests/graybox_37th_ave.mjs`) passed (`maxGroundRedMinusBlue = -4 <= 18`, `0` ghost hits, `0` buffer breaches, `0` fence violations; all 5 rendered PNGs visually inspected). Running `node tools/director/health.mjs` (`.studio/qa-9P1ruG`) confirmed `fixture_workroom`, `z1_post_office`, `z2_78th_77th_walk`, and `z2_corner` Depth16 (`IoU = 1`) pass, while flagging pre-existing `3b95d5b` failures on untouched `z2_corner` pace (`tests/movement_pad.mjs:52`, `tests/run_corner_qa.mjs:259`) and `tests/run_m3_qa.mjs:280`. Status: **prototype — technically & visually verified offline; Director visual sign-off pending** (no promotion into `web/`).
+
 ## December 20, 2026 · Path A hand-inked storybook walk & sprint pilot + Visual Glue rules
 
 Josh rejected the 3D-to-pixel prototype because chunky pixel blocks clashed with the locked hand-inked storybook reference art (`foundation_scale_bible.jpg` and `master_style_swatch_c0.png`), and approved switching to **Path A** (hand-inked storybook sprite strips matching the scale bible 1-to-1).

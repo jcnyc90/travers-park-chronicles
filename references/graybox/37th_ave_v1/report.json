@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-25T04:53:57.379Z",
+  "projection": {
+    "tileW": 32,
+    "tileH": 16,
+    "zScalePxPerMeter": 27.7128,
+    "camForwardZ": -0.5,
+    "originX": -320,
+    "originY": 110
+  },
+  "sceneSize": {
+    "w": 2400,
+    "h": 1440
+  },
+  "ramEstimateMiB": 13.18,
+  "heroBuildings": [
+    {
+      "bin": "4029588",
+      "label": "77-01..77-19 37th Ave · North Retail (1937, 1F — Lety Bakery, Sister Pizza, Arepa Lady, Lemon Farm)",
+      "roofM": 4.24,
+      "floors": 1,
+      "triangles": 512,
+      "totalBays": 24
+    },
+    {
+      "bin": "4029655",
+      "label": "78-01..78-17 37th Ave · North Retail (1941, 1F — American Chicken, Namaste Food Bazaar)",
+      "roofM": 4.79,
+      "floors": 1,
+      "triangles": 351,
+      "totalBays": 14
+    },
+    {
+      "bin": "4029654",
+      "label": "78-19..78-27 37th Ave · North Mixed Retail (1947, 2F — Baht, Starbucks, JH Beautification)",
+      "roofM": 8.39,
+      "floors": 2,
+      "triangles": 682,
+      "totalBays": 15
+    },
+    {
+      "bin": "4029892",
+      "label": "77-02 37th Ave · P.S. 69Q (1923, 5F)",
+      "roofM": 23.2,
+      "floors": 5,
+      "triangles": 5716,
+      "totalBays": 59
+    },
+    {
+      "bin": "4545703",
+      "label": "77-02 37th Ave · P.S. 69Q Annex (1F)",
+      "roofM": 4.11,
+      "floors": 1,
+      "triangles": 358,
+      "totalBays": 17
+    },
+    {
+      "bin": "4029915",
+      "label": "78-02 37th Ave · US Post Office (1937, 1F)",
+      "roofM": 6.2,
+      "floors": 1,
+      "triangles": 547,
+      "totalBays": 33
+    },
+    {
+      "bin": "4029967",
+      "label": "Historic Rowhouse BIN 4029967 (1927, 3F)",
+      "roofM": 11.24,
+      "floors": 3,
+      "triangles": 486,
+      "totalBays": 3
+    },
+    {
+      "bin": "4029966",
+      "label": "Historic Rowhouse BIN 4029966 (1927, 3F)",
+      "roofM": 11.54,
+      "floors": 3,
+      "triangles": 344,
+      "totalBays": 3
+    },
+    {
+      "bin": "4029916",
+      "label": "Historic Rowhouse BIN 4029916 (1927, 3F)",
+      "roofM": 10.65,
+      "floors": 3,
+      "triangles": 384,
+      "totalBays": 1
+    }
+  ],
+  "backgroundFill": {
+    "blocksDiscovered": 4,
+    "acceptedLots": 8,
+    "rejectedByLandmarkBuffer": 24,
+    "bufferMeters": 3
+  },
+  "fences": [
+    {
+      "id": "ps69_schoolyard_fence",
+      "lengthM": 46.5,
+      "posts": 22,
+      "pickets": 196,
+      "groundViolations": 0
+    },
+    {
+      "id": "po_side_railing",
+      "lengthM": 22.5,
+      "posts": 11,
+      "pickets": 97,
+      "groundViolations": 0
+    }
+  ],
+  "qaMetrics": {
+    "maxGroundRedMinusBlue": -4,
+    "openNorthAndCrosswalkGhostHits": 0,
+    "topOverlayRoofPeelPixels": 805123,
+    "softFadeAwningPixels": 42026
+  }
+}
