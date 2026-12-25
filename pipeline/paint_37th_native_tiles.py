@@ -181,10 +181,13 @@ def composite_iso_panel(
     h: int,
     pad: int = 4,
     dest_mask: np.ndarray | None = None,
+    slope: float = 0.5,
+    track_mask: np.ndarray | None = None,
 ) -> int:
     """Shear a 2x-supersampled flat vertical-wall panel onto a 2:1 iso plane.
 
-    Flat (0, 0) lands on (x0, y0) and flat (w, 0) lands on (x0 + w, y0 + 0.5*w).
+    slope=+0.5 (avenue +u, E-W): flat (0, 0) -> (x0, y0), (w, 0) -> (x0 + w, y0 + 0.5*w).
+    slope=-0.5 (cross-street +v, N-S): flat (0, 0) -> (x0, y0), (w, 0) -> (x0 + w, y0 - 0.5*w).
     Uses premultiplied RGB + A bicubic affine resampling to avoid dark halos.
     """
     arr = np.asarray(panel_hi.convert("RGBA"), dtype=np.float32)
@@ -195,13 +198,20 @@ def composite_iso_panel(
     out_w = w + 2 * pad
     out_h = h + 2 * pad + int(math.ceil(0.5 * out_w))
 
-    # Inverse mapping (dx, dy) -> (src_x, src_y) where:
-    #   src_x = 2 * dx
-    #   src_y = -dx + 2 * dy
-    # Check:
-    #   dx = pad, dy = pad + 0.5 * pad -> src_x = 2*pad, src_y = 2*pad (flat origin)
-    #   dx = pad + w, dy = pad + 0.5 * (pad + w) -> src_x = 2*(pad+w), src_y = 2*pad
-    matrix = (2.0, 0.0, 0.0, -1.0, 2.0, 0.0)
+    if slope < 0:
+        # Inverse mapping (dx, dy) -> (src_x, src_y) where:
+        #   src_x = 2 * dx
+        #   src_y = dx + 2 * dy - out_w
+        matrix = (2.0, 0.0, 0.0, 1.0, 2.0, -float(out_w))
+        paste_x = x0 - pad
+        paste_y = y0 - int(round(pad + 0.5 * (out_w - pad)))
+    else:
+        # Inverse mapping (dx, dy) -> (src_x, src_y) where:
+        #   src_x = 2 * dx
+        #   src_y = -dx + 2 * dy
+        matrix = (2.0, 0.0, 0.0, -1.0, 2.0, 0.0)
+        paste_x = x0 - pad
+        paste_y = y0 - pad - int(round(0.5 * pad))
 
     r_im = Image.fromarray(rgb_pm[:, :, 0], mode="F").transform(
         (out_w, out_h), Image.Transform.AFFINE, matrix, resample=Image.Resampling.BICUBIC
@@ -228,9 +238,6 @@ def composite_iso_panel(
         np.clip(np.rint(a_out), 0, 255).astype(np.uint8),
     ])
 
-    paste_x = x0 - pad
-    paste_y = y0 - pad - int(round(0.5 * pad))
-
     dw, dh = dest_rgba.size
     dx0 = max(0, paste_x)
     dy0 = max(0, paste_y)
@@ -247,9 +254,13 @@ def composite_iso_panel(
         m_sub = dest_mask[dy0:dy1, dx0:dx1]
         patch[:, :, 3] = np.where(m_sub, patch[:, :, 3], 0)
 
-    changed_px = int(np.count_nonzero(patch[:, :, 3] > 24))
+    active = patch[:, :, 3] > 24
+    changed_px = int(np.count_nonzero(active))
     if changed_px == 0:
         return 0
+
+    if track_mask is not None:
+        track_mask[dy0:dy1, dx0:dx1] |= active
 
     patch_img = Image.fromarray(patch, mode="RGBA")
     sub_dst = dest_rgba.crop((dx0, dy0, dx1, dy1)).convert("RGBA")
@@ -464,6 +475,249 @@ SHOP_SIGNS = [
 ]
 
 
+def draw_street_pole(
+    dest_rgba: Image.Image,
+    base_x: int,
+    base_y: int,
+    pole_h: int,
+    track_mask: np.ndarray,
+) -> int:
+    """Draw a hand-inked NYC DOT galvanized steel corner pole onto dest_rgba."""
+    dw, dh = dest_rgba.size
+    ov = Image.new("RGBA", (dw, dh), (0, 0, 0, 0))
+    # Work in a small local bounding box for speed
+    lx0 = max(0, base_x - 16)
+    ly0 = max(0, base_y - pole_h - 14)
+    lx1 = min(dw, base_x + 42)
+    ly1 = min(dh, base_y + 16)
+    box_w, box_h = lx1 - lx0, ly1 - ly0
+    patch = Image.new("RGBA", (box_w, box_h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(patch)
+    bx, by = base_x - lx0, base_y - ly0
+    top_y = by - pole_h
+
+    # Subtle angled cast curb shadow down-right
+    d.polygon(
+        [(bx + 1, by + 1), (bx + 26, by + 12), (bx + 32, by + 9), (bx + 6, by - 2)],
+        fill=(26, 22, 28, 85),
+    )
+
+    # Fluted pole shaft: 7 px wide at 1x with dark #181216 1 px ink outline
+    sx0, sx1 = bx - 3, bx + 3
+    d.rectangle([sx0, top_y, sx1, by], fill=(24, 18, 22, 255))
+    d.rectangle([sx0 + 1, top_y + 1, sx0 + 2, by - 1], fill=(210, 216, 222, 255))  # sunlit left
+    d.rectangle([sx0 + 3, top_y + 1, sx0 + 3, by - 1], fill=(166, 176, 184, 255))  # mid silver
+    d.rectangle([sx0 + 4, top_y + 1, sx1 - 1, by - 1], fill=(115, 125, 133, 255))  # shaded right
+
+    # Small rounded pole cap
+    d.ellipse([sx0 - 1, top_y - 4, sx1 + 1, top_y + 2], fill=(166, 176, 184, 255), outline=(24, 18, 22, 255))
+
+    # Octagonal/flared galvanized base collar (13 px wide x 22 px tall at base_y)
+    cx0, cx1 = bx - 6, bx + 6
+    cy0, cy1 = by - 21, by
+    d.rectangle([cx0, cy0, cx1, cy1], fill=(24, 18, 22, 255))
+    d.rectangle([cx0 + 1, cy0 + 1, cx0 + 4, cy1 - 1], fill=(200, 206, 214, 255))
+    d.rectangle([cx0 + 5, cy0 + 1, cx0 + 8, cy1 - 1], fill=(154, 164, 172, 255))
+    d.rectangle([cx0 + 9, cy0 + 1, cx1 - 1, cy1 - 1], fill=(104, 112, 120, 255))
+    # Anchor bevel lip
+    d.line([(cx0 - 1, cy1), (cx1 + 1, cy1)], fill=(24, 18, 22, 255), width=2)
+
+    p_arr = np.asarray(patch, dtype=np.uint8)
+    solid = p_arr[:, :, 3] > 24
+    track_mask[ly0:ly1, lx0:lx1] |= solid
+    sub_dst = dest_rgba.crop((lx0, ly0, lx1, ly1)).convert("RGBA")
+    dest_rgba.paste(Image.alpha_composite(sub_dst, patch), (lx0, ly0))
+    return int(np.count_nonzero(solid))
+
+
+def render_historic_blade(label: str, w: int, h: int, pad: int = 4) -> Image.Image:
+    """Render NYC DOT Jackson Heights Historic District brown blade at 2x."""
+    scale = 2
+    pad_hi, w_hi, h_hi = pad * scale, w * scale, h * scale
+    canvas = Image.new("RGBA", (w_hi + 2 * pad_hi, h_hi + 2 * pad_hi), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+
+    # Outer #181216 ink outline
+    draw.rectangle([pad_hi, pad_hi, pad_hi + w_hi - 1, pad_hi + h_hi - 1], fill=hex_rgba("#181216", 255))
+    # Inner terracotta-brown plate
+    ix0, iy0 = pad_hi + 2, pad_hi + 2
+    ix1, iy1 = pad_hi + w_hi - 3, pad_hi + h_hi - 3
+    draw.rectangle([ix0, iy0, ix1, iy1], fill=hex_rgba("#7b312a", 255))
+
+    # Top dark charcoal banner strip for "JACKSON HEIGHTS HISTORIC DISTRICT"
+    strip_h = max(8, int(round((iy1 - iy0) * 0.24)))
+    draw.rectangle([ix0, iy0, ix1, iy0 + strip_h], fill=hex_rgba("#1e1a1c", 255))
+    hdr_font, hdr_trk, _tw, hasc, hdesc = fit_tracked_font(
+        draw, "JACKSON HEIGHTS HISTORIC DISTRICT", "avenir_cond_bold",
+        strip_h - 2, 0.3, (ix1 - ix0) - 6, strip_h - 1, min_size=5,
+    )
+    draw_tracked_text(
+        draw, (ix0 + ix1) * 0.5, iy0 + strip_h * 0.5 + (hasc - hdesc) * 0.5,
+        "JACKSON HEIGHTS HISTORIC DISTRICT", hdr_font, hdr_trk,
+        fill=hex_rgba("#f5f3ee", 255),
+    )
+
+    # Crisp white inner border around main brown field
+    draw.rectangle([ix0 + 2, iy0 + strip_h + 2, ix1 - 2, iy1 - 2], outline=hex_rgba("#f5f3ee", 255), width=2)
+
+    # Main street label
+    body_y0 = iy0 + strip_h + 4
+    body_y1 = iy1 - 3
+    font, trk, _tw, asc, desc = fit_tracked_font(
+        draw, label, "avenir_cond_bold",
+        int(round((body_y1 - body_y0) * 0.98)), 1.6, (ix1 - ix0) - 16, (body_y1 - body_y0) * 0.94, min_size=12,
+    )
+    draw_tracked_text(
+        draw, (ix0 + ix1) * 0.5, (body_y0 + body_y1) * 0.5 + (asc - desc) * 0.5,
+        label, font, trk, fill=hex_rgba("#ffffff", 255),
+    )
+    return canvas
+
+
+def render_dot_green_blade(lines: list[str], w: int, h: int, pad: int = 4) -> Image.Image:
+    """Render NYC DOT standard green/white street or honorary co-naming blade at 2x."""
+    scale = 2
+    pad_hi, w_hi, h_hi = pad * scale, w * scale, h * scale
+    canvas = Image.new("RGBA", (w_hi + 2 * pad_hi, h_hi + 2 * pad_hi), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+
+    draw.rectangle([pad_hi, pad_hi, pad_hi + w_hi - 1, pad_hi + h_hi - 1], fill=hex_rgba("#181216", 255))
+    ix0, iy0 = pad_hi + 2, pad_hi + 2
+    ix1, iy1 = pad_hi + w_hi - 3, pad_hi + h_hi - 3
+    draw.rectangle([ix0, iy0, ix1, iy1], fill=hex_rgba("#186b45", 255))
+    draw.rectangle([ix0 + 3, iy0 + 3, ix1 - 3, iy1 - 3], outline=hex_rgba("#f5f7f5", 255), width=2)
+
+    safe_x0, safe_x1 = ix0 + 8, ix1 - 8
+    safe_y0, safe_y1 = iy0 + 6, iy1 - 6
+    safe_w, safe_h = safe_x1 - safe_x0, safe_y1 - safe_y0
+    cx = (safe_x0 + safe_x1) * 0.5
+
+    if len(lines) == 1:
+        font, trk, _tw, asc, desc = fit_tracked_font(
+            draw, lines[0], "avenir_cond_bold", int(round(safe_h * 0.96)), 1.6, safe_w, safe_h * 0.92, min_size=12,
+        )
+        draw_tracked_text(
+            draw, cx, (safe_y0 + safe_y1) * 0.5 + (asc - desc) * 0.5,
+            lines[0], font, trk, fill=hex_rgba("#ffffff", 255),
+        )
+    else:
+        gap = 4.0
+        lh1 = (safe_h - gap) * 0.62
+        lh2 = (safe_h - gap) * 0.38
+        f1, t1, _tw1, a1, _d1 = fit_tracked_font(draw, lines[0], "avenir_cond_bold", int(round(lh1 * 1.15)), 1.0, safe_w, lh1, min_size=10)
+        f2, t2, _tw2, a2, _d2 = fit_tracked_font(draw, lines[1], "avenir_cond_bold", int(round(lh2 * 1.10)), 1.4, safe_w, lh2, min_size=8)
+        total_h = a1 + gap + a2
+        top_y = (safe_y0 + safe_y1) * 0.5 - total_h * 0.5
+        b1 = top_y + a1
+        b2 = b1 + gap + a2
+        draw_tracked_text(draw, cx, b1, lines[0], f1, t1, fill=hex_rgba("#ffffff", 255))
+        draw_tracked_text(draw, cx, b2, lines[1], f2, t2, fill=hex_rgba("#f0f5f1", 255))
+    return canvas
+
+
+def render_one_way_sign(w: int, h: int, pad: int = 4) -> Image.Image:
+    """Render NYC DOT R6-1 regulatory ONE WAY sign pointing left (South under slope=-0.5)."""
+    scale = 2
+    pad_hi, w_hi, h_hi = pad * scale, w * scale, h * scale
+    canvas = Image.new("RGBA", (w_hi + 2 * pad_hi, h_hi + 2 * pad_hi), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+
+    draw.rectangle([pad_hi, pad_hi, pad_hi + w_hi - 1, pad_hi + h_hi - 1], fill=hex_rgba("#181216", 255))
+    ix0, iy0 = pad_hi + 2, pad_hi + 2
+    ix1, iy1 = pad_hi + w_hi - 3, pad_hi + h_hi - 3
+    draw.rectangle([ix0, iy0, ix1, iy1], fill=hex_rgba("#1c1c20", 255), outline=hex_rgba("#f6f6f4", 255), width=2)
+
+    # White left-pointing arrow silhouette inside the black plate
+    cy = (iy0 + iy1) * 0.5
+    tip_x = ix0 + 5
+    head_x = ix0 + int(round((ix1 - ix0) * 0.28))
+    tail_x = ix1 - 5
+    shaft_half = max(6, int(round((iy1 - iy0) * 0.26)))
+    head_half = max(9, int(round((iy1 - iy0) * 0.42)))
+    arrow = [
+        (tip_x, cy),
+        (head_x, cy - head_half),
+        (head_x, cy - shaft_half),
+        (tail_x, cy - shaft_half),
+        (tail_x, cy + shaft_half),
+        (head_x, cy + shaft_half),
+        (head_x, cy + head_half),
+    ]
+    draw.polygon(arrow, fill=hex_rgba("#f6f6f4", 255))
+
+    font, trk, _tw, asc, desc = fit_tracked_font(
+        draw, "ONE WAY", "avenir_cond_bold",
+        int(round(shaft_half * 1.55)), 0.7, (tail_x - head_x) + 4, shaft_half * 1.7, min_size=8,
+    )
+    draw_tracked_text(
+        draw, (head_x + tail_x) * 0.5 - 2, cy + (asc - desc) * 0.5,
+        "ONE WAY", font, trk, fill=hex_rgba("#1c1c20", 255),
+    )
+    return canvas
+
+
+STREET_POLES = [
+    {
+        "id": "sw_corner_ps69",
+        "base_x": 1300, "base_y": 955, "pole_h": 297,
+        "blades": [
+            {"kind": "historic", "label": "78 ST", "slope": -0.5, "x0": 1303, "y0": 664, "w": 84, "h": 24},
+            {"kind": "historic", "label": "37 AV", "slope": 0.5, "x0": 1303, "y0": 678, "w": 88, "h": 24},
+            {"kind": "green", "lines": ["JULIO RIVERA", "CORNER"], "slope": 0.5, "x0": 1303, "y0": 706, "w": 104, "h": 28},
+            {"kind": "one_way", "slope": -0.5, "x0": 1244, "y0": 740, "w": 54, "h": 18},
+        ],
+    },
+    {
+        "id": "se_corner_po",
+        "base_x": 1858, "base_y": 1244, "pole_h": 285,
+        "blades": [
+            {"kind": "green", "lines": ["78 ST"], "slope": -0.5, "x0": 1861, "y0": 968, "w": 84, "h": 24},
+        ],
+    },
+    {
+        "id": "nw_corner_77_17",
+        "base_x": 1975, "base_y": 618, "pole_h": 275,
+        "blades": [
+            {"kind": "green", "lines": ["37 AV"], "slope": 0.5, "x0": 1978, "y0": 352, "w": 84, "h": 24},
+            {"kind": "one_way", "slope": -0.5, "x0": 1919, "y0": 408, "w": 54, "h": 18},
+        ],
+    },
+    {
+        "id": "ne_corner_78_01",
+        "base_x": 2610, "base_y": 924, "pole_h": 287,
+        "blades": [
+            {"kind": "green", "lines": ["78 ST"], "slope": -0.5, "x0": 2613, "y0": 644, "w": 84, "h": 24},
+            {"kind": "green", "lines": ["37 AV"], "slope": 0.5, "x0": 2613, "y0": 658, "w": 84, "h": 24},
+            {"kind": "one_way", "slope": -0.5, "x0": 2554, "y0": 714, "w": 54, "h": 18},
+        ],
+    },
+]
+
+
+def composite_street_poles(dest_rgba: Image.Image, track_mask: np.ndarray) -> tuple[int, dict[str, int]]:
+    stats: dict[str, int] = {}
+    total = 0
+    for pole in STREET_POLES:
+        px = draw_street_pole(dest_rgba, pole["base_x"], pole["base_y"], pole["pole_h"], track_mask)
+        for blade in pole["blades"]:
+            kind = blade["kind"]
+            if kind == "historic":
+                panel_hi = render_historic_blade(blade["label"], blade["w"], blade["h"], pad=4)
+            elif kind == "green":
+                panel_hi = render_dot_green_blade(blade["lines"], blade["w"], blade["h"], pad=4)
+            elif kind == "one_way":
+                panel_hi = render_one_way_sign(blade["w"], blade["h"], pad=4)
+            else:
+                raise ValueError(f"Unknown blade kind: {kind}")
+            px += composite_iso_panel(
+                dest_rgba, panel_hi, blade["x0"], blade["y0"], blade["w"], blade["h"],
+                pad=4, slope=blade["slope"], track_mask=track_mask,
+            )
+        stats[pole["id"]] = px
+        total += px
+    return total, stats
+
+
 def load_source_plates(base_arg: str | None, top_arg: str | None) -> tuple[Image.Image, Image.Image]:
     if base_arg:
         base_img = Image.open(base_arg).convert("RGB")
@@ -514,14 +768,18 @@ def main() -> None:
         sign_stats[spec["id"]] = px
         total_sign_px += px
 
-    # 2. Composite carved limestone Post Office lettering onto 04_top_overlay_rgba.png
+    # 2. Composite verified NYC DOT corner poles & perpendicular street blades onto base.png
+    street_sign_mask = np.zeros((h, w), dtype=bool)
+    street_sign_px, street_sign_stats = composite_street_poles(work_base, street_sign_mask)
+
+    # 3. Composite carved limestone Post Office lettering onto 04_top_overlay_rgba.png
     po_panel_hi = render_post_office_inscription(490, 42, pad=4)
     po_px = composite_iso_panel(work_top, po_panel_hi, 3212, 1697, 490, 42, pad=4, dest_mask=top_opaque_mask)
 
     base_rgb = np.asarray(work_base.convert("RGB"), dtype=np.uint8)
     top_rgba = np.asarray(work_top, dtype=np.uint8)
 
-    # 3. Cut into 4x 2528x1552 tiles (128 px overlap) and verify exact stitch
+    # 4. Cut into 4x 2528x1552 tiles (128 px overlap) and verify exact stitch
     boxes = tile_boxes(w, h)
     TILE.mkdir(parents=True, exist_ok=True)
     tiles = []
@@ -533,34 +791,35 @@ def main() -> None:
     stitched = stitch(tiles, boxes, w, h)
     drift = int(np.max(np.abs(stitched.astype(np.int32) - base_rgb.astype(np.int32))))
 
-    # 4. Hard regression invariants (using int32 throughout to avoid int16 overflow!)
+    # 5. Hard regression invariants (using int32 throughout to avoid int16 overflow!)
     lock = np.zeros((h, w), dtype=bool)
     lock[h - 720:h - 20, 20:980] = True
     lock_delta = int(np.max(np.abs(stitched[lock].astype(np.int32) - src_base_arr[lock].astype(np.int32))))
 
-    ground = sidewalk_mask(under) & ~mask & ~lock
+    ground = sidewalk_mask(under) & ~mask & ~lock & ~street_sign_mask
     rb = stitched[:, :, 0].astype(np.int32) - stitched[:, :, 2].astype(np.int32)
     warm = int(np.count_nonzero(ground & (rb > 18)))
 
     luma = luma_int32(stitched)
-    cw_mask = color_match_mask(under, (224, 226, 228), tol=12) & ~mask
-    sw_mask = (color_match_mask(under, (188, 192, 196), tol=12) | color_match_mask(under, (168, 174, 180), tol=12)) & ~mask
-    asph_mask = color_match_mask(under, (104, 112, 118), tol=12) & ~mask
+    cw_mask = color_match_mask(under, (224, 226, 228), tol=12) & ~mask & ~street_sign_mask
+    sw_mask = (color_match_mask(under, (188, 192, 196), tol=12) | color_match_mask(under, (168, 174, 180), tol=12)) & ~mask & ~street_sign_mask
+    asph_mask = color_match_mask(under, (104, 112, 118), tol=12) & ~mask & ~street_sign_mask
 
     cw_med_luma = float(np.median(luma[cw_mask])) if cw_mask.any() else 0.0
     sw_med_luma = float(np.median(luma[sw_mask])) if sw_mask.any() else 0.0
     asph_med_luma = float(np.median(luma[asph_mask])) if asph_mask.any() else 0.0
     asph_med_br = float(np.median(stitched[:, :, 2].astype(np.int32)[asph_mask] - stitched[:, :, 0].astype(np.int32)[asph_mask])) if asph_mask.any() else 0.0
 
-    # Check whether crosswalk/sidewalk/asphalt guards pass
+    # Check whether crosswalk/sidewalk/asphalt/signage guards pass
     cw_ok = cw_med_luma >= 200.0
     sw_ok = sw_med_luma >= 150.0
     asph_ok = (75.0 <= asph_med_luma <= 130.0) and (asph_med_br <= 18.0)
     signs_ok = total_sign_px > 10000
+    street_signs_ok = street_sign_px > 5000
     po_ok = po_px > 500
-    ok = (drift == 0) and (lock_delta == 0) and (warm == 0) and cw_ok and sw_ok and asph_ok and signs_ok and po_ok
+    ok = (drift == 0) and (lock_delta == 0) and (warm == 0) and cw_ok and sw_ok and asph_ok and signs_ok and street_signs_ok and po_ok
 
-    # 5. Write output plates & refreshed crosswalk crop
+    # 6. Write output plates & refreshed crosswalk crop
     Image.fromarray(stitched, mode="RGB").save(ZONE / "base.png")
     Image.fromarray(top_rgba, mode="RGBA").save(ZONE / "04_top_overlay_rgba.png")
     CROPS.mkdir(parents=True, exist_ok=True)
@@ -580,9 +839,11 @@ def main() -> None:
         "asphaltMedianBMinusR": round(asph_med_br, 2),
         "signagePixelsDrawn": total_sign_px,
         "signageByStore": sign_stats,
+        "streetSignPixelsDrawn": street_sign_px,
+        "streetSignsByCorner": street_sign_stats,
         "postOfficeLetteringPixels": po_px,
         "roofPixels": int(np.count_nonzero(top_rgba[:, :, 3] >= 128)),
-        "pass": "storybook-signed",
+        "pass": "storybook-signed-blades",
     }
     (GUIDE / "paint_report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))

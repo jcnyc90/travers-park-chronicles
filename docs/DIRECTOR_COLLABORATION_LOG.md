@@ -1,5 +1,16 @@
 # Director collaboration log
 
+## December 25, 2026 · Pushed `87aa88d` & added verified perpendicular 37th Ave / 78th St corner street blades + Julio Rivera Corner sign
+
+- **Agent & revision** · Gemini (Git author separate), pushed `87aa88d` to `origin/main`, then built on `87aa88d` under Gemini writer lease `a582ef4f-e763-4e12-a9e7-b90f8c5d3125` (released back to `green` after push).
+- **Verified corner poles & perpendicular street blades (`pipeline/paint_37th_native_tiles.py`, 2024 NYC DOT inventory & field photos):**
+  - **SW Corner (`S/W C`, P.S. 69):** brown Historic District `78 ST` (`SN-527HD`, N–S `-0.5` slope) + brown Historic District `37 AV` (`SN-524HD`, E–W `+0.5` slope) + green honorary `JULIO RIVERA / CORNER` (`SN-1601LL`, E–W `+0.5` slope) + black/white `R6-1` `← ONE WAY` pointing South along 78th St (`y0 = 740`, clear of the floating orange `WALK` icon).
+  - **SE Corner (`S/E C`, Post Office):** green DOT `78 ST` (`SN-388OS`, N–S `-0.5` slope).
+  - **NW Corner (`N/W C`, `77-17 AREPA LADY`):** green DOT `37 AV` (`SN-257OS`, E–W `+0.5` slope) + `R6-1` `← ONE WAY` South.
+  - **NE Corner (`N/E C`, `78-01 APPLE BANK`):** green DOT `78 ST` + `37 AV` + `R6-1` `← ONE WAY` South.
+- **Paint & geometry locks preserved:** No playable rebake run; `depth16.png`, all 7 shop signs, and Post Office limestone lettering untouched (`stitchMaxDelta: 0`, `bottomLeftRowhouseMaxDelta: 0`, `warmSidewalkPixels: 0`, `crosswalkMedianLuma: 229.0`, `sidewalkMedianLuma: 178.0`, `asphaltMedianLuma: 104.0`, `asphaltMedianBMinusR: 14.0`, `streetSignPixelsDrawn: 27324`).
+- **Evidence & status:** Release `54d53a528fbc36e88f59` (`86` assets) passed `build_release_manifest.mjs --check`, `verify_37th_preview.mjs` 3-screen live Chrome PASS (`0` errors; desktop `1440×900`, portrait `390×844 @3x`, landscape `844×390 @3x`), and full `7/7` `tools/director/health.mjs` (`status: "passed"`, `.studio/qa-orxRKx`). Visually verified `live-desktop.png`, `live-portrait.png`, and `sw_pole.png` confirming zero `WALK` overlap and clean perpendicular blade orientation. Pushed to `origin/main`; physical iPhone Safari playtest & Director approval pending.
+
 ## December 25, 2026 · Restored storybook 4928 paint (fixed `53613b1` crosswalk bug) + added verified 37th Ave shop signs & Post Office lettering
 
 - **Agent & revision** · Gemini (Git author separate), starting revision `1986980` → fast-forward pulled `53613b1` on `main`. Studio writer lease held as `Gemini` and released cleanly to `green` after commit.

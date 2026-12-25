@@ -48,7 +48,14 @@
     "78-23_baht": 11181,
     "78-25_starbucks": 9144
   },
+  "streetSignPixelsDrawn": 27324,
+  "streetSignsByCorner": {
+    "sw_corner_ps69": 10415,
+    "se_corner_po": 4335,
+    "nw_corner_77_17": 5237,
+    "ne_corner_78_01": 7337
+  },
   "postOfficeLetteringPixels": 2396,
   "roofPixels": 4885352,
-  "pass": "storybook-signed"
+  "pass": "storybook-signed-blades"
 }
