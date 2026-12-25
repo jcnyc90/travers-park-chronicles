@@ -1,5 +1,5 @@
 {
-  "buildVersion": "aa1e5f59a8218bceb276",
+  "buildVersion": "9d2a35427a7d38967d23",
   "core": [
     "./asset-manifest.json",
     "./assets/icons/apple-touch-icon-180.png",
@@ -126,11 +126,11 @@
     "./assets/zones/z1_post_office/base.png": "4ed0fbbc4f3abf054958d6049ee4ee33f6a96045e6b2e32e196fcd59b9744859",
     "./assets/zones/z1_post_office/depth16.png": "e64c9b73adab4a2b745f9f61ecd3d148daa89442dc7680bf94781e56407e146f",
     "./assets/zones/z1_post_office/zone_meta.json": "e8ac9251926e55b1d38c7aafee50e670a79e65b8a1be7da19575dfd8ee662185",
-    "./assets/zones/z2_37th_preview/04_top_overlay_rgba.png": "36d27ee31390aee8740952575e44a9b1d4d7499c1aa8ce6b9eeaaa0266ebd41f",
-    "./assets/zones/z2_37th_preview/base.png": "25ac12938a7fb87c091b02ddd13510a9ec2645bacf7f1c5973510bab7fcbd3b4",
+    "./assets/zones/z2_37th_preview/04_top_overlay_rgba.png": "6c3e5d0d59ec366d270d8b1c0d4e2a970eb9453d4f1dd4d96b4b1acccc59aba5",
+    "./assets/zones/z2_37th_preview/base.png": "ae224cea321cf8124872de517b50f4851e21c7427964cd78b338121e049b1472",
     "./assets/zones/z2_37th_preview/depth16.png": "1ba96406584dbdfefc278b9c6bce553828851892d58e609610e88f61b53f45ac",
     "./assets/zones/z2_37th_preview/plan.png": "7eb00f4859901f3d7b9aa9fa0d531e91d72fe056ca739eb962cfd11a8d7bea8e",
-    "./assets/zones/z2_37th_preview/zone_meta.json": "f77a85d8f3f369a7dc71e5ab24c20276f4b806d9c9cbd922dbcdd99d25f151b6",
+    "./assets/zones/z2_37th_preview/zone_meta.json": "39faa6383d1fcaf4ff688b66fca312f5b4e71120d6890462a7533ad965de34b8",
     "./assets/zones/z2_78th_77th_walk/base.png": "053537cce25a95c2e99d2e05d7bd512c478f092e6e305cff5c91b103f36ff4d4",
     "./assets/zones/z2_78th_77th_walk/depth16.png": "cc020486e14989d8775848ae3210c7e1632231e83c40f6fe2f51119ada23380f",
     "./assets/zones/z2_78th_77th_walk/signs.png": "4e1a6ab628fc9bb5910d4de89b175b566259711e66b036e7bcfd845493d88d00",

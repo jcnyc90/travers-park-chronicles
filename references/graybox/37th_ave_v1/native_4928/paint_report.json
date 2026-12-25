@@ -1,5 +1,6 @@
 {
   "ok": true,
+  "sourceCommit": "5fb3f1e",
   "size": [
     4928,
     2976
@@ -31,9 +32,23 @@
     }
   ],
   "stitchMaxDelta": 0,
+  "bottomLeftRowhouseMaxDelta": 0,
   "warmSidewalkPixels": 0,
-  "inkPixelsMoved": 0,
-  "roofPixels": 4870494,
-  "brickPixels": 815837,
-  "pass": "hand-inked"
+  "crosswalkMedianLuma": 229.0,
+  "sidewalkMedianLuma": 178.0,
+  "asphaltMedianLuma": 104.0,
+  "asphaltMedianBMinusR": 14.0,
+  "signagePixelsDrawn": 100719,
+  "signageByStore": {
+    "77-17_arepa_lady": 8063,
+    "78-01_apple_bank": 21265,
+    "78-07_american_chicken": 24409,
+    "78-09_namaste_food_bazaar": 21265,
+    "78-15_plaque": 5392,
+    "78-23_baht": 11181,
+    "78-25_starbucks": 9144
+  },
+  "postOfficeLetteringPixels": 2396,
+  "roofPixels": 4885352,
+  "pass": "storybook-signed"
 }

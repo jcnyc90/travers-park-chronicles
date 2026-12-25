@@ -1,5 +1,15 @@
 # Director collaboration log
 
+## December 25, 2026 · Restored storybook 4928 paint (fixed `53613b1` crosswalk bug) + added verified 37th Ave shop signs & Post Office lettering
+
+- **Agent & revision** · Gemini (Git author separate), starting revision `1986980` → fast-forward pulled `53613b1` on `main`. Studio writer lease held as `Gemini` and released cleanly to `green` after commit.
+- **`53613b1` Mac verification & visual root-cause diagnosis:** `node tests/verify_37th_preview.mjs` and `node tools/director/health.mjs` (`7/7` PASS, `.studio/qa-Dk27XT`) passed technically on `53613b1`, but inspecting the live Chrome captures revealed two regressions in `53613b1`'s procedural rewrite of `pipeline/paint_37th_native_tiles.py`: (1) signed `np.int16` overflow in `luma` turned sidewalks, crosswalk bars, yellow centerlines, and the Post Office roof/pediment solid pitch black (`#181216`), and (2) `glass` misclassified cool-grey asphalt `(104, 112, 118)`, painting all of 37th Ave & 78th St as a blue window-glass mullion grid over the discarded storybook art.
+- **Root-cause fix & signage pass (`pipeline/paint_37th_native_tiles.py`):** Restored `5fb3f1e`'s locked `4928×2976` storybook base & roof-peel overlay (zero full playable rebake; `depth16.png` untouched at 0 bytes changed), switched luminance checks to `np.int32`, added hard crosswalk/sidewalk/asphalt regression guards (`crosswalkMedianLuma: 229.0`, `sidewalkMedianLuma: 178.0`, `asphaltMedianLuma: 104.0`, `asphaltMedianBMinusR: 14.0`), and kept exact `128 px` 4-tile stitch (`stitchMaxDelta: 0`, `bottomLeftRowhouseMaxDelta: 0`, `warmSidewalkPixels: 0`).
+- **Verified Jackson Heights signage added (exact 2:1 iso shear, 2× supersampled premultiplied RGBA):**
+  - `base.png`: `77-17 AREPA LADY`, `78-01 APPLE BANK`, `78-07 · THE ORIGINAL AMERICAN CHICKEN`, `78-09 · NAMASTE FOOD BAZAAR`, `78-15` historic address plaque (no unverified tenant invented), `78-23 · THAI / BAHT`, `78-25 STARBUCKS` (`100,719` signage pixels; exact door-bay mapping on `4029654` stays provisional per `docs/37th_avenue_roster_2026.md`).
+  - `04_top_overlay_rgba.png`: carved limestone `UNITED STATES POST OFFICE` / `JACKSON HEIGHTS 11372` on the `78-02` pediment (`2,396` pixels, masked strictly to opaque stone).
+- **Evidence & status:** Release `9d2a35427a7d38967d23` (`86` assets) passed `build_release_manifest.mjs --check`, `verify_37th_preview.mjs` across desktop (`1440×900`), portrait (`390×844 @3x`), and landscape (`844×390 @3x`) with `0` errors (`microShift: 0`, `walkShift: 118.3 / 197.6 / 147`), and full `7/7` `tools/director/health.mjs` (`status: "passed"`, `.studio/qa-PAmVaX`). Visually verified all 4 polished close-up crops and live Chrome captures. Status: **technically verified & Chrome-visually verified; physical iPhone Safari playtest and Director visual approval pending**.
+
 ## December 25, 2026 · Hand-inked pass on the four 4928 tiles, joins locked
 
 - **Agent** · Grok, on top of `5fb3f1e`.
