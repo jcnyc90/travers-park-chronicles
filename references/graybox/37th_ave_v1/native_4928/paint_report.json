@@ -31,8 +31,9 @@
     }
   ],
   "stitchMaxDelta": 0,
-  "bottomLeftRowhouseMaxDelta": 0,
   "warmSidewalkPixels": 0,
-  "railingPixelsStamped": 13255,
-  "roofPixels": 4885352
+  "inkPixelsMoved": 0,
+  "roofPixels": 4870494,
+  "brickPixels": 815837,
+  "pass": "hand-inked"
 }

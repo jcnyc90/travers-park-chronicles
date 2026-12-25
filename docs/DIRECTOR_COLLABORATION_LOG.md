@@ -1,6 +1,13 @@
 # Director collaboration log
 
+## December 25, 2026 · Hand-inked pass on the four 4928 tiles, joins locked
+
+- **Agent** · Grok, on top of `5fb3f1e`.
+- Painted brick courses, stone, glass, awnings, sidewalk slabs, asphalt, and roof shingles directly on the graybox pixels. The four 2528×1552 tiles still overlap by 128 px. Stitch delta is 0, sidewalk `R − B > 18` count is 0, and every graybox ink pixel stayed on the ink color. `base.png` is the under-peel. `04_top_overlay_rgba.png` is the roof shingles.
+- Live Chrome 3-screen and 7/7 still need the Mac.
+
 ## December 25, 2026 · `?review=37th` opens on the 78th St crosswalk, east Post Office railing in the depth
+
 
 - **Agent** · Grok, starting from the same commit Gemini confirmed: `1986980` on `main` (`travers-park-chronicles`, not Linea 7).
 - **Opening view:** Default spawn is now the crosswalk at `(82, 10.15)`, with Spencer at `(82.74, 10.15)`. Review slot is `review_37th_crosswalk`, so an old Post Office save does not pull the camera back. Roof peel is `radiusPx 340 / innerPx 130 / offsetY -48`. On the current paint, that frame is about 99% clear of roof on desktop and fully clear on the phone layouts.
