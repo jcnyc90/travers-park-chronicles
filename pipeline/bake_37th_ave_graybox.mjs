@@ -433,10 +433,12 @@ export function bake37thAveGraybox({ outDir = OUT_DIR, writeFiles = true } = {})
   const fenceObjId = nextObjId++;
   for (const tri of ps69Fence.triangles) scene.drawTriangle3D(tri, fenceObjId, true);
 
-  // Post Office 78th St west side-yard low iron railing (u = 94.0..107.6, v = 13.8..22.5)
+  // Post Office side yard: avenue rail plus west return and the east return (u = 107.6).
+  // Gate stays on the avenue rail. East leg is 8.6 m, so the old 5.2–7.6 m opening shifts by that length.
   const poRail = buildPathFence({
     id: "po_side_railing",
     points: [
+      [107.6, 22.5],
       [107.6, 13.9],
       [94.2, 13.9],
       [94.2, 23.0],
@@ -445,7 +447,7 @@ export function bake37thAveGraybox({ outDir = OUT_DIR, writeFiles = true } = {})
     bayTargetM: 2.2,
     picketWidthM: 0.045,
     picketGapM: 0.15,
-    gateIntervals: [[5.2, 7.6]],
+    gateIntervals: [[13.8, 16.2]],
   });
   const railObjId = nextObjId++;
   for (const tri of poRail.triangles) scene.drawTriangle3D(tri, railObjId, true);

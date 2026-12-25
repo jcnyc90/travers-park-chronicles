@@ -2,7 +2,7 @@
   "startZone": "z1_post_office",
   "reviewSlots": {
     "corner": "corner_records",
-    "37th": "review_37th_graybox"
+    "37th": "review_37th_crosswalk"
   },
   "lighting": {
     "sunny_morning": null,
@@ -18,8 +18,16 @@
     "m3": {
       "slot": "corner_m3_se_v1",
       "registration": "m3/cast.json",
-      "jusselia": { "u": 96.5, "v": 10.5, "facing": "se" },
-      "spencer": { "u": 95.76, "v": 11.22, "facing": "se" }
+      "jusselia": {
+        "u": 96.5,
+        "v": 10.5,
+        "facing": "se"
+      },
+      "spencer": {
+        "u": 95.76,
+        "v": 11.22,
+        "facing": "se"
+      }
     },
     "se": {
       "slot": "corner_grounded_walk",

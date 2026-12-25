@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "size": [
+    4928,
+    2976
+  ],
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 2528,
+      "h": 1552
+    },
+    {
+      "x": 2400,
+      "y": 0,
+      "w": 2528,
+      "h": 1552
+    },
+    {
+      "x": 0,
+      "y": 1424,
+      "w": 2528,
+      "h": 1552
+    },
+    {
+      "x": 2400,
+      "y": 1424,
+      "w": 2528,
+      "h": 1552
+    }
+  ],
+  "stitchMaxDelta": 0,
+  "bottomLeftRowhouseMaxDelta": 0,
+  "warmSidewalkPixels": 0,
+  "railingPixelsStamped": 13255,
+  "roofPixels": 4885352
+}

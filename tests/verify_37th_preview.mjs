@@ -53,9 +53,9 @@ try {
       const camAfterWalk = { x: q.camera.x, y: q.camera.y };
       const walkShift = Math.hypot(camAfterWalk.x - cam0.x, camAfterWalk.y - cam0.y);
 
-      // 4. Return to showcase position beside Post Office steps & north storefronts for screenshot
-      q.teleportForVisualQA(121, 11);
-      Object.assign(q.spencer, { u: 121.8, v: 11.2, z: q.physics.getElevation(121.8, 11.2) });
+      // 4. Opening view: 78th St crosswalk, not the Post Office steps.
+      q.teleportForVisualQA(82, 10.15);
+      Object.assign(q.spencer, { u: 82.74, v: 10.15, z: q.physics.getElevation(82.74, 10.15) });
       q.companionAI.reset(121, 11, q.player.z);
       q.stepFixed(2, true);
 

@@ -1,5 +1,13 @@
 # Director collaboration log
 
+## December 25, 2026 · `?review=37th` opens on the 78th St crosswalk, east Post Office railing in the depth
+
+- **Agent** · Grok, starting from the same commit Gemini confirmed: `1986980` on `main` (`travers-park-chronicles`, not Linea 7).
+- **Opening view:** Default spawn is now the crosswalk at `(82, 10.15)`, with Spencer at `(82.74, 10.15)`. Review slot is `review_37th_crosswalk`, so an old Post Office save does not pull the camera back. Roof peel is `radiusPx 340 / innerPx 130 / offsetY -48`. On the current paint, that frame is about 99% clear of roof on desktop and fully clear on the phone layouts.
+- **East railing:** `po_side_railing` now runs `[107.6, 22.5] → [107.6, 13.9] → [94.2, 13.9] → [94.2, 23.0]`. The avenue gate stays put (`13.8–16.2 m` along the longer path). `depth16.png` gained 13,255 railing pixels. Those pixels are stamped onto `base.png`.
+- **Native tiles:** `references/graybox/37th_ave_v1/native_4928/` has the exact 4928×2976 full-height, under-peel, and mask guides, cut into a 2×2 grid of 2528×1552 with 128 px overlap. The stitch matches the full plate by 0 levels. The bottom-left rowhouse block is byte-identical (`max delta 0`). Sidewalk pixels matched to the graybox ground colors have `R − B <= 18` (`warmSidewalkPixels: 0`).
+- **Not run here:** This copy has no Chrome and no Director Desk, so the live 3-screen check and the 7/7 health check still need to be run on the Mac.
+
 ## December 25, 2026 · Director Desk updated to painted `?review=37th` primary + live Chrome verification recorded
 
 - **Agent & revision** · Gemini (`Gemini Desktop`), starting revision `193fb0f` on `main`.

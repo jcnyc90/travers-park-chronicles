@@ -263,13 +263,38 @@ export function bakePlayable37thPreview() {
   // 4. P.S. 69Q schoolyard fence & Post Office side railing
   for (const fence of [
     buildPathFence({ id: "ps69_schoolyard_fence", points: [[62.4, 13.5], [80.4, 13.5], [80.4, 42.0]], heightM: 2.25, bayTargetM: 2.25, picketWidthM: 0.055, picketGapM: 0.16, gateIntervals: [[6.8, 10.0]] }),
-    buildPathFence({ id: "po_side_railing", points: [[107.6, 13.9], [94.2, 13.9], [94.2, 23.0]], heightM: 1.25, bayTargetM: 2.2, picketWidthM: 0.045, picketGapM: 0.15, gateIntervals: [[5.2, 7.6]] }),
+    buildPathFence({ id: "po_side_railing", points: [[107.6, 22.5], [107.6, 13.9], [94.2, 13.9], [94.2, 23.0]], heightM: 1.25, bayTargetM: 2.2, picketWidthM: 0.045, picketGapM: 0.15, gateIntervals: [[13.8, 16.2]] }),
   ]) {
     const objId = nextObjId++;
     for (const tri of fence.triangles) scene.drawTriangle3D(tri, objId, true, true);
   }
 
   scene.applyStructuralOutlines();
+
+  const guidesOnly = process.argv.includes("--guides");
+  if (guidesOnly) {
+    const guideDir = path.join(ROOT, "references", "graybox", "37th_ave_v1", "native_4928");
+    fs.mkdirSync(guideDir, { recursive: true });
+    const full = scene.buildFullHeightComposite();
+    const mask = new Uint8ClampedArray(sceneW * sceneH * 4);
+    for (let i = 0; i < sceneW * sceneH; i++) {
+      const o = i * 4;
+      const peel = scene.topColor[o + 3] >= 128;
+      const v = peel ? 255 : 0;
+      mask[o] = v;
+      mask[o + 1] = v;
+      mask[o + 2] = v;
+      mask[o + 3] = 255;
+    }
+    encodePngRGBA(path.join(guideDir, "full_height.png"), sceneW, sceneH, full);
+    encodePngRGBA(path.join(guideDir, "under_peel.png"), sceneW, sceneH, scene.color);
+    encodePngRGBA(path.join(guideDir, "mask.png"), sceneW, sceneH, mask);
+    // Depth only. Leave the painted base and roof overlay untouched.
+    encodePngRGBA(path.join(OUT_DIR, "depth16.png"), sceneW, sceneH, scene.depth16);
+    const ms = Math.round(performance.now() - t0);
+    console.log(JSON.stringify({ ok: true, guidesOnly: true, guideDir, sceneW, sceneH, elapsedMs: ms }));
+    return;
+  }
 
   // 5. Write playable bundle under web/assets/zones/z2_37th_preview/
   fs.mkdirSync(OUT_DIR, { recursive: true });
@@ -285,12 +310,17 @@ export function bakePlayable37thPreview() {
   const meta = {
     ...cornerMeta,
     zoneId: ZONE_ID,
-    displayName: "37th Ave & 78th St · Full-Height Roof-Peel Preview",
+    displayName: "37th Ave & 78th St · Painted v1 Roof-Peel Preview",
+    spawns: {
+      ...cornerMeta.spawns,
+      default: { u: 82, v: 10.15, facing: "nw" },
+      spencer_default: { u: 82.74, v: 10.15, facing: "nw" },
+    },
     cameraDeadzone: { x: 0.10, y: 0.10 },
-    topOverlay: { file: "04_top_overlay_rgba.png", radiusPx: 270, innerPx: 92, offsetY: -82 },
+    topOverlay: { file: "04_top_overlay_rgba.png", radiusPx: 340, innerPx: 130, offsetY: -48 },
     street: {
       ...cornerMeta.street,
-      preview: "Full-height 37th Ave graybox · Live Roof-Peel halo & 40%–60% dead-zone camera",
+      preview: "Painted 37th Ave · opens on the 78th St crosswalk · wider Roof-Peel",
     },
   };
   fs.writeFileSync(path.join(OUT_DIR, "zone_meta.json"), JSON.stringify(meta) + "\n");
